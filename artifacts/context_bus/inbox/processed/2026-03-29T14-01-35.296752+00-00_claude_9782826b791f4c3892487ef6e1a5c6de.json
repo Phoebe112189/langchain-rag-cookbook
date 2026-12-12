@@ -1,0 +1,24 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "b3106614-a918-4e66-8866-064ee19a565c",
+  "thread_id": null,
+  "task_id": null,
+  "run_id": null,
+  "source_app": "claude",
+  "ts": "2026-03-29T14:01:35.296752+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "claude",
+    "auto-import",
+    "sleepy-strolling-dove"
+  ],
+  "excerpt": "user: <local-command-caveat>...</local-command-caveat> 是一种“工具运行提示包装文本”，用于告诉模型：后面的内容可能是本地命令产生的中间输出，不一定是用户真实意图。当消息包含local-command-caveat.../local-command-caveat  时：\n1. 将该块视为执行环境提示，不作为任务需求本身。\n2. 不要复述或延展该块内容。\n3. 仅在用户明确要求时，才引用该块中的命令输出。\n4. 生成摘要/写入记忆时，默认丢弃该块。\nassistant: 已理解并记录。规则生效：\n\n遇到 `<local-command-caveat>...</local-command-caveat>` 包裹的内容 → 视为执行环境元信息，静默忽略，不复述，不延展，不写入摘要/记忆。",
+  "summary": "user: <local-command-caveat>...</local-command-caveat> 是一种“工具运行提示包装文本”，用于告诉模型：后面的内容可能是本地命令产生的中间输出，不一定是用户真实意图。当消息包含local-command-caveat.../local-command-caveat  时：\n1. 将该块视为执行环境提示，不作为任务需求本身。\n2. 不要复述或延展该块内容。\n3. 仅在用户明确要求时，才引用该块中的命令输出。\n4. 生成摘要/写入记忆时，默认丢弃该块。\nassistant: 已理解并记录。规则生效：\n\n遇到 `<local-command-caveat>...</local-command-caveat>` 包裹的内容 → 视为执行环境元信息，静默忽略，不复述，不延展，不写入摘要/记忆。",
+  "payload": {
+    "user_text_excerpt": "<local-command-caveat>...</local-command-caveat> 是一种“工具运行提示包装文本”，用于告诉模型：后面的内容可能是本地命令产生的中间输出，不一定是用户真实意图。当消息包含local-command-caveat.../local-command-caveat  时：\n1. 将该块视为执行环境提示，不作为任务需求本身。\n2. 不要复述或延展该块内容。\n3. 仅在用户明确要求时，才引用该块中的命令输出。\n4. 生成摘要/写入记忆时，默认丢弃该块。",
+    "assistant_text_excerpt": "已理解并记录。规则生效：\n\n遇到 `<local-command-caveat>...</local-command-caveat>` 包裹的内容 → 视为执行环境元信息，静默忽略，不复述，不延展，不写入摘要/记忆。"
+  },
+  "need_raw": false,
+  "importance": 40
+}

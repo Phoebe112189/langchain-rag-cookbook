@@ -1,0 +1,81 @@
+{
+    "company_focus": "Goldman Sachs Macro Outlook",
+    "entities": [
+        {
+            "name": "S&P 500",
+            "type": "Metric"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "Gold",
+            "type": "Metric"
+        },
+        {
+            "name": "WDC",
+            "type": "Company"
+        },
+        {
+            "name": "USDCNY",
+            "type": "Metric"
+        },
+        {
+            "name": "AI Infrastructure Spending",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "S&P 500",
+            "target": "Price_Target",
+            "type": "Forecasted_By",
+            "properties": {
+                "year": "2026-E",
+                "value": "7,600",
+                "logic": "Supported by healthy growth, easing policy, and double-digit earnings growth."
+            }
+        },
+        {
+            "source": "Federal Reserve",
+            "target": "Rate Cut",
+            "type": "Forecasted_By",
+            "properties": {
+                "year": "2026-Q1/Q2",
+                "value": "100bp",
+                "logic": "Projected 50bp cuts in both March and June meetings."
+            }
+        },
+        {
+            "source": "USDCNY",
+            "target": "Goldman Sachs",
+            "type": "Forecasted_By",
+            "properties": {
+                "year": "2026-E",
+                "value": "6.85",
+                "logic": "Driven by severe undervaluation and massive current account surplus."
+            }
+        },
+        {
+            "source": "AI Infrastructure Spending",
+            "target": "Hyper-scalers",
+            "type": "Forecasted_By",
+            "properties": {
+                "year": "2026-E",
+                "value": "$550 billion",
+                "logic": "Expected 35% increase from 2025 levels."
+            }
+        },
+        {
+            "source": "Gold",
+            "target": "Goldman Sachs",
+            "type": "Outlook",
+            "properties": {
+                "year": "2026-E",
+                "value": "Constructive",
+                "logic": "Hedge against currency debasement and central bank diversification."
+            }
+        }
+    ]
+}

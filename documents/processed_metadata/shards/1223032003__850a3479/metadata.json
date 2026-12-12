@@ -1,0 +1,1941 @@
+{
+  "status": "ok",
+  "doc_id": "67e243952d05",
+  "doc_id_v2": "a7d1eb1170245b3aff23",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "67e243952d05a404cba6b4300e1a86bdd6dec3f14d181b4cd5e36fea0d2b2191",
+  "source_path_canonical": "documents/研报/ah股/1223032003/1223032003.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/1223032003",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/1223032003/1223032003.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/1223032003/1223032003+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/1223032003/1223032003+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "广州港股份有限公司: 2024年年度报告",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [
+    "gzgdb@gzport.com"
+  ],
+  "report_id": null,
+  "language": "zh",
+  "publish_date_raw": "2024年12月31日",
+  "publish_date_iso": "2024-12-31T00:00:00+08:00",
+  "publish_timezone": "CST",
+  "observation_time": 1735574400,
+  "ingest_time": 1776855732,
+  "doc_type": "Conference Notes",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 262,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 2659,
+      "header": 262,
+      "page_number": 262,
+      "list": 12,
+      "table": 400,
+      "image": 2
+    },
+    "table_count": 400,
+    "image_count": 2,
+    "text_count": 2659,
+    "list_count": 12
+  },
+  "tickers": [],
+  "primary_ticker": null,
+  "causal_signals": [
+    "成本",
+    "效益"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_001_c06fe064",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "601",
+      "numeric_value": 601.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "公司代码：601228",
+      "evidence_span": {
+        "start": 0,
+        "end": 12
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.55,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4122,
+        "calibrated": 0.4157,
+        "final": 0.4157
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_fcb36298",
+      "canonical_fact_type": "EVENT_CATALYST_FACT",
+      "raw_type": "EVENT_CATALYST_FACT",
+      "subject": null,
+      "object": "event_catalyst",
+      "value": "10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "经公司第四届董事会第二十三次会议审议通过，以实施权益分派股权登记日登记的总股本为基数分配利润，每10股派发现金红利0.39元（含税）。",
+      "evidence_span": {
+        "start": 291,
+        "end": 358
+      },
+      "section_path": "五、董事会决议通过的本报告期利润分配预案或公积金转增股本预案",
+      "section_heading": "五、董事会决议通过的本报告期利润分配预案或公积金转增股本预案",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5709,
+        "calibrated": 0.5681,
+        "final": 0.5681
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_6b737cba",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2024年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "截至2024年12月31日，公司总股本为7,544,531,351股，以此计算拟派发现金红利294,236,722.69元（含税），剩余未分配利润结转至以后年度。",
+      "evidence_span": {
+        "start": 358,
+        "end": 439
+      },
+      "section_path": "五、董事会决议通过的本报告期利润分配预案或公积金转增股本预案",
+      "section_heading": "五、董事会决议通过的本报告期利润分配预案或公积金转增股本预案",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5946,
+        "calibrated": 0.5908,
+        "final": 0.5908
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_80cc8b13",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": null,
+      "object": "风险",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "公司已在报告中详细描述可能存在的相关风险，敬请查阅第三节“管理层讨论与分析”中的第六点“公司关于公司未来发展的讨论”中的第（4）“可能面对的风险”部分内容。",
+      "evidence_span": {
+        "start": 687,
+        "end": 765
+      },
+      "section_path": "十、重大风险提示",
+      "section_heading": "十、重大风险提示",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5709,
+        "calibrated": 0.5681,
+        "final": 0.5681
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_e3a193f0",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "25",
+      "numeric_value": 25.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "第四节 公司治理.. 25",
+      "evidence_span": {
+        "start": 836,
+        "end": 850
+      },
+      "section_path": "目录",
+      "section_heading": "目录",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.55,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4122,
+        "calibrated": 0.4157,
+        "final": 0.4157
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_d5f90d15",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "44",
+      "numeric_value": 44.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "第五节 环境与社会责任.. . 44",
+      "evidence_span": {
+        "start": 850,
+        "end": 869
+      },
+      "section_path": "目录",
+      "section_heading": "目录",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5362,
+        "calibrated": 0.5347,
+        "final": 0.5347
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_0d805ff9",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "47",
+      "numeric_value": 47.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "第六节 重要事项.. . 47",
+      "evidence_span": {
+        "start": 869,
+        "end": 885
+      },
+      "section_path": "目录",
+      "section_heading": "目录",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5362,
+        "calibrated": 0.5347,
+        "final": 0.5347
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_f67a6447",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "67",
+      "numeric_value": 67.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "第七节 股份变动及股东情况.. .67",
+      "evidence_span": {
+        "start": 885,
+        "end": 905
+      },
+      "section_path": "目录",
+      "section_heading": "目录",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5362,
+        "calibrated": 0.5347,
+        "final": 0.5347
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_08195a44",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "74",
+      "numeric_value": 74.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "第八节 优先股相关情况... 74",
+      "evidence_span": {
+        "start": 905,
+        "end": 923
+      },
+      "section_path": "目录",
+      "section_heading": "目录",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5362,
+        "calibrated": 0.5347,
+        "final": 0.5347
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_07f0fcc9",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "75",
+      "numeric_value": 75.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "第九节 债券相关情况... 75",
+      "evidence_span": {
+        "start": 923,
+        "end": 940
+      },
+      "section_path": "目录",
+      "section_heading": "目录",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5362,
+        "calibrated": 0.5347,
+        "final": 0.5347
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_ad746eb3",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "92",
+      "numeric_value": 92.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "第十节 财务报告... . 92",
+      "evidence_span": {
+        "start": 940,
+        "end": 957
+      },
+      "section_path": "目录",
+      "section_heading": "目录",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5362,
+        "calibrated": 0.5347,
+        "final": 0.5347
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_8b1bdfd2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td rowspan=\"3\">备查文件目录</td><td>（一）载有公司负责人、主管会计工作负责人、会计机构负责人（会计主管人员）签名并盖章的财务报表。",
+      "evidence_span": {
+        "start": 958,
+        "end": 1047
+      },
+      "section_path": "目录",
+      "section_heading": "目录",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5946,
+        "calibrated": 0.5908,
+        "final": 0.5908
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_eb886121",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "</td></tr></table>",
+      "evidence_span": {
+        "start": 1144,
+        "end": 1163
+      },
+      "section_path": "目录",
+      "section_heading": "目录",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.2451,
+        "calibrated": 0.2553,
+        "final": 0.2553
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_034_17311f9a",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "macro_policy",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td colspan=\"3\">常用词语释义</td></tr><tr><td>中国证监会</td><td>指</td><td>中国证券监督管理委员会</td></tr><tr><td>省财厅</td><td>指</td><td>广东省财政厅</td></tr><tr><td>市国资委</td><td>指</td><td>广州市人民政府国有资产监督管理委员会</td></tr><tr><td>上交所</td><td>指</td><td>上海证券交易所</td></tr><tr><td>公司、本公司、广州港股份</td><td>指</td><td>广州港股份有限公司</td></tr><tr><td>集团公司、广",
+      "evidence_span": {
+        "start": 1211,
+        "end": 1531
+      },
+      "section_path": "一、 释义",
+      "section_heading": "一、 释义",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5946,
+        "calibrated": 0.5908,
+        "final": 0.5908
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_036_868b6067",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "指标",
+      "value": "20",
+      "numeric_value": 20.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "箱、TEU</td><td>指</td><td>英文 Twenty-Foot Equivalent Unit 的缩写，是国际集装箱标准箱单位，以长20英尺、高8英尺6英寸及宽8英尺为标准；一个长40英尺的集装箱为两个标准箱</td></tr><tr><td>货物吞吐量</td><td>指</td><td>报告期内经由水路进、出港区范围并经过装卸的货物数量，该指标可反映港口规模及能力。",
+      "evidence_span": {
+        "start": 1851,
+        "end": 2044
+      },
+      "section_path": "一、 释义",
+      "section_heading": "一、 释义",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5946,
+        "calibrated": 0.5908,
+        "final": 0.5908
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_042_29daa424",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "段工程</td><td>指</td><td>茂名港博贺新港区通用码头工程（二阶段）</td></tr><tr><td>LNG</td><td>指</td><td>液化天然气</td></tr><tr><td>LPG</td><td>指</td><td>液化石油气</td></tr><tr><td>GZTOS、GZBOS</td><td>指</td><td>公司自主研发的集装箱码头操作系统、公司自主研发的散杂货码头操作系统</td></tr><tr><td>江海联运</td><td>指</td><td>货物不经中转，由同一艘船完成江河与海洋运输的全程运输方式。",
+      "evidence_span": {
+        "start": 3422,
+        "end": 3704
+      },
+      "section_path": "一、 释义",
+      "section_heading": "一、 释义",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3085,
+        "calibrated": 0.3162,
+        "final": 0.3162
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_043_eeef2925",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2024年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "</td></tr><tr><td>元、千元、万元、亿元</td><td>指</td><td>人民币元、人民币千元、人民币万元、人民币亿元</td></tr><tr><td>报表期、报告期、本报告期</td><td>指</td><td>2024年1月1日至2024年12月31日</td></tr></table>",
+      "evidence_span": {
+        "start": 3704,
+        "end": 3862
+      },
+      "section_path": "一、 释义",
+      "section_heading": "一、 释义",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5946,
+        "calibrated": 0.5908,
+        "final": 0.5908
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_045_123803d8",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "<table><tr><td>公司的中文名称</td><td>广州港股份有限公司</td></tr><tr><td>公司的中文简称</td><td>广州港</td></tr><tr><td>公司的外文名称</td><td>Guangzhou Port Company Limited</td></tr><tr><td>公司的外文名称缩写</td><td>GZP</td></tr><tr><td>公司的法定代表人</td><td>黄波</td></tr></table>",
+      "evidence_span": {
+        "start": 3892,
+        "end": 4128
+      },
+      "section_path": "一、 公司信息",
+      "section_heading": "一、 公司信息",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3085,
+        "calibrated": 0.3162,
+        "final": 0.3162
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_047_02533ccb",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "406",
+      "numeric_value": 406.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td></td><td>董事会秘书</td><td>证券事务代表</td></tr><tr><td>姓名</td><td>梁敬</td><td>锁颖馨</td></tr><tr><td>联系地址</td><td>广州市越秀区沿江东路406号</td><td>广州市越秀区沿江东路406号</td></tr><tr><td>电话</td><td>020-83052510</td><td>020-83052510</td></tr><tr><td>传真</td><td>020-83051410</td><td>020-83051410</td></tr><tr><td>电子信箱</td><td>gzgdb@gzpo",
+      "evidence_span": {
+        "start": 4144,
+        "end": 4464
+      },
+      "section_path": "二、 联系人和联系方式",
+      "section_heading": "二、 联系人和联系方式",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5946,
+        "calibrated": 0.5908,
+        "final": 0.5908
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_048_0e1623b0",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "rt.com</td><td>gzgdb@gzport.com</td></tr></table>",
+      "evidence_span": {
+        "start": 4464,
+        "end": 4514
+      },
+      "section_path": "二、 联系人和联系方式",
+      "section_heading": "二、 联系人和联系方式",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2024-12-31T00:00:00+08:00",
+        "observation_time": 1735574400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.2917,
+        "calibrated": 0.3001,
+        "final": 0.3001
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "一、本公司董事会、监事会及董事、监事、高级管理人员保证年度报告内容的真实性、准确性、完整性，不存在虚假记载、误导性陈述或重大遗漏，并承担个别和连带的法律责任。",
+      "evidence_span": {
+        "start": 53,
+        "end": 132
+      },
+      "section_path": "重要提示",
+      "section_heading": "重要提示",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "二、公司全体董事出席董事会会议。",
+      "evidence_span": {
+        "start": 133,
+        "end": 149
+      },
+      "section_path": "重要提示",
+      "section_heading": "重要提示",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "三、信永中和会计师事务所（特殊普通合伙）为本公司出具了标准无保留意见的审计报告。",
+      "evidence_span": {
+        "start": 150,
+        "end": 190
+      },
+      "section_path": "重要提示",
+      "section_heading": "重要提示",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_006",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "四、公司负责人黄波、主管会计工作负责人郑灵棠及会计机构负责人（会计主管人员）何晟声明：保证年度报告中财务报告的真实、准确、完整。",
+      "evidence_span": {
+        "start": 191,
+        "end": 255
+      },
+      "section_path": "重要提示",
+      "section_heading": "重要提示",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "该利润分配预案尚需提交公司股东会审议。",
+      "evidence_span": {
+        "start": 439,
+        "end": 458
+      },
+      "section_path": "五、董事会决议通过的本报告期利润分配预案或公积金转增股本预案",
+      "section_heading": "五、董事会决议通过的本报告期利润分配预案或公积金转增股本预案",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "本报告中涉及的未来计划、发展战略等前瞻性描述不构成公司对投资者的实质承诺，敬请投资者注意投资风险。",
+      "evidence_span": {
+        "start": 486,
+        "end": 535
+      },
+      "section_path": "六、前瞻性陈述的风险声明",
+      "section_heading": "六、前瞻性陈述的风险声明",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "报告期内，不存在对公司生产经营产生实质性影响的特别重大风险。",
+      "evidence_span": {
+        "start": 657,
+        "end": 687
+      },
+      "section_path": "十、重大风险提示",
+      "section_heading": "十、重大风险提示",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "第一节 释义 ....",
+      "evidence_span": {
+        "start": 792,
+        "end": 804
+      },
+      "section_path": "目录",
+      "section_heading": "目录",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "第二节 公司简介和主要财务指标.",
+      "evidence_span": {
+        "start": 804,
+        "end": 821
+      },
+      "section_path": "目录",
+      "section_heading": "目录",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "第三节 管理层讨论与分析..",
+      "evidence_span": {
+        "start": 821,
+        "end": 836
+      },
+      "section_path": "目录",
+      "section_heading": "目录",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "</td></tr><tr><td>（二）载有会计师事务所盖章、注册会计师签名并盖章的审计报告原件。",
+      "evidence_span": {
+        "start": 1047,
+        "end": 1097
+      },
+      "section_path": "目录",
+      "section_heading": "目录",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_031",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "</td></tr><tr><td>（三）报告期内公开披露过的所有公司文件的正本及公告的原稿。",
+      "evidence_span": {
+        "start": 1097,
+        "end": 1144
+      },
+      "section_path": "目录",
+      "section_heading": "目录",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_033",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在本报告书中，除非文义另有所指，下列词语具有如下含义：",
+      "evidence_span": {
+        "start": 1182,
+        "end": 1210
+      },
+      "section_path": "一、 释义",
+      "section_heading": "一、 释义",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_035",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "州港集团</td><td>指</td><td>广州港集团有限公司</td></tr><tr><td>信永中和</td><td>指</td><td>信永中和会计师事务所（特殊普通合伙）</td></tr><tr><td>港区</td><td>指</td><td>由码头及其配套设施组成的港口区域</td></tr><tr><td>码头</td><td>指</td><td>港区内停靠船舶、装卸货物和旅客上下的水工设施</td></tr><tr><td>泊位</td><td>指</td><td>港区内码头岸线供船舶安全离靠进行装卸作业或停泊所需要的水域和空间；供一艘船舶停靠系泊的位置成为一个泊位</td></tr><tr><td>标箱、标准",
+      "evidence_span": {
+        "start": 1531,
+        "end": 1851
+      },
+      "section_path": "一、 释义",
+      "section_heading": "一、 释义",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_037",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "</td></tr><tr><td>集装箱吞吐量</td><td>指</td><td>报告期内港口装卸的集装箱总量，包括进口、出口和中转的集装箱，单位为TEU，是衡量港口或码头运营能力的重要指标。",
+      "evidence_span": {
+        "start": 2044,
+        "end": 2142
+      },
+      "section_path": "一、 释义",
+      "section_heading": "一、 释义",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_038",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "</td></tr><tr><td>《南沙方案》</td><td>指</td><td>《广州南沙深化面向世界的粤港澳全面合作总体方案》</td></tr><tr><td>南沙四期</td><td>指</td><td>广州南沙联合集装箱码头有限公司</td></tr><tr><td>新港公司</td><td>指</td><td>广州港股份有限公司新港港务分公司</td></tr><tr><td>粮通公司</td><td>指</td><td>广州港股份有限公司南沙粮食通用码头分公司</td></tr><tr><td>茂名广港</td><td>指</td><td>茂名广港码头有限公司</td></tr><tr><td>拖轮公司</td><",
+      "evidence_span": {
+        "start": 2142,
+        "end": 2462
+      },
+      "section_path": "一、 释义",
+      "section_heading": "一、 释义",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_039",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "td>指</td><td>广州港股份有限公司拖轮分公司</td></tr><tr><td>龙沙物流</td><td>指</td><td>广东龙沙物流有限公司</td></tr><tr><td>花都港</td><td>指</td><td>广州市花都港货运联营有限公司</td></tr><tr><td>云浮港盛</td><td>指</td><td>云浮市港盛港务有限公司</td></tr><tr><td>佛山高荷</td><td>指</td><td>广东佛山高荷港码头有限公司</td></tr><tr><td>韶关北江港</td><td>指</td><td>韶关市北江国际港务有限公司</td></tr><tr><td>华南煤炭交易中心<",
+      "evidence_span": {
+        "start": 2462,
+        "end": 2782
+      },
+      "section_path": "一、 释义",
+      "section_heading": "一、 释义",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_040",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "/td><td>指</td><td>广州华南煤炭交易中心有限公司</td></tr><tr><td>南沙四期工程</td><td>指</td><td>广州港南沙港区四期工程</td></tr><tr><td>南粮筒仓三期工程</td><td>指</td><td>广州港南沙港区粮食及通用码头筒仓三期工程</td></tr><tr><td>南粮扩建工程</td><td>指</td><td>广州港南沙港区粮食及通用码头扩建工程</td></tr><tr><td>南沙国际通用码头工程</td><td>指</td><td>广州南沙国际通用码头工程</td></tr><tr><td>南沙国际物流中心北区、南区</td><td>指</td><td",
+      "evidence_span": {
+        "start": 2782,
+        "end": 3102
+      },
+      "section_path": "一、 释义",
+      "section_heading": "一、 释义",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_041",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": ">广州南沙国际物流中心(北区)、广州南沙国际物流中心(南区)</td></tr><tr><td>韶关白土码头一期工程</td><td>指</td><td>韶关港北江港区白土作业区一期工程</td></tr><tr><td>揭阳通用码头工程</td><td>指</td><td>揭阳港惠来沿海港区南海作业区通用码头工程</td></tr><tr><td>揭阳LPG码头工程</td><td>指</td><td>揭阳港惠来沿海港区南海作业区LPG码头工程</td></tr><tr><td>揭阳液体散货码头工程</td><td>指</td><td>揭阳港惠来沿海港区南海作业区液体散货码头工程</td></tr><tr><td>茂名广港码头二阶",
+      "evidence_span": {
+        "start": 3102,
+        "end": 3422
+      },
+      "section_path": "一、 释义",
+      "section_heading": "一、 释义",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 13,
+      "EVENT_CATALYST_FACT": 1,
+      "RISK_SCENARIO_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 4,
+      "MACRO_POLICY_FACT": 1
+    },
+    "avg_fact_confidence": 0.4954,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 0,
+    "low_confidence_count": 20,
+    "observation_count": 19,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 4,
+    "fact_candidate_count": 273,
+    "shadow_scored_fact_count": 18,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 18,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 24,
+    "fact_section_path_coverage": 0.95,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 3,
+      "pattern_counts": {
+        "analyst_identity": 2,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 1,
+        "email": 1,
+        "phone": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "广州港股份有限公司: 2024年年度报告",
+    "subtitle": null,
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2024-12-31T00:00:00+08:00",
+    "publish_timezone": "CST",
+    "observation_time": 1735574400,
+    "analyst_names": [],
+    "analyst_emails": [
+      "gzgdb@gzport.com"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source",
+    "missing_tickers"
+  ],
+  "quality_score": 0.6,
+  "quality_action": "block"
+}

@@ -1,0 +1,27 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "战术性配置信号生成",
+  "thread_id": null,
+  "task_id": "intraday_dispersion_arb",
+  "run_id": null,
+  "source_app": "claude",
+  "ts": "2026-04-15T08:29:39.710285+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "long",
+  "topic_tags": [
+    "claude",
+    "transcript",
+    "turn_2",
+    "must_full_write"
+  ],
+  "excerpt": "user: 关键技术栈决策是什么？为什么？\nassistant: 技术栈决策记录 (session 战术性配置信号生成, task intraday_dispersion_arb)：\n\n| 关注点 | v1 选型 | 决策理由 |\n| Async runtime | asyncio stdlib | 零新依赖 |\n| HF DataFrame | Polars only (hot path) | 规避 GIL — pandas↔Polars 转换在 asyncio 单线程内会霸占 GIL |\n| DB driver | asyncpg | 绕过 supabase-py/httpx 阻塞路径 |\n| Queue | asyncio.Queue maxsize + drop-oldest | 400 tps 量级足够；ZMQ 迁移门槛=drops_per_min>10 持续 24h |\n| Intraday β | EWMA cov/var half-life=10min | SMA 对突发事件滞后；EWMA O(1) 在线更新 |\n| Model protocol | typing.Protocol + adapter | 零锁定 LightGBM/TCN/Transformer |\n| NLP | ABC Protocol | 无 LLM 硬依赖；Bloomberg/X feed 为用户注入点 |\n| Attribution | SHAP 异步后台 task | 热路径零 SHAP 开销；阈值 abs(prob-0.5)>0.3 |\n| Logging | 白名单 TerminalFilter + RotatingFileHandler | 终端只见 WARNING+[TAG] |\n| Tests | pytest + pytest-asyncio | 49/49 通过 |\n\n未决项：TCN 适配器 (v2)、LightGBM 训练 pi",
+  "summary": "user: 关键技术栈决策是什么？为什么？\nassistant: 技术栈决策记录 (session 战术性配置信号生成, task intraday_dispersion_arb)：\n\n| 关注点 | v1 选型 | 决策理由 |\n| Async runtime | asyncio stdlib | 零新依赖 |\n| HF DataFrame | Polars only (hot path) | 规避 GIL — pandas↔Polars 转换在 asyncio 单线程内会霸占 GIL |\n| DB driver | asyncpg | 绕过 supabase-py/httpx 阻塞路径 |\n| Queue | asyncio.Queue maxsize + drop-oldest | 400 tps 量级足够；ZMQ 迁移门槛=drops_per_min>10 持续 24h |\n| Intraday β | EWMA cov/var half-life=10min | SMA 对突发事件滞后；EWMA O(1) 在线更新 |\n| Model protocol | typing.Protocol + adapter | 零锁定 LightGBM/TCN/Transformer |\n| NLP | ABC Protocol | 无 LLM 硬依赖；Bloomberg/X feed 为用户注入点 |\n| Attribution | SHAP 异步后台 task | 热路径零 SHAP 开销；阈值 abs(prob-0.5)>0.3 |\n| Logging | 白名单 TerminalFilter + RotatingFileHandler | 终端只见 WARNING+[TAG] |\n| Tests | pytest + pytest-asyncio | 49/49 通过 |\n\n未决项：TCN 适配器 (v2)、LightGBM 训练 pi",
+  "payload": {
+    "user_text_excerpt": "关键技术栈决策是什么？为什么？",
+    "assistant_text_excerpt": "技术栈决策记录 (session 战术性配置信号生成, task intraday_dispersion_arb)：\n\n| 关注点 | v1 选型 | 决策理由 |\n| Async runtime | asyncio stdlib | 零新依赖 |\n| HF DataFrame | Polars only (hot path) | 规避 GIL — pandas↔Polars 转换在 asyncio 单线程内会霸占 GIL |\n| DB driver | asyncpg | 绕过 supabase-py/httpx 阻塞路径 |\n| Queue | asyncio.Queue maxsize + drop-oldest | 400 tps 量级足够；ZMQ 迁移门槛=drops_per_min>10 持续 24h |\n| Intraday β | EWMA cov/var half-life=10min | SMA 对突发事件滞后；EWMA O(1) 在线更新 |\n| Model protocol | typing.Protocol + adapter | 零锁定 LightGBM/TCN/Transformer |\n| NLP | ABC Protocol | 无 LLM 硬依赖；Bloomberg/X feed 为用户注入点 |\n| Attribution | SHAP 异步后台 task | 热路径零 SHAP 开销；阈值 abs(prob-0.5)>0.3 |\n| Logging | 白名单 TerminalFilter + RotatingFileHandler | 终端只见 WARNING+[TAG] |\n| Tests | pytest + pytest-asyncio | 49/49 通过 |\n\n未决项：TCN 适配器 (v2)、LightGBM 训练 pipeline、Bloomberg feed 实现、QQQ bar 对齐、Streamlit intraday UI。",
+    "ucb_write_class": "must_full_write",
+    "ucb_classification_reason": "manual:must_full_write"
+  },
+  "need_raw": true,
+  "importance": 90
+}

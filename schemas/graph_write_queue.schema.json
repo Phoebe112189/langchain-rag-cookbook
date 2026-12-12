@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "graph_write_queue.schema.json",
+  "title": "Graph Write Queue Record",
+  "type": "object",
+  "required": ["record_type"],
+  "properties": {
+    "record_type": {
+      "type": "string",
+      "enum": ["graph_record", "hyperedge_record", "op_record"]
+    },
+    "run_id": {
+      "type": ["string", "null"]
+    },
+    "source_file": {
+      "type": ["string", "null"]
+    },
+    "metadata": {
+      "type": "object"
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "type": { "type": ["string", "null"] }
+        },
+        "required": ["name"]
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": { "type": "string" },
+          "target": { "type": "string" },
+          "type": { "type": ["string", "null"] },
+          "properties": { "type": "object" }
+        },
+        "required": ["source", "target"]
+      }
+    },
+    "hyperedge_facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "uid": { "type": ["string", "null"] },
+          "eid": { "type": "string" },
+          "slot": { "type": "string" },
+          "period": { "type": "string" }
+        },
+        "required": ["eid", "slot", "period"]
+      }
+    },
+    "operations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["op"],
+        "properties": {
+          "op": {
+            "type": "string",
+            "enum": ["upsert_node", "upsert_edge"]
+          },
+          "label": { "type": ["string", "null"] },
+          "key": { "type": ["string", "null"] },
+          "key_field": { "type": ["string", "null"] },
+          "properties": { "type": "object" },
+          "type": { "type": ["string", "null"] },
+          "from": { "type": "object" },
+          "to": { "type": "object" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1624 @@
+{
+  "status": "ok",
+  "doc_id": "4e9e357bc642",
+  "content_hash": "4e9e357bc6421a2bdaa6ea2b6918f4b6db3283e794da79ef13e430228c7955fb",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Global-AI-Tracker_20250812193447",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Global-AI-Tracker_20250812193447/Global-AI-Tracker_20250812193447.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Global-AI-Tracker_20250812193447/Global-AI-Tracker_20250812193447+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Global-AI-Tracker_20250812193447/Global-AI-Tracker_20250812193447+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Global-AI-Tracker_20250812193447/e1a294be-986c-40d6-a664-874a646893ba_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "AI Global",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "fallback_mtime:2026-01-25",
+  "publish_date_iso": "2026-01-25T04:13:01+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1769314381,
+  "ingest_time": 1772363623,
+  "doc_type": "Conference Notes",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 23,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 57,
+      "header": 90,
+      "footer": 22,
+      "table": 20,
+      "image": 45
+    },
+    "table_count": 20,
+    "image_count": 45,
+    "text_count": 57,
+    "list_count": 0
+  },
+  "tickers": [
+    "ADBE",
+    "AMP",
+    "APP",
+    "SHOP"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_004_df94dea9",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Generative AI Sites by Category",
+      "evidence_span": {
+        "start": 83,
+        "end": 117
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.205,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "Generative AI Sites by Category",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4571,
+        "calibrated": 0.4588,
+        "final": 0.65,
+        "shadow_promotion": {
+          "rule": "macro_warn_p95_raise_to_pass",
+          "p95": 0.1709,
+          "score": 0.205
+        }
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_005_d5c554f1",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>12wk Change</td><td>2/28</td><td>3/14</td><td>3/28</td><td>4/11</td><td>4/25</td><td>5/9</td><td>5/23</td><td>6/6</td><td>6/20</td><td>7/4</td><td>7/18</td><td>8/1</td></tr><tr><td>General</td><td>23%</td><td>25%</td><td>55%</td><td>46%</td><td>34%</td><td>22%</td><td>23%</td><td>22%</td><td>21%</td><td>",
+      "evidence_span": {
+        "start": 118,
+        "end": 438
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_41824a37",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "6%",
+      "numeric_value": 6.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "6%</td><td>5%</td><td>6%</td></tr><tr><td>Character &amp;",
+      "evidence_span": {
+        "start": 438,
+        "end": 495
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amp"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_55f92cdf",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "-1%",
+      "numeric_value": -1.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Chat</td><td>-1%</td><td>-5%</td><td>-7%</td><td>-5%</td><td>1%</td><td>-2%</td><td>-1%</td><td>-5%</td><td>-4%</td><td>-5%</td><td>-9%</td><td>-8%</td></tr><tr><td>Design &amp;",
+      "evidence_span": {
+        "start": 495,
+        "end": 673
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amp"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_d6fd5a67",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "8%",
+      "numeric_value": 8.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Image Generation</td><td>8%</td><td>2%</td><td>12%</td><td>28%</td><td>2%</td><td>-6%</td><td>-11%</td><td>-8%</td><td>-10%</td><td>-22%</td><td>-4%</td><td>-2%</td></tr><tr><td>Writing &amp;",
+      "evidence_span": {
+        "start": 673,
+        "end": 865
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amp"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_4fedb188",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "-9%",
+      "numeric_value": -9.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Content</td><td>-9%</td><td>-6%</td><td>14%</td><td>-3%</td><td>-12%</td><td>-11%</td><td>-16%</td><td>-19%</td><td>-20%</td><td>-18%</td><td>-14%</td><td>-12%</td></tr><tr><td>EdTech AI</td><td>5%</td><td>8%</td><td>6%</td><td>-7%</td><td>1%</td><td>-9%</td><td>-3%</td><td>-10%</td><td>-13%</td><td>-2%</td><td>-2%</t",
+      "evidence_span": {
+        "start": 865,
+        "end": 1185
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1356,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "Content</td><td>-9%</td><td>-6%</td><td>14%</td><td>-3%</td><td>-12%</td><td>-11%</td><td>-16%</td><td>-19%</td><td>-20%</td><td>-18%</td><td>-14%</td><td>-12%</td></tr><tr><td>EdTech AI</td><td>5%</t",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_07e53d41",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ALL",
+      "object": "observed_metric",
+      "value": "7%",
+      "numeric_value": 7.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d><td>7%</td></tr><tr><td>Travel</td><td>1%</td><td>15%</td><td>32%</td><td>16%</td><td>14%</td><td>-1%</td><td>-2%</td><td>1%</td><td>22%</td><td>56%</td><td>67%</td><td>90%</td></tr><tr><td>All other</td><td>20%</td><td>21%</td><td>61%</td><td>6%</td><td>-12%</td><td>-15%</td><td>-15%</td><td>-19%</td><td>-12%</td><t",
+      "evidence_span": {
+        "start": 1185,
+        "end": 1505
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "all"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "ALL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_163ac97b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "-2%",
+      "numeric_value": -2.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d>-2%</td><td>15%</td><td>13%</td></tr></table>",
+      "evidence_span": {
+        "start": 1505,
+        "end": 1553
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_c7be38fc",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Global AI Tools Traffic",
+      "evidence_span": {
+        "start": 1637,
+        "end": 1661
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.205,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "Global AI Tools Traffic",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3989,
+        "calibrated": 0.403,
+        "final": 0.65,
+        "shadow_promotion": {
+          "rule": "macro_warn_p95_raise_to_pass",
+          "p95": 0.1709,
+          "score": 0.205
+        }
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_014_a981f069",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Global AI Traffic Share",
+      "evidence_span": {
+        "start": 1662,
+        "end": 1686
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.205,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "Global AI Traffic Share",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3989,
+        "calibrated": 0.403,
+        "final": 0.65,
+        "shadow_promotion": {
+          "rule": "macro_warn_p95_raise_to_pass",
+          "p95": 0.1709,
+          "score": 0.205
+        }
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_015_e806d007",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "AMP",
+      "object": "forecast",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "*Trend indicates 4wk YoY growth vs 12wk YoY growth",
+      "evidence_span": {
+        "start": 1687,
+        "end": 1738
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "ASP_TREND",
+        "best_score": 0.1,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "*Trend indicates 4wk YoY growth vs 12wk YoY growth",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_4f5e89cd",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "ARE",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "t are potentially disrupted by General AI tools in its early stages include: Search, Discussion Forums, Social Media, EdTech.",
+      "evidence_span": {
+        "start": 2110,
+        "end": 2236
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1356,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "t are potentially disrupted by General AI tools in its early stages include: Search, Discussion Forums, Social Media, EdTech.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.477,
+        "calibrated": 0.4779,
+        "final": 0.4779
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_020_51a37a3a",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "ARE",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Growth rates are based on total visits at the domain level and do not capture API usage or integrations.",
+      "evidence_span": {
+        "start": 2237,
+        "end": 2342
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Growth rates are based on total visits at the domain level",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.477,
+        "calibrated": 0.4779,
+        "final": 0.4779
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_021_a5d50024",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>12wk Change</td><td>2/28</td><td>3/14</td><td>3/28</td><td>4/11</td><td>4/25</td><td>5/9</td><td>5/23</td><td>6/6</td><td>6/20</td><td>7/4</td><td>7/18</td><td>8/1</td></tr><tr><td>Openai</td><td>9%</td><td>11%</td><td>38%</td><td>33%</td><td>35%</td><td>27%</td><td>26%</td><td>23%</td><td>23%</td><td>6%",
+      "evidence_span": {
+        "start": 2343,
+        "end": 2663
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "<table><tr><td>12wk Change</td><td>2/28</td><td>3/14</td><td>3/28</td><td>4/11</td><td>4/25</td><td>5/9</td><td>5/23</td><td>6/6</td><td>6/20</td><td>7/4</td><td>7/18</td><td>8/1</td></tr><tr><td>Open",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_089a5126",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "3%",
+      "numeric_value": 3.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "</td><td>3%</td><td>4%</td></tr><tr><td>Gemini</td><td>15%</td><td>14%</td><td>50%</td><td>54%</td><td>53%</td><td>51%</td><td>58%</td><td>95%</td><td>88%</td><td>65%</td><td>63%</td><td>51%</td></tr><tr><td>Deepseek</td><td>8658%</td><td>6804%</td><td>1688%</td><td>532%</td><td>-6%</td><td>-41%</td><td>-26%</td><td>-2",
+      "evidence_span": {
+        "start": 2663,
+        "end": 2983
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5946,
+        "calibrated": 0.5908,
+        "final": 0.5908
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_368138d5",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "0%",
+      "numeric_value": 0.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "0%</td><td>-20%</td><td>-26%</td><td>-27%</td><td>-27%</td></tr><tr><td>Grok</td><td>524539%</td><td>1096167%</td><td>169235%</td><td>25911%</td><td>11307%</td><td>5243%</td><td>64%</td><td>-2%</td><td>-25%</td><td>-27%</td><td>3%</td><td>9%</td></tr><tr><td>Perplexity</td><td>25%</td><td>30%</td><td>52%</td><td>18%</t",
+      "evidence_span": {
+        "start": 2983,
+        "end": 3303
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_fe4d13f7",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "11%",
+      "numeric_value": 11.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d><td>11%</td><td>6%</td><td>0%</td><td>1%</td><td>12%</td><td>13%</td><td>12%</td><td>26%</td></tr><tr><td>Claude</td><td>2%</td><td>30%</td><td>61%</td><td>29%</td><td>25%</td><td>25%</td><td>14%</td><td>12%</td><td>14%</td><td>19%</td><td>26%</td><td>33%</td></tr><tr><td>Copilot</td><td>-6%</td><td>1%</td><td>23%</t",
+      "evidence_span": {
+        "start": 3303,
+        "end": 3623
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5946,
+        "calibrated": 0.5908,
+        "final": 0.5908
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_1810e188",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "43%",
+      "numeric_value": 43.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d><td>43%</td><td>29%</td><td>23%</td><td>30%</td><td>18%</td><td>16%</td><td>-8%</td><td>3%</td><td>6%</td></tr><tr><td>Huggingface</td><td>42%</td><td>29%</td><td>26%</td><td>15%</td><td>-14%</td><td>-29%</td><td>-24%</td><td>-12%</td><td>-9%</td><td>-5%</td><td>-2%</td><td>3%</td></tr><tr><td>Manus</td><td>na</td><t",
+      "evidence_span": {
+        "start": 3623,
+        "end": 3943
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_e2e16c93",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "-46%",
+      "numeric_value": -46.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d>na</td><td>na</td><td>na</td><td>na</td><td>na</td><td>na</td><td>-46%</td><td>-20%</td><td>-16%</td><td>-1%</td><td>25%</td></tr><tr><td>Poe</td><td>-21%</td><td>-16%</td><td>-3%</td><td>-10%</td><td>-6%</td><td>-17%</td><td>-26%</td><td>-31%</td><td>-28%</td><td>-32%</td><td>-34%</td><td>-26%</td></tr></table>",
+      "evidence_span": {
+        "start": 3943,
+        "end": 4259
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_9a345070",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "General AI Tools Traffic",
+      "evidence_span": {
+        "start": 4343,
+        "end": 4368
+      },
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-25T04:13:01+00:00",
+        "observation_time": 1769314381
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.205,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "General AI Tools Traffic",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3989,
+        "calibrated": 0.403,
+        "final": 0.65,
+        "shadow_promotion": {
+          "rule": "macro_warn_p95_raise_to_pass",
+          "p95": 0.1709,
+          "score": 0.205
+        }
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_002",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Global Sector Trends on Generative AI",
+      "evidence_span": {
+        "start": 13,
+        "end": 51
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "Global Sector Trends on Generative AI",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "INVESTOR INTELLIGENCE HEATMAP",
+      "evidence_span": {
+        "start": 52,
+        "end": 82
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/3e6378e276b207a36caabe59d64a5e4327a704c261c3b4e269dbf77ed34b25d0.jpg)",
+      "evidence_span": {
+        "start": 1555,
+        "end": 1637
+      }
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "INVESTOR INTELLIGENCE HEATMAP",
+      "evidence_span": {
+        "start": 1739,
+        "end": 1769
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "General AI tools, led by ChatGPT, perform a wide variety of automation tasks that incorporate the interpretation of human language and generate responses and insights commonly through a Chat or Search UI. Many general chat AI tools have free and paid layers that enable advanced queries and API integrations. Sectors tha",
+      "evidence_span": {
+        "start": 1790,
+        "end": 2110
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1425,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "insights commonly through a Chat or Search UI. Many general chat AI tools have free",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/e599de325f26809ec5dd2c23b3313d130c7c9ec70223c292a4171ad01f67732e.jpg)",
+      "evidence_span": {
+        "start": 4261,
+        "end": 4343
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "EVIDENCE_ONLY_FACT": 6,
+      "OBSERVED_METRIC_FACT": 11,
+      "FORECAST_FACT": 1,
+      "VALUATION_FACT": 2
+    },
+    "avg_fact_confidence": 0.6808,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 16,
+    "low_confidence_count": 4,
+    "observation_count": 6,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 6,
+    "fact_candidate_count": 178,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 44,
+      "pattern_counts": {
+        "phone": 4,
+        "analyst_identity": 23,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 17,
+        "email": 17
+      }
+    },
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 6,
+    "shadow_scored_observation_count": 4,
+    "shadow_high_alignment_observation_count": 2,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 10,
+      "ASP_TREND": 1
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "AI Global",
+    "subtitle": null,
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-01-25T04:13:01+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1769314381,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "llm_fact_review": {
+    "status": "error",
+    "reason": "scnet:http_error:429:{\"error\":{\"message\":\"Request Rate Reaches Maximum Limit\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"429\"},\"request_id\":\"ec5e5d46329f810a\"} | deepseek:http_error:402:{\"error\":{\"message\":\"Insufficient Balance\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}}",
+    "sampled": true
+  }
+}

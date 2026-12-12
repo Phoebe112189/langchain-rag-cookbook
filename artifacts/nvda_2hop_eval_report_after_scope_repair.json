@@ -1,0 +1,512 @@
+{
+  "generated_at": "2026-03-10T00:02:44.382896",
+  "neo4j_uri": "neo4j://127.0.0.1:7687",
+  "neo4j_database": "nvda",
+  "golden_set_path": "tests/nvda_2hop_golden_set.json",
+  "summary": {
+    "case_count": 6,
+    "avg_hybrid_graph_hits": 1.6667,
+    "avg_hop2_paths": 6,
+    "hop2_rel_hit_rate": 0.1667,
+    "hop2_target_hit_rate": 0.1667,
+    "avg_hop2_source_coverage": 1.0
+  },
+  "cases": [
+    {
+      "id": "Q1",
+      "query": "英伟达和台积电在AI芯片供应链上的关键关系是什么？",
+      "seed_eids": [
+        "NVDA",
+        "TSMC"
+      ],
+      "hybrid_topk": 6,
+      "hybrid_graph_hits": 3,
+      "hybrid_graph_evidence_non_empty": 3,
+      "hop2_paths": 6,
+      "hop2_rel_type_hit": false,
+      "hop2_target_hit": false,
+      "hop2_source_coverage": 1.0,
+      "hop2_sample": [
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "MORGAN STANLEY",
+          "target_eid": "SNDK",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "Top pick in AI; Blackwell cycle driving significant growth. Overweight",
+          "evidence2": "Forced mapping (SanDisk/WDC); top pick in Memory/Storage. Overweight",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "MORGAN STANLEY",
+          "target_eid": "MARVELL",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "Top pick in AI; Blackwell cycle driving significant growth. Overweight",
+          "evidence2": "Beneficiary of custom silicon and electro-optics demand in AI clusters. Overweight",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "GF SECURITIES (HONG KONG)",
+          "target_eid": "TARGET PRICE",
+          "rel1": "STOCK_RATING",
+          "rel2": "TARGET_PRICE_FORECAST",
+          "evidence1": "Driven by H200 demand and intact Vera Rubin schedule which widens product leadership. Buy (Reiterated)",
+          "evidence2": "TP lifted from $270 to $286 based on 36x FY27 P/E and revised H200 unit assumptions. US$ 286",
+          "source1": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json",
+          "source2": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_0E82C765",
+          "target_eid": "SNDK",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_0E82C765",
+          "target_eid": "N_C71D568E",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_A1BCAE63",
+          "target_eid": "N_662A5B06",
+          "rel1": "STOCK_RATING",
+          "rel2": "TARGET_PRICE_FORECAST",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json",
+          "source2": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json"
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "query": "NVDA与HBM相关公司之间的两跳关联有哪些？",
+      "seed_eids": [
+        "NVDA"
+      ],
+      "hybrid_topk": 0,
+      "hybrid_graph_hits": 0,
+      "hybrid_graph_evidence_non_empty": 0,
+      "hop2_paths": 6,
+      "hop2_rel_type_hit": false,
+      "hop2_target_hit": false,
+      "hop2_source_coverage": 1.0,
+      "hop2_sample": [
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "MORGAN STANLEY",
+          "target_eid": "SNDK",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "Top pick in AI; Blackwell cycle driving significant growth. Overweight",
+          "evidence2": "Forced mapping (SanDisk/WDC); top pick in Memory/Storage. Overweight",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "MORGAN STANLEY",
+          "target_eid": "MARVELL",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "Top pick in AI; Blackwell cycle driving significant growth. Overweight",
+          "evidence2": "Beneficiary of custom silicon and electro-optics demand in AI clusters. Overweight",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "GF SECURITIES (HONG KONG)",
+          "target_eid": "TARGET PRICE",
+          "rel1": "STOCK_RATING",
+          "rel2": "TARGET_PRICE_FORECAST",
+          "evidence1": "Driven by H200 demand and intact Vera Rubin schedule which widens product leadership. Buy (Reiterated)",
+          "evidence2": "TP lifted from $270 to $286 based on 36x FY27 P/E and revised H200 unit assumptions. US$ 286",
+          "source1": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json",
+          "source2": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_0E82C765",
+          "target_eid": "SNDK",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_0E82C765",
+          "target_eid": "N_C71D568E",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_A1BCAE63",
+          "target_eid": "N_662A5B06",
+          "rel1": "STOCK_RATING",
+          "rel2": "TARGET_PRICE_FORECAST",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json",
+          "source2": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json"
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "query": "英伟达评级和目标价变化在图谱里能否通过两跳关联看到？",
+      "seed_eids": [
+        "NVDA"
+      ],
+      "hybrid_topk": 6,
+      "hybrid_graph_hits": 3,
+      "hybrid_graph_evidence_non_empty": 3,
+      "hop2_paths": 6,
+      "hop2_rel_type_hit": true,
+      "hop2_target_hit": false,
+      "hop2_source_coverage": 1.0,
+      "hop2_sample": [
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "MORGAN STANLEY",
+          "target_eid": "SNDK",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "Top pick in AI; Blackwell cycle driving significant growth. Overweight",
+          "evidence2": "Forced mapping (SanDisk/WDC); top pick in Memory/Storage. Overweight",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "MORGAN STANLEY",
+          "target_eid": "MARVELL",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "Top pick in AI; Blackwell cycle driving significant growth. Overweight",
+          "evidence2": "Beneficiary of custom silicon and electro-optics demand in AI clusters. Overweight",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "GF SECURITIES (HONG KONG)",
+          "target_eid": "TARGET PRICE",
+          "rel1": "STOCK_RATING",
+          "rel2": "TARGET_PRICE_FORECAST",
+          "evidence1": "Driven by H200 demand and intact Vera Rubin schedule which widens product leadership. Buy (Reiterated)",
+          "evidence2": "TP lifted from $270 to $286 based on 36x FY27 P/E and revised H200 unit assumptions. US$ 286",
+          "source1": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json",
+          "source2": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_0E82C765",
+          "target_eid": "SNDK",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_0E82C765",
+          "target_eid": "N_C71D568E",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_A1BCAE63",
+          "target_eid": "N_662A5B06",
+          "rel1": "STOCK_RATING",
+          "rel2": "TARGET_PRICE_FORECAST",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json",
+          "source2": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json"
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "query": "NVDA与数据中心需求驱动的两跳关系链路是什么？",
+      "seed_eids": [
+        "NVDA"
+      ],
+      "hybrid_topk": 0,
+      "hybrid_graph_hits": 0,
+      "hybrid_graph_evidence_non_empty": 0,
+      "hop2_paths": 6,
+      "hop2_rel_type_hit": false,
+      "hop2_target_hit": true,
+      "hop2_source_coverage": 1.0,
+      "hop2_sample": [
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "MORGAN STANLEY",
+          "target_eid": "SNDK",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "Top pick in AI; Blackwell cycle driving significant growth. Overweight",
+          "evidence2": "Forced mapping (SanDisk/WDC); top pick in Memory/Storage. Overweight",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "MORGAN STANLEY",
+          "target_eid": "MARVELL",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "Top pick in AI; Blackwell cycle driving significant growth. Overweight",
+          "evidence2": "Beneficiary of custom silicon and electro-optics demand in AI clusters. Overweight",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "GF SECURITIES (HONG KONG)",
+          "target_eid": "TARGET PRICE",
+          "rel1": "STOCK_RATING",
+          "rel2": "TARGET_PRICE_FORECAST",
+          "evidence1": "Driven by H200 demand and intact Vera Rubin schedule which widens product leadership. Buy (Reiterated)",
+          "evidence2": "TP lifted from $270 to $286 based on 36x FY27 P/E and revised H200 unit assumptions. US$ 286",
+          "source1": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json",
+          "source2": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_0E82C765",
+          "target_eid": "SNDK",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_0E82C765",
+          "target_eid": "N_C71D568E",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_A1BCAE63",
+          "target_eid": "N_662A5B06",
+          "rel1": "STOCK_RATING",
+          "rel2": "TARGET_PRICE_FORECAST",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json",
+          "source2": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json"
+        }
+      ]
+    },
+    {
+      "id": "Q5",
+      "query": "英伟达与竞争对手在性能或成本维度上的两跳对比关系有哪些？",
+      "seed_eids": [
+        "NVDA"
+      ],
+      "hybrid_topk": 6,
+      "hybrid_graph_hits": 4,
+      "hybrid_graph_evidence_non_empty": 4,
+      "hop2_paths": 6,
+      "hop2_rel_type_hit": false,
+      "hop2_target_hit": false,
+      "hop2_source_coverage": 1.0,
+      "hop2_sample": [
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "MORGAN STANLEY",
+          "target_eid": "SNDK",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "Top pick in AI; Blackwell cycle driving significant growth. Overweight",
+          "evidence2": "Forced mapping (SanDisk/WDC); top pick in Memory/Storage. Overweight",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "MORGAN STANLEY",
+          "target_eid": "MARVELL",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "Top pick in AI; Blackwell cycle driving significant growth. Overweight",
+          "evidence2": "Beneficiary of custom silicon and electro-optics demand in AI clusters. Overweight",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "GF SECURITIES (HONG KONG)",
+          "target_eid": "TARGET PRICE",
+          "rel1": "STOCK_RATING",
+          "rel2": "TARGET_PRICE_FORECAST",
+          "evidence1": "Driven by H200 demand and intact Vera Rubin schedule which widens product leadership. Buy (Reiterated)",
+          "evidence2": "TP lifted from $270 to $286 based on 36x FY27 P/E and revised H200 unit assumptions. US$ 286",
+          "source1": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json",
+          "source2": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_0E82C765",
+          "target_eid": "SNDK",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_0E82C765",
+          "target_eid": "N_C71D568E",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_A1BCAE63",
+          "target_eid": "N_662A5B06",
+          "rel1": "STOCK_RATING",
+          "rel2": "TARGET_PRICE_FORECAST",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json",
+          "source2": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json"
+        }
+      ]
+    },
+    {
+      "id": "Q6",
+      "query": "NVDA与云厂商（微软、亚马逊、谷歌）的两跳生态关系如何？",
+      "seed_eids": [
+        "AMZN",
+        "GOOGL",
+        "MSFT",
+        "NVDA"
+      ],
+      "hybrid_topk": 6,
+      "hybrid_graph_hits": 0,
+      "hybrid_graph_evidence_non_empty": 0,
+      "hop2_paths": 6,
+      "hop2_rel_type_hit": false,
+      "hop2_target_hit": false,
+      "hop2_source_coverage": 1.0,
+      "hop2_sample": [
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "MORGAN STANLEY",
+          "target_eid": "SNDK",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "Top pick in AI; Blackwell cycle driving significant growth. Overweight",
+          "evidence2": "Forced mapping (SanDisk/WDC); top pick in Memory/Storage. Overweight",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "MORGAN STANLEY",
+          "target_eid": "MARVELL",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "Top pick in AI; Blackwell cycle driving significant growth. Overweight",
+          "evidence2": "Beneficiary of custom silicon and electro-optics demand in AI clusters. Overweight",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "GF SECURITIES (HONG KONG)",
+          "target_eid": "TARGET PRICE",
+          "rel1": "STOCK_RATING",
+          "rel2": "TARGET_PRICE_FORECAST",
+          "evidence1": "Driven by H200 demand and intact Vera Rubin schedule which widens product leadership. Buy (Reiterated)",
+          "evidence2": "TP lifted from $270 to $286 based on 36x FY27 P/E and revised H200 unit assumptions. US$ 286",
+          "source1": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json",
+          "source2": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_0E82C765",
+          "target_eid": "SNDK",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_0E82C765",
+          "target_eid": "N_C71D568E",
+          "rel1": "STOCK_RATING",
+          "rel2": "STOCK_RATING",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json",
+          "source2": "美国半导体-2026 年行业及个股十大速览表-U.S. Semiconductors & Semicap Equipment - Ten cheat sheets for our sector & stocks in 2026.json"
+        },
+        {
+          "seed_eid": "NVDA",
+          "mid_eid": "N_A1BCAE63",
+          "target_eid": "N_662A5B06",
+          "rel1": "STOCK_RATING",
+          "rel2": "TARGET_PRICE_FORECAST",
+          "evidence1": "",
+          "evidence2": "",
+          "source1": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json",
+          "source2": "英伟达-H200 上行空间，Vera Rubin 助力再跃升.json"
+        }
+      ]
+    }
+  ]
+}

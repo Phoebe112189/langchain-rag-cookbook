@@ -1,0 +1,70 @@
+{
+  "verified_at": "2026-03-08T20:30:57.944657",
+  "neo4j_uri": "neo4j://127.0.0.1:7687",
+  "neo4j_database": "nvda",
+  "checks": {
+    "instance_isolation_snapshot": {
+      "exists": true,
+      "pass": true,
+      "snapshot": {
+        "captured_at": "2026-03-08T20:30:51.407731",
+        "ref_uri": "neo4j://127.0.0.1:7687",
+        "ref_database": "neo4j",
+        "before": {
+          "nodes": 143,
+          "rels": 107,
+          "rel_type_dist": [
+            {
+              "type": "HAS_EVIDENCE",
+              "count": 107
+            }
+          ],
+          "fingerprint": "dc988f135c13775d64cf11b061d66ba4"
+        },
+        "after": {
+          "nodes": 143,
+          "rels": 107,
+          "rel_type_dist": [
+            {
+              "type": "HAS_EVIDENCE",
+              "count": 107
+            }
+          ],
+          "fingerprint": "dc988f135c13775d64cf11b061d66ba4"
+        },
+        "unchanged": true
+      },
+      "reason": null
+    },
+    "group_count": {
+      "pass": true,
+      "expected": 85,
+      "actual": 85
+    },
+    "schema_evidence_confidence": {
+      "pass": true,
+      "scope": "(:Entity)-[r]->(:Entity)",
+      "entity_rel_total": 112,
+      "missing_count": 0
+    },
+    "schema_source_file": {
+      "pass": true,
+      "scope": "(:Entity)-[r]->(:Entity)",
+      "entity_rel_total": 112,
+      "missing_count": 0
+    },
+    "hyperedge_link": {
+      "pass": true,
+      "linked_count": 7
+    },
+    "evidence_traceability": {
+      "pass": true,
+      "missing_count": 0
+    }
+  },
+  "failed_samples": {
+    "missing_evidence_confidence": [],
+    "missing_source_file": []
+  },
+  "all_passed": true
+}

@@ -1,0 +1,2127 @@
+{
+  "status": "ok",
+  "doc_id": "235dda853cd1",
+  "doc_id_v2": "a04a50a331dfa4c79662",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "235dda853cd18f4c6784e2e8415fbce005c85beccc8bdbc3e02fa96a4a726c2e",
+  "source_path_canonical": "documents/研报/ah股/中国互联网行业-2026 年展望:交易 ai 二阶受益者/中国互联网行业-2026 年展望:交易 ai 二阶受益者-1aaedfc4c38b.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国互联网行业-2026 年展望：交易 AI 二阶受益者",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国互联网行业-2026 年展望：交易 AI 二阶受益者/中国互联网行业-2026 年展望：交易 AI 二阶受益者-1aaedfc4c38b.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国互联网行业-2026 年展望：交易 AI 二阶受益者/中国互联网行业-2026 年展望：交易 AI 二阶受益者+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国互联网行业-2026 年展望：交易 AI 二阶受益者/中国互联网行业-2026 年展望：交易 AI 二阶受益者+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国互联网行业-2026 年展望：交易 AI 二阶受益者/905329cb-a975-46ba-9619-86a66ea65eb9_model.json"
+  },
+  "source": "JPM",
+  "source_full_name": "J.P. Morgan",
+  "source_account": "JPM",
+  "title": "中国互联网行业: 分析师声明及重要披露，包括非美国分析师披露，见第10页。",
+  "subtitle": null,
+  "analyst_names": [
+    "证券"
+  ],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "zh",
+  "publish_date_raw": "2026年1月22日",
+  "publish_date_iso": "2026-01-22T00:00:00+08:00",
+  "publish_timezone": "CST",
+  "observation_time": 1769011200,
+  "ingest_time": 1776854813,
+  "doc_type": "Market Data",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 17,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 112,
+      "list": 6,
+      "header": 133,
+      "footer": 3,
+      "image": 11,
+      "page_number": 16,
+      "table": 10
+    },
+    "table_count": 10,
+    "image_count": 11,
+    "text_count": 112,
+    "list_count": 6
+  },
+  "tickers": [
+    "AMZN",
+    "BKNG",
+    "DASH",
+    "EBAY",
+    "GOOG",
+    "META",
+    "MSCI",
+    "MSFT",
+    "NFLX",
+    "PDD",
+    "UBER"
+  ],
+  "primary_ticker": "MSCI",
+  "causal_signals": [
+    "tco",
+    "成本"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_001_bfaba98d",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026年",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "2026年展望：交易AI二阶受益者",
+      "evidence_span": {
+        "start": 11,
+        "end": 29
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5769,
+        "calibrated": 0.5738,
+        "final": 0.5738
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_002_74f32958",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "我们认为2026年可能成为中国消费级AI“激活年”，聊天机器人从尝鲜到养成习惯，但我们认为市场并未准备好对“AI应用赢家与输家”形成一致定价。",
+      "evidence_span": {
+        "start": 30,
+        "end": 101
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6337,
+        "calibrated": 0.6283,
+        "final": 0.6283
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_169c8944",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "我们认为，2026年中国消费级AI采用将迎来关键变化，聊天机器人从尝鲜变为养成习惯，并开始重塑用户发现信息、评估选项和发起行动的方式。",
+      "evidence_span": {
+        "start": 967,
+        "end": 1034
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6337,
+        "calibrated": 0.6283,
+        "final": 0.6283
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_987b8bb8",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": null,
+      "object": "causal_claim",
+      "value": "1亿",
+      "numeric_value": 1.0,
+      "unit": "亿",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "在我们看来，字节跳动的豆包的日活用户达到约1亿人，具有里程碑式意义，因为它表明通用聊天互动已经跨过了大众市场应用的“足够好”门槛，并且分发平台现在可以推动AI融入消费者的习惯行为之中。",
+      "evidence_span": {
+        "start": 1034,
+        "end": 1126
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_6d877ac3",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "8亿",
+      "numeric_value": 8.0,
+      "unit": "亿",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "最近，路透社引述在OpenAI的广告测试中，ChatGPT的周活跃用户数达到8亿，这突出地表明一旦产品实用性和分发一致，消费级AI的复合增长速度会有多快。",
+      "evidence_span": {
+        "start": 1157,
+        "end": 1234
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6337,
+        "calibrated": 0.6283,
+        "final": 0.6283
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_529ae858",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "图1：ChatGPT周活跃用户数",
+      "evidence_span": {
+        "start": 1296,
+        "end": 1313
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5769,
+        "calibrated": 0.5738,
+        "final": 0.5738
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_df7550c3",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "23",
+      "numeric_value": 23.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ChatGPT周活跃用户数（23年11月-25年7月）",
+      "evidence_span": {
+        "start": 1313,
+        "end": 1341
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5769,
+        "calibrated": 0.5738,
+        "final": 0.5738
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_c3a08f72",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "资料来源：OpenAI官方网站（截至2026年1月22日）",
+      "evidence_span": {
+        "start": 1422,
+        "end": 1452
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5769,
+        "calibrated": 0.5738,
+        "final": 0.5738
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_876a9d00",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026年",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "如果这是未来发展方向，我们预计2026年中国主要互联网平台（即阿里巴巴和腾讯）将在消费级AI互动方面展开更激烈的竞争，包括通过产品投放、生态路径导向和有选择性的营销投入。",
+      "evidence_span": {
+        "start": 1499,
+        "end": 1584
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6337,
+        "calibrated": 0.6283,
+        "final": 0.6283
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_034_c112c332",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": null,
+      "object": "causal_claim",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "相反，我们将操作建议锚定于二阶关联敞口：1)AI基础设施和云厂商，可捕捉不断上升的推理工作量；2)广告平台，可受益于行业销售和营销强度的提升，因为各平台竞相塑造新的消费者流量门户。",
+      "evidence_span": {
+        "start": 1824,
+        "end": 1914
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6644,
+        "calibrated": 0.6578,
+        "final": 0.6578
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_036_7a8f0044",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": null,
+      "object": "comparative",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as comparative statement due to explicit comparison markers.",
+      "evidence_text": "我们认为，企业AI采用的转折点发生在价值主张在高利害工作流程中变得可衡量时——或是替代工时、提高每位员工的产出，或是压缩直接决定收入与产品速度的流程的周期。",
+      "evidence_span": {
+        "start": 1955,
+        "end": 2033
+      },
+      "section_path": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_heading": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5195,
+        "calibrated": 0.5187,
+        "final": 0.5187
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_041_5a8e318c",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$55.8",
+      "numeric_value": 55.8,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "微软研究院公布的实验证据显示，使用GitHub Copilot的开发人员完成标准化编码任务的速度比对照组快 $55.8\\%$ 。",
+      "evidence_span": {
+        "start": 2196,
+        "end": 2260
+      },
+      "section_path": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_heading": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6337,
+        "calibrated": 0.6283,
+        "final": 0.6283
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_045_637bba0e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "700",
+      "numeric_value": 700.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "据路透社报道，Klarna表示，其AI助理的工作效率相当于700名员工，并将解决问题的平均时间从11分钟缩短至两分钟，同时运营也广泛改进。",
+      "evidence_span": {
+        "start": 2398,
+        "end": 2467
+      },
+      "section_path": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_heading": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6337,
+        "calibrated": 0.6283,
+        "final": 0.6283
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_048_e998e5da",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$40",
+      "numeric_value": 40.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "例如，腾讯表示，在企业SaaS+AI工具包兼备的情况下，其AI代码工具CodeBuddy将编码时间减少了 $40\\%$ 研发效率提高了 $16\\%$ 。",
+      "evidence_span": {
+        "start": 2582,
+        "end": 2658
+      },
+      "section_path": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_heading": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6337,
+        "calibrated": 0.6283,
+        "final": 0.6283
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_059_58fbff21",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "图2：千问应用上点外卖示例",
+      "evidence_span": {
+        "start": 3244,
+        "end": 3258
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.55,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4502,
+        "calibrated": 0.4522,
+        "final": 0.4522
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_061_4f8d1967",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "8元",
+      "numeric_value": 8.0,
+      "unit": "元",
+      "currency": "CNY",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "已为你匹配最大优惠，可省8元。",
+      "evidence_span": {
+        "start": 3294,
+        "end": 3309
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5769,
+        "calibrated": 0.5738,
+        "final": 0.5738
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_063_a0c41ddc",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "资料来源：南方都市报（链接）（截至2026年1月15日）",
+      "evidence_span": {
+        "start": 3392,
+        "end": 3421
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5769,
+        "calibrated": 0.5738,
+        "final": 0.5738
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_075_346abc8e",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": null,
+      "object": "causal_claim",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "我们认为2026年中国游戏行业还会有强劲表现，而且AI采用是一项被低估的利好，因为游戏行业结构性地生产受限。",
+      "evidence_span": {
+        "start": 4047,
+        "end": 4101
+      },
+      "section_path": "游戏：AI加快内容供应，搜打撤驱动游戏类型创新，游戏版号发放形势依旧有利",
+      "section_heading": "游戏：AI加快内容供应，搜打撤驱动游戏类型创新，游戏版号发放形势依旧有利",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_078_67004c25",
+      "canonical_fact_type": "EVENT_CATALYST_FACT",
+      "raw_type": "EVENT_CATALYST_FACT",
+      "subject": null,
+      "object": "event_catalyst",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "据路透社报道，腾讯发布了开源的3D生成模型，可以快速将文本和图像转换为高质量的3D视觉效果，明确对准游戏开发和设计等应用。",
+      "evidence_span": {
+        "start": 4233,
+        "end": 4294
+      },
+      "section_path": "游戏：AI加快内容供应，搜打撤驱动游戏类型创新，游戏版号发放形势依旧有利",
+      "section_heading": "游戏：AI加快内容供应，搜打撤驱动游戏类型创新，游戏版号发放形势依旧有利",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_080_c2d10145",
+      "canonical_fact_type": "EVENT_CATALYST_FACT",
+      "raw_type": "EVENT_CATALYST_FACT",
+      "subject": null,
+      "object": "event_catalyst",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "我们还相信内容创新仍然是行业增长的核心驱动力，我们认为搜打撤是一个明显的类型周期，发布新品以及与现有游戏整合的模式，有望促进2026年的增长。",
+      "evidence_span": {
+        "start": 4380,
+        "end": 4451
+      },
+      "section_path": "游戏：AI加快内容供应，搜打撤驱动游戏类型创新，游戏版号发放形势依旧有利",
+      "section_heading": "游戏：AI加快内容供应，搜打撤驱动游戏类型创新，游戏版号发放形势依旧有利",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2026-01-22T00:00:00+08:00",
+        "observation_time": 1769011200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "早期的份额转移反映的是分发路线、营销节奏和产品迭代速度，但不是坚实的护城河。",
+      "evidence_span": {
+        "start": 101,
+        "end": 139
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "因此，我们将交易锚定在二阶敞口上，我们预计此类敞口将更早变现，能见度也更高：推理工作量增长、营销强度提升、以及内容密集型行业的AI赋能生产力。",
+      "evidence_span": {
+        "start": 139,
+        "end": 210
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们的行业首选股：百度、阿里巴巴、腾讯控股、网易和快手科技。",
+      "evidence_span": {
+        "start": 210,
+        "end": 240
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_006",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 目前就“AI应用赢家与输家”进行交易还为时过早。",
+      "evidence_span": {
+        "start": 242,
+        "end": 268
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们预计，中国大型互联网平台（腾讯和阿里巴巴）试图塑造下一个流量门户，将引发激烈竞争，但我们认为基于早期用户指标判断结构性份额结果仍为时过早。",
+      "evidence_span": {
+        "start": 268,
+        "end": 339
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_008",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在我们看来，一种可行的投资方法是在现阶段避免非黑即白地押注应用层面的赢家，但是瞄准行业推进AI互动过程中的受益者，后者的上行空间更多取决于采用广度，而非单一应用的市场份额。",
+      "evidence_span": {
+        "start": 339,
+        "end": 425
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_009",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 中国AI基础设施受益于token消耗量快速增长（“增持”：阿里巴巴、百度）。",
+      "evidence_span": {
+        "start": 426,
+        "end": 466
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们认为日常多轮聊天机器人对话的增长将直接利好推理需求及token吞吐量。",
+      "evidence_span": {
+        "start": 466,
+        "end": 503
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "随着这种互动成为习惯以及智能体“对话到执行”扩展查询深度，我们预计token消耗量将复合增长——支持云和AI技术栈利用率提高。",
+      "evidence_span": {
+        "start": 503,
+        "end": 566
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们看好阿里巴巴和百度，二者能够清晰反映token增长主题，因为我们预计价值链将回报规模化基础设施、部署能力及生态系统层面的整合。",
+      "evidence_span": {
+        "start": 566,
+        "end": 631
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 网络广告平台受益于营销支出增加，用以培养聊天机器人用户群（“增持”评级：快手科技）。",
+      "evidence_span": {
+        "start": 632,
+        "end": 676
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们预计大型平台在竞争聊天机器人心智份额的过程中，将增加获客和重复互动方面的支出，我们认为效果导向型渠道将占据较大的预算份额。",
+      "evidence_span": {
+        "start": 676,
+        "end": 739
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在我们看来，这为快手创造了一个可交易背景，即使最终的聊天机器人“赢家”仍不确定，公司也能受益于行业销售和营销强度的提升。",
+      "evidence_span": {
+        "start": 739,
+        "end": 799
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 网游受益于AI采用（“增持”评级：腾讯控股、网易）。",
+      "evidence_span": {
+        "start": 800,
+        "end": 828
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们认为通过加快内容创作、迭代和常态化运营来压缩“创意到市场”周期，AI有助于发行商以更快的节奏发布更多的内容，并有望提高研发的投资回报率。",
+      "evidence_span": {
+        "start": 828,
+        "end": 898
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们看好作为直接受益者的腾讯和网易，原因是二者具备规模、储备深度以及在生产流程中应用AI工具的能力，同时受益于有利的游戏版号发放节奏。",
+      "evidence_span": {
+        "start": 898,
+        "end": 965
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们还认为这是全球接口转型的一部分，而不是中国独有的现象。",
+      "evidence_span": {
+        "start": 1128,
+        "end": 1157
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们以这条全球采纳周期曲线为参照，说明为什么一旦一条可靠的采纳路径显现出来，中国的平台不太可能对消费级AI“投资不足”。",
+      "evidence_span": {
+        "start": 1234,
+        "end": 1294
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/318cefef70b7e3e7d89dbced6e5c69775e96d2a51de1a5b4421fef93d03a2768.jpg)",
+      "evidence_span": {
+        "start": 1342,
+        "end": 1422
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们认为，其中的战略性意义体现在聊天机器人可以演变为一个位居众多AI用例上游的高频流量门户。",
+      "evidence_span": {
+        "start": 1453,
+        "end": 1499
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们认为这种竞争具有重要影响，原因有两点。",
+      "evidence_span": {
+        "start": 1584,
+        "end": 1605
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_031",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:entity_grounding_fail",
+      "candidate_type": "CAUSAL_CLAIM_FACT",
+      "evidence_text": "- 它加快了 token 的消耗，因为更多的会话变成每日的多轮互动，而不是偶尔的查询。",
+      "evidence_span": {
+        "start": 1607,
+        "end": 1650
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MSCI",
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_032",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 它提高了这样一种可能性，即更多的销售和营销预算，无论是在生态系统之内内部化还是外部部署，将流向可以有效增加下载量和重复互动的效果导向型获客渠道。",
+      "evidence_span": {
+        "start": 1651,
+        "end": 1725
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_033",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "从可投资的角度来看，我们的核心立场不变：目前就中国聊天机器人市场中的“AI应用赢家与输家”进行交易还为时过早，因为行情仍在酝酿之中，短期的份额变动反映的是分发和产品迭代节奏，而不是坚实的护城河。",
+      "evidence_span": {
+        "start": 1727,
+        "end": 1824
+      },
+      "section_path": "中国互联网行业",
+      "section_heading": "中国互联网行业",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_037",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们认为，软件开发是目前最清晰的证明，因为",
+      "evidence_span": {
+        "start": 2033,
+        "end": 2055
+      },
+      "section_path": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_heading": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_038",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "它处于成本、速度和竞争差异化的交叉点，并且AI辅助可检测、可衡量（完成时间、提交更改、代码审查、缺陷率）。",
+      "evidence_span": {
+        "start": 2056,
+        "end": 2109
+      },
+      "section_path": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_heading": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_039",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "越来越多的公开数据表明，AI已经从实验走向生产。",
+      "evidence_span": {
+        "start": 2111,
+        "end": 2135
+      },
+      "section_path": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_heading": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_040",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Alphabet公司首席执行官Sundar Pichai表示，谷歌超过四分之一的新代码先由AI生成，再由工程师审查和验收。",
+      "evidence_span": {
+        "start": 2135,
+        "end": 2196
+      },
+      "section_path": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_heading": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_042",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这些数据并不能证明每个组织都会获得相同的收益，但确实验证了底层机制：AI助理能将模型能力转化为任务关键型工作流实现可测量的吞吐量改善。",
+      "evidence_span": {
+        "start": 2260,
+        "end": 2327
+      },
+      "section_path": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_heading": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_043",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们还认为，企业采用不仅仅局限于编码，还涉及客户运营和支持，其服务质量和成本可以直接观察到。",
+      "evidence_span": {
+        "start": 2329,
+        "end": 2375
+      },
+      "section_path": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_heading": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_044",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Klarna多次披露其AI助理显著提升了效率。",
+      "evidence_span": {
+        "start": 2375,
+        "end": 2398
+      },
+      "section_path": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_heading": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_046",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们没有把这当作一种通用模板，而是把它当作证据，证明对于指标和反馈循环清晰的工作流程而言，企业AI可以规模化产出投资回报率。",
+      "evidence_span": {
+        "start": 2467,
+        "end": 2529
+      },
+      "section_path": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_heading": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_047",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在中国，我们看到了类似的发展方向：平台正在将AI产品化为企业工具包，而不是将AI仅仅作为一种研发能力。",
+      "evidence_span": {
+        "start": 2531,
+        "end": 2582
+      },
+      "section_path": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_heading": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_049",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "虽然我们以适度保守的态度看待公司提供的指标数据，但我们认为它们是一个有用的信号，表明供应商目前正在以运营语言（节省时间、提高效率）积极推销AI价值主张，这通常是更广泛采购、采用的前奏。",
+      "evidence_span": {
+        "start": 2658,
+        "end": 2750
+      },
+      "section_path": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_heading": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_050",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "从可投资的角度来看，我们认为在编码和其他高利害工作流程中采用AI，可以支撑我们的论点，即基础模型开发商和平台AI供应商在财务和运营方面均会受益。",
+      "evidence_span": {
+        "start": 2752,
+        "end": 2824
+      },
+      "section_path": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_heading": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_051",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "财务上，他们可以通过云、API和企业产品捕捉AI工作负载需求。",
+      "evidence_span": {
+        "start": 2824,
+        "end": 2855
+      },
+      "section_path": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_heading": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_052",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "运营方面，他们可以降低内部研发和内容/运营成本，如果模型定价继续重置并将价值捕获推向分发、工作流程和执行，这一点就会变得越来越重要。",
+      "evidence_span": {
+        "start": 2855,
+        "end": 2921
+      },
+      "section_path": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_heading": "企业AI采用：在以编码为代表的高利害工作流程中，投资回报率变得切实可见",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_054",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们将智能体商业视为消费者采用聊天机器人后的下一步：界面不仅可以回答问题，还可以发起和完成交易。",
+      "evidence_span": {
+        "start": 2962,
+        "end": 3010
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_055",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们认为阿里巴巴的最新举措使这一转型在中国成为现实。",
+      "evidence_span": {
+        "start": 3010,
+        "end": 3036
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_056",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "据路透社报道，阿里巴巴升级了其千问应用，允许用户在聊天界面上点外卖和预订旅行，其中集成了淘宝、支付宝、飞猪和高德地图等服务，并通过支付宝实现聊天内支付。",
+      "evidence_span": {
+        "start": 3036,
+        "end": 3112
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_057",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "路透社还介绍了一个测试版“任务助理”，它可以执行多步骤任务，例如打电话、处理文档和规划复杂的路线。",
+      "evidence_span": {
+        "start": 3112,
+        "end": 3161
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_058",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/8411f912e8332a8846d533a836e99a9196d9a050583cdf2b53a5db762c204697.jpg)",
+      "evidence_span": {
+        "start": 3164,
+        "end": 3244
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_060",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我会优先推荐附近满足要求的生椰拿铁。",
+      "evidence_span": {
+        "start": 3263,
+        "end": 3281
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_062",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/c0f1e42a178ae0684b89865dede3e49490af78b0f4af7f32e54bab098e968837.jpg)",
+      "evidence_span": {
+        "start": 3312,
+        "end": 3392
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_064",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们认为短期内的机会主要在于漏斗效率，而不是市场份额的即时颠覆。",
+      "evidence_span": {
+        "start": 3423,
+        "end": 3455
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_065",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在我们看来，一阶优势是对话界面可以减少发现、比较和结账之间的摩擦，从而有望改善阿里巴巴生态系统内的转化和留存。",
+      "evidence_span": {
+        "start": 3455,
+        "end": 3510
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_066",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "即使客户获取仍然具有竞争性，这也很重要，因为智能体用户体验可以通过将意图更可靠地转化为行动来提高每个增量用户会话的价值。",
+      "evidence_span": {
+        "start": 3510,
+        "end": 3570
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_067",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们还看到各垂直领域具有长期选择权，但鉴于仍处于早期阶段且披露有限，我们避免过早对“谁赢谁输”下结论。",
+      "evidence_span": {
+        "start": 3572,
+        "end": 3623
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_068",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:entity_grounding_fail",
+      "candidate_type": "RISK_SCENARIO_FACT",
+      "evidence_text": "对于垂直领域的领导者，如现有在线旅行社（OTA），我们认为更现实的近期风险位于上游：旅程从哪里开始以及如何捕捉意图，而不是立即去中介化。",
+      "evidence_span": {
+        "start": 3623,
+        "end": 3691
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MSCI",
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_069",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "旅行仍然属于复杂且服务密集型（行程变化、售后支持、信任），因此我们预计在任何结构性份额形势变得明晰之前，会先经过持续多个季度的试验。",
+      "evidence_span": {
+        "start": 3691,
+        "end": 3757
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_070",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "反之对此，垂直领域的领导者可以在自己的应用中嵌入自己的智能体层并保护高频用例。",
+      "evidence_span": {
+        "start": 3757,
+        "end": 3796
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_071",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们认为有多种潜在的变现路径，而且我们不会这么早便假设存在单一的主导模式。",
+      "evidence_span": {
+        "start": 3798,
+        "end": 3835
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_072",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "智能体商业可以通过更高的交易转换和改善的变现率、高意愿对话链路附加的效果广告、面向商家的内容与运营自动化工具以及更高的支付附加率来实现变现，其中聊天中支付变得习以为常。",
+      "evidence_span": {
+        "start": 3835,
+        "end": 3919
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_073",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们还注意到，全球平台越来越多地探索在AI接口中变现；例如，据路透社报道，OpenAI开始在ChatGPT中测试广告，突出地表明一旦使用量达到规模，变现实验通常会随之而来。",
+      "evidence_span": {
+        "start": 3919,
+        "end": 4005
+      },
+      "section_path": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_heading": "智能体商业：“对话到执行”成为一个新的转换层，各垂直领域具有早期选择权",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_076",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在我们看来，AI的主要影响不是它取代了创意，而是它通过加快资产创造、迭代和常态化运营工作流程来压缩“创意到市场”周期，从而提高内容供应的数量和质量，随着时间的推移，这可以提高互动和钱包份额。",
+      "evidence_span": {
+        "start": 4101,
+        "end": 4196
+      },
+      "section_path": "游戏：AI加快内容供应，搜打撤驱动游戏类型创新，游戏版号发放形势依旧有利",
+      "section_heading": "游戏：AI加快内容供应，搜打撤驱动游戏类型创新，游戏版号发放形势依旧有利",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_077",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们看到有可靠的证据表明，头部发行商已经在投资用于游戏开发的AI工具。",
+      "evidence_span": {
+        "start": 4198,
+        "end": 4233
+      },
+      "section_path": "游戏：AI加快内容供应，搜打撤驱动游戏类型创新，游戏版号发放形势依旧有利",
+      "section_heading": "游戏：AI加快内容供应，搜打撤驱动游戏类型创新，游戏版号发放形势依旧有利",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_079",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "另外，腾讯自身关于其国际发行部门的通讯内容也强调了游戏开发者大会上展示的AI工具，进一步表明大型发行商在生产管线中积极将AI用作生产力工具，而不是视其为一个遥远的概念。",
+      "evidence_span": {
+        "start": 4294,
+        "end": 4378
+      },
+      "section_path": "游戏：AI加快内容供应，搜打撤驱动游戏类型创新，游戏版号发放形势依旧有利",
+      "section_heading": "游戏：AI加快内容供应，搜打撤驱动游戏类型创新，游戏版号发放形势依旧有利",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "FORECAST_FACT": 2,
+      "OBSERVED_METRIC_FACT": 10,
+      "CAUSAL_CLAIM_FACT": 3,
+      "VALUATION_FACT": 2,
+      "COMPARATIVE_FACT": 1,
+      "EVENT_CATALYST_FACT": 2
+    },
+    "avg_fact_confidence": 0.5937,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 1,
+    "low_confidence_count": 19,
+    "observation_count": 57,
+    "sentinel_block_count": 2,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 309,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 4,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 79,
+      "pattern_counts": {
+        "phone": 33,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 21,
+        "email": 21,
+        "analyst_identity": 25
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "中国互联网行业: 分析师声明及重要披露，包括非美国分析师披露，见第10页。",
+    "subtitle": null,
+    "source": "JPM",
+    "source_full_name": "J.P. Morgan",
+    "publish_date_iso": "2026-01-22T00:00:00+08:00",
+    "publish_timezone": "CST",
+    "observation_time": 1769011200,
+    "analyst_names": [
+      "证券"
+    ],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [],
+    "score": 1.0
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

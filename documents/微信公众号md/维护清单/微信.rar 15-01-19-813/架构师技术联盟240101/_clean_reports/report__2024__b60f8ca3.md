@@ -1,0 +1,157 @@
+# 删除报告：2024年服务器行业深度报告.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/2024年服务器行业深度报告.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__2024__b60f8ca3.md
+
+## 统计
+- 原始行数: 171
+- 正则后行数: 18
+- 最终行数: 18
+- 正则删除行数(估算): 69
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 69
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZAnic8LnaHoia24xH1NfyGkbWXSty5EYR1ey4RBq2fkiaMg6jYlTA3cbkA5M8iaFb2CJvn1U4elJAKdxQ/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoT8gomzPSrkDEFBYQP46hwDIDPHxDVFZxaarIqQjlNTnnDeMW74um9icu0L58eRn220kPVZvnXTygw/640?wx_fmt=png)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif)
+- **相关阅读：**
+- *   [服务器关键部件：CPU、内存和硬盘](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747742&idx=1&sn=8277d3bd849b0c8744d99058f64677f3&chksm=83e8f53fb49f7c2932a2ee39ae4a534593972f539561550b361ae03296ca85f89a9035aadd85&scene=21#wechat_redirect)  
+- *   [服务器报告：AI服务器产业链及公司解析（2024）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746834&idx=1&sn=e4b7fe14f5d3979c57298d5656d8b260&chksm=83e8e9b3b49f60a5e7a861dd05aef411868b86967ce9967201c5270cb0fb09808ff476084ba1&scene=21#wechat_redirect)  
+- *   [服务器可靠性知识及设计方法](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746643&idx=1&sn=cbd8b58b1dc3e7e129bc6d97c279efde&chksm=83e8e972b49f60648dd1666204c763a6234670a3b4e63cd932cc3083b9d0495b2a6163849665&scene=21#wechat_redirect)  
+- *   [超算及常规服务器算力评估规范](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746617&idx=1&sn=d3d03beccddcb43b9711e0b1cdfe8d6b&chksm=83e8e898b49f618e56aaa942d03f0b466bc6745e3e7b5e1257c66139558f2373123602f640c5&scene=21#wechat_redirect)  
+- *   [从AI服务器谈HBM、HBM2、HBM3、HBM3e技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746569&idx=1&sn=4b72b6d7c7b2be3d689e088263003ee4&chksm=83e8e8a8b49f61befabc1657c52ab22bcc8dcd4efda1cafe552aa771c69b0b881da0153aa008&scene=21#wechat_redirect)  
+- *   [服务器之五大关键组件拆解](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746309&idx=1&sn=24d5ba9f6fcb4d354706043e98eb4216&chksm=83e8eba4b49f62b22b9331d74ac8dfcc0aeac7332e7ac8cc79312c152960b9bf5f6cb8b2f42c&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746307&idx=1&sn=160a3147436efd95fa3da89a43e59326&chksm=83e8eba2b49f62b4c30a3b4c4aef5fedd3def1a8aeb7e8a187ceba9d28c745fbe0dd4cba5b23&scene=21#wechat_redirect)  
+- *   [2023年液冷计算服务器报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745446&idx=1&sn=e5da8f1b73a5c46b1912edb516ca08c1&chksm=83e8ec07b49f6511c34cbd6ecb8153b04f924a77df953fa88c0a7475c0c407e9a0cc94cd3696&scene=21#wechat_redirect)  
+- *   [服务器产业链及竞争格局（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745568&idx=1&sn=756405f73fa567ca2d52d630c6485d11&chksm=83e8ec81b49f659719f823c58befd75e7d85df640dc7010550874f782692dab92b8fc3a51003&scene=21#wechat_redirect)  
+- *   [从Arm v8到v9，服务器发展之路](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745268&idx=1&sn=76c3f16bd65ef7aaddaededee336503b&chksm=83e8efd5b49f66c337c12b8bf0e191e0ed105900cfe56884a59de517f4a90b997673a3aa4e0f&scene=21#wechat_redirect)  
+- *   [2023年服务器计算机CPU行业报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745237&idx=1&sn=eb307f474a6df8eaef1fd3dbf9f5d99d&chksm=83e8eff4b49f66e2101bac70d6046e388f36af596c39e679630181934cd8acb98f9663e42848&scene=21#wechat_redirect)  
+- *   [2023年机架式服务器行业洞察](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744924&idx=1&sn=08116f9b46b9a83fef7a3937c258e901&chksm=83e8ee3db49f672b51a4137fc74d812b30631eb548871fb2592f20cea3b949862d50dd9fc85a&scene=21#wechat_redirect)  
+- *   [2023~2025服务器CPU路线图](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744183&idx=1&sn=746c077657af91dbfdd746c42b4847a7&chksm=83e8e316b49f6a00d6034a396157decd73ce0e9eac94587040a98506484214884ef2d0ddd58f&scene=21#wechat_redirect)  
+- *   [台湾AI服务器厂商分析（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742956&idx=1&sn=ea5568c15b2b3a4cb78d02a4e5580e22&chksm=83e8e6cdb49f6fdbae13491ccac031cd221e065c7d35275d9183334548b4d57e9dc2cf59e60e&scene=21#wechat_redirect)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCVo0uawwXDfdANOAnRDE2hIlEp93U5yqFicrHCyPtMYYyhpkSrXuCqzA/640?wx_fmt=png)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCo5q5cKWWjVSc1qTOyfuM6zoQ7w5PqibK0ppaxBrEtmIpedbib3c4LqaQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCV4vqibvPiaXic3qMwFPdSVu5P945R4cvUAH6oOc2PCM80dTdVuuGaibrlQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCl2E3KG1l6K7VP5OsVPkLRybDNtYJhqf3xUZWehD8fA7bbuPyvyjF7g/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCRJ1krYvZIwibqKQxhJ7EKwuaNiaDTcRsQk9ZFL0Vy4nd3qDZnc4ia4S9w/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOC78rdoRUb2h524stiaW9IXqUoKhLHBbboLGdpibp4tR8oOvv2O0jAcTaA/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCoiaBNJgfcoNVM6ttsUJcia1AaeXwve3ibOmVNObPq5bVNXTZthamQAj1A/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOChJZUqZ9sRTy1Epw5nwialf7RPMgza7LBgrf2n5ugQTdaGIN5J3ibGs3Q/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCQiaADFPfp1wvMoxys8MPCB5EjJquDgcRQr8gUHT2M5lC6USBe7JLEJA/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOC8hMgb6v52ZicdiaV5amkRkFmjfXX1jmVJdkH1VHFWBpaHs147xFUJBQA/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCDibxCwgTPJHozHWa497C3rFl3gSiaH6KHA6O0WlMblvUaeH51W02AAYg/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCCm9DRmJqe31yC170rKy38hXIcvV63nibr9uQUh826B71NfouVllluNQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCw1YtRY8Bvia8JNFZQDKaRN3GVU266CiaBcZDFDKnzMrt5WRPEn4fMdBQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCkH0cShL5AQwMGKKMWgbyUu7INbURpznfVHFlERYun9CQbDWJo4ibPfA/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCypqzupfic7iaaN1JuOUo0ztM13ic8OpcjDzPic3rwiaRrkJ3vIkFxAOLy3g/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCjyUKbMohGlcttlr4Esdv7G3CBUNKYGpoFjWPibTMxSicPNMmzoD3HBPg/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCZztbxgicS6HArmH4PKDbNvzfxOyqXWXOtbpJes4icMzAxPrcvUibgo2FQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOChJr3GwAWq5WbyxZCdzyVicYlsEPyrfZalnRhHg0BSkkpLZQv801AAicQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCI1aXEElWPJKwJiamCichoSStZOVBvL1bnLaSO77icz3nC8JAZJ0ibHLQaA/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCqVXZSEUa0bXIIZm6b1q4bPBrzS6tAwVicXDZMIMejnXbCJHQ2icD9J7A/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCNPsCR7lwfu5Mhq1QBKxZDcg1nDRzXM6YL1T5VJdPv3lvHs1abcwrcQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCUgibhdsPiaRA5kEyQ8ZDs4ghRAsSUjicJkEyoV6fuvfQkF1ElOuRPKujw/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCkgsTunJrBEBOQEibwVqGzVTCH0LOWZ9V6sj1v0dgWZ8eZicnnZSxQ1fw/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCTfTVMicaGE9vCIhNfGpBEDickUndibZMxQPicEtMNudd9Iz4v0Y1Hdiah9w/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCZ4VjGycjzjLroHz1tzSygVicrv4DJ58UFBrlJUWYUgaic8rq20fvJdmw/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCQWj81f6Rmb3wHxFgjm2W7W2ntKj9SMyhdM1M1lMSBtZjbNQics9dLKQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCqn30wjeDanzUqHKz8SfParCGce03iaF23fu6SialELN3PF7grbabzdRg/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCe0CHEKrwd9u4pS8oeorGNnS6NTwjUnpAKUgeWfo7vSKOmec2nOCiaiaA/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCic2PUsicf0KQJN35icE884Rl9fnjyF4npIRmFukk69ExHwovuNHzTwaOg/640?wx_fmt=jpeg)
+- **相关阅读：**
+- *   [工业交换机研究框架（2024）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746932&idx=1&sn=829784d2851997f0e2415c24655a7701&chksm=83e8f655b49f7f434d84a7c97c4362debe1fc3d69e113c5ae3e6957d0665232fae6ad441c8d9&scene=21#wechat_redirect)  
+- *   [中国交换机行业短报告（行业概况、分类、架构、市场规模、竞争格局 、产业链等）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745882&idx=1&sn=56b06fc4ec1f8ebe5c9d496a4b3623ac&chksm=83e8ea7bb49f636dceabc3d070b0df3821ed1750431ae395bf10fa78bfabe0ffdf1462a4504c&scene=21#wechat_redirect)  
+- *   [聊聊AI需要什么样的交换机？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745256&idx=1&sn=c9f4806e48bf2ad80846d7b47de02af2&chksm=83e8efc9b49f66dfe801be2e75bec13c3298e5c2590a0138669b437fc6530a3c95ade35ea92c&scene=21#wechat_redirect)  
+- *   [2023年以太网交换芯片行业报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745243&idx=1&sn=75c3034d8d525420d9ebc06e603e72ac&chksm=83e8effab49f66ec3399e884b20b5c5bff8e493ad2759e2251710736f345124faff29891f05e&scene=21#wechat_redirect)  
+- *   [交换机行业分析（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744465&idx=1&sn=94a51ca7693309f6d315d3588b44585d&chksm=83e8e0f0b49f69e6c3063164632419d2c73d0b519cbe1a44112a28e36de3316183e624aa9de8&scene=21#wechat_redirect)  
+- *   [干货：聊聊交换机和AI有什么关系？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741408&idx=1&sn=aebec1e2d114bef363a60e8e65a542ce&chksm=83e8dcc1b49f55d7bb5f281e41cf4833ae989fb0a3906eb2dc9136f5ddbd9aaeba734de75845&scene=21#wechat_redirect)  
+- *   [交换机产业及厂商分析（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741331&idx=1&sn=bf97fbb59b78d0c7678d95478ebe8d23&chksm=83e8dc32b49f5524f966794ffe2a119cd2b8582409f7d67448d37030ca917e207b228d2d4f32&scene=21#wechat_redirect)  
+- *   [核心交换机链路聚合、冗余、堆叠、热备份](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736866&idx=1&sn=cb63505f20e59ec815cce82624a816ea&chksm=83e8ce83b49f479556309d6d858fbd02861d9066b3335c0101c0bffa17edf71226ad94d854e6&scene=21#wechat_redirect)
+- 更新提醒：“[**存储系统基础知识全解（终极版）**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”和“[**服务器基础知识全解(终极版)**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740144&idx=1&sn=8ab61c5124467332fed5f808ab18850c&chksm=83e8d3d1b49f5ac70927726b4c2e0f63a16204ec74ba056669b2425e02fea83793ffd10ca6d8&scene=21#wechat_redirect)”已经更新发布，还没有获取的读者，请在点击“原文链接”在微店留言获取（PDF阅读版本）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZAnic8LnaHoia24xH1NfyGkbWXSty5EYR1ey4RBq2fkiaMg6jYlTA3cbkA5M8iaFb2CJvn1U4elJAKdxQ/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoT8gomzPSrkDEFBYQP46hwDIDPHxDVFZxaarIqQjlNTnnDeMW74um9icu0L58eRn220kPVZvnXTygw/640?wx_fmt=png)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif)
+- **相关阅读：**
+- *   [服务器关键部件：CPU、内存和硬盘](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747742&idx=1&sn=8277d3bd849b0c8744d99058f64677f3&chksm=83e8f53fb49f7c2932a2ee39ae4a534593972f539561550b361ae03296ca85f89a9035aadd85&scene=21#wechat_redirect)  
+- *   [服务器报告：AI服务器产业链及公司解析（2024）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746834&idx=1&sn=e4b7fe14f5d3979c57298d5656d8b260&chksm=83e8e9b3b49f60a5e7a861dd05aef411868b86967ce9967201c5270cb0fb09808ff476084ba1&scene=21#wechat_redirect)  
+- *   [服务器可靠性知识及设计方法](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746643&idx=1&sn=cbd8b58b1dc3e7e129bc6d97c279efde&chksm=83e8e972b49f60648dd1666204c763a6234670a3b4e63cd932cc3083b9d0495b2a6163849665&scene=21#wechat_redirect)  
+- *   [超算及常规服务器算力评估规范](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746617&idx=1&sn=d3d03beccddcb43b9711e0b1cdfe8d6b&chksm=83e8e898b49f618e56aaa942d03f0b466bc6745e3e7b5e1257c66139558f2373123602f640c5&scene=21#wechat_redirect)  
+- *   [从AI服务器谈HBM、HBM2、HBM3、HBM3e技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746569&idx=1&sn=4b72b6d7c7b2be3d689e088263003ee4&chksm=83e8e8a8b49f61befabc1657c52ab22bcc8dcd4efda1cafe552aa771c69b0b881da0153aa008&scene=21#wechat_redirect)  
+- *   [服务器之五大关键组件拆解](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746309&idx=1&sn=24d5ba9f6fcb4d354706043e98eb4216&chksm=83e8eba4b49f62b22b9331d74ac8dfcc0aeac7332e7ac8cc79312c152960b9bf5f6cb8b2f42c&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746307&idx=1&sn=160a3147436efd95fa3da89a43e59326&chksm=83e8eba2b49f62b4c30a3b4c4aef5fedd3def1a8aeb7e8a187ceba9d28c745fbe0dd4cba5b23&scene=21#wechat_redirect)  
+- *   [2023年液冷计算服务器报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745446&idx=1&sn=e5da8f1b73a5c46b1912edb516ca08c1&chksm=83e8ec07b49f6511c34cbd6ecb8153b04f924a77df953fa88c0a7475c0c407e9a0cc94cd3696&scene=21#wechat_redirect)  
+- *   [服务器产业链及竞争格局（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745568&idx=1&sn=756405f73fa567ca2d52d630c6485d11&chksm=83e8ec81b49f659719f823c58befd75e7d85df640dc7010550874f782692dab92b8fc3a51003&scene=21#wechat_redirect)  
+- *   [从Arm v8到v9，服务器发展之路](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745268&idx=1&sn=76c3f16bd65ef7aaddaededee336503b&chksm=83e8efd5b49f66c337c12b8bf0e191e0ed105900cfe56884a59de517f4a90b997673a3aa4e0f&scene=21#wechat_redirect)  
+- *   [2023年服务器计算机CPU行业报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745237&idx=1&sn=eb307f474a6df8eaef1fd3dbf9f5d99d&chksm=83e8eff4b49f66e2101bac70d6046e388f36af596c39e679630181934cd8acb98f9663e42848&scene=21#wechat_redirect)  
+- *   [2023年机架式服务器行业洞察](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744924&idx=1&sn=08116f9b46b9a83fef7a3937c258e901&chksm=83e8ee3db49f672b51a4137fc74d812b30631eb548871fb2592f20cea3b949862d50dd9fc85a&scene=21#wechat_redirect)  
+- *   [2023~2025服务器CPU路线图](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744183&idx=1&sn=746c077657af91dbfdd746c42b4847a7&chksm=83e8e316b49f6a00d6034a396157decd73ce0e9eac94587040a98506484214884ef2d0ddd58f&scene=21#wechat_redirect)  
+- *   [台湾AI服务器厂商分析（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742956&idx=1&sn=ea5568c15b2b3a4cb78d02a4e5580e22&chksm=83e8e6cdb49f6fdbae13491ccac031cd221e065c7d35275d9183334548b4d57e9dc2cf59e60e&scene=21#wechat_redirect)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCVo0uawwXDfdANOAnRDE2hIlEp93U5yqFicrHCyPtMYYyhpkSrXuCqzA/640?wx_fmt=png)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCo5q5cKWWjVSc1qTOyfuM6zoQ7w5PqibK0ppaxBrEtmIpedbib3c4LqaQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCV4vqibvPiaXic3qMwFPdSVu5P945R4cvUAH6oOc2PCM80dTdVuuGaibrlQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCl2E3KG1l6K7VP5OsVPkLRybDNtYJhqf3xUZWehD8fA7bbuPyvyjF7g/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCRJ1krYvZIwibqKQxhJ7EKwuaNiaDTcRsQk9ZFL0Vy4nd3qDZnc4ia4S9w/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOC78rdoRUb2h524stiaW9IXqUoKhLHBbboLGdpibp4tR8oOvv2O0jAcTaA/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCoiaBNJgfcoNVM6ttsUJcia1AaeXwve3ibOmVNObPq5bVNXTZthamQAj1A/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOChJZUqZ9sRTy1Epw5nwialf7RPMgza7LBgrf2n5ugQTdaGIN5J3ibGs3Q/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCQiaADFPfp1wvMoxys8MPCB5EjJquDgcRQr8gUHT2M5lC6USBe7JLEJA/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOC8hMgb6v52ZicdiaV5amkRkFmjfXX1jmVJdkH1VHFWBpaHs147xFUJBQA/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCDibxCwgTPJHozHWa497C3rFl3gSiaH6KHA6O0WlMblvUaeH51W02AAYg/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCCm9DRmJqe31yC170rKy38hXIcvV63nibr9uQUh826B71NfouVllluNQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCw1YtRY8Bvia8JNFZQDKaRN3GVU266CiaBcZDFDKnzMrt5WRPEn4fMdBQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCkH0cShL5AQwMGKKMWgbyUu7INbURpznfVHFlERYun9CQbDWJo4ibPfA/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCypqzupfic7iaaN1JuOUo0ztM13ic8OpcjDzPic3rwiaRrkJ3vIkFxAOLy3g/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCjyUKbMohGlcttlr4Esdv7G3CBUNKYGpoFjWPibTMxSicPNMmzoD3HBPg/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCZztbxgicS6HArmH4PKDbNvzfxOyqXWXOtbpJes4icMzAxPrcvUibgo2FQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOChJr3GwAWq5WbyxZCdzyVicYlsEPyrfZalnRhHg0BSkkpLZQv801AAicQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCI1aXEElWPJKwJiamCichoSStZOVBvL1bnLaSO77icz3nC8JAZJ0ibHLQaA/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCqVXZSEUa0bXIIZm6b1q4bPBrzS6tAwVicXDZMIMejnXbCJHQ2icD9J7A/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCNPsCR7lwfu5Mhq1QBKxZDcg1nDRzXM6YL1T5VJdPv3lvHs1abcwrcQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCUgibhdsPiaRA5kEyQ8ZDs4ghRAsSUjicJkEyoV6fuvfQkF1ElOuRPKujw/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCkgsTunJrBEBOQEibwVqGzVTCH0LOWZ9V6sj1v0dgWZ8eZicnnZSxQ1fw/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCTfTVMicaGE9vCIhNfGpBEDickUndibZMxQPicEtMNudd9Iz4v0Y1Hdiah9w/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCZ4VjGycjzjLroHz1tzSygVicrv4DJ58UFBrlJUWYUgaic8rq20fvJdmw/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCQWj81f6Rmb3wHxFgjm2W7W2ntKj9SMyhdM1M1lMSBtZjbNQics9dLKQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCqn30wjeDanzUqHKz8SfParCGce03iaF23fu6SialELN3PF7grbabzdRg/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCe0CHEKrwd9u4pS8oeorGNnS6NTwjUnpAKUgeWfo7vSKOmec2nOCiaiaA/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoT5KqwrkEkqwavWt4a12XOCic2PUsicf0KQJN35icE884Rl9fnjyF4npIRmFukk69ExHwovuNHzTwaOg/640?wx_fmt=jpeg)
+- **相关阅读：**
+- *   [工业交换机研究框架（2024）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746932&idx=1&sn=829784d2851997f0e2415c24655a7701&chksm=83e8f655b49f7f434d84a7c97c4362debe1fc3d69e113c5ae3e6957d0665232fae6ad441c8d9&scene=21#wechat_redirect)  
+- *   [中国交换机行业短报告（行业概况、分类、架构、市场规模、竞争格局 、产业链等）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745882&idx=1&sn=56b06fc4ec1f8ebe5c9d496a4b3623ac&chksm=83e8ea7bb49f636dceabc3d070b0df3821ed1750431ae395bf10fa78bfabe0ffdf1462a4504c&scene=21#wechat_redirect)  
+- *   [聊聊AI需要什么样的交换机？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745256&idx=1&sn=c9f4806e48bf2ad80846d7b47de02af2&chksm=83e8efc9b49f66dfe801be2e75bec13c3298e5c2590a0138669b437fc6530a3c95ade35ea92c&scene=21#wechat_redirect)  
+- *   [2023年以太网交换芯片行业报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745243&idx=1&sn=75c3034d8d525420d9ebc06e603e72ac&chksm=83e8effab49f66ec3399e884b20b5c5bff8e493ad2759e2251710736f345124faff29891f05e&scene=21#wechat_redirect)  
+- *   [交换机行业分析（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744465&idx=1&sn=94a51ca7693309f6d315d3588b44585d&chksm=83e8e0f0b49f69e6c3063164632419d2c73d0b519cbe1a44112a28e36de3316183e624aa9de8&scene=21#wechat_redirect)  
+- *   [干货：聊聊交换机和AI有什么关系？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741408&idx=1&sn=aebec1e2d114bef363a60e8e65a542ce&chksm=83e8dcc1b49f55d7bb5f281e41cf4833ae989fb0a3906eb2dc9136f5ddbd9aaeba734de75845&scene=21#wechat_redirect)  
+- *   [交换机产业及厂商分析（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741331&idx=1&sn=bf97fbb59b78d0c7678d95478ebe8d23&chksm=83e8dc32b49f5524f966794ffe2a119cd2b8582409f7d67448d37030ca917e207b228d2d4f32&scene=21#wechat_redirect)  
+- *   [核心交换机链路聚合、冗余、堆叠、热备份](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736866&idx=1&sn=cb63505f20e59ec815cce82624a816ea&chksm=83e8ce83b49f479556309d6d858fbd02861d9066b3335c0101c0bffa17edf71226ad94d854e6&scene=21#wechat_redirect)
+- 更新提醒：“[**存储系统基础知识全解（终极版）**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”和“[**服务器基础知识全解(终极版)**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740144&idx=1&sn=8ab61c5124467332fed5f808ab18850c&chksm=83e8d3d1b49f5ac70927726b4c2e0f63a16204ec74ba056669b2425e02fea83793ffd10ca6d8&scene=21#wechat_redirect)”已经更新发布，还没有获取的读者，请在点击“原文链接”在微店留言获取（PDF阅读版本）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif)
+- [阅读原文](javascript:;)

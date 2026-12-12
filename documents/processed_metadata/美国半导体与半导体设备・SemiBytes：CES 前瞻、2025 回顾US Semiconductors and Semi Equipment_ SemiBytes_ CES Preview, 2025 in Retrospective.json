@@ -1,0 +1,291 @@
+{
+    "company_focus": "UBS",
+    "entities": [
+        {
+            "name": "UBS",
+            "type": "Company"
+        },
+        {
+            "name": "NVIDIA",
+            "type": "Company"
+        },
+        {
+            "name": "AMD",
+            "type": "Company"
+        },
+        {
+            "name": "Intel",
+            "type": "Company"
+        },
+        {
+            "name": "Qualcomm",
+            "type": "Company"
+        },
+        {
+            "name": "WDC",
+            "type": "Company"
+        },
+        {
+            "name": "Micron",
+            "type": "Company"
+        },
+        {
+            "name": "Marvell",
+            "type": "Company"
+        },
+        {
+            "name": "Broadcom",
+            "type": "Company"
+        },
+        {
+            "name": "Arm",
+            "type": "Company"
+        },
+        {
+            "name": "Groq",
+            "type": "Company"
+        },
+        {
+            "name": "TSMC",
+            "type": "Company"
+        },
+        {
+            "name": "Samsung",
+            "type": "Company"
+        },
+        {
+            "name": "SK Hynix",
+            "type": "Company"
+        },
+        {
+            "name": "Memory/Storage",
+            "type": "Sector"
+        },
+        {
+            "name": "Semicap",
+            "type": "Sector"
+        },
+        {
+            "name": "Networking",
+            "type": "Sector"
+        },
+        {
+            "name": "Compute",
+            "type": "Sector"
+        },
+        {
+            "name": "Analog",
+            "type": "Sector"
+        },
+        {
+            "name": "Smartphone/RF",
+            "type": "Sector"
+        },
+        {
+            "name": "EPS Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "Total Return",
+            "type": "Metric"
+        },
+        {
+            "name": "NTM P/E Multiple",
+            "type": "Metric"
+        },
+        {
+            "name": "Rubin",
+            "type": "Product"
+        },
+        {
+            "name": "Instinct MI400",
+            "type": "Product"
+        },
+        {
+            "name": "Panther Lake",
+            "type": "Product"
+        },
+        {
+            "name": "Snapdragon X2",
+            "type": "Product"
+        },
+        {
+            "name": "Helios rack",
+            "type": "Product"
+        },
+        {
+            "name": "Venice server CPUs",
+            "type": "Product"
+        }
+    ],
+    "relations": [
+        {
+            "source": "UBS",
+            "target": "NVIDIA",
+            "type": "STOCK_SENTIMENT",
+            "properties": {
+                "year": "2026",
+                "value": "Positive",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Expect tone in our investor meeting to be positive (CES 2026)",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "NVIDIA",
+            "target": "Groq",
+            "type": "TECHNOLOGY_PARTNERSHIP",
+            "properties": {
+                "year": "2026",
+                "value": "Licensing deal",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "New Groq technology licensing deal fits into AI factory vision",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AMD",
+            "target": "Instinct MI400",
+            "type": "PRODUCT_LAUNCH",
+            "properties": {
+                "year": "2026",
+                "value": "Introduction",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "May introduce the Helios rack with Instinct MI400 at CES",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Intel",
+            "target": "Panther Lake",
+            "type": "PRODUCT_LAUNCH",
+            "properties": {
+                "year": "2026",
+                "value": "Design win",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Notebook designs bearing Intel Panther Lake expected at CES",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Qualcomm",
+            "target": "Snapdragon X2",
+            "type": "PRODUCT_LAUNCH",
+            "properties": {
+                "year": "2026",
+                "value": "Launch",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Arm-based Snapdragon X2 expected in notebook designs",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Memory/Storage",
+            "target": "EPS Growth",
+            "type": "HISTORICAL_PERFORMANCE",
+            "properties": {
+                "year": "2025",
+                "value": "+168%",
+                "numeric_value": 1.68,
+                "unit": "percentage",
+                "logic": "Memory/Storage easily led the pack in EPS growth",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "WDC",
+            "target": "EPS Growth",
+            "type": "HISTORICAL_PERFORMANCE",
+            "properties": {
+                "year": "2025",
+                "value": "+427%",
+                "numeric_value": 4.27,
+                "unit": "percentage",
+                "logic": "Original SNDK (mapped to WDC) EPS growth of 427% in 2025",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "WDC",
+            "target": "Total Return",
+            "type": "HISTORICAL_PERFORMANCE",
+            "properties": {
+                "year": "2025",
+                "value": "+371%",
+                "numeric_value": 3.71,
+                "unit": "percentage",
+                "logic": "Original SNDK (mapped to WDC) Total Return of 371% in 2025",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Semicap",
+            "target": "NTM P/E Multiple",
+            "type": "MULTIPLE_EXPANSION",
+            "properties": {
+                "year": "2025",
+                "value": "+40%",
+                "numeric_value": 0.40,
+                "unit": "percentage",
+                "logic": "Semicap multiple expanded to 32.5x",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Compute",
+            "target": "EPS Growth",
+            "type": "HISTORICAL_PERFORMANCE",
+            "properties": {
+                "year": "2025",
+                "value": "+65%",
+                "numeric_value": 0.65,
+                "unit": "percentage",
+                "logic": "Compute EPS grew healthy +65% as AI continues to penetrate data center",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Analog",
+            "target": "Electrification",
+            "type": "MARKET_SENTIMENT",
+            "properties": {
+                "year": "2026",
+                "value": "Weak",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Electrification sentiment will likely remain weak with regulatory risk",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Micron",
+            "target": "EPS Growth",
+            "type": "HISTORICAL_PERFORMANCE",
+            "properties": {
+                "year": "2025",
+                "value": "+289%",
+                "numeric_value": 2.89,
+                "unit": "percentage",
+                "logic": "Micron individual EPS growth in 2025 retrospective",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        }
+    ]
+}

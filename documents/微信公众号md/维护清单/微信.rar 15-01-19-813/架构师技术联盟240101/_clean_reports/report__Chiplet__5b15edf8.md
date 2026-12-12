@@ -1,0 +1,105 @@
+# 删除报告：集成芯片与Chiplet（芯粒）技术.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/集成芯片与Chiplet（芯粒）技术.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__Chiplet__5b15edf8.md
+
+## 统计
+- 原始行数: 128
+- 正则后行数: 41
+- 最终行数: 41
+- 正则删除行数(估算): 43
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 43
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZB6YxYiaz7ZicosiagN0BgOJ7BcnrQFyzYYiah09rjjx2DbN9o8b9kFghiaKuDxNWNZzTfVLMLaqzsKCUw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQgDhGRuoxE3TyBcfM8KLJCoILpNXibEWKDKQmiczLlPt9BeVudr1zibL4KqyicK3nW3OCysicnnhNKu2Q/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQgDhGRuoxE3TyBcfM8KLJC9cPCaklwfcXbwFNEUNrmkePryVibVfQqDXlVRQOMw6eHzHXPqA1YBgw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQgDhGRuoxE3TyBcfM8KLJCMFRwJZEiahGpTibuNr53wY70ibicp3AWUVsRNpeSwdwkso4C7pibpBsMq0g/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQgDhGRuoxE3TyBcfM8KLJCoXeZgGG3hyWo3hNcAKXF47ohdYGB9eFRTOg8o5hLkO34JQ99rEzj4Q/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQgDhGRuoxE3TyBcfM8KLJCmkPicmyqMY3zc1oPTfSAzS4MP1Z7oicwwCA2ibsxcib0ibMbjcTqLO6PpyQ/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQgDhGRuoxE3TyBcfM8KLJCbF8mpGJ6E5RF2KbDreH7QBYEice0ZARC0icDBWbLcxhGpZM5nAqRaZ7A/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQgDhGRuoxE3TyBcfM8KLJCDhOHm40hibZ5zfyEdBQEJs1CLCqLEtyNK7b5OPIE1UpDs1icOLYyFSpQ/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQgDhGRuoxE3TyBcfM8KLJC8VJokM7jGZBKJaLlDaOYkF6cJlv9SrNKaWRI50UicOSDlic0Piab4VibYw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- **芯片技术篇**  
+- *   [算力竞赛，开启AI芯片、光模块和光芯片需求](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515342&idx=1&sn=3574e8d9413cddd10b734c7dceaae241&chksm=faa244c4cdd5cdd2e5087ff7414554c3e13f5081bacf095ec9708950eddab0f4eb4b93058526&scene=21#wechat_redirect)  
+- *   [AI服务器：详解接口互联芯片技术](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515243&idx=1&sn=6bf7e6ca9fede2d9a9589f44500a00e5&chksm=faa24461cdd5cd77af6c2af8b31823c8d0f43b29eac029a913615ee757ca1de757418e73c6f4&scene=21#wechat_redirect)  
+- *   [2023年电源芯片行业研究报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515167&idx=1&sn=fa3c4a3545847b451e1e09aee326e5bd&chksm=faa24415cdd5cd03ca72f6b9e21c4a99c8ce2bbf8d2858233562f80149a3001bb60be75476e6&scene=21#wechat_redirect)  
+- *   [研究框架：芯片技术出光，开启高速与高集成度时代（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515104&idx=1&sn=980250eb10859365d051d6ce723e4321&chksm=faa243eacdd5cafc8ba6c729e40d39c46fb6b5de5be18c647f9992d9089dae69ee82b2286fad&scene=21#wechat_redirect)  
+- *   [AI服务器：详解接口互联芯片技术](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515097&idx=1&sn=6b0cc5ed747e951719db4ed4d02302aa&chksm=faa243d3cdd5cac5a4c111903bb8b7bff9fff4f3c811bfcc2c315b45f07ab9ddbba399d28559&scene=21#wechat_redirect)  
+- *   [集成芯片与芯粒（Chiplet）技术白皮书](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514695&idx=1&sn=276403a369f12671df9971c982cfb4dc&chksm=faa2424dcdd5cb5b6b5542779f96d869b010361a5d47966dda62ccb2a89a7870e0770aa062ef&scene=21#wechat_redirect)  
+- *   [一文看懂国产AI芯片玩家](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514533&idx=1&sn=441a923b67799269babe7214a0f5e500&chksm=faa241afcdd5c8b906d4d9f11c2b8ce1766bcc6785a1d766142ad32d334570f6d62137864115&scene=21#wechat_redirect)  
+- *   [2023 AI芯片行业发展简析报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514136&idx=1&sn=9074d53a8deb709ecc73125e2f243c31&chksm=faa24012cdd5c904ceb228a5413b1aee1b7fd887e97ef0015c9ab312eb9291529b29f1606e87&scene=21#wechat_redirect)  
+- *   [芯片封装：向上翻越内存墙，向下发展基础层](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513899&idx=1&sn=a6cc0876841d99fa44ea33e012107eee&chksm=faa24f21cdd5c6379280ff84578d568d4566f61f072bbd11bbf74161e32cb6b7d64fad03c579&scene=21#wechat_redirect)  
+- *   [2023微处理器芯片技术报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513862&idx=1&sn=9b6f5d7d49262bf9e98bfd42817a367a&chksm=faa24f0ccdd5c61ae7781f949bae128e64a3fdef08a5eab966a2de3ba52660f15ae9823767a3&scene=21#wechat_redirect)  
+- *   [芯片四大互连技术简介](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513714&idx=1&sn=f28bbbcdf30b51c1ad5232e3b6ed71a1&chksm=faa24e78cdd5c76efc213effc463ea481fa20d8ada65a6552959150b68154fea32fad808f969&scene=21#wechat_redirect)  
+- *   [研究框架：芯片光刻机（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247512756&idx=1&sn=e6311697c0ec069a8ef79be032e7e0fa&chksm=faa24abecdd5c3a87fee0ecf5d64d2478f0859ef22dc14f42c7429579b826aa76164721701ff&scene=21#wechat_redirect)  
+- *   [芯片先进封装技术发展史](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247511867&idx=1&sn=8f75812f493ab25c651c6ee09629f93b&chksm=faa25731cdd5de27f14cdbc20210ee9e841689fe6363d9c1e35818f0e5f8192b78b38c7e2398&scene=21#wechat_redirect)  
+- *   [AI芯片第一极：GPU性能、技术全方位分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247511286&idx=1&sn=fd179cf00517d2c55f2d900774e05dff&chksm=faa254fccdd5ddea9097d229ca5b6e1ebbdf4b254a0c69fdfd474e55694cb31753762997ea75&scene=21#wechat_redirect)  
+- *   [AI芯片第二极：xPU性能、技术全方位分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247512081&idx=1&sn=54728111ef2673cc6b4f663a0c88ac06&chksm=faa2481bcdd5c10df5a7cca7dd6b178c8409e81f4ecbe6c155a811118c3d9fbb4e2c0510aff4&scene=21#wechat_redirect)  
+- *   [自动驾驶芯片概况、架构及企业分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247511022&idx=1&sn=82e383a7570a5ea475d3c02fe9ca75e3&chksm=faa253e4cdd5daf254d7baf649c973dc5e749573861f3d52bc82c64a946d622497020251cf5a&scene=21#wechat_redirect)  
+- *   [AI芯片、服务器、边缘域和Chiplet共舞（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509903&idx=1&sn=bc77589f03109b695e02e7fe980c1f1a&chksm=faa25f85cdd5d6939d05bbdcd759333962563cb399ac589643fe7195fea042f2c299c7b20050&scene=21#wechat_redirect)  
+- *   [OrionX AI芯片计算资源池化技术](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509788&idx=1&sn=ea75b23fd600e6363c30a1ba9f451d4d&chksm=faa25f16cdd5d6003e8dbe6ffc57837bd43f4c5f533fe4f10d068650114f8af5e8423dcff2a4&scene=21#wechat_redirect)  
+- *   [芯片设计全流程概述](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509787&idx=1&sn=47446ed77a0167d5b0231ba4086de0a2&chksm=faa25f11cdd5d6074626ff29d52dc0a2ddbab2a3f58fa84ebdbccd1b8eacb3fafc236251ac26&scene=21#wechat_redirect)  
+- *   [AI芯片发展历史及最新趋势](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508118&idx=1&sn=6bbb1ad175cb31c34793f69b9ef6705d&chksm=faa2589ccdd5d18a8a5e9d37804839b5ec1ff4fa550828b60533faa329413a4ca81fe9fccf66&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZB6YxYiaz7ZicosiagN0BgOJ7BcnrQFyzYYiah09rjjx2DbN9o8b9kFghiaKuDxNWNZzTfVLMLaqzsKCUw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQgDhGRuoxE3TyBcfM8KLJCoILpNXibEWKDKQmiczLlPt9BeVudr1zibL4KqyicK3nW3OCysicnnhNKu2Q/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQgDhGRuoxE3TyBcfM8KLJC9cPCaklwfcXbwFNEUNrmkePryVibVfQqDXlVRQOMw6eHzHXPqA1YBgw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQgDhGRuoxE3TyBcfM8KLJCMFRwJZEiahGpTibuNr53wY70ibicp3AWUVsRNpeSwdwkso4C7pibpBsMq0g/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQgDhGRuoxE3TyBcfM8KLJCoXeZgGG3hyWo3hNcAKXF47ohdYGB9eFRTOg8o5hLkO34JQ99rEzj4Q/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQgDhGRuoxE3TyBcfM8KLJCmkPicmyqMY3zc1oPTfSAzS4MP1Z7oicwwCA2ibsxcib0ibMbjcTqLO6PpyQ/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQgDhGRuoxE3TyBcfM8KLJCbF8mpGJ6E5RF2KbDreH7QBYEice0ZARC0icDBWbLcxhGpZM5nAqRaZ7A/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQgDhGRuoxE3TyBcfM8KLJCDhOHm40hibZ5zfyEdBQEJs1CLCqLEtyNK7b5OPIE1UpDs1icOLYyFSpQ/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQgDhGRuoxE3TyBcfM8KLJC8VJokM7jGZBKJaLlDaOYkF6cJlv9SrNKaWRI50UicOSDlic0Piab4VibYw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- **芯片技术篇**  
+- *   [算力竞赛，开启AI芯片、光模块和光芯片需求](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515342&idx=1&sn=3574e8d9413cddd10b734c7dceaae241&chksm=faa244c4cdd5cdd2e5087ff7414554c3e13f5081bacf095ec9708950eddab0f4eb4b93058526&scene=21#wechat_redirect)  
+- *   [AI服务器：详解接口互联芯片技术](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515243&idx=1&sn=6bf7e6ca9fede2d9a9589f44500a00e5&chksm=faa24461cdd5cd77af6c2af8b31823c8d0f43b29eac029a913615ee757ca1de757418e73c6f4&scene=21#wechat_redirect)  
+- *   [2023年电源芯片行业研究报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515167&idx=1&sn=fa3c4a3545847b451e1e09aee326e5bd&chksm=faa24415cdd5cd03ca72f6b9e21c4a99c8ce2bbf8d2858233562f80149a3001bb60be75476e6&scene=21#wechat_redirect)  
+- *   [研究框架：芯片技术出光，开启高速与高集成度时代（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515104&idx=1&sn=980250eb10859365d051d6ce723e4321&chksm=faa243eacdd5cafc8ba6c729e40d39c46fb6b5de5be18c647f9992d9089dae69ee82b2286fad&scene=21#wechat_redirect)  
+- *   [AI服务器：详解接口互联芯片技术](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515097&idx=1&sn=6b0cc5ed747e951719db4ed4d02302aa&chksm=faa243d3cdd5cac5a4c111903bb8b7bff9fff4f3c811bfcc2c315b45f07ab9ddbba399d28559&scene=21#wechat_redirect)  
+- *   [集成芯片与芯粒（Chiplet）技术白皮书](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514695&idx=1&sn=276403a369f12671df9971c982cfb4dc&chksm=faa2424dcdd5cb5b6b5542779f96d869b010361a5d47966dda62ccb2a89a7870e0770aa062ef&scene=21#wechat_redirect)  
+- *   [一文看懂国产AI芯片玩家](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514533&idx=1&sn=441a923b67799269babe7214a0f5e500&chksm=faa241afcdd5c8b906d4d9f11c2b8ce1766bcc6785a1d766142ad32d334570f6d62137864115&scene=21#wechat_redirect)  
+- *   [2023 AI芯片行业发展简析报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514136&idx=1&sn=9074d53a8deb709ecc73125e2f243c31&chksm=faa24012cdd5c904ceb228a5413b1aee1b7fd887e97ef0015c9ab312eb9291529b29f1606e87&scene=21#wechat_redirect)  
+- *   [芯片封装：向上翻越内存墙，向下发展基础层](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513899&idx=1&sn=a6cc0876841d99fa44ea33e012107eee&chksm=faa24f21cdd5c6379280ff84578d568d4566f61f072bbd11bbf74161e32cb6b7d64fad03c579&scene=21#wechat_redirect)  
+- *   [2023微处理器芯片技术报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513862&idx=1&sn=9b6f5d7d49262bf9e98bfd42817a367a&chksm=faa24f0ccdd5c61ae7781f949bae128e64a3fdef08a5eab966a2de3ba52660f15ae9823767a3&scene=21#wechat_redirect)  
+- *   [芯片四大互连技术简介](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513714&idx=1&sn=f28bbbcdf30b51c1ad5232e3b6ed71a1&chksm=faa24e78cdd5c76efc213effc463ea481fa20d8ada65a6552959150b68154fea32fad808f969&scene=21#wechat_redirect)  
+- *   [研究框架：芯片光刻机（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247512756&idx=1&sn=e6311697c0ec069a8ef79be032e7e0fa&chksm=faa24abecdd5c3a87fee0ecf5d64d2478f0859ef22dc14f42c7429579b826aa76164721701ff&scene=21#wechat_redirect)  
+- *   [芯片先进封装技术发展史](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247511867&idx=1&sn=8f75812f493ab25c651c6ee09629f93b&chksm=faa25731cdd5de27f14cdbc20210ee9e841689fe6363d9c1e35818f0e5f8192b78b38c7e2398&scene=21#wechat_redirect)  
+- *   [AI芯片第一极：GPU性能、技术全方位分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247511286&idx=1&sn=fd179cf00517d2c55f2d900774e05dff&chksm=faa254fccdd5ddea9097d229ca5b6e1ebbdf4b254a0c69fdfd474e55694cb31753762997ea75&scene=21#wechat_redirect)  
+- *   [AI芯片第二极：xPU性能、技术全方位分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247512081&idx=1&sn=54728111ef2673cc6b4f663a0c88ac06&chksm=faa2481bcdd5c10df5a7cca7dd6b178c8409e81f4ecbe6c155a811118c3d9fbb4e2c0510aff4&scene=21#wechat_redirect)  
+- *   [自动驾驶芯片概况、架构及企业分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247511022&idx=1&sn=82e383a7570a5ea475d3c02fe9ca75e3&chksm=faa253e4cdd5daf254d7baf649c973dc5e749573861f3d52bc82c64a946d622497020251cf5a&scene=21#wechat_redirect)  
+- *   [AI芯片、服务器、边缘域和Chiplet共舞（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509903&idx=1&sn=bc77589f03109b695e02e7fe980c1f1a&chksm=faa25f85cdd5d6939d05bbdcd759333962563cb399ac589643fe7195fea042f2c299c7b20050&scene=21#wechat_redirect)  
+- *   [OrionX AI芯片计算资源池化技术](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509788&idx=1&sn=ea75b23fd600e6363c30a1ba9f451d4d&chksm=faa25f16cdd5d6003e8dbe6ffc57837bd43f4c5f533fe4f10d068650114f8af5e8423dcff2a4&scene=21#wechat_redirect)  
+- *   [芯片设计全流程概述](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509787&idx=1&sn=47446ed77a0167d5b0231ba4086de0a2&chksm=faa25f11cdd5d6074626ff29d52dc0a2ddbab2a3f58fa84ebdbccd1b8eacb3fafc236251ac26&scene=21#wechat_redirect)  
+- *   [AI芯片发展历史及最新趋势](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508118&idx=1&sn=6bbb1ad175cb31c34793f69b9ef6705d&chksm=faa2589ccdd5d18a8a5e9d37804839b5ec1ff4fa550828b60533faa329413a4ca81fe9fccf66&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)

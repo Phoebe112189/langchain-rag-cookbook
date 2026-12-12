@@ -1,0 +1,3521 @@
+{
+  "status": "ok",
+  "doc_id": "1063b9265115",
+  "doc_id_v2": "df05097bcd3cc99f6ab4",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "1063b9265115945589eb89a04c306cc387612c44689db49252a0c0a06ca9d5f5",
+  "source_path_canonical": "documents/研报/大摩闭门会:关于ai资本开支、应用落地等的简要观点20260306/大摩闭门会:关于ai资本开支、应用落地等的简要观点20260306.md",
+  "source_folder": "documents/研报/大摩闭门会：关于AI资本开支、应用落地等的简要观点20260306",
+  "source_files": {
+    "md": "documents/研报/大摩闭门会：关于AI资本开支、应用落地等的简要观点20260306/大摩闭门会：关于AI资本开支、应用落地等的简要观点20260306.md",
+    "content_list": "documents/研报/大摩闭门会：关于AI资本开支、应用落地等的简要观点20260306/大摩闭门会：关于AI资本开支、应用落地等的简要观点20260306+内容列表.json",
+    "layout": "documents/研报/大摩闭门会：关于AI资本开支、应用落地等的简要观点20260306/大摩闭门会：关于AI资本开支、应用落地等的简要观点20260306+布局.json",
+    "model": "documents/研报/大摩闭门会：关于AI资本开支、应用落地等的简要观点20260306/2de95657-2489-4647-81b4-2748cc79ce4d_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": null,
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "zh",
+  "publish_date_raw": "fallback_mtime:2026-03-15",
+  "publish_date_iso": "2026-03-15T14:17:39+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1773584259,
+  "ingest_time": 1774436454,
+  "doc_type": "Conference Notes",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 4,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 50,
+      "header": 4
+    },
+    "table_count": 0,
+    "image_count": 0,
+    "text_count": 50,
+    "list_count": 0
+  },
+  "tickers": [
+    "CRM",
+    "HPQ",
+    "NVDA",
+    "V"
+  ],
+  "primary_ticker": "HPQ",
+  "causal_signals": [
+    "成本"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_005_fa37e6f4",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "HPQ",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "其实在参会前，从旧金山国际机场（SFO）到旧金山市中心的路上，我就有了第一个体会——沿途每一块广告牌都在宣传人工智能（AI）。",
+      "evidence_span": {
+        "start": 144,
+        "end": 207
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "我就有了第一个体会——沿途每一块广告牌都在宣传人工智能（AI）",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4571,
+        "calibrated": 0.4588,
+        "final": 0.65,
+        "shadow_promotion": {
+          "rule": "macro_warn_p95_raise_to_pass",
+          "p95": 0.1709,
+          "score": 0.1709
+        }
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_007_b82d71a8",
+      "canonical_fact_type": "EVENT_CATALYST_FACT",
+      "raw_type": "EVENT_CATALYST_FACT",
+      "subject": "HPQ",
+      "object": "event_catalyst",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as event/catalyst statement with concrete trigger semantics.",
+      "evidence_text": "AI 的存在感无处不在，这也为本次会议奠定了基调——AI 显然是我们参加的几乎所有 panel 的核心主题。",
+      "evidence_span": {
+        "start": 241,
+        "end": 295
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1569,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "这也为本次会议奠定了基调——AI 显然是我们参加的几乎所有 panel 的核心主题",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6644,
+        "calibrated": 0.6578,
+        "final": 0.6578
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_060d5808",
+      "canonical_fact_type": "EVENT_CATALYST_FACT",
+      "raw_type": "EVENT_CATALYST_FACT",
+      "subject": null,
+      "object": "event_catalyst",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as event/catalyst statement with concrete trigger semantics.",
+      "evidence_text": "Michelle，你过去参加过很多TMT行业会议，这次会议和以往相比有什么不同？",
+      "evidence_span": {
+        "start": 306,
+        "end": 346
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_611d2b2e",
+      "canonical_fact_type": "EVENT_CATALYST_FACT",
+      "raw_type": "EVENT_CATALYST_FACT",
+      "subject": null,
+      "object": "event_catalyst",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2022年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "我记得2022年底ChatGPT发布，2023年每家公司都在讨论AI能做什么、可以做什么，以及这项技术的前景。",
+      "evidence_span": {
+        "start": 389,
+        "end": 444
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.18,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "2023年每家公司都在讨论AI能做什么、可以做什么",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5709,
+        "calibrated": 0.5681,
+        "final": 0.5681
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_c4985367",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "V",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "例如，Visa 提到：我们周四有了一个想法，随后让一个小型开发团队着手编写原型。",
+      "evidence_span": {
+        "start": 656,
+        "end": 696
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "visa"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4571,
+        "calibrated": 0.4588,
+        "final": 0.1588
+      },
+      "industry_context": {
+        "ticker": "V",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      },
+      "llm_review": {
+        "verdict": "unsupported",
+        "confidence_delta": -0.3,
+        "note": "证据文本描述了Visa的一个开发案例，但未构成可验证的、结构化的逻辑事实（如指标、数值、比较等）。",
+        "model": "deepseek-chat",
+        "provider": "deepseek"
+      }
+    },
+    {
+      "fact_id": "fact_032_a1fc2c29",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": null,
+      "object": "评级",
+      "value": "$6",
+      "numeric_value": 6.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "我们看到，拥有高评级投资级租户的建筑债券定价低于 $6\\%$ 。",
+      "evidence_span": {
+        "start": 1085,
+        "end": 1117
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5709,
+        "calibrated": 0.5681,
+        "final": 0.5681
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_034_9f7c8201",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "200",
+      "numeric_value": 200.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "价差则比这高出约200个基点，甚至更多。",
+      "evidence_span": {
+        "start": 1132,
+        "end": 1152
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5362,
+        "calibrated": 0.5347,
+        "final": 0.5347
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_035_aa775558",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "HPQ",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "此外，我们还听取了由John James Fawcett主持的Galaxy Digital的分享。",
+      "evidence_span": {
+        "start": 1152,
+        "end": 1201
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4571,
+        "calibrated": 0.4588,
+        "final": 0.4588
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_047_59ffab7f",
+      "canonical_fact_type": "EVENT_CATALYST_FACT",
+      "raw_type": "EVENT_CATALYST_FACT",
+      "subject": null,
+      "object": "event_catalyst",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "管理团队在12月的另一场会议上还谈到，可能会考虑采用无追索权融资工具。",
+      "evidence_span": {
+        "start": 1561,
+        "end": 1596
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5709,
+        "calibrated": 0.5681,
+        "final": 0.5681
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_050_70b3bb09",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "HPQ",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "我们还听取了 Nebias（由 Josh Bear 主持）的发言，我认为我们都关注到了他们关于预付款的讨论。",
+      "evidence_span": {
+        "start": 1674,
+        "end": 1728
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4571,
+        "calibrated": 0.4588,
+        "final": 0.4588
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_052_43cdfdc9",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "HPQ",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "我们在思考：如果甲骨文要增加其剩余履约义务（RPO），他们将如何为此融资？",
+      "evidence_span": {
+        "start": 1743,
+        "end": 1780
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4571,
+        "calibrated": 0.4588,
+        "final": 0.4588
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_055_15b18d58",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$50",
+      "numeric_value": 50.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "芯片相关支出占比很高，超过 $50\\%$ 。",
+      "evidence_span": {
+        "start": 1870,
+        "end": 1892
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5362,
+        "calibrated": 0.5347,
+        "final": 0.5347
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_066_07a875be",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "HPQ",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "我们一直在关注美国证券交易委员会(SEC)的文件。",
+      "evidence_span": {
+        "start": 2352,
+        "end": 2377
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3989,
+        "calibrated": 0.403,
+        "final": 0.103
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      },
+      "llm_review": {
+        "verdict": "unsupported",
+        "confidence_delta": -0.3,
+        "note": "证据文本仅为通用陈述，未提及HPQ或任何具体事实，无法支持任何逻辑事实。",
+        "model": "deepseek-chat",
+        "provider": "deepseek"
+      }
+    },
+    {
+      "fact_id": "fact_067_9fe009a2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "NVDA",
+      "object": "observed_metric",
+      "value": "600",
+      "numeric_value": 600.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "我们看到超大规模企业和英伟达(NVIDIA)承诺了超过6000亿美元的租赁承诺，以及另外6000亿美元的采购承诺。",
+      "evidence_span": {
+        "start": 2377,
+        "end": 2434
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "nvidia"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.8099,
+        "final": 0.8099
+      },
+      "industry_context": {
+        "ticker": "NVDA",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_073_b6b0436c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "HPQ",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "黄仁勋（Jensen）在这里发言，由丹·辛普森（Dan Simpson）主持。",
+      "evidence_span": {
+        "start": 2579,
+        "end": 2618
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4571,
+        "calibrated": 0.4588,
+        "final": 0.4588
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_076_bcd21b8b",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "HPQ",
+      "object": "供应",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "但当被问及生态系统资金问题时，Jensen更多谈到代币变现和云服务提供商（CSPs）的参与，却未回应我们关于供应商融资等核心问题。",
+      "evidence_span": {
+        "start": 2684,
+        "end": 2749
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "Jensen更多谈到代币变现和云服务提供商（CSPs）的参与",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6644,
+        "calibrated": 0.6578,
+        "final": 0.6578
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_089_104a2b03",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "过去算力合同期限是3年，后来延长到4年，现在是5年，而他们目前正考虑签订6年期的算力合同。",
+      "evidence_span": {
+        "start": 3173,
+        "end": 3218
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "而他们目前正考虑签订6年期的算力合同",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5946,
+        "calibrated": 0.5908,
+        "final": 0.5908
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_101_e7d8e180",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "HPQ",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "这一点在惠普（HPQ）上有所体现。",
+      "evidence_span": {
+        "start": 3629,
+        "end": 3646
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "hpq"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3989,
+        "calibrated": 0.403,
+        "final": 0.103
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      },
+      "llm_review": {
+        "verdict": "unsupported",
+        "confidence_delta": -0.3,
+        "note": "证据文本仅提及HPQ作为例子，但未陈述任何可抽取的具体事实（如指标、数值、比较等）。",
+        "model": "deepseek-chat",
+        "provider": "deepseek"
+      }
+    },
+    {
+      "fact_id": "fact_102_23705ba1",
+      "canonical_fact_type": "EVENT_CATALYST_FACT",
+      "raw_type": "EVENT_CATALYST_FACT",
+      "subject": "HPQ",
+      "object": "event_catalyst",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as event/catalyst statement with concrete trigger semantics.",
+      "evidence_text": "该公司在本次会议上进行了展示，由 Eric Woodring 主持，上周也发布了财报。",
+      "evidence_span": {
+        "start": 3646,
+        "end": 3689
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7187,
+        "calibrated": 0.7099,
+        "final": 0.7099
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_106_904fde51",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "10倍",
+      "numeric_value": 10.0,
+      "unit": "倍",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "我们正用前一代10倍的算力训练下一批模型。",
+      "evidence_span": {
+        "start": 3790,
+        "end": 3811
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-15T14:17:39+00:00",
+        "observation_time": 1773584259
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "我们正用前一代10倍的算力训练下一批模型",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5362,
+        "calibrated": 0.5347,
+        "final": 0.5347
+      },
+      "industry_context": {
+        "ticker": "HPQ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_001",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "欢迎回到《债券分歧》新一期节目。",
+      "evidence_span": {
+        "start": 7,
+        "end": 23
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_002",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们在TMT现场直播，今天将聊聊本周听到的意外信息，以及那些印证了我们既有观点的内容。",
+      "evidence_span": {
+        "start": 23,
+        "end": 66
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "今天的嘉宾包括TMT信用分析师林赛·泰勒、美国主题策略主管米歇尔·韦弗，以及来自美国会计与估值团队的凯特·肯内利。",
+      "evidence_span": {
+        "start": 74,
+        "end": 131
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "先从我自己的感受说起。",
+      "evidence_span": {
+        "start": 133,
+        "end": 144
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null
+    },
+    {
+      "observation_id": "obs_006",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "无论是 AI 代理服务还是 AI 基础设施，这些广告都让我印象深刻。",
+      "evidence_span": {
+        "start": 207,
+        "end": 241
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "无论是 AI 代理服务还是 AI 基础设施",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_009",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "和往年一样，AI绝对是今年的主导主题。",
+      "evidence_span": {
+        "start": 355,
+        "end": 374
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "和往年一样，AI绝对是今年的主导主题。",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "但AI的讨论方式每年都在演变。",
+      "evidence_span": {
+        "start": 374,
+        "end": 389
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.205,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "但AI的讨论方式每年都在演变",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "第二年，AI应用主要集中在低门槛场景，比如大量客服聊天机器人。",
+      "evidence_span": {
+        "start": 444,
+        "end": 475
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.205,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "AI应用主要集中在低门槛场景",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "将其集成到网站后，可能减少人力成本，提高客户满意度。",
+      "evidence_span": {
+        "start": 475,
+        "end": 501
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "去年，我们开始看到一些更深入的AI应用场景，但仍处于早期阶段。",
+      "evidence_span": {
+        "start": 503,
+        "end": 534
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "我们开始看到一些更深入的AI应用场景",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "今年可以说是AI广泛且深度应用的第一年，很多案例显示企业采用AI的方式不再单一。",
+      "evidence_span": {
+        "start": 534,
+        "end": 574
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.18,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "今年可以说是AI广泛且深度应用的第一年",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "他们在多个业务板块、多个职能部门和多个地区推进AI应用，这种AI使用的深度是最令人瞩目的。",
+      "evidence_span": {
+        "start": 574,
+        "end": 619
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "这种AI使用的深度是最令人瞩目的",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "另一个热点是关于AI编码代理的大量讨论。",
+      "evidence_span": {
+        "start": 619,
+        "end": 639
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "另一个热点是关于AI编码代理的大量讨论",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "企业已从中看到显著的效率提升。",
+      "evidence_span": {
+        "start": 641,
+        "end": 656
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "到周一，他们就做出了可运行的原型——过去这需要多个开发团队花费数月时间。",
+      "evidence_span": {
+        "start": 696,
+        "end": 732
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们看到 AI 带来了极大的速度提升。",
+      "evidence_span": {
+        "start": 732,
+        "end": 751
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "我们看到 AI 带来了极大的速度提升",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_022",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "是的，Visa并非唯一给出类似案例的公司。",
+      "evidence_span": {
+        "start": 760,
+        "end": 781
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们从几家公司那里听到，原本可能需要一个季度的工作现在两天就能完成，这种实际落地的成果确实令人印象深刻。",
+      "evidence_span": {
+        "start": 781,
+        "end": 833
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_024",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Lindsay，我们都曾从事固定收益业务，在融资领域有不少经验。",
+      "evidence_span": {
+        "start": 833,
+        "end": 865
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_025",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "AI资本支出周期在多个小组讨论中被提及。",
+      "evidence_span": {
+        "start": 865,
+        "end": 885
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "AI资本支出周期在多个小组讨论中被提及",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "你能否谈谈，企业是否直接提到了融资需求？",
+      "evidence_span": {
+        "start": 885,
+        "end": 905
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "好的，在本次会议中，我们看到多家公司发布了建筑融资相关公告。",
+      "evidence_span": {
+        "start": 931,
+        "end": 961
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这一直是甲骨文核心业务板块在媒体报道中的重点，同时也吸引了投资者主动咨询。",
+      "evidence_span": {
+        "start": 961,
+        "end": 998
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "就在本周，Applied Digital完成了一笔新债券发行定价。",
+      "evidence_span": {
+        "start": 998,
+        "end": 1031
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "但真正值得关注的是租户质量正成为新兴焦点。",
+      "evidence_span": {
+        "start": 1031,
+        "end": 1052
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_031",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我认为这主要是投资者推动的，不过开发商等各方也普遍认同这一点。",
+      "evidence_span": {
+        "start": 1052,
+        "end": 1083
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_033",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "而资质较弱的租户对应的债券",
+      "evidence_span": {
+        "start": 1117,
+        "end": 1131
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null
+    },
+    {
+      "observation_id": "obs_036",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "他们提到，多租户模式是其未来计划建设的一个项目的重点方向。",
+      "evidence_span": {
+        "start": 1201,
+        "end": 1230
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_037",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "他们提到了一些关于建筑融资不同分类的主题。",
+      "evidence_span": {
+        "start": 1230,
+        "end": 1251
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_038",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们也从Digital Reality那里听到了类似内容，由Cam McVay主持。",
+      "evidence_span": {
+        "start": 1251,
+        "end": 1293
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_039",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这是一个数据中心领域的话题。",
+      "evidence_span": {
+        "start": 1293,
+        "end": 1307
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_040",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "他们还强调了作为上市公司的优势，包括发行公共债券、Highbridge资产层面融资等不同方式。",
+      "evidence_span": {
+        "start": 1307,
+        "end": 1354
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_041",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "但他们指出，作为上市公司，他们可能不需要像一些私人企业那样依赖资产层面融资。",
+      "evidence_span": {
+        "start": 1356,
+        "end": 1394
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_042",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "因此他们需要在租户质量和租户多元化方面做更多工作。",
+      "evidence_span": {
+        "start": 1394,
+        "end": 1419
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_043",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "另外我们与Kate多次讨论的一个话题是芯片融资或算力支持的融资。",
+      "evidence_span": {
+        "start": 1419,
+        "end": 1451
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "另外我们与Kate多次讨论的一个话题是芯片融资或算力支持的融资",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_044",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们也听取了Corwave的观点，由Keith Weiss主持。",
+      "evidence_span": {
+        "start": 1451,
+        "end": 1483
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_045",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Corwave派了一位管理层成员参加本周在迈阿密举行的Lovefin会议，该会议有竞争对手参与。",
+      "evidence_span": {
+        "start": 1483,
+        "end": 1531
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_046",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我认为目前的情况是，他们提到对潜在融资公告感到“兴奋”。",
+      "evidence_span": {
+        "start": 1533,
+        "end": 1561
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_048",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "因此，基于他们过去的做法，实际上是希望取消母公司担保，转而使用投资级优质交易对手作为支持，并努力将其移出资产负债表。",
+      "evidence_span": {
+        "start": 1596,
+        "end": 1654
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_049",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "如果这一计划得以实现，将会很有意思。",
+      "evidence_span": {
+        "start": 1656,
+        "end": 1674
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_051",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这与我对甲骨文信贷的覆盖相关。",
+      "evidence_span": {
+        "start": 1728,
+        "end": 1743
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_053",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们现在已经在质疑他们的资金需求了，针对我们认为他们正在推进的扩建项目。",
+      "evidence_span": {
+        "start": 1782,
+        "end": 1818
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_054",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这一点会产生影响，比如如果有优质交易对手方愿意介入，可能预付全额资金，或者部分预付，再搭配其他融资方案。",
+      "evidence_span": {
+        "start": 1818,
+        "end": 1870
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_056",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这种情况是否有利于推进所有项目落地？",
+      "evidence_span": {
+        "start": 1892,
+        "end": 1910
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_057",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我还注意到会议的一个反复出现的主题是企业级AI、云推理及其发展趋势，从地产开发商到大型科技公司，所有参会方都提到了这一点。",
+      "evidence_span": {
+        "start": 1925,
+        "end": 1986
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1633,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "我还注意到会议的一个反复出现的主题是企业级AI、云推理及其发展趋势",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_058",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "对于GPU供应商和算力提供商而言，我们听到的一个主题是，超大规模企业现在至关重要，它们是这些企业在建设过程中的重要交易对手方。",
+      "evidence_span": {
+        "start": 1986,
+        "end": 2049
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "对于GPU供应商和算力提供商而言",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_059",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "但这只是暂时的停顿，他们的最终目标是转向企业客户，因为这些客户也在寻求构建自己的人工智能和模型。",
+      "evidence_span": {
+        "start": 2051,
+        "end": 2099
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_060",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们在会议上反复听到，未来不会只有单一模型，每家企业都会拥有自己的模型，这可能就是人工智能的未来状态。",
+      "evidence_span": {
+        "start": 2099,
+        "end": 2150
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_061",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这个领域还有更多发展空间。",
+      "evidence_span": {
+        "start": 2150,
+        "end": 2163
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null
+    },
+    {
+      "observation_id": "obs_062",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "现在我们转向英国市场，本周各方再次强调算力需求的旺盛。",
+      "evidence_span": {
+        "start": 2163,
+        "end": 2190
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "本周各方再次强调算力需求的旺盛",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_063",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "是的，结合你刚才的问题以及Lindsay此前的发言，我们了解到生态系统中保障供应面临两大挑战：一是数据中心的组件和输入材料，二是资金。",
+      "evidence_span": {
+        "start": 2208,
+        "end": 2275
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_064",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们看到市场正在出现解决方案。",
+      "evidence_span": {
+        "start": 2275,
+        "end": 2290
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_065",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "解决方案是资产负债表强劲的终端买家签订长期协议，超大规模企业和英伟达都在积极介入，承诺采购，这让供应商能够提前布局生产。",
+      "evidence_span": {
+        "start": 2290,
+        "end": 2350
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_068",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我认为在本次会议中我们听到的是，这种情况还会持续。",
+      "evidence_span": {
+        "start": 2434,
+        "end": 2459
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_069",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这是资产负债表和现金流强劲的企业支持供应链下游",
+      "evidence_span": {
+        "start": 2459,
+        "end": 2483
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "这是资产负债表和现金流强劲的企业支持供应链下游",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_070",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "好的，我们来快速问答环节。",
+      "evidence_span": {
+        "start": 2505,
+        "end": 2518
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null
+    },
+    {
+      "observation_id": "obs_071",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "林赛，先说说本次会议中让你意外的一件事。",
+      "evidence_span": {
+        "start": 2518,
+        "end": 2538
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_072",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "当然，基于刚才的讨论，以及凯克关于英伟达的评论，我确实有点意外。",
+      "evidence_span": {
+        "start": 2547,
+        "end": 2579
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_074",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在对话中，丹提到了更广泛的生态系统融资。",
+      "evidence_span": {
+        "start": 2618,
+        "end": 2638
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_075",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "英伟达本周宣布了另外几笔投资，涉及两家公司——Lumentum和Coherent的采购承诺。",
+      "evidence_span": {
+        "start": 2638,
+        "end": 2684
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_077",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "对我而言，关于AI应用对人员编制的负面影响讨论相当有限。",
+      "evidence_span": {
+        "start": 2768,
+        "end": 2796
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "关于AI应用对人员编制的负面影响讨论相当有限",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_078",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这是近期市场和投资者重点关注的话题。",
+      "evidence_span": {
+        "start": 2796,
+        "end": 2814
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_079",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "几周前，部分消费金融股已开始反映这一预期。",
+      "evidence_span": {
+        "start": 2814,
+        "end": 2835
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_080",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "但我听到的关于人员编制的说法主要是：我们不会取代人力，而是能在不增加人员的情况下实现过去无法达成的增长。",
+      "evidence_span": {
+        "start": 2835,
+        "end": 2887
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_081",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这意味着增长与人员编制开始脱钩。",
+      "evidence_span": {
+        "start": 2889,
+        "end": 2905
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_082",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "总体而言，我认为人员编制方面的前景相当积极——并非指人员增长，而是过去几周投资者担忧的风险并未得到企业证实。",
+      "evidence_span": {
+        "start": 2905,
+        "end": 2959
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_083",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "不过我不太确定是否...",
+      "evidence_span": {
+        "start": 2959,
+        "end": 2972
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null
+    },
+    {
+      "observation_id": "obs_084",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这虽然不算意外，但我肯定会密切关注。",
+      "evidence_span": {
+        "start": 2980,
+        "end": 2998
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_085",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们一直在观察生态系统中重要参与者之间的循环关系、紧密联系及财务关联，这类情况未来还会持续。",
+      "evidence_span": {
+        "start": 2998,
+        "end": 3044
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_086",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "目前在供应上线方面存在不少实际挑战。",
+      "evidence_span": {
+        "start": 3044,
+        "end": 3062
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_087",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我认为，不同专业领域公司间的合作，能切实推动解决部分问题——比如如何获取算力以构建模型，并尽快实现模型迭代。",
+      "evidence_span": {
+        "start": 3062,
+        "end": 3116
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "能切实推动解决部分问题——比如如何获取算力以构建模型",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_088",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "最后补充一点，这可能只是个微小的数据点，但科拉夫（Corave）提到的算力合同情况确实让我意外。",
+      "evidence_span": {
+        "start": 3125,
+        "end": 3173
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "但科拉夫（Corave）提到的算力合同情况确实让我意外",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_090",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "他们正在考虑六年以上的合同，这非常有意思，尤其是考虑到市场对这些资产使用寿命的担忧。",
+      "evidence_span": {
+        "start": 3218,
+        "end": 3260
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_091",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "他们对即使是老一代GPU也能在很长时间内保持价值的能力充满信心。",
+      "evidence_span": {
+        "start": 3260,
+        "end": 3292
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_092",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这可能对芯片融资环境有利，但绝对是一个值得关注的领域好的，最后一个问题。",
+      "evidence_span": {
+        "start": 3292,
+        "end": 3328
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_093",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在这次会议上，有什么被低估的内容是你认为未来几个月我们会听到更多的？",
+      "evidence_span": {
+        "start": 3328,
+        "end": 3362
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_094",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "当然，我在这里与很多投资者进行了会面，主要是信贷投资者，但也与一些股票投资者交流过。",
+      "evidence_span": {
+        "start": 3371,
+        "end": 3413
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_095",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在最近Salesforce宣布股票回购后，出现了一些关于信贷领域软件公司的问题关于它们是否可能进行杠杆股票回购。",
+      "evidence_span": {
+        "start": 3413,
+        "end": 3469
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_096",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我没有具体的公司名称可以提及，但这是投资者对话中出现的话题，值得关注",
+      "evidence_span": {
+        "start": 3469,
+        "end": 3504
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_097",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "在投资级信贷领域，市场热议超大规模企业的发债活动，但我想知道是否存在另一个垂直领域？",
+      "evidence_span": {
+        "start": 3505,
+        "end": 3547
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_098",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这里的问题围绕AI相关或颠覆性主题展开。",
+      "evidence_span": {
+        "start": 3547,
+        "end": 3567
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.18,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "这里的问题围绕AI相关或颠覆性主题展开",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_099",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这是部分原因，另一个值得关注的点是上周的硬件企业财报。",
+      "evidence_span": {
+        "start": 3567,
+        "end": 3594
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_100",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "虽然未必被市场充分关注，但内存价格上涨已明确成为投资者的焦点领域。",
+      "evidence_span": {
+        "start": 3594,
+        "end": 3627
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_103",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我想回答一个略有不同的问题，谈谈会议上重点强调但被市场及广大投资者低估的现象。",
+      "evidence_span": {
+        "start": 3698,
+        "end": 3737
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_104",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "即AI能力的非线性变化速度。",
+      "evidence_span": {
+        "start": 3737,
+        "end": 3751
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.205,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "即AI能力的非线性变化速度。",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_105",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们的AI实验室团队在会上表示，目前没有迹象表明行业正面临规模扩张的瓶颈。",
+      "evidence_span": {
+        "start": 3751,
+        "end": 3788
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "我们的AI实验室团队在会上表示",
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "EVIDENCE_ONLY_FACT": 8,
+      "EVENT_CATALYST_FACT": 5,
+      "RATING_RECOMMENDATION_FACT": 1,
+      "OBSERVED_METRIC_FACT": 5,
+      "SUPPLY_CHAIN_FACT": 1
+    },
+    "avg_fact_confidence": 0.5038,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 5,
+    "low_confidence_count": 15,
+    "observation_count": 86,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 8,
+    "fact_candidate_count": 274,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 0,
+      "pattern_counts": {}
+    },
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 3,
+    "shadow_scored_observation_count": 81,
+    "shadow_high_alignment_observation_count": 15,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 26,
+      "SUPPLY_CHAIN_CONSTRAINT": 1
+    },
+    "high_value_observation_count": 0
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": null,
+    "subtitle": null,
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-03-15T14:17:39+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1773584259,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": false,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_title",
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.25
+  },
+  "quality_flags": [
+    "missing_title",
+    "missing_source"
+  ],
+  "quality_score": 0.65,
+  "quality_action": "block",
+  "llm_fact_review": {
+    "status": "ok",
+    "applied_reviews": 3,
+    "reviewed_candidates": 3,
+    "feedback_cases": [
+      {
+        "fact_id": "fact_066_07a875be",
+        "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+        "doc_type": "Conference Notes",
+        "calibrated_score": 0.403,
+        "llm_review_score": 0.15,
+        "score_gap": 0.253,
+        "verdict": "unsupported",
+        "note": "证据文本仅为通用陈述，未提及HPQ或任何具体事实，无法支持任何逻辑事实。",
+        "prompt_fix_instruction": "Avoid similar mismatch: if evidence is mostly metadata/header noise, down-rank extraction and grounding. Require stronger numeric/period/entity signals before labeling as logic fact.",
+        "negative_fewshot": {
+          "evidence_text": "我们一直在关注美国证券交易委员会(SEC)的文件。",
+          "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+          "expected_behavior": "Treat as observation or lower confidence unless structured fact signals are present."
+        },
+        "run_id": "20260325_191602",
+        "source_folder": "documents/研报/大摩闭门会：关于AI资本开支、应用落地等的简要观点20260306",
+        "source": null
+      },
+      {
+        "fact_id": "fact_101_e7d8e180",
+        "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+        "doc_type": "Conference Notes",
+        "calibrated_score": 0.403,
+        "llm_review_score": 0.15,
+        "score_gap": 0.253,
+        "verdict": "unsupported",
+        "note": "证据文本仅提及HPQ作为例子，但未陈述任何可抽取的具体事实（如指标、数值、比较等）。",
+        "prompt_fix_instruction": "Avoid similar mismatch: if evidence is mostly metadata/header noise, down-rank extraction and grounding. Require stronger numeric/period/entity signals before labeling as logic fact.",
+        "negative_fewshot": {
+          "evidence_text": "这一点在惠普（HPQ）上有所体现。",
+          "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+          "expected_behavior": "Treat as observation or lower confidence unless structured fact signals are present."
+        },
+        "run_id": "20260325_191602",
+        "source_folder": "documents/研报/大摩闭门会：关于AI资本开支、应用落地等的简要观点20260306",
+        "source": null
+      },
+      {
+        "fact_id": "fact_019_c4985367",
+        "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+        "doc_type": "Conference Notes",
+        "calibrated_score": 0.4588,
+        "llm_review_score": 0.15,
+        "score_gap": 0.3088,
+        "verdict": "unsupported",
+        "note": "证据文本描述了Visa的一个开发案例，但未构成可验证的、结构化的逻辑事实（如指标、数值、比较等）。",
+        "prompt_fix_instruction": "Avoid similar mismatch: if evidence is mostly metadata/header noise, down-rank extraction and grounding. Require stronger numeric/period/entity signals before labeling as logic fact.",
+        "negative_fewshot": {
+          "evidence_text": "例如，Visa 提到：我们周四有了一个想法，随后让一个小型开发团队着手编写原型。",
+          "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+          "expected_behavior": "Treat as observation or lower confidence unless structured fact signals are present."
+        },
+        "run_id": "20260325_191602",
+        "source_folder": "documents/研报/大摩闭门会：关于AI资本开支、应用落地等的简要观点20260306",
+        "source": null
+      }
+    ],
+    "reflow_result": {
+      "status": "skipped",
+      "reason": "no_reflow_candidates",
+      "reflow_candidates": 0,
+      "restored_count": 0,
+      "high_value_observation_count": 0
+    },
+    "sampled": true
+  },
+  "feedback_case_count": 3
+}

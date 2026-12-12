@@ -1,0 +1,1388 @@
+{
+  "status": "ok",
+  "doc_id": "ae1dbefbce7c",
+  "doc_id_v2": "4835c1e3ba847e13301d",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "ae1dbefbce7ca19bc9bb25a2fa37f18621c36df8e6fd6309ab823d86cb551e5b",
+  "source_path_canonical": "documents/研报/ah股/宁德时代:2025 年净利润同比增长 42_,超预期;维持首选标的评级/宁德时代:2025 年净利润同比增长 42_,超预期;维持首选标的评级-f665c530bc6b.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/宁德时代：2025 年净利润同比增长 42_，超预期；维持首选标的评级",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/宁德时代：2025 年净利润同比增长 42_，超预期；维持首选标的评级/宁德时代：2025 年净利润同比增长 42_，超预期；维持首选标的评级-f665c530bc6b.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/宁德时代：2025 年净利润同比增长 42_，超预期；维持首选标的评级/宁德时代：2025 年净利润同比增长 42_，超预期；维持首选标的评级+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/宁德时代：2025 年净利润同比增长 42_，超预期；维持首选标的评级/宁德时代：2025 年净利润同比增长 42_，超预期；维持首选标的评级+布局.json",
+    "model": ""
+  },
+  "source": "CITI",
+  "source_full_name": "Citi",
+  "source_account": "CITI",
+  "title": "CATL (300750.SZ): CITI'S TAKE",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "09 Mar 2026 12:56:26 ET",
+  "publish_date_iso": "2026-03-09T12:56:26-05:00",
+  "publish_timezone": "ET",
+  "observation_time": 1773078986,
+  "ingest_time": 1776855962,
+  "doc_type": "Market Data",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 16,
+  "page_count_header": 16,
+  "page_count_consistent": true,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 112,
+      "table": 11,
+      "header": 60,
+      "footer": 1,
+      "page_number": 15,
+      "image": 9,
+      "list": 1
+    },
+    "table_count": 11,
+    "image_count": 9,
+    "text_count": 112,
+    "list_count": 1
+  },
+  "tickers": [
+    "AMP",
+    "C",
+    "ESS",
+    "MAR"
+  ],
+  "primary_ticker": "C",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "yield",
+    "capacity",
+    "performance",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_b338fff6",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "C",
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "2025 NP +42% YoY, A Beat, Maintain as Top Pick",
+      "evidence_span": {
+        "start": 56,
+        "end": 103
+      },
+      "section_path": "CATL (300750.SZ)",
+      "section_heading": "CATL (300750.SZ)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7489,
+        "calibrated": 0.739,
+        "final": 0.739
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_7e1591ea",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "C",
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "CATL reported 2025 net profit at Rmb72.2bn, up $42\\%$ YoY, accounting for $101\\%$ of our full year forecast and $105\\%$ of Bloomberg consensus. Excluding one-offs (mainly impairment loss and other income), we expect 2025 recurring net profit at Rmb69.5bn, $+38\\%$ YoY. 4Q25 bottom line came in at Rmb23.2bn, up $57.1\\%$",
+      "evidence_span": {
+        "start": 119,
+        "end": 439
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8769,
+        "calibrated": 0.8618,
+        "final": 0.8618
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_0a77fc2e",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "C",
+      "object": "forecast",
+      "value": "$24.9",
+      "numeric_value": 24.9,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "YoY and up $24.9\\%$ QoQ, and recurring net profit at Rmb24.0bn, $+83.2\\%$ YoY and $+29.6\\%$ QoQ, which is a beat (see our earnings preview report here). The company proposed Rmb6.957/sh year-end cash dividend (50% dividend payout ratio for FY25 if including mid-year dividend, same as that in FY24). We revise our earnin",
+      "evidence_span": {
+        "start": 439,
+        "end": 759
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8303,
+        "calibrated": 0.8171,
+        "final": 0.8171
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_c4fe1c3a",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "C",
+      "object": "forecast",
+      "value": "576",
+      "numeric_value": 576.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "gs forecasts and change our TP to Rmb576/sh (from Rmb571/sh). Maintain CATL as top pick.",
+      "evidence_span": {
+        "start": 759,
+        "end": 848
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7489,
+        "calibrated": 0.739,
+        "final": 0.739
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_7be143e2",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "HAS",
+      "object": "forecast",
+      "value": "772",
+      "numeric_value": 772.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Capacity at 772 Gwh in 2025—The company had 772Gwh battery capacity in 2025, $+14\\%$ YoY. During the year, CATL produced 748Gwh batteries, up $45\\%$ YoY, and the implied utilization is $97\\%$ , higher than $76\\%$ for 2024. The company also has 321Gwh capacity under construction vs. 216GWh at YE2024. The sales volume of",
+      "evidence_span": {
+        "start": 849,
+        "end": 1169
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8011,
+        "calibrated": 0.789,
+        "final": 0.789
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_274ff89f",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "ESS",
+      "object": "forecast",
+      "value": "541",
+      "numeric_value": 541.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "EV/ESS battery is 541/121GWh, $+42\\% / +30\\%$ YoY in 2025. According to SNE research, the global market share for CATL's EV battery is $39.2\\%$ in 2025, $+1.2$ ppt YoY, ranking at No. 1 for 9 consecutive years. The global market share for CATL's ESS battery ranking at No.1 for 5 consecutive years.",
+      "evidence_span": {
+        "start": 1169,
+        "end": 1469
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "ess"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8011,
+        "calibrated": 0.789,
+        "final": 0.789
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_d10f18fa",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "C",
+      "object": "comparative",
+      "value": "75.4",
+      "numeric_value": 75.4,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "GP margin — The gross profit from EV/ESS battery reached Rmb75.4/16.7bn in FY25, accounting for $68\\% / 15\\%$ of CATL's total GP. In 2025, CATL's gross profit from overseas reached Rmb41bn, accounting for $37\\%$ of total GP. The GP margin for China/Overseas are $24\\% / 31\\%$ in 2025, vs. $22\\% / 29\\%$ in 2024. The GP m",
+      "evidence_span": {
+        "start": 1470,
+        "end": 1790
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are",
+        "ess"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7813,
+        "calibrated": 0.77,
+        "final": 0.77
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_85ab8ae1",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "C",
+      "object": "forecast",
+      "value": "$27.5",
+      "numeric_value": 27.5,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "argin was $27.5\\%$ in 4Q25, +4.9ppt YoY and +2.3ppt QoQ.",
+      "evidence_span": {
+        "start": 1790,
+        "end": 1847
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8217,
+        "calibrated": 0.8088,
+        "final": 0.8088
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_467f6f52",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "ARE",
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Impairment loss — In 2025, the impairment loss was Rmb9.1bn, among which Rmb3.6bn and Rmb5.2bn are long term asset and inventory impairment loss, respectively. The impairment loss in 4Q25 was Rmb4.6bn, +164% YoY and +188% QoQ.",
+      "evidence_span": {
+        "start": 1848,
+        "end": 2075
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8466,
+        "calibrated": 0.8327,
+        "final": 0.8327
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_6c9ff764",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "valuation",
+      "value": "31",
+      "numeric_value": 31.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Year to 31 Dec</td><td>Net Profit (RmbM)</td><td>Diluted EPS (Rmb)</td><td>EPS growth (%)</td><td>P/E (x)</td><td>P/B (x)</td><td>ROE (%)</td><td>Yield (%)</td></tr><tr><td>2024A</td><td>50,745</td><td>11.530</td><td>14.9</td><td>31.0</td><td>6.4</td><td>22.8</td><td>1.6</td></tr><tr><td>2025A</td><td>72",
+      "evidence_span": {
+        "start": 2077,
+        "end": 2397
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7813,
+        "calibrated": 0.77,
+        "final": 0.77
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_a878027a",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "201",
+      "numeric_value": 201.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ",201</td><td>16.103</td><td>39.7</td><td>22.2</td><td>4.8</td><td>24.7</td><td>2.2</td></tr><tr><td>2026E</td><td>94,170</td><td>20.634</td><td>28.1</td><td>17.3</td><td>4.1</td><td>25.7</td><td>2.9</td></tr><tr><td>2027E</td><td>116,495</td><td>25.526</td><td>23.7</td><td>14.0</td><td>3.5</td><td>27.1</td><td>3.6</td>",
+      "evidence_span": {
+        "start": 2397,
+        "end": 2717
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7813,
+        "calibrated": 0.77,
+        "final": 0.77
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_4b9a5d3b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "</tr><tr><td>2028E</td><td>138,697</td><td>30.391</td><td>19.1</td><td>11.8</td><td>3.0</td><td>27.5</td><td>4.3</td></tr></table>",
+      "evidence_span": {
+        "start": 2717,
+        "end": 2848
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7813,
+        "calibrated": 0.77,
+        "final": 0.77
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_e46143bf",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "C",
+      "object": "forecast",
+      "value": "-58%",
+      "numeric_value": -58.0,
+      "unit": "%",
+      "currency": null,
+      "period": "2025",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Net gearing at -58%, 4Q25 FCF +105% YoY — In 2025, OCF is Rmb133.2bn, +37% YoY, and with capex at Rmb42.3bn, +36% YoY, 2025 FCF delivered at Rmb90.9bn, +38% YoY. The net gearing was -58% at end-2025, +3.0ppt YoY and -1.6ppt QoQ. In",
+      "evidence_span": {
+        "start": 2850,
+        "end": 3082
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8466,
+        "calibrated": 0.8327,
+        "final": 0.8327
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_feb171c3",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "target price",
+      "value": "09 M",
+      "numeric_value": 9.0,
+      "unit": "M",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Buy</td><td></td></tr><tr><td>Price (09 Mar 26 15:00)</td><td>Rmb357.500</td></tr><tr><td>Target price from Rmb571.000</td><td>Rmb576.000↑</td></tr><tr><td>Expected share price return</td><td>61.1%</td></tr><tr><td>Expected dividend yield</td><td>2.2%</td></tr><tr><td>Expected total return</td><td>63.3%<",
+      "evidence_span": {
+        "start": 3083,
+        "end": 3403
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mar",
+        "target"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8303,
+        "calibrated": 0.8171,
+        "final": 0.8171
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_bd68bf27",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "1,644,994M",
+      "numeric_value": 1644994.0,
+      "unit": "M",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "/td></tr><tr><td>Market Cap</td><td>Rmb1,644,994M US$238,491M</td></tr></table>",
+      "evidence_span": {
+        "start": 3403,
+        "end": 3483
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7813,
+        "calibrated": 0.77,
+        "final": 0.77
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_f9a2e9f0",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "C",
+      "object": "forecast",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "4Q25, OCF is Rmb52.6bn (+78% YoY and +139% QoQ) and with capex at Rmb12.3bn (+24% YoY and +24% QoQ), 4Q25 FCF delivered at Rmb40.3bn (+105% YoY and +233% QoQ).",
+      "evidence_span": {
+        "start": 3487,
+        "end": 3647
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8303,
+        "calibrated": 0.8171,
+        "final": 0.8171
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_b2be78dc",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "C",
+      "object": "guidance",
+      "value": "20",
+      "numeric_value": 20.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Sales volume and unit profit guidance — Management guided at the result call that demand growth CAGR could be 20-30% over 26-30E and CATL's unit net profit could remain stable in 26E.",
+      "evidence_span": {
+        "start": 3648,
+        "end": 3832
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7813,
+        "calibrated": 0.77,
+        "final": 0.77
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_431881c6",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "valuation",
+      "value": "25",
+      "numeric_value": 25.0,
+      "unit": null,
+      "currency": null,
+      "period": "2028",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Implications—We factor in '25 results and introduce our 2028 earnings forecast. Our revised forecast is $+8\\% / +10\\%$ compared with 2026/27E Bloomberg consensus forecast. We change our TP to Rmb576/sh (from Rmb571/sh), based on a 18.2x 26E EV/EBITDA, 0.3x SD above the stock's historical average since listing (vs. prev",
+      "evidence_span": {
+        "start": 3833,
+        "end": 4153
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8011,
+        "calibrated": 0.789,
+        "final": 0.789
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_89cf34f2",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TGT",
+      "object": "target price",
+      "value": "0.15x",
+      "numeric_value": 0.15,
+      "unit": "x",
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "ious 0.15x SD above, considering stronger sales volume forecast). Our target price implies 27.9x 26E P/E and 6.6x 26E P/B.",
+      "evidence_span": {
+        "start": 4153,
+        "end": 4276
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8217,
+        "calibrated": 0.8088,
+        "final": 0.8088
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_bca23103",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "C",
+      "object": "forecast",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Expenses — 4Q25 R&D expense was Rmb7.1bn, up $28\\%$ YoY and up $42\\%$ QoQ. The R&D expense accounts for $5.0\\%$ of total revenue in 4Q25, -0.3ppt YoY and +0.3ppt QoQ. 4Q25 SG&A expense is Rmb4.8bn, up $23\\%$ YoY and up $22\\%$ QoQ. The SG&A expense accounts for $3.4\\%$ of total revenue in 4Q25, -0.4ppt YoY and +0.3ppt Q",
+      "evidence_span": {
+        "start": 4277,
+        "end": 4597
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-09T12:56:26-05:00",
+        "observation_time": 1773078986
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8303,
+        "calibrated": 0.8171,
+        "final": 0.8171
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "FORECAST_FACT": 12,
+      "COMPARATIVE_FACT": 1,
+      "VALUATION_FACT": 4,
+      "OBSERVED_METRIC_FACT": 3
+    },
+    "avg_fact_confidence": 0.7939,
+    "high_confidence_count": 1,
+    "medium_confidence_count": 19,
+    "low_confidence_count": 0,
+    "observation_count": 0,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 273,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 2,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 0.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 30,
+      "pattern_counts": {
+        "analyst_identity": 20,
+        "phone": 4,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 4,
+        "email": 4,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 2,
+        "disclaimer": 2
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "CATL (300750.SZ): CITI'S TAKE",
+    "subtitle": null,
+    "source": "CITI",
+    "source_full_name": "Citi",
+    "publish_date_iso": "2026-03-09T12:56:26-05:00",
+    "publish_timezone": "ET",
+    "observation_time": 1773078986,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

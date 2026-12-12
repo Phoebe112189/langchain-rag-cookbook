@@ -1,0 +1,175 @@
+{
+    "company_focus": "中金公司 (CICC)",
+    "entities": [
+        {
+            "name": "中金公司",
+            "type": "Company"
+        },
+        {
+            "name": "ABS 市场",
+            "type": "Sector"
+        },
+        {
+            "name": "持有型不动产 ABS",
+            "type": "Product"
+        },
+        {
+            "name": "泛消金 ABS",
+            "type": "Product"
+        },
+        {
+            "name": "NPL ABS",
+            "type": "Product"
+        },
+        {
+            "name": "交易所 ABS",
+            "type": "Sector"
+        },
+        {
+            "name": "ABN",
+            "type": "Sector"
+        },
+        {
+            "name": "信贷 ABS",
+            "type": "Sector"
+        },
+        {
+            "name": "京东系",
+            "type": "Company"
+        },
+        {
+            "name": "中铁系列",
+            "type": "Company"
+        },
+        {
+            "name": "数据资产 ABS",
+            "type": "Product"
+        },
+        {
+            "name": "魏真真",
+            "type": "Person"
+        },
+        {
+            "name": "陈梦珂",
+            "type": "Person"
+        },
+        {
+            "name": "杨冰",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "中金公司",
+            "target": "ABS 市场",
+            "type": "MARKET_ANALYSIS",
+            "properties": {
+                "year": "2025",
+                "value": "2.28万亿元",
+                "numeric_value": 2280000000000.0,
+                "unit": "RMB",
+                "logic": "2025年全市场ABS发行规模创4年新高，同比增长15%。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "持有型不动产 ABS",
+            "target": "ABS 市场",
+            "type": "GROWTH_DRIVER",
+            "properties": {
+                "year": "2025",
+                "value": "407% 增长",
+                "numeric_value": 4.07,
+                "unit": "percentage",
+                "logic": "持有型不动产ABS在监管赋能下快速崛起，发行规模达538亿元。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "泛消金 ABS",
+            "target": "ABS 市场",
+            "type": "MARKET_DOMINANCE",
+            "properties": {
+                "year": "2025",
+                "value": "约三成占比",
+                "numeric_value": 0.3,
+                "unit": "percentage",
+                "logic": "泛消金稳居发行主力地位，发行约6200亿元，同比增长31%。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "交易所 ABS",
+            "target": "ABS 市场",
+            "type": "SUB_MARKET_PERFORMANCE",
+            "properties": {
+                "year": "2025",
+                "value": "1.4万亿元",
+                "numeric_value": 1400000000000.0,
+                "unit": "RMB",
+                "logic": "交易所ABS是市场主力，同比增长20%。",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "NPL ABS",
+            "target": "ABS 市场",
+            "type": "MARGINAL_GROWTH",
+            "properties": {
+                "year": "2025",
+                "value": "820亿元",
+                "numeric_value": 82000000000.0,
+                "unit": "RMB",
+                "logic": "NPL等小众资产边际增长亮眼，同比增长61%。",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "京东系",
+            "target": "泛消金 ABS",
+            "type": "ISSUER_SHARE",
+            "properties": {
+                "year": "2025",
+                "value": "36%",
+                "numeric_value": 0.36,
+                "unit": "percentage",
+                "logic": "在交易所泛消金资产中，京东系占比达36%。",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "中铁系列",
+            "target": "交易所 ABS",
+            "type": "ISSUER_SHARE",
+            "properties": {
+                "year": "2025",
+                "value": "950亿元",
+                "numeric_value": 95000000000.0,
+                "unit": "RMB",
+                "logic": "央企应收应付类系列中，中铁系列发行规模居首。",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "中金公司",
+            "target": "ABS 市场",
+            "type": "MARKET_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "稳步扩张中分化",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "展望2026年，市场核心逻辑将从规模扩张转向结构升级，不动产、消金和NPL是核心看点。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        }
+    ]
+}

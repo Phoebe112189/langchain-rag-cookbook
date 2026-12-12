@@ -1,0 +1,1599 @@
+{
+  "status": "ok",
+  "doc_id": "55a2eb2852a0",
+  "doc_id_v2": "0efb6a71d4228be6e89c",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "55a2eb2852a004ea87e980a3d1a663c2a646d07061c7d0f47a5af61e5ed57a2a",
+  "source_path_canonical": "documents/研报/ah股/中国展望-2026年通胀率走低-lower 2026 inflation/中国展望-2026年通胀率走低-lower 2026 inflation-31996e0af20b.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国展望-2026年通胀率走低-Lower 2026 inflation",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国展望-2026年通胀率走低-Lower 2026 inflation/中国展望-2026年通胀率走低-Lower 2026 inflation-31996e0af20b.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国展望-2026年通胀率走低-Lower 2026 inflation/中国展望-2026年通胀率走低-Lower 2026 inflation+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国展望-2026年通胀率走低-Lower 2026 inflation/中国展望-2026年通胀率走低-Lower 2026 inflation+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国展望-2026年通胀率走低-Lower 2026 inflation/0f5c9e72-8e1c-4f6b-8751-9c193c472c07_model.json"
+  },
+  "source": "BARC",
+  "source_full_name": "Barclays",
+  "source_account": "BARC",
+  "title": "China Outlook: Lower 2026 inflation",
+  "subtitle": "Jian Chang",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "27 March 2025",
+  "publish_date_iso": "2025-03-27T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1743033600,
+  "ingest_time": 1776854823,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 13,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 96,
+      "list": 5,
+      "header": 28,
+      "footer": 14,
+      "page_footnote": 2,
+      "page_number": 12,
+      "table": 5,
+      "image": 12
+    },
+    "table_count": 5,
+    "image_count": 12,
+    "text_count": 96,
+    "list_count": 5
+  },
+  "tickers": [
+    "AVGO",
+    "ICE"
+  ],
+  "primary_ticker": "ICE",
+  "causal_signals": [
+    "cost",
+    "capacity",
+    "performance",
+    "worse",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_004_e3b1e6d3",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "ICE",
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "We downgrade our 2026 CPI inflation forecast to  $0.4\\%$  from  $0.8\\%$  with recent external and domestic developments indicating further downward pressures on both the CPI and the PPI. We expect lower imported inflation due to a combination of CNY appreciation and softer oil prices. In addition, domestic price pressu",
+      "evidence_span": {
+        "start": 321,
+        "end": 641
+      },
+      "section_path": "Lower 2026 inflation",
+      "section_heading": "Lower 2026 inflation",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.26,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "We downgrade our 2026 CPI inflation forecast to  $0.4\\%$  from  $0.8\\%$  with recent external",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8561,
+        "calibrated": 0.8418,
+        "final": 0.8418
+      },
+      "industry_context": {
+        "ticker": "ICE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_50b06ca9",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "ARE",
+      "object": "inflation",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "res are weakening, as evidenced by the faster decline in rents, intensified electricity price competition, renewed auto price wars, and weaker services inflation in Q4, amid a worsening property downturn and modest policy measures.",
+      "evidence_span": {
+        "start": 641,
+        "end": 873
+      },
+      "section_path": "Lower 2026 inflation",
+      "section_heading": "Lower 2026 inflation",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.18,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "weaker services inflation in Q4, amid a worsening property downturn",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8324,
+        "calibrated": 0.8191,
+        "final": 0.8191
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_14a9f936",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "LOW",
+      "object": "rating_recommendation",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Structurally, persistent weakness in domestic demand in the second half of 2025 is likely reinforcing low inflation expectations among both households and corporations (see China inflation: Low for longer, 27 March 2025). Moreover, rising geopolitical tensions and trade/ investment frictions from non-US economies pose",
+      "evidence_span": {
+        "start": 874,
+        "end": 1194
+      },
+      "section_path": "Lower 2026 inflation",
+      "section_heading": "Lower 2026 inflation",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "low"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1425,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "corporations (see China inflation: Low for longer, 27 March 2025). Moreover, rising geopolitical tensions",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7999,
+        "calibrated": 0.7879,
+        "final": 0.7879
+      },
+      "industry_context": {
+        "ticker": "LOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_a74aeba0",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "ICE",
+      "object": "risk",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "downside risks to global trade and China's exports in 2026, while more Chinese companies expanding overseas in turn will reduce investment and employment domestically (see China Outlook - Presentation Slides: Unpacking 2026, 8 December 2025). This, alongside with weaker expectations for future job and income prospects",
+      "evidence_span": {
+        "start": 1194,
+        "end": 1514
+      },
+      "section_path": "Lower 2026 inflation",
+      "section_heading": "Lower 2026 inflation",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8456,
+        "calibrated": 0.8318,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "ICE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_context_resolved"
+      }
+    },
+    {
+      "fact_id": "fact_008_ad5df8f1",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "TECH",
+      "object": "inflation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "(except for those in the AI/tech industries), will exert further downward pressure on the wage-inflation spiral.",
+      "evidence_span": {
+        "start": 1514,
+        "end": 1627
+      },
+      "section_path": "Lower 2026 inflation",
+      "section_heading": "Lower 2026 inflation",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tech"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1467,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "(except for those in the AI/tech industries), will exert further downward pressure on the wage-inflation spiral.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6627,
+        "calibrated": 0.6562,
+        "final": 0.6562
+      },
+      "industry_context": {
+        "ticker": "TECH",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_c1345548",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "ICE",
+      "object": "inflation",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We examine nine cyclical micro and macro factors driving China's inflation dynamics (see Figure 1 for a summary).",
+      "evidence_span": {
+        "start": 1628,
+        "end": 1742
+      },
+      "section_path": "Lower 2026 inflation",
+      "section_heading": "Lower 2026 inflation",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1633,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "macro factors driving China's inflation dynamics (see Figure 1 for a summary).",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "ICE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_010_c44c9f4e",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "ICE",
+      "object": "inflation",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Currency appreciation: The CNY strengthened by  $\\sim 5\\%$  against USD after hitting the weak point in April, while the CNY NEER has appreciated by  $\\sim 3\\%$  since July 2025 (the latest available data are for Nov 2025, Figure 3). We estimate such CNY appreciation, if sustained, could drag CPI inflation by up to 0",
+      "evidence_span": {
+        "start": 1743,
+        "end": 2063
+      },
+      "section_path": "Lower 2026 inflation",
+      "section_heading": "Lower 2026 inflation",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1894,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "Currency appreciation: The CNY strengthened by  $\\sim 5\\%$  against USD after hitting the weak point in April, while the CNY NEER has appreciated by  $\\sim 3\\%$  since July 2025 (the latest available ",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8324,
+        "calibrated": 0.8191,
+        "final": 0.8191
+      },
+      "industry_context": {
+        "ticker": "ICE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_5f674157",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ICE",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2015",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ".2-0.3pp this year (see Asia Themes: China: Consequences of a new FX regime, 14 Aug 2015).",
+      "evidence_span": {
+        "start": 2063,
+        "end": 2154
+      },
+      "section_path": "Lower 2026 inflation",
+      "section_heading": "Lower 2026 inflation",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "ICE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_afebb588",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "TEAM",
+      "object": "forecast",
+      "value": "$2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2026",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "- Softer energy prices: Our commodity team had forecast further declines in oil prices this year and expect a  $2 - 3 / b$  weakness in the near term following Nicolas Maduro's apprehension. For instance, Brent crude oil was expected to average  $\\$ 65$ per barrel in 2026, down  $\\sim 5 \\%$ from 2025 (see Venezuela aft",
+      "evidence_span": {
+        "start": 2154,
+        "end": 2474
+      },
+      "section_path": "Lower 2026 inflation",
+      "section_heading": "Lower 2026 inflation",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "team"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8324,
+        "calibrated": 0.8191,
+        "final": 0.8191
+      },
+      "industry_context": {
+        "ticker": "TEAM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_4db07795",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ICE",
+      "object": "observed_metric",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "er Maduro: Implications from the political and oil sector reset, 5 January 2026, Figure 4, \"US will control Venezuela oil sales 'indefinitely', official says\", BBC, 8 Jan 2026).",
+      "evidence_span": {
+        "start": 2474,
+        "end": 2652
+      },
+      "section_path": "Lower 2026 inflation",
+      "section_heading": "Lower 2026 inflation",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8128,
+        "calibrated": 0.8002,
+        "final": 0.8002
+      },
+      "industry_context": {
+        "ticker": "ICE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_8f0bfab8",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "ICE",
+      "object": "rate",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Persistent property weakness: We foresee continued weakness in the property sector with no significant policy stimulus to reverse the downward trend in 2026. The decline in housing rents (a major component for CPI housing) accelerated to  $-0.3\\%$  y/y in December from  $-0.2\\%$  previously. Meanwhile, according to C",
+      "evidence_span": {
+        "start": 2652,
+        "end": 2972
+      },
+      "section_path": "Lower 2026 inflation",
+      "section_heading": "Lower 2026 inflation",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Persistent property weakness: We foresee continued weakness in the property sector with no significant policy stimulus to reverse the downward trend in 2026. The decline in housing rents (a major comp",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8324,
+        "calibrated": 0.8191,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "ICE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_context_resolved"
+      }
+    },
+    {
+      "fact_id": "fact_015_49e4f48d",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ICE",
+      "object": "observed_metric",
+      "value": "100",
+      "numeric_value": 100.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "hina Index Academy's tracking of 100 cities, the m/m",
+      "evidence_span": {
+        "start": 2972,
+        "end": 3025
+      },
+      "section_path": "Lower 2026 inflation",
+      "section_heading": "Lower 2026 inflation",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "ICE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_6391435c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "ICE",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Barclays Bank, Hong Kong",
+      "evidence_span": {
+        "start": 3041,
+        "end": 3066
+      },
+      "section_path": "Jian Chang",
+      "section_heading": "Jian Chang",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "ICE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_019_6391435c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "ICE",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Barclays Bank, Hong Kong",
+      "evidence_span": {
+        "start": 3083,
+        "end": 3108
+      },
+      "section_path": "Yingke Zhou",
+      "section_heading": "Yingke Zhou",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "ICE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_021_6391435c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "ICE",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Barclays Bank, Hong Kong",
+      "evidence_span": {
+        "start": 3124,
+        "end": 3149
+      },
+      "section_path": "Ying Zhang",
+      "section_heading": "Ying Zhang",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "ICE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_022_c28318b5",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "ICE",
+      "object": "comparative",
+      "value": "$0.97",
+      "numeric_value": 0.97,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "drop in secondary home prices widened for a third month to  $0.97\\%$  in December versus the  $0.94\\%$  fall in November, marking the 34rd consecutive sequential drop (Figure 5 and Figure 6).",
+      "evidence_span": {
+        "start": 3150,
+        "end": 3342
+      },
+      "section_path": "Ying Zhang",
+      "section_heading": "Ying Zhang",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.78,
+        "calibrated": 0.7688,
+        "final": 0.7688
+      },
+      "industry_context": {
+        "ticker": "ICE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_99ccba87",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ICE",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Resumed auto price war: Despite the anti-involution campaign, we expect the resumption of auto price wars in 2026, which likely would hinder recovery in transportation CPI (Figure 7). Entering 2026, local media reported over 76 models have cut prices at the beginning of 2026, with some foreign/joint-venture brands lo",
+      "evidence_span": {
+        "start": 3343,
+        "end": 3663
+      },
+      "section_path": "Ying Zhang",
+      "section_heading": "Ying Zhang",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Resumed auto price war: Despite the anti-involution campaign, we expect the resumption of auto price wars in 2026, which likely would hinder recovery in transportation CPI (Figure 7). Entering 2026, l",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "ICE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_40c87e13",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ICE",
+      "object": "observed_metric",
+      "value": "$40",
+      "numeric_value": 40.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "wering prices by as much as  $40\\%$ .",
+      "evidence_span": {
+        "start": 3663,
+        "end": 3701
+      },
+      "section_path": "Ying Zhang",
+      "section_heading": "Ying Zhang",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "ICE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_67869055",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ICE",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Intensified electricity price competition: Due to a supply/demand imbalance, we expect intensified electricity price competition and more widespread cuts in electricity rates in 2026, which would weigh on energy CPI. For example, according to Bloomberg, the eastern province of Jiangsu, which surrounds Shanghai, will",
+      "evidence_span": {
+        "start": 3701,
+        "end": 4021
+      },
+      "section_path": "Ying Zhang",
+      "section_heading": "Ying Zhang",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "more widespread cuts in electricity rates in 2026, which would weigh on energy CPI. For example, according to Bloomberg, the eastern province of Jiangsu, which surrounds Shanghai, will",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "ICE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_6de2498a",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ICE",
+      "object": "observed_metric",
+      "value": "$17",
+      "numeric_value": 17.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "cut rates by  $17\\%$  compared with 2025, according to data from the local trading house<sup>2</sup>.",
+      "evidence_span": {
+        "start": 4021,
+        "end": 4123
+      },
+      "section_path": "Ying Zhang",
+      "section_heading": "Ying Zhang",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BARC",
+        "publish_date_iso": "2025-03-27T00:00:00+00:00",
+        "observation_time": 1743033600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "cut rates by  $17\\%$  compared with 2025, according to data from the local trading house<sup>2</sup>.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "ICE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "We examine nine cyclical drivers of China's inflation dynamics and see most exerting downward price pressures. We expect lower imported inflation, continued decline in housing rents, intensified electricity price competition, renewed auto price wars and weak services inflation.",
+      "evidence_span": {
+        "start": 41,
+        "end": 320
+      },
+      "section_path": "Lower 2026 inflation",
+      "section_heading": "Lower 2026 inflation",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.2467,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "weak services inflation.",
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "FORECAST_FACT": 2,
+      "MACRO_POLICY_FACT": 5,
+      "RATING_RECOMMENDATION_FACT": 1,
+      "RISK_SCENARIO_FACT": 1,
+      "OBSERVED_METRIC_FACT": 5,
+      "EVIDENCE_ONLY_FACT": 3,
+      "COMPARATIVE_FACT": 1,
+      "VALUATION_FACT": 2
+    },
+    "avg_fact_confidence": 0.7031,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 14,
+    "low_confidence_count": 6,
+    "observation_count": 1,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 6,
+    "fact_candidate_count": 276,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 6,
+    "shadow_scored_observation_count": 1,
+    "shadow_high_alignment_observation_count": 1,
+    "shadow_slot_hotspots": {
+      "INFLATION_EXPECTATION": 7,
+      "RATE_PATH": 2,
+      "AI_ROI": 2
+    },
+    "section_index_count": 5,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 13,
+      "pattern_counts": {
+        "analyst_identity": 5,
+        "phone": 3,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 3,
+        "email": 3,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 1,
+        "disclaimer": 2
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China Outlook: Lower 2026 inflation",
+    "subtitle": "Jian Chang",
+    "source": "BARC",
+    "source_full_name": "Barclays",
+    "publish_date_iso": "2025-03-27T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1743033600,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

@@ -1,0 +1,1610 @@
+{
+  "status": "ok",
+  "doc_id": "c2fe6f4d35fb",
+  "doc_id_v2": "1f3297ec19d837bdece3",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "c2fe6f4d35fb20b8353e53173ec3f8e204813d8b4b310c65688fc120529840d6",
+  "source_path_canonical": "documents/研报/ah股/工作报告解读/工作报告解读.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/工作报告解读",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/工作报告解读/工作报告解读.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/工作报告解读/工作报告解读+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/工作报告解读/工作报告解读+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/工作报告解读/89ec09f2-fdf0-468c-a99a-fd5401c21166_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Key Economic Targets Economic: 主要经济⽬标",
+  "subtitle": "Fiscal and Monetary Policy",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "6 March 2026",
+  "publish_date_iso": "2026-03-06T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1772755200,
+  "ingest_time": 1776854866,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 1,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 32,
+      "table": 1,
+      "header": 9
+    },
+    "table_count": 1,
+    "image_count": 0,
+    "text_count": 32,
+    "list_count": 0
+  },
+  "tickers": [],
+  "primary_ticker": null,
+  "causal_signals": [
+    "cost"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_001_483270e8",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "15",
+      "numeric_value": 15.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Yesterday Premier Li Qiang delivered the Government Work Report at the National People’s Congress, outlining China’s economic targets and Rscal strategy for the year. The report signals a transition toward \"high-quality growth\" and structural adjustment at the commencement of the 15th Five-Year Plan.",
+      "evidence_span": {
+        "start": 0,
+        "end": 302
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "NODE_TRANSITION",
+        "best_score": 0.1569,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "Rscal strategy for the year. The report signals a transition toward \"high-quality growth\"",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_70dfcf52",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "5%",
+      "numeric_value": 5.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Rather than chasing the ghost of 5% growth, China is oYcially tightening its belt and sharpening its focus on the future.",
+      "evidence_span": {
+        "start": 387,
+        "end": 509
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_484e459a",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "5%",
+      "numeric_value": 5.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "与其追逐 5%增⻓的幻影，中国更倾向于正式勒紧裤带并集中精⼒⾯向未来。",
+      "evidence_span": {
+        "start": 510,
+        "end": 545
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_fc95d93b",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "ALL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "For investors, themessage is clear: the era of “growth at all costs” is being replaced by a calculated pursuit of “high-quality” resilience.",
+      "evidence_span": {
+        "start": 547,
+        "end": 688
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "all"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "ALL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_009_5920a9c3",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "4.5",
+      "numeric_value": 4.5,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "GDP Growth:Growth: The target has been lowered to 4.5– 5.0% (from \"around 5%\" in 2025) to provide room for risk control and economic reforms. GIR expects a 4.8% growth rate for 2026.",
+      "evidence_span": {
+        "start": 780,
+        "end": 963
+      },
+      "section_path": "主要经济⽬标",
+      "section_heading": "主要经济⽬标",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "has",
+        "target"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.18,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "economic reforms. GIR expects a 4.8% growth rate for 2026.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_5b4d0053",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "4.5",
+      "numeric_value": 4.5,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "GDP 增⻓：⽬标已下调⾄ 4.5–5.0%（2025年的“约 5%”），以为⻛险控制和经济改⾰留出空间。",
+      "evidence_span": {
+        "start": 964,
+        "end": 1017
+      },
+      "section_path": "主要经济⽬标",
+      "section_heading": "主要经济⽬标",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_398682da",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "GIR 预计 2026 年增⻓率为 4.8%。",
+      "evidence_span": {
+        "start": 1017,
+        "end": 1040
+      },
+      "section_path": "主要经济⽬标",
+      "section_heading": "主要经济⽬标",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5387,
+        "calibrated": 0.5371,
+        "final": 0.5371
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_7ac364b7",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "TGT",
+      "object": "inflation",
+      "value": "2%",
+      "numeric_value": 2.0,
+      "unit": "%",
+      "currency": null,
+      "period": "2025",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Inflation: The CPI target remains at around 2%. Policymakers aim to facilitate a transition to positive indation, with GIR forecasting a slightly positive GDP dedator following a contraction in 2025.",
+      "evidence_span": {
+        "start": 1042,
+        "end": 1242
+      },
+      "section_path": "主要经济⽬标",
+      "section_heading": "主要经济⽬标",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.2055,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "Inflation: The CPI target remains at around 2%. Policymakers aim to facilitate a transition to positive indation, with GIR forecasting a slightly positive GDP dedator following a contraction in 2025.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8504,
+        "calibrated": 0.8364,
+        "final": 0.8364
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_e47de98c",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "通胀",
+      "value": "2%",
+      "numeric_value": 2.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "通胀：CPI ⽬标仍维持在约 2%。",
+      "evidence_span": {
+        "start": 1243,
+        "end": 1261
+      },
+      "section_path": "主要经济⽬标",
+      "section_heading": "主要经济⽬标",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.16,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "通胀：CPI ⽬标仍维持在约 2%",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6011,
+        "calibrated": 0.597,
+        "final": 0.597
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_9267440c",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "通胀",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "政策制定者旨在促进向正通胀的过渡，GIR 预计在 2025 年收缩后 GDP 平减指数将略为正值。",
+      "evidence_span": {
+        "start": 1261,
+        "end": 1310
+      },
+      "section_path": "主要经济⽬标",
+      "section_heading": "主要经济⽬标",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "政策制定者旨在促进向正通胀的过渡",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6566,
+        "calibrated": 0.6503,
+        "final": 0.6503
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_0d3cce08",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "12 m",
+      "numeric_value": 12.0,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Labor Market: Labor  Targets remain stable with a goal of creating over 12 million new urban jobs and maintaining a surveyed unemployment rate of around 5.5%.",
+      "evidence_span": {
+        "start": 1312,
+        "end": 1471
+      },
+      "section_path": "主要经济⽬标",
+      "section_heading": "主要经济⽬标",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.205,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "maintaining a surveyed unemployment rate of around 5.5%.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_95908883",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "120",
+      "numeric_value": 120.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "劳动⼒市场：⽬标保持稳定，⽬标是新增城镇就业超过 1200 万⼈，并将调查失业率维持在约 5.5%。",
+      "evidence_span": {
+        "start": 1472,
+        "end": 1522
+      },
+      "section_path": "主要经济⽬标",
+      "section_heading": "主要经济⽬标",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_f66f9b8a",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": "TGT",
+      "object": "causal_claim",
+      "value": "4.0%",
+      "numeric_value": 4.0,
+      "unit": "%",
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Fiscal DeJcit: DeJcit: The oYcial on-budget deRcit target is set at 4.0% of GDP (RMB 5.89tn). While the headline Rgure is unchanged from 2025, egective Rscal impulse may be higher due to RMB 700bn in carryover deposits available for deployment.",
+      "evidence_span": {
+        "start": 1565,
+        "end": 1810
+      },
+      "section_path": "财政与货币政策",
+      "section_heading": "财政与货币政策",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Fiscal DeJcit: DeJcit: The oYcial on-budget deRcit target is set at 4.0% of GDP (RMB 5.89tn). While the headline Rgure is unchanged from 2025, egective Rscal impulse may be higher due to RMB 700bn in ",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7587,
+        "calibrated": 0.7483,
+        "final": 0.7483
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_dc7b4ce1",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "macro_policy",
+      "value": "4.0%",
+      "numeric_value": 4.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "财政⾚字：官⽅预算内⾚字⽬标定为占 GDP 的4.0%（⼈⺠币 5.89 万亿元）。",
+      "evidence_span": {
+        "start": 1811,
+        "end": 1853
+      },
+      "section_path": "财政与货币政策",
+      "section_heading": "财政与货币政策",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_d14603ee",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "macro_policy",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "尽管该总体数字与 2025 年相⽐保持不变，但由于有 7000亿元⼈⺠币的结转存款可供使⽤，实际财政刺激⼒度可能更⼤。",
+      "evidence_span": {
+        "start": 1853,
+        "end": 1912
+      },
+      "section_path": "财政与货币政策",
+      "section_heading": "财政与货币政策",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_14a0ca65",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "11.9",
+      "numeric_value": 11.9,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Bond Issuance:Bond Issuance: The total government bond net issuance quota is RMB 11.9tn, slightly below GIR’s expectation of RMB 12.3tn. This includes RMB 1.6tn in Central Government Special Bonds (CGSB) and RMB 4.4tn in Local Government Special Bonds (LGSB).",
+      "evidence_span": {
+        "start": 1914,
+        "end": 2174
+      },
+      "section_path": "财政与货币政策",
+      "section_heading": "财政与货币政策",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "NODE_TRANSITION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Bond Issuance:Bond Issuance: The total government bond net issuance quota is RMB 11.9tn, slightly below GIR’s expectation of RMB 12.3tn. This includes RMB 1.6tn in Central Government Special Bonds (CG",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_891d41b2",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "预期",
+      "value": "11.9 万",
+      "numeric_value": 11.9,
+      "unit": "万",
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "债券发⾏：中央政府债券净发⾏总额为⼈⺠币11.9 万亿元，略低于 GIR 预期的⼈⺠币 12.3万亿元。",
+      "evidence_span": {
+        "start": 2175,
+        "end": 2227
+      },
+      "section_path": "财政与货币政策",
+      "section_heading": "财政与货币政策",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_42c991dc",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "1.6 万",
+      "numeric_value": 1.6,
+      "unit": "万",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "其中包括⼈⺠币 1.6 万亿元的中央政府专项债（CGSB）和⼈⺠币 4.4 万亿元的地⽅政府专项债（LGSB）。",
+      "evidence_span": {
+        "start": 2227,
+        "end": 2283
+      },
+      "section_path": "财政与货币政策",
+      "section_heading": "财政与货币政策",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_ed3db9dd",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "TECH",
+      "object": "policy",
+      "value": "800b",
+      "numeric_value": 800.0,
+      "unit": "b",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Policy Bank Support: Bank  Financing tools for policy banks will increase to RMB 800bn (up from RMB 500bn) to support infrastructure and high-tech manufacturing.",
+      "evidence_span": {
+        "start": 2285,
+        "end": 2447
+      },
+      "section_path": "财政与货币政策",
+      "section_heading": "财政与货币政策",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tech"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "POLICY_EXPECTATION_GAP",
+        "best_score": 0.0526,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Policy Bank Support: Bank  Financing tools for policy banks will increase to RMB 800bn (up from RMB 500bn) to support infrastructure",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "TECH",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_f6965170",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": null,
+      "object": "supply_chain",
+      "value": "800",
+      "numeric_value": 800.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "政策性银⾏⽀持：政策性银⾏的融资⼯具规模将增加⾄⼈⺠币 8000 亿元（此前为⼈⺠币5000 亿元），以⽀持基础设施和⾼科技制造业。",
+      "evidence_span": {
+        "start": 2448,
+        "end": 2514
+      },
+      "section_path": "财政与货币政策",
+      "section_heading": "财政与货币政策",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-06T00:00:00+00:00",
+        "observation_time": 1772755200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.577,
+        "calibrated": 0.5739,
+        "final": 0.5739
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_002",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "昨⽇，李强总理在全国⼈⺠代表⼤会上作政府⼯作报告，概述了中国今年的经济⽬标和财政政策。",
+      "evidence_span": {
+        "start": 303,
+        "end": 346
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "报告表明，在第⼗五个五年计划开局之际，经济正向“⾼质量增⻓”和结构性调整转变。",
+      "evidence_span": {
+        "start": 346,
+        "end": 385
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "对投资者⽽⾔，信息明确：以往“以增⻓为⼀切代价”的时代正被对“⾼质量”韧性的审慎追求所取代。",
+      "evidence_span": {
+        "start": 689,
+        "end": 735
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 4,
+      "OBSERVED_METRIC_FACT": 5,
+      "EVIDENCE_ONLY_FACT": 1,
+      "FORECAST_FACT": 2,
+      "MACRO_POLICY_FACT": 6,
+      "CAUSAL_CLAIM_FACT": 1,
+      "SUPPLY_CHAIN_FACT": 1
+    },
+    "avg_fact_confidence": 0.6147,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 4,
+    "low_confidence_count": 16,
+    "observation_count": 3,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 1,
+    "fact_candidate_count": 92,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 5,
+    "shadow_scored_observation_count": 3,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "INFLATION_EXPECTATION": 3,
+      "NODE_TRANSITION": 2,
+      "RATE_PATH": 2,
+      "AI_ROI": 1,
+      "POLICY_EXPECTATION_GAP": 1
+    },
+    "section_index_count": 6,
+    "fact_section_path_coverage": 0.8,
+    "observation_section_path_coverage": 0.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 1,
+      "pattern_counts": {
+        "analyst_identity": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Key Economic Targets Economic: 主要经济⽬标",
+    "subtitle": "Fiscal and Monetary Policy",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-03-06T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1772755200,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source",
+    "missing_tickers"
+  ],
+  "quality_score": 0.6,
+  "quality_action": "block"
+}

@@ -1,0 +1,21 @@
+# 删除报告：阿里云表示_通过新的池化系统_英伟达GPU的使用量减少了82___输出量提高9_倍_使213个GPU的性能相当于1192个GPU.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/F8AI250101/阿里云表示_通过新的池化系统_英伟达GPU的使用量减少了82___输出量提高9_倍_使213个GPU的性能相当于1192个GPU.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/F8AI250101/_clean_reports/report__GPU_82____9____213_GPU_1192_GPU__e46a7348.md
+
+## 统计
+- 原始行数: 25
+- 正则后行数: 25
+- 最终行数: 25
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

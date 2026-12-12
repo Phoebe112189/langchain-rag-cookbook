@@ -1,0 +1,203 @@
+{
+    "company_focus": "J.P. Morgan Securities LLC",
+    "entities": [
+        {
+            "name": "Netflix",
+            "type": "Company"
+        },
+        {
+            "name": "J.P. Morgan Securities LLC",
+            "type": "Company"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Metric"
+        },
+        {
+            "name": "Revenue",
+            "type": "Metric"
+        },
+        {
+            "name": "Operating Margin",
+            "type": "Metric"
+        },
+        {
+            "name": "EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Net Adds",
+            "type": "Metric"
+        },
+        {
+            "name": "ARM",
+            "type": "Metric"
+        },
+        {
+            "name": "Advertising Layer",
+            "type": "Product"
+        },
+        {
+            "name": "Paid Sharing",
+            "type": "Product"
+        },
+        {
+            "name": "Squid Game S2",
+            "type": "Product"
+        },
+        {
+            "name": "NFL Christmas Games",
+            "type": "Product"
+        },
+        {
+            "name": "WWE Raw",
+            "type": "Product"
+        },
+        {
+            "name": "Doug Anmuth",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "J.P. Morgan Securities LLC",
+            "target": "Netflix",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Overweight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Netflix is a top pick for 2026, expected to benefit from content strength and advertising scale.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "J.P. Morgan Securities LLC",
+            "target": "Netflix",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$850",
+                "numeric_value": 850.0,
+                "unit": "USD",
+                "logic": "Price target for Dec 2026 based on 30x 2027E EPS of ~$33.50.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Netflix",
+            "target": "Net Adds",
+            "type": "PERFORMANCE_FORECAST",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "10 million",
+                "numeric_value": 10000000.0,
+                "unit": "count",
+                "logic": "Driven by strong content slate including Squid Game S2 and NFL games.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Netflix",
+            "target": "Revenue",
+            "type": "GROWTH_FORECAST",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "$10.25 billion",
+                "numeric_value": 10250000000.0,
+                "unit": "USD",
+                "logic": "Expected 16.0% YoY growth (17.5% F/X neutral).",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Netflix",
+            "target": "Operating Margin",
+            "type": "PROFITABILITY_FORECAST",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "21.6%",
+                "numeric_value": 0.216,
+                "unit": "percentage",
+                "logic": "Forecasted GAAP operating margin for the quarter.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Advertising Layer",
+            "target": "Revenue",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Scaling",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Ads expected to become a more significant primary revenue driver in 2026.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Paid Sharing",
+            "target": "Revenue",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2025",
+                "value": "Primary driver",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Paid sharing remained the primary revenue driver throughout 2025.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "NFL Christmas Games",
+            "target": "Net Adds",
+            "type": "CATALYST",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "High impact",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Live sports events expected to drive seasonal spikes in member acquisition.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "WWE Raw",
+            "target": "Revenue",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "New vertical",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Launch of WWE Raw globally in Jan 2026 to support engagement and ARM.",
+                "weight": 0.7,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Netflix",
+            "target": "EPS",
+            "type": "GROWTH_FORECAST",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "$4.31",
+                "numeric_value": 4.31,
+                "unit": "USD",
+                "logic": "J.P. Morgan forecast for Q4 GAAP EPS.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        }
+    ]
+}

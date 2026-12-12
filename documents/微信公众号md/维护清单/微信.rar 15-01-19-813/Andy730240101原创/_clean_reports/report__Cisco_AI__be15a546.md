@@ -1,0 +1,261 @@
+# 删除报告：重塑数据中心_Cisco如何为AI时代打造下一代基础设施.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/重塑数据中心_Cisco如何为AI时代打造下一代基础设施.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__Cisco_AI__be15a546.md
+
+## 统计
+- 原始行数: 808
+- 正则后行数: 730
+- 最终行数: 730
+- 正则删除行数(估算): 135
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 135
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7tF9lSjXmdiaNTiadOgfY83Kibmkia0UdoXtdszXL6AdmCVCSNYXXx933cg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7WqY8UibqWjhMFbma3pumTDsgvXRcZpnaYsqSn7m81yrlibgoibBVTuPng/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7VR0QhDuB9wTJRHeNaO4wvqzQ2rZfa69EzAhAKPxMNZQrq7QnQhplrg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7Ls6dDMz5SxMiaUwlqlYFxOUpic8mnJzbtjLaia4I1hUd4c5wRXnibawfXw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7iaQ5TJQMWp7f6fSob9iboRM6vfIts2QVueDpAVhJKuicFZHdUUIGcqsEg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7vpMa43AR09Ng7KfF92iaQwAwv56e60BKIB1FocxqTMvjqCsicRgYIrBw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7ykaHcpanfSwEahcUJIJjic5HRvRorqiapYPbJAHXxyia3JXYia7Qo2PIZQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7JYzmspEUTYSk5WIZVOBVgvS8wQiaojk11tBwtAwLcPky9QDnmGEjmlw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7oIIqT7CxP8Px07MBLfcJOK04bLUscicj9apjXRHlsrNYZcWA9jBIia1g/640?wx_fmt=png&from=appmsg)
+- Jake Katz：这不是参考架构，而是一个打包的整体解决方案。客户在下单时只需要告诉我们他们需要多少GPU和存储空间。我们的管理工具会基于客户的需求来告诉他们需要配置多少叶节点（leaf）和主干节点（spine）交换机，并根据客户的工作负载类型决定是采用叶-主干（leaf-spine）架构还是面向高密度部署的轨道优化（rail-optimized）架构。因此，这是一个整体打包方案。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7YOVy2jB4fcuCX3jMcBiaL8qPuy49hZCicKaK7E7q5uCFusoCMuYj6oQQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7N1kexINdHqpia8dQvicvyq7j5ibKkXWhibLlNpmJrYqqWmOP11Z1WSLhgQ/640?wx_fmt=png&from=appmsg)
+- 在训练任务运行时，如果我只需要八个GPU来执行该任务，那么GPU之间的流量不会离开服务器。GPU内部通信是通过各供应商设计的方式进行的。  
+- AMD采用的是InfiniBand，Intel使用的是直接点对点的以太网连接，而NVIDIA则有其NVSwitch技术。然而，当训练任务跨越单台服务器的边界时，通信流量就需要使用跨服务器的GPU互联链路。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7fOqX5uibhuh8vpV4GF7z14MDyPVA5nSct8qbrqe4zHJtPfgRedMlcIA/640?wx_fmt=png&from=appmsg)
+- 对于网络工程师来说，我们接下来要讨论的是你之前提到的内容。GPU之间会有一个互联的后台网络用于处理GPU间的通信流量。此外，还会有一个前端网络，这与典型的数据中心局域网环境非常相似。  
+- 然后是存储网络，这里使用共享并行文件系统存储设备，为所有执行同一分布式任务的GPU服务器提供统一访问。最后，还有一个管理网络，用于对这些设备进行带外管理访问。  
+- 对于大多数网络工程师来说，这张幻灯片上展示的三个网络都不是新概念。我认为唯一稍微不同的点（并非全新，但有一定区别）就是互联的GPU网络。因此，我将重点讨论这一部分。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7UKye7b5TGs8H1JxnsCHJic2J0I5f8pVxUiaBnZH4R0bsNYomzxNZRGsg/640?wx_fmt=png&from=appmsg)
+- 在设计这种网络时，基本思路是使用简单的Spine-Leaf架构设计——这是几乎所有网络工程师都非常熟悉的架构。不过，有两点主要区别。  
+- 第一，这些网络是按无阻塞、无超额订阅方式设计的。具体来说，这种设计基于64端口的Cisco交换机。在这64个端口中，32个端口用于连接主机，另外32个端口连接到Spine层。这是逻辑上的简单设计：没有流量或主机被网络阻塞，因此称之为无阻塞设计。  
+- 有些人可能会用不同的术语，比如“一对一超额订阅”或“无超额订阅”。关键在于，另一个区别在于主机连接到Leaf交换机的方式。  
+- 在这种设计中，以Host 1为例，第一端口连接到Leaf 1，第二端口连接到Leaf 2，第三端口连接到Leaf 3，以此类推。如果有八个端口，就使用八个不同的连接。然后，第二台主机以相同方式连接。换句话说，如果我有多台主机，那么所有主机的第一个端口都连接到Leaf 1，所有主机的第二个端口连接到Leaf 2，如此类推。这种设计被称为“轨道优化”设计（Rails-Optimized Design）。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7u1TCEb5IibnF2roo5Wdvx2EPLiaqItnaSzA8TAhwFyJhh8108DjwxRww/640?wx_fmt=png&from=appmsg)
+- Intel采用了类似的设计，但略有不同。在谈论Intel之前，我先讲一下如何进行扩展。  
+- 假设每台主机有8个GPU，连接32台主机就意味着整个集群内有256个GPU。我这里重点讨论企业环境，而非超大规模环境。  
+- 对于企业环境，如果要部署256个或更多GPU（这需要巨大的计算能力），通常会使用8台Leaf交换机和4台Spine交换机。如果需要进一步扩展，比如扩展到512个或上千个GPU，那么可以采用类似的可扩展单元设计，通过非阻塞架构将一个Leaf交换机连接到另一个Spine交换机，反之亦然。这是关键所在。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok76meNToKqBxkPow6nh7q0jAFV9KR7LRHkMp0tqibPibGAlm29t98nrMcg/640?wx_fmt=png&from=appmsg)
+- 前面提到过Intel的设计。Intel采用了类似的设计，他们称之为“Plies”而不是“Rails”。这是一种基于Gaudi2的服务器设计，与他们基于Gaudi3的系统非常相似。  
+- 具体来说，服务器的第一个端口连接到Ply-1，第二个端口连接到Ply-2，第三个端口连接到Ply-3。他们不会超过三个平面（Ply）。  
+- 他们的设计是，第四个端口再次连接到Ply-1，第五个端口连接到Ply-2，第六个端口连接到Ply-3。所有服务器都重复这一连接逻辑。不同点在于，他们没有使用Spine交换机。这三条网络是独立且分离的。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok73cIv9RficXIJ1eSGbJFbGC8LvoJD0kpvnotcpvK2Pgwe7obGLic0ZEiag/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7Lz498DscE5j4ibs252lQiasDJrhtwqLIex5R5NEVRuXB2icMuTicltCx1g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7TSlZeDNpcsxsHjVodnjfkE9ZjHicWoNmepxe4qyBiaS5lXgGhUh7ltMw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7LtzMxkWc9DC507mgllxLZK818zG495mYYxJklsb8JuYYpW9nchRG6Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7ThfKBSs34TXSG9bOxHmwmwhTrJ2zRBPm8SomABmhqJAVQ1JUzbBRnQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7PsK6TEgFU8Fj3DWatia1rlmPvHNB2J6HDQjDCsy5mojF1rXRPEicGmww/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7yb1wxXk8ar4xJa7Via1HmvvNYOGUr4zNicIElNcd9S6oib1BhSFtXDe8A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7E4o7LB6Vfichlw1VlVpeicqZJWBeTMqDHs2Ic57lHVBWExgr2nXTCBFA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7E1TBIrv9Mj9EWOw6YsxRShv3vicg7KAKicUDAOHttxOwXyfPfQZ3WetQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7O1gP5L5pYhYTZR0c1T8hkbdHK3lL1mSzFohu0VUKibIaKGlBD6BAbvg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7ibIOr3uT6TNs9tXyXDRlms4gKND23xrMicdy2JicWkE5ic9icV5VpfL51DQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7icqUovJcX9ZcamVjGSjVYaoOyTs9ic5yO7F06mJyVcD7AgKEOuUY0T6A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok76CYJLibLia4OcY3Cb2DiazJDOp9YsSDkFFbiaB7kibAYUbXvYlsgRKQGgJQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7t4sAGvPp5X2bgeuCtWbnt6H3MA7Tjjg0iaenbydDz5Y0fCyFj2kgMIQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7Ciapza6vFCZPLdKlCe6HOO7ia8SZKR3naI7t5weJZUhQZIlw2s2IiaiaxQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7ibElibm4lL1DWYuePnbuoauy1UQ3IVpNicgDQdl2c5RBrlMZ0yxXmeycQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok77VEMWCPcvPevHDdTX6t7ZGZnribDhDaL9gT9dpWpy91FDqfAJleQUrQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7ppO4obsp0DCEcL3dDiapCREjtR2hP7FMVtHMNfcMWhFmOoPaKibamG3w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7LQPz68ZEEg8rBTb8wJnhaP3EgeLfw6YKIty1bbRSFse4bnd7YPT8iaA/640?wx_fmt=png&from=appmsg)
+- Nicholas Davidson  
+- 大家好，我是Nick，思科的一个软件工程师，专注于开发AI/ML应用。我是数据中心网络组的一员。我的团队开发了iNAM（智能网络自动化与管理）。它是直接嵌入在Nexus Dashboard平台中的一个模型，提供对网络内发生情况的整体可观测性和洞察生成。希望它还能提供准确的异常检测和修复技术。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7cNnW6fQoUYv2urzD3Yp4RzFhRPibTywwRYgeFN8OsAkj2CPW85yJ5fw/640?wx_fmt=png&from=appmsg)
+- 为什么我需要这种本地的AI/ML基础设施？最初，我们是在交换机或云HyperFabric中运行这一系统。它在客户的UCS服务器或任何基于CPU的部署系统内运行。我们实际上是在CPU上进行推理，这是一个独特的方面，稍后我会进一步解释。  
+- 在思科，我们收集了大量关于网络最佳实践和故障排除案例的相关信息。我们无法简单地将这些数据迁移到公共云中，它必须保留在本地。此外，租用GPU的费用可能非常高。例如，仅仅租用一个GPU一小时的费用就相当可观。每个GPU实例的内存容量通常在40到80 GB的VRAM之间，这一限制影响了批处理大小，从而影响训练运行的速度。虽然整体FLOPS可能保持不变，但模型在梯度下降期间同步的频率发生变化，导致整体效率低下。  
+- 通过利用本地基础设施，我们能够在内部私有知识库上进行训练。我们的训练周期通常需要两到三天，但缩短到了大约六到八小时。这是通过分布式数据并行训练实现的，我们将大约5亿行数据在多个GPU之间分片。每个GPU接收自己独特的数据部分，并同时运行这些处理。因此，我们在六小时内处理了超过50亿个标记，这在之前的云基础设施中可能需要一个多月的时间来完成。这个长时间的安排在测试和评估模型微调时并不理想。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7NqdHdrHFfvfAllMDdTqRqPhMnia33UCkvZgpdkEgQW8R8h1eJB65nGw/640?wx_fmt=png&from=appmsg)
+- 这种基础设施的另一个优势是，它允许我们在所有GPU集群中利用共享内存，包括RAM和VRAM。这一能力使我们能够将各种经过微调的模型加载到内存中，并进行所谓的模型合并。这导致我们团队开发出了一种新解决方案，称为KoraBlend。简单来说，这个过程涉及将多个经过微调的模型（每个模型在特定领域如问答、网络或聊天应用方面都是专家）通过线性代数技术合并。这将模型浓缩成一个唯一的模型，我们将其称为iNAM。  
+- 总体而言，我们从现有的开源基础模型——微软的GPT-3出发，针对特定领域的数据集进行了微调，生成了我们所称的INO。该模型融合了思科的内部文档、对外API以及我们的内部知识库，其中包含多年的故障排除案例和网络最佳实践。我们还大量依赖各种形式的检索增强生成（RAG）来提供长上下文理解，因为语言模型在知识综合方面表现优异。  
+- 这个模型的工程过程与典型的Web应用相对标准。它涉及一个处理查询路由的后端API，其中大部分复杂逻辑都在此，包括识别用户意图。你可能会听到关于RAG的不同方法，无论是使用向量数据库或知识层次结构的传统方法，还是多代理方法，语言模型生成独特的数据检索方法。我们在实现中结合了所有这些方法的某些方面。  
+- 我们开发这个应用程序以直接在CPU上运行，这非常独特。大多数语言模型利用GPU在推理过程中并行化操作。然而，我们需要保持数据的敏感性，因为客户部署中包含不应离开其网络的敏感信息。在没有访问这些数据的情况下，你无法对自己的网络或如何修复它提出有意义的问题。将模型扎根于准确的信息是至关重要的；你不希望它生成幻觉。这凸显了本地部署的重要性。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7Zn0eMJicPgd8ya96xpLibumJibLmkY5pMLeTBQsibPcUWQZybN9rBlpaOA/640?wx_fmt=png&from=appmsg)
+- 现在，让我们快速演示一下这一切是如何工作的。你看到的就是iNAM应用程序。它与Nexus Dashboard同步，配置为监控我们在训练过程中使用的某个网络。这形成了一个循环时刻：我们设置、训练并监控的网络是同一个网络。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7pCwwnBz3OJuib306IWCqBgzIyDobibpSWkbF52RAjAUxDT9iaibcv5YibZQ/640?wx_fmt=png&from=appmsg)
+- 为了提供背景信息，我们将询问有关N GPU fabric集群的问题——这是在训练过程中使用的网络名称。如你所见，它提供了相关的上下文，我们的语言模型将继续给出答案。所有这些都在CPU上运行，如你所见，速度相当快。  
+- 该应用程序指出正在使用思科交换机，并表示这对于AI/ML工作负载非常合适。现在，我们将深入询问网络上是否存在流量不平衡。在分布式训练期间，我们观察到某些以太网端口经常在正常平均速率之上或之下运行。如果其中任何节点出现故障，整个训练过程将受到影响。你将需要回退到最新的检查点，这可能会比当前进度滞后几个小时甚至几天。  
+- 让我们看看应用程序对此的回答。它准确识别并解决了网络中存在轻微不平衡的问题。它能够指出具体的接口——以太网130和以太网125——这些接口的流量峰值和低于平均水平的速率与其他接口相比。  
+- 我们可以进一步提问，深入了解如何解决这些问题。这是该应用程序的一个引人注目的功能，因为它提供了关于分析模式、设置ECMP负载均衡以及持续监控网络的一般思路。我们还可以为喜欢命令行接口的网络工程师提供CLI命令，或引导他们访问Nexus Dashboard的用户界面。此过程利用公开文档来增强RAG，从而提供出色的响应。  
+- 至此，我将结束演示。我知道时间紧迫，所以我将把话筒交回Paresh，以便他介绍一些关于这一切是如何在幕后运作的总结步骤。谢谢。  
+- Calvin Hendryx-Parker：一个问题是，微调是否只是压缩数据的一种方式，以便在更小的空间中运行。  
+- Nicholas Davidson：是的，微调主要旨在对基础模型进行调整。该模型在互联网范围内是通用的，作为一种通用工具。我们的具体目标是将其定制为适合配置的fabric网络分析。微调的主要目的是提高我们得到的响应质量。这涉及将强化学习与人工反馈结合，以确保某些答案和响应对于特定设计（如此聊天应用）更为适当。  
+- Calvin Hendryx-Parker：但听起来很多时候你仍然可以利用RAG来处理这些内容。  
+- Nicholas Davidson：没错。微调特别有利于长上下文合成，在这种情况下，你会输入大量数据，并需要确定合适的响应。  
+- Calvin Hendryx-Parker：那么微调是为了保留上下文吗？  
+- Nicholas Davidson：是的。在微调阶段，每行数据中可能包含多个段落。这是一个重要的洞察，因为如果你仅基于基本的问答训练模型，并且它仅给出一个字的响应，那是没有帮助的。你需要更实质性的响应，这是我们的一项关键洞察。  
+- Ray Lucchesi：另一个问题是，在分析数据时，你是从Nexus Dashboard中收集数据。这是微调的一部分，还是RAG的一部分？  
+- Nicholas Davidson：这是RAG的一部分。它涉及在运行时从客户部署中为模型提供上下文。  
+- Ray Lucchesi：你所说的表明这是向量数据库的一部分。你是否正在对仪表板数据日志进行向量查询以了解如何操作？  
+- Nicholas Davidson：可以这么说。你说得对，确实在使用向量数据库，但使用方法略有不同。简而言之，我们通过提示查询识别用户意图。从那里，我们使用一个代理来确定最佳路由，通过函数调用返回正确的上下文。我们定义了此LLM可以调用的特定函数，从而使其能够以高精度返回正确的数据。  
+- Ray Lucchesi：比如攻击的处置代码，或类似的东西？  
+- Nicholas Davidson：是的，没错。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7dvJEicdgTfazEMeECNpIkX6JKGgoSJoLDDaacmiczzpF3aicicfP4Y8jjQ/640?wx_fmt=png&from=appmsg)
+- Siva Sivakumar  
+- 我叫Siva Sivakumar，现任Cisco副总裁，负责计算事业部的所有UCS相关事务。今天我们在这里与你进一步讨论这个话题。同时也有Tushar陪同，他是一位杰出的工程师，也是我们的首席AI/ML解决方案架构师。  
+- 我们将重点关注如何加速客户的AI进程。我们正在采取哪些措施来帮助客户快速迈入AI时代并加快进展？  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7SJQRVHNXprhOicSU26jbfE9JbzlPCibvKiblp6Qz7dat1OmlUHhM8PT4g/640?wx_fmt=png&from=appmsg)
+- AI无处不在。我们看到AI几乎在每一个生活领域、每一个行业中得到实施或渗透。预计到2030年，AI将产生极大的经济影响，贡献达到15万亿美元。如果我们看看基础设施支出，预计到2026年将达到3000亿美元或5000亿美元，这取决于你询问谁。到同一时间点，可能会翻倍或三倍增长。这是一个相当可观的数字，我们应当对此保持关注。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7rkH6D5wzaaCEWWZUeoMW9TiavOll5nUZjfff453Poh1Te1E9w7DsFJQ/640?wx_fmt=png&from=appmsg)
+- 我们认为，未来相当多的企业将开始某种形式的AI之旅。尽管AI的前景和潜力显而易见，但它对我们思考基础设施的方式带来了截然不同的视角。在核心层面，我们关注计算——GPU是其核心。然而，电源和冷却等多种需求与我们以往的经验大相径庭。  
+- 在AI的背景下，网络架构也非常不同且独特，带来了新的挑战和机遇。存储同样重要。如果说GPU是引擎，那么数据就是油。数据来自多种来源，整合这些数据是一个重大挑战。  
+- 在AI领域，存在不同的环境：企业AI、云中的AI等。在本次讨论中，我们主要聚焦于企业AI。企业AI常常被新的平台和基础设施孤岛所困扰。随着组织从训练、微调到部署实时推理系统，集成、扩展和运营等方面会面临重大挑战。本次讨论旨在简化这一过程。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7K05YnKO5MvX2UhquANpTNLG7DiaLtrCACc2XOrJA3X0ticG3NCmrF3mQ/640?wx_fmt=png&from=appmsg)
+- 当我们关注加速AI及Cisco的应对方式时，这涉及到提供一个由完整Cisco产品组合支持的AI就绪数据中心。我们改造数据中心，以在任何地方交付AI工作负载。训练和微调通常在你的数据中心或云中进行，但推理是一个高度分散的过程。  
+- 我们认为，AI的讨论应是全栈式的。AI不仅仅是拥有一个GPU就完事；它涉及简化操作。应用程序的差异很大，因此我们必须重新思考基础设施和操作模型。“设计安全”是Cisco的另一个主要原则。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7Pdia2ywAj3WicBeMux0TIH5ibNUwTr6TOX5pbGzYrnUFMFMssNzkk2KBA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7jkZ7PaMYMyic0qEOJdl42GkzO2IvJsFuBicn3QBAO8Nskl2KNVUjhD2w/640?wx_fmt=png&from=appmsg)
+- 任何系统的性能与基础设施及其优化程度密切相关。在底层，AI要求各个系统组件协同工作。基础设施管理和自动化在此过程中发挥着重要作用。如何管理和操作这些组件，尤其是在主流虚拟化和容器环境中集成时，成为关键问题。许多IT环境仍然高度依赖虚拟化，但AI工作负载日益转向使用容器和Kubernetes引擎。  
+- AI工具和框架也必须与此环境相结合。安全性和可观察性至关重要，参与运营完整AI系统的角色代表了相当大的工作量。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok70lJm3oUhrNtfMXgELOgaibGCJehTeEAP4IicqPO6TsiawxCZeLyL1d08g/640?wx_fmt=png&from=appmsg)
+- 从整个Cisco产品组合来看，浅蓝色区域代表了Cisco在这一领域的贡献。在基础层面，网络架构包括Nexus和Nexus HyperFabric。统一计算系统是另一个重点领域，我们构建了一个完整的服务器产品组合，以优化AI工作负载，包括机架式服务器、刀片式服务器及多种配置。  
+- 管理方面则依赖于Nexus Dashboard、Cisco Intersight或安全云。这些都是我们AI倡议的基础元素，其中许多具备AI优化的能力。在左侧，你可以看到我们产品组合中的一整套安全产品。为了实现可观察性，我们与Splunk、ThousandEyes等多种工具合作。  
+- 我们与行业内领先的供应商在虚拟机监控程序、容器管理和Kubernetes方面开展合作，特别是与Nutanix、VMware和Red Hat。我们还与NVIDIA开展广泛合作，以实现更优解决方案，真正支持你的AI之旅。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok75tdrFDE9IB4dRYY5f1qOrE7AAooTtuckKxqnF6j3bTXnaNXAAJ3czw/640?wx_fmt=png&from=appmsg)
+- 在审视这张图时，我们必须理解，当企业或客户开始这段旅程时，整个系统必须协同工作，以最大限度地发挥他们投资的效益。这是Cisco为客户提供支持的最大努力，通过构建这些解决方案使其易于部署和复现，从而推动AI的实现。这种简单性是我们将AI带给客户的核心部分。  
+- Frederic Van Haren：回到幻灯片，底部你提到用于训练的Nexus，以及用于推理的Nexus HyperFabric。策略是为训练团队、推理团队以及可能用于生成AI工作的其他团队提供不同的基础设施吗？  
+- Siva Sivakumar：这是个非常好的问题。如果我们从上下文来看Nexus和Nexus HyperFabric的意义，Nexus指的是我们构建的物理系统或交换机，而HyperFabric是一个在这些交换机上运行的AI优化层，用于将你的AI系统连接在一起。无论你是在运行训练工作负载还是推理工作负载，这些系统都是同样适用的。通过我们的技术和软件能力，网络中流动的任何数据都可以得到优化，以支持你的AI之旅。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7xrhNxpt9xoKkEvYI9jWlbqypu2m2pPjbM2zZqwH5bT1vJUDyGiarQNA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok78wUxY7icILSyLLvgBpUA4T8lUc5Ad1b1O66KiaibadC1LOODbnSuZwo9A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7SeRL8LdKQaK7uyFzv1DomINTw4dcj3pIXsOia9tFice4o8JTS1ToBozg/640?wx_fmt=png&from=appmsg)
+- 我们与存储厂商、软件供应商（独立软件供应商和操作系统供应商），以及GPU供应商建立了合作，将它们集成到我们的UCS服务器中。当准备团队讨论网络方面的参考架构或验证设计时，为他们发布的AI就绪网络蓝图奠定了基础。这些能力在客户尝试部署这些Cisco验证设计时至关重要。  
+- 我们从整体堆栈的角度出发，始于我们的融合基础设施。我们的FlashStack解决方案与NetApp合作，而FlashStack还与Pure Storage合作。此外，我们还提供Nutanix的“GPD一体化”解决方案，这是一个超融合的产品。每一种解决方案都代表着一个庞大的客户基础，希望将AI融入他们的运营中。这是数据存储的地方，是系统运行的地方，也是实时系统的地方。  
+- 当客户开始AI之旅时，并不是每个人都希望为投资建立一个全新的孤岛。他们可能会想：“我是XYZ公司，想要实施AI。你们能帮我做些什么？”这是我们能够提供最佳AI解决方案的关键领域，同时保护他们现有投资和最佳实践。  
+- 然而，AI是一项非常不同的挑战。尽管底层基础设施可能类似，但还需要许多额外的优化和调整。设置网络和服务器的具体方式对于确保它们能够支持AI应用至关重要。每个人都有插件和其他组件，因此将这些元素整合在一起是我们在AI领域的Cisco验证设计的基础。  
+- 我们与NVIDIA、Red Hat和其他许多供应商密切合作。当我们审视这些解决方案时，重点关注适用于大语言模型、计算机视觉模型或生成AI模型的用例。我们利用Hugging Face、NGCS等平台的资源，在这些模型之上构建解决方案。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok79U1o4KcSqMOvonfzR9FOKia4MWgwcm9xia7ibYuibnTBa3XNSVyO0XvbxQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7lGf7XJ1fFYNTyic7fSCOdOQ9dh1f7NJ6JHg6icMwkTSboY0nxOla8QTQ/640?wx_fmt=png&from=appmsg)
+- 现在让我们深入探讨我们如何进行AI转型。我们在这方面做了大量工作，我们是如何看待这个问题的？首先，在解决方案开发中，这不仅仅是测试阶段。这是关于理解客户如何开始他们的旅程，他们需要了解AI对他们的意义。这不同于ERP实施。他们必须识别出企业中哪些部分能够从AI中受益，并确定最佳的投资回报率（ROI）。  
+- 一旦他们明确了要进行的应用或用例，便开始选择工具或方法。他们需要从各种模型中筛选出最符合其需求的。当前，生成AI在客户讨论中占据了重要位置，预测AI也在其中。许多客户并不是从零开始构建基础模型，而是利用已知的发布模型、生成大小和参数作为起点。  
+- ...(其余 15 行省略)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7tF9lSjXmdiaNTiadOgfY83Kibmkia0UdoXtdszXL6AdmCVCSNYXXx933cg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7WqY8UibqWjhMFbma3pumTDsgvXRcZpnaYsqSn7m81yrlibgoibBVTuPng/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7VR0QhDuB9wTJRHeNaO4wvqzQ2rZfa69EzAhAKPxMNZQrq7QnQhplrg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7Ls6dDMz5SxMiaUwlqlYFxOUpic8mnJzbtjLaia4I1hUd4c5wRXnibawfXw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7iaQ5TJQMWp7f6fSob9iboRM6vfIts2QVueDpAVhJKuicFZHdUUIGcqsEg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7vpMa43AR09Ng7KfF92iaQwAwv56e60BKIB1FocxqTMvjqCsicRgYIrBw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7ykaHcpanfSwEahcUJIJjic5HRvRorqiapYPbJAHXxyia3JXYia7Qo2PIZQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7JYzmspEUTYSk5WIZVOBVgvS8wQiaojk11tBwtAwLcPky9QDnmGEjmlw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7oIIqT7CxP8Px07MBLfcJOK04bLUscicj9apjXRHlsrNYZcWA9jBIia1g/640?wx_fmt=png&from=appmsg)
+- Jake Katz：这不是参考架构，而是一个打包的整体解决方案。客户在下单时只需要告诉我们他们需要多少GPU和存储空间。我们的管理工具会基于客户的需求来告诉他们需要配置多少叶节点（leaf）和主干节点（spine）交换机，并根据客户的工作负载类型决定是采用叶-主干（leaf-spine）架构还是面向高密度部署的轨道优化（rail-optimized）架构。因此，这是一个整体打包方案。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7YOVy2jB4fcuCX3jMcBiaL8qPuy49hZCicKaK7E7q5uCFusoCMuYj6oQQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7N1kexINdHqpia8dQvicvyq7j5ibKkXWhibLlNpmJrYqqWmOP11Z1WSLhgQ/640?wx_fmt=png&from=appmsg)
+- 在训练任务运行时，如果我只需要八个GPU来执行该任务，那么GPU之间的流量不会离开服务器。GPU内部通信是通过各供应商设计的方式进行的。  
+- AMD采用的是InfiniBand，Intel使用的是直接点对点的以太网连接，而NVIDIA则有其NVSwitch技术。然而，当训练任务跨越单台服务器的边界时，通信流量就需要使用跨服务器的GPU互联链路。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7fOqX5uibhuh8vpV4GF7z14MDyPVA5nSct8qbrqe4zHJtPfgRedMlcIA/640?wx_fmt=png&from=appmsg)
+- 对于网络工程师来说，我们接下来要讨论的是你之前提到的内容。GPU之间会有一个互联的后台网络用于处理GPU间的通信流量。此外，还会有一个前端网络，这与典型的数据中心局域网环境非常相似。  
+- 然后是存储网络，这里使用共享并行文件系统存储设备，为所有执行同一分布式任务的GPU服务器提供统一访问。最后，还有一个管理网络，用于对这些设备进行带外管理访问。  
+- 对于大多数网络工程师来说，这张幻灯片上展示的三个网络都不是新概念。我认为唯一稍微不同的点（并非全新，但有一定区别）就是互联的GPU网络。因此，我将重点讨论这一部分。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7UKye7b5TGs8H1JxnsCHJic2J0I5f8pVxUiaBnZH4R0bsNYomzxNZRGsg/640?wx_fmt=png&from=appmsg)
+- 在设计这种网络时，基本思路是使用简单的Spine-Leaf架构设计——这是几乎所有网络工程师都非常熟悉的架构。不过，有两点主要区别。  
+- 第一，这些网络是按无阻塞、无超额订阅方式设计的。具体来说，这种设计基于64端口的Cisco交换机。在这64个端口中，32个端口用于连接主机，另外32个端口连接到Spine层。这是逻辑上的简单设计：没有流量或主机被网络阻塞，因此称之为无阻塞设计。  
+- 有些人可能会用不同的术语，比如“一对一超额订阅”或“无超额订阅”。关键在于，另一个区别在于主机连接到Leaf交换机的方式。  
+- 在这种设计中，以Host 1为例，第一端口连接到Leaf 1，第二端口连接到Leaf 2，第三端口连接到Leaf 3，以此类推。如果有八个端口，就使用八个不同的连接。然后，第二台主机以相同方式连接。换句话说，如果我有多台主机，那么所有主机的第一个端口都连接到Leaf 1，所有主机的第二个端口连接到Leaf 2，如此类推。这种设计被称为“轨道优化”设计（Rails-Optimized Design）。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7u1TCEb5IibnF2roo5Wdvx2EPLiaqItnaSzA8TAhwFyJhh8108DjwxRww/640?wx_fmt=png&from=appmsg)
+- Intel采用了类似的设计，但略有不同。在谈论Intel之前，我先讲一下如何进行扩展。  
+- 假设每台主机有8个GPU，连接32台主机就意味着整个集群内有256个GPU。我这里重点讨论企业环境，而非超大规模环境。  
+- 对于企业环境，如果要部署256个或更多GPU（这需要巨大的计算能力），通常会使用8台Leaf交换机和4台Spine交换机。如果需要进一步扩展，比如扩展到512个或上千个GPU，那么可以采用类似的可扩展单元设计，通过非阻塞架构将一个Leaf交换机连接到另一个Spine交换机，反之亦然。这是关键所在。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok76meNToKqBxkPow6nh7q0jAFV9KR7LRHkMp0tqibPibGAlm29t98nrMcg/640?wx_fmt=png&from=appmsg)
+- 前面提到过Intel的设计。Intel采用了类似的设计，他们称之为“Plies”而不是“Rails”。这是一种基于Gaudi2的服务器设计，与他们基于Gaudi3的系统非常相似。  
+- 具体来说，服务器的第一个端口连接到Ply-1，第二个端口连接到Ply-2，第三个端口连接到Ply-3。他们不会超过三个平面（Ply）。  
+- 他们的设计是，第四个端口再次连接到Ply-1，第五个端口连接到Ply-2，第六个端口连接到Ply-3。所有服务器都重复这一连接逻辑。不同点在于，他们没有使用Spine交换机。这三条网络是独立且分离的。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok73cIv9RficXIJ1eSGbJFbGC8LvoJD0kpvnotcpvK2Pgwe7obGLic0ZEiag/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7Lz498DscE5j4ibs252lQiasDJrhtwqLIex5R5NEVRuXB2icMuTicltCx1g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7TSlZeDNpcsxsHjVodnjfkE9ZjHicWoNmepxe4qyBiaS5lXgGhUh7ltMw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7LtzMxkWc9DC507mgllxLZK818zG495mYYxJklsb8JuYYpW9nchRG6Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7ThfKBSs34TXSG9bOxHmwmwhTrJ2zRBPm8SomABmhqJAVQ1JUzbBRnQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7PsK6TEgFU8Fj3DWatia1rlmPvHNB2J6HDQjDCsy5mojF1rXRPEicGmww/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7yb1wxXk8ar4xJa7Via1HmvvNYOGUr4zNicIElNcd9S6oib1BhSFtXDe8A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7E4o7LB6Vfichlw1VlVpeicqZJWBeTMqDHs2Ic57lHVBWExgr2nXTCBFA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7E1TBIrv9Mj9EWOw6YsxRShv3vicg7KAKicUDAOHttxOwXyfPfQZ3WetQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7O1gP5L5pYhYTZR0c1T8hkbdHK3lL1mSzFohu0VUKibIaKGlBD6BAbvg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7ibIOr3uT6TNs9tXyXDRlms4gKND23xrMicdy2JicWkE5ic9icV5VpfL51DQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7icqUovJcX9ZcamVjGSjVYaoOyTs9ic5yO7F06mJyVcD7AgKEOuUY0T6A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok76CYJLibLia4OcY3Cb2DiazJDOp9YsSDkFFbiaB7kibAYUbXvYlsgRKQGgJQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7t4sAGvPp5X2bgeuCtWbnt6H3MA7Tjjg0iaenbydDz5Y0fCyFj2kgMIQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7Ciapza6vFCZPLdKlCe6HOO7ia8SZKR3naI7t5weJZUhQZIlw2s2IiaiaxQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7ibElibm4lL1DWYuePnbuoauy1UQ3IVpNicgDQdl2c5RBrlMZ0yxXmeycQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok77VEMWCPcvPevHDdTX6t7ZGZnribDhDaL9gT9dpWpy91FDqfAJleQUrQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7ppO4obsp0DCEcL3dDiapCREjtR2hP7FMVtHMNfcMWhFmOoPaKibamG3w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7LQPz68ZEEg8rBTb8wJnhaP3EgeLfw6YKIty1bbRSFse4bnd7YPT8iaA/640?wx_fmt=png&from=appmsg)
+- Nicholas Davidson  
+- 大家好，我是Nick，思科的一个软件工程师，专注于开发AI/ML应用。我是数据中心网络组的一员。我的团队开发了iNAM（智能网络自动化与管理）。它是直接嵌入在Nexus Dashboard平台中的一个模型，提供对网络内发生情况的整体可观测性和洞察生成。希望它还能提供准确的异常检测和修复技术。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7cNnW6fQoUYv2urzD3Yp4RzFhRPibTywwRYgeFN8OsAkj2CPW85yJ5fw/640?wx_fmt=png&from=appmsg)
+- 为什么我需要这种本地的AI/ML基础设施？最初，我们是在交换机或云HyperFabric中运行这一系统。它在客户的UCS服务器或任何基于CPU的部署系统内运行。我们实际上是在CPU上进行推理，这是一个独特的方面，稍后我会进一步解释。  
+- 在思科，我们收集了大量关于网络最佳实践和故障排除案例的相关信息。我们无法简单地将这些数据迁移到公共云中，它必须保留在本地。此外，租用GPU的费用可能非常高。例如，仅仅租用一个GPU一小时的费用就相当可观。每个GPU实例的内存容量通常在40到80 GB的VRAM之间，这一限制影响了批处理大小，从而影响训练运行的速度。虽然整体FLOPS可能保持不变，但模型在梯度下降期间同步的频率发生变化，导致整体效率低下。  
+- 通过利用本地基础设施，我们能够在内部私有知识库上进行训练。我们的训练周期通常需要两到三天，但缩短到了大约六到八小时。这是通过分布式数据并行训练实现的，我们将大约5亿行数据在多个GPU之间分片。每个GPU接收自己独特的数据部分，并同时运行这些处理。因此，我们在六小时内处理了超过50亿个标记，这在之前的云基础设施中可能需要一个多月的时间来完成。这个长时间的安排在测试和评估模型微调时并不理想。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7NqdHdrHFfvfAllMDdTqRqPhMnia33UCkvZgpdkEgQW8R8h1eJB65nGw/640?wx_fmt=png&from=appmsg)
+- 这种基础设施的另一个优势是，它允许我们在所有GPU集群中利用共享内存，包括RAM和VRAM。这一能力使我们能够将各种经过微调的模型加载到内存中，并进行所谓的模型合并。这导致我们团队开发出了一种新解决方案，称为KoraBlend。简单来说，这个过程涉及将多个经过微调的模型（每个模型在特定领域如问答、网络或聊天应用方面都是专家）通过线性代数技术合并。这将模型浓缩成一个唯一的模型，我们将其称为iNAM。  
+- 总体而言，我们从现有的开源基础模型——微软的GPT-3出发，针对特定领域的数据集进行了微调，生成了我们所称的INO。该模型融合了思科的内部文档、对外API以及我们的内部知识库，其中包含多年的故障排除案例和网络最佳实践。我们还大量依赖各种形式的检索增强生成（RAG）来提供长上下文理解，因为语言模型在知识综合方面表现优异。  
+- 这个模型的工程过程与典型的Web应用相对标准。它涉及一个处理查询路由的后端API，其中大部分复杂逻辑都在此，包括识别用户意图。你可能会听到关于RAG的不同方法，无论是使用向量数据库或知识层次结构的传统方法，还是多代理方法，语言模型生成独特的数据检索方法。我们在实现中结合了所有这些方法的某些方面。  
+- 我们开发这个应用程序以直接在CPU上运行，这非常独特。大多数语言模型利用GPU在推理过程中并行化操作。然而，我们需要保持数据的敏感性，因为客户部署中包含不应离开其网络的敏感信息。在没有访问这些数据的情况下，你无法对自己的网络或如何修复它提出有意义的问题。将模型扎根于准确的信息是至关重要的；你不希望它生成幻觉。这凸显了本地部署的重要性。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7Zn0eMJicPgd8ya96xpLibumJibLmkY5pMLeTBQsibPcUWQZybN9rBlpaOA/640?wx_fmt=png&from=appmsg)
+- 现在，让我们快速演示一下这一切是如何工作的。你看到的就是iNAM应用程序。它与Nexus Dashboard同步，配置为监控我们在训练过程中使用的某个网络。这形成了一个循环时刻：我们设置、训练并监控的网络是同一个网络。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7pCwwnBz3OJuib306IWCqBgzIyDobibpSWkbF52RAjAUxDT9iaibcv5YibZQ/640?wx_fmt=png&from=appmsg)
+- 为了提供背景信息，我们将询问有关N GPU fabric集群的问题——这是在训练过程中使用的网络名称。如你所见，它提供了相关的上下文，我们的语言模型将继续给出答案。所有这些都在CPU上运行，如你所见，速度相当快。  
+- 该应用程序指出正在使用思科交换机，并表示这对于AI/ML工作负载非常合适。现在，我们将深入询问网络上是否存在流量不平衡。在分布式训练期间，我们观察到某些以太网端口经常在正常平均速率之上或之下运行。如果其中任何节点出现故障，整个训练过程将受到影响。你将需要回退到最新的检查点，这可能会比当前进度滞后几个小时甚至几天。  
+- 让我们看看应用程序对此的回答。它准确识别并解决了网络中存在轻微不平衡的问题。它能够指出具体的接口——以太网130和以太网125——这些接口的流量峰值和低于平均水平的速率与其他接口相比。  
+- 我们可以进一步提问，深入了解如何解决这些问题。这是该应用程序的一个引人注目的功能，因为它提供了关于分析模式、设置ECMP负载均衡以及持续监控网络的一般思路。我们还可以为喜欢命令行接口的网络工程师提供CLI命令，或引导他们访问Nexus Dashboard的用户界面。此过程利用公开文档来增强RAG，从而提供出色的响应。  
+- 至此，我将结束演示。我知道时间紧迫，所以我将把话筒交回Paresh，以便他介绍一些关于这一切是如何在幕后运作的总结步骤。谢谢。  
+- Calvin Hendryx-Parker：一个问题是，微调是否只是压缩数据的一种方式，以便在更小的空间中运行。  
+- Nicholas Davidson：是的，微调主要旨在对基础模型进行调整。该模型在互联网范围内是通用的，作为一种通用工具。我们的具体目标是将其定制为适合配置的fabric网络分析。微调的主要目的是提高我们得到的响应质量。这涉及将强化学习与人工反馈结合，以确保某些答案和响应对于特定设计（如此聊天应用）更为适当。  
+- Calvin Hendryx-Parker：但听起来很多时候你仍然可以利用RAG来处理这些内容。  
+- Nicholas Davidson：没错。微调特别有利于长上下文合成，在这种情况下，你会输入大量数据，并需要确定合适的响应。  
+- Calvin Hendryx-Parker：那么微调是为了保留上下文吗？  
+- Nicholas Davidson：是的。在微调阶段，每行数据中可能包含多个段落。这是一个重要的洞察，因为如果你仅基于基本的问答训练模型，并且它仅给出一个字的响应，那是没有帮助的。你需要更实质性的响应，这是我们的一项关键洞察。  
+- Ray Lucchesi：另一个问题是，在分析数据时，你是从Nexus Dashboard中收集数据。这是微调的一部分，还是RAG的一部分？  
+- Nicholas Davidson：这是RAG的一部分。它涉及在运行时从客户部署中为模型提供上下文。  
+- Ray Lucchesi：你所说的表明这是向量数据库的一部分。你是否正在对仪表板数据日志进行向量查询以了解如何操作？  
+- Nicholas Davidson：可以这么说。你说得对，确实在使用向量数据库，但使用方法略有不同。简而言之，我们通过提示查询识别用户意图。从那里，我们使用一个代理来确定最佳路由，通过函数调用返回正确的上下文。我们定义了此LLM可以调用的特定函数，从而使其能够以高精度返回正确的数据。  
+- Ray Lucchesi：比如攻击的处置代码，或类似的东西？  
+- Nicholas Davidson：是的，没错。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7dvJEicdgTfazEMeECNpIkX6JKGgoSJoLDDaacmiczzpF3aicicfP4Y8jjQ/640?wx_fmt=png&from=appmsg)
+- Siva Sivakumar  
+- 我叫Siva Sivakumar，现任Cisco副总裁，负责计算事业部的所有UCS相关事务。今天我们在这里与你进一步讨论这个话题。同时也有Tushar陪同，他是一位杰出的工程师，也是我们的首席AI/ML解决方案架构师。  
+- 我们将重点关注如何加速客户的AI进程。我们正在采取哪些措施来帮助客户快速迈入AI时代并加快进展？  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7SJQRVHNXprhOicSU26jbfE9JbzlPCibvKiblp6Qz7dat1OmlUHhM8PT4g/640?wx_fmt=png&from=appmsg)
+- AI无处不在。我们看到AI几乎在每一个生活领域、每一个行业中得到实施或渗透。预计到2030年，AI将产生极大的经济影响，贡献达到15万亿美元。如果我们看看基础设施支出，预计到2026年将达到3000亿美元或5000亿美元，这取决于你询问谁。到同一时间点，可能会翻倍或三倍增长。这是一个相当可观的数字，我们应当对此保持关注。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7rkH6D5wzaaCEWWZUeoMW9TiavOll5nUZjfff453Poh1Te1E9w7DsFJQ/640?wx_fmt=png&from=appmsg)
+- 我们认为，未来相当多的企业将开始某种形式的AI之旅。尽管AI的前景和潜力显而易见，但它对我们思考基础设施的方式带来了截然不同的视角。在核心层面，我们关注计算——GPU是其核心。然而，电源和冷却等多种需求与我们以往的经验大相径庭。  
+- 在AI的背景下，网络架构也非常不同且独特，带来了新的挑战和机遇。存储同样重要。如果说GPU是引擎，那么数据就是油。数据来自多种来源，整合这些数据是一个重大挑战。  
+- 在AI领域，存在不同的环境：企业AI、云中的AI等。在本次讨论中，我们主要聚焦于企业AI。企业AI常常被新的平台和基础设施孤岛所困扰。随着组织从训练、微调到部署实时推理系统，集成、扩展和运营等方面会面临重大挑战。本次讨论旨在简化这一过程。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7K05YnKO5MvX2UhquANpTNLG7DiaLtrCACc2XOrJA3X0ticG3NCmrF3mQ/640?wx_fmt=png&from=appmsg)
+- 当我们关注加速AI及Cisco的应对方式时，这涉及到提供一个由完整Cisco产品组合支持的AI就绪数据中心。我们改造数据中心，以在任何地方交付AI工作负载。训练和微调通常在你的数据中心或云中进行，但推理是一个高度分散的过程。  
+- 我们认为，AI的讨论应是全栈式的。AI不仅仅是拥有一个GPU就完事；它涉及简化操作。应用程序的差异很大，因此我们必须重新思考基础设施和操作模型。“设计安全”是Cisco的另一个主要原则。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7Pdia2ywAj3WicBeMux0TIH5ibNUwTr6TOX5pbGzYrnUFMFMssNzkk2KBA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7jkZ7PaMYMyic0qEOJdl42GkzO2IvJsFuBicn3QBAO8Nskl2KNVUjhD2w/640?wx_fmt=png&from=appmsg)
+- 任何系统的性能与基础设施及其优化程度密切相关。在底层，AI要求各个系统组件协同工作。基础设施管理和自动化在此过程中发挥着重要作用。如何管理和操作这些组件，尤其是在主流虚拟化和容器环境中集成时，成为关键问题。许多IT环境仍然高度依赖虚拟化，但AI工作负载日益转向使用容器和Kubernetes引擎。  
+- AI工具和框架也必须与此环境相结合。安全性和可观察性至关重要，参与运营完整AI系统的角色代表了相当大的工作量。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok70lJm3oUhrNtfMXgELOgaibGCJehTeEAP4IicqPO6TsiawxCZeLyL1d08g/640?wx_fmt=png&from=appmsg)
+- 从整个Cisco产品组合来看，浅蓝色区域代表了Cisco在这一领域的贡献。在基础层面，网络架构包括Nexus和Nexus HyperFabric。统一计算系统是另一个重点领域，我们构建了一个完整的服务器产品组合，以优化AI工作负载，包括机架式服务器、刀片式服务器及多种配置。  
+- 管理方面则依赖于Nexus Dashboard、Cisco Intersight或安全云。这些都是我们AI倡议的基础元素，其中许多具备AI优化的能力。在左侧，你可以看到我们产品组合中的一整套安全产品。为了实现可观察性，我们与Splunk、ThousandEyes等多种工具合作。  
+- 我们与行业内领先的供应商在虚拟机监控程序、容器管理和Kubernetes方面开展合作，特别是与Nutanix、VMware和Red Hat。我们还与NVIDIA开展广泛合作，以实现更优解决方案，真正支持你的AI之旅。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok75tdrFDE9IB4dRYY5f1qOrE7AAooTtuckKxqnF6j3bTXnaNXAAJ3czw/640?wx_fmt=png&from=appmsg)
+- 在审视这张图时，我们必须理解，当企业或客户开始这段旅程时，整个系统必须协同工作，以最大限度地发挥他们投资的效益。这是Cisco为客户提供支持的最大努力，通过构建这些解决方案使其易于部署和复现，从而推动AI的实现。这种简单性是我们将AI带给客户的核心部分。  
+- Frederic Van Haren：回到幻灯片，底部你提到用于训练的Nexus，以及用于推理的Nexus HyperFabric。策略是为训练团队、推理团队以及可能用于生成AI工作的其他团队提供不同的基础设施吗？  
+- Siva Sivakumar：这是个非常好的问题。如果我们从上下文来看Nexus和Nexus HyperFabric的意义，Nexus指的是我们构建的物理系统或交换机，而HyperFabric是一个在这些交换机上运行的AI优化层，用于将你的AI系统连接在一起。无论你是在运行训练工作负载还是推理工作负载，这些系统都是同样适用的。通过我们的技术和软件能力，网络中流动的任何数据都可以得到优化，以支持你的AI之旅。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7xrhNxpt9xoKkEvYI9jWlbqypu2m2pPjbM2zZqwH5bT1vJUDyGiarQNA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok78wUxY7icILSyLLvgBpUA4T8lUc5Ad1b1O66KiaibadC1LOODbnSuZwo9A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7SeRL8LdKQaK7uyFzv1DomINTw4dcj3pIXsOia9tFice4o8JTS1ToBozg/640?wx_fmt=png&from=appmsg)
+- 我们与存储厂商、软件供应商（独立软件供应商和操作系统供应商），以及GPU供应商建立了合作，将它们集成到我们的UCS服务器中。当准备团队讨论网络方面的参考架构或验证设计时，为他们发布的AI就绪网络蓝图奠定了基础。这些能力在客户尝试部署这些Cisco验证设计时至关重要。  
+- 我们从整体堆栈的角度出发，始于我们的融合基础设施。我们的FlashStack解决方案与NetApp合作，而FlashStack还与Pure Storage合作。此外，我们还提供Nutanix的“GPD一体化”解决方案，这是一个超融合的产品。每一种解决方案都代表着一个庞大的客户基础，希望将AI融入他们的运营中。这是数据存储的地方，是系统运行的地方，也是实时系统的地方。  
+- 当客户开始AI之旅时，并不是每个人都希望为投资建立一个全新的孤岛。他们可能会想：“我是XYZ公司，想要实施AI。你们能帮我做些什么？”这是我们能够提供最佳AI解决方案的关键领域，同时保护他们现有投资和最佳实践。  
+- 然而，AI是一项非常不同的挑战。尽管底层基础设施可能类似，但还需要许多额外的优化和调整。设置网络和服务器的具体方式对于确保它们能够支持AI应用至关重要。每个人都有插件和其他组件，因此将这些元素整合在一起是我们在AI领域的Cisco验证设计的基础。  
+- 我们与NVIDIA、Red Hat和其他许多供应商密切合作。当我们审视这些解决方案时，重点关注适用于大语言模型、计算机视觉模型或生成AI模型的用例。我们利用Hugging Face、NGCS等平台的资源，在这些模型之上构建解决方案。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok79U1o4KcSqMOvonfzR9FOKia4MWgwcm9xia7ibYuibnTBa3XNSVyO0XvbxQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pic5uxzNnVtlnl6ATDia14Ok7lGf7XJ1fFYNTyic7fSCOdOQ9dh1f7NJ6JHg6icMwkTSboY0nxOla8QTQ/640?wx_fmt=png&from=appmsg)
+- 现在让我们深入探讨我们如何进行AI转型。我们在这方面做了大量工作，我们是如何看待这个问题的？首先，在解决方案开发中，这不仅仅是测试阶段。这是关于理解客户如何开始他们的旅程，他们需要了解AI对他们的意义。这不同于ERP实施。他们必须识别出企业中哪些部分能够从AI中受益，并确定最佳的投资回报率（ROI）。  
+- 一旦他们明确了要进行的应用或用例，便开始选择工具或方法。他们需要从各种模型中筛选出最符合其需求的。当前，生成AI在客户讨论中占据了重要位置，预测AI也在其中。许多客户并不是从零开始构建基础模型，而是利用已知的发布模型、生成大小和参数作为起点。  
+- ...(其余 15 行省略)

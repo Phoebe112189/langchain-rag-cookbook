@@ -1,0 +1,27 @@
+# 删除报告：担心有感知能力的人工智能_原因并非你所想的那样_哲学家乔纳森_伯奇同样担心人类会伤害人工智能.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/担心有感知能力的人工智能_原因并非你所想的那样_哲学家乔纳森_伯奇同样担心人类会伤害人工智能.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__doc__e9133ca8.md
+
+## 统计
+- 原始行数: 78
+- 正则后行数: 73
+- 最终行数: 73
+- 正则删除行数(估算): 4
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 4
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLB4wbhu8Y1rTaG14KerKp9KwP2WhCAGpd9IkXWysyubKdJFJ6fH80J9KX3Sy2QLqgicDllRz85JeQ/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLB4wbhu8Y1rTaG14KerKp9cmpfAPeyYYIgmibKAzO89kUuU8scBqySSLUySP8siaMhicggYyVgyGw7A/640?wx_fmt=jpeg&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLB4wbhu8Y1rTaG14KerKp9KwP2WhCAGpd9IkXWysyubKdJFJ6fH80J9KX3Sy2QLqgicDllRz85JeQ/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLB4wbhu8Y1rTaG14KerKp9cmpfAPeyYYIgmibKAzO89kUuU8scBqySSLUySP8siaMhicggYyVgyGw7A/640?wx_fmt=jpeg&from=appmsg)

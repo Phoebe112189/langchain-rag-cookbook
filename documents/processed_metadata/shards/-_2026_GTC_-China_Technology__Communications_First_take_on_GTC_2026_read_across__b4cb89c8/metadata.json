@@ -1,0 +1,1512 @@
+{
+  "status": "ok",
+  "doc_id": "70a5933a35a6",
+  "doc_id_v2": "b30f26eb0d7b8720a619",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "70a5933a35a60d2b14ca5b4fd2b96efcd063d08b99a20d9163d2b63b2962f070",
+  "source_path_canonical": "documents/研报/ah股/中国科技通信-关于 2026 年 gtc 大会的关联解读-china_technology__communications_first_take_on_gtc_2026_read_across/中国科技通信-关于 2026 年 gtc 大会的关联解读-china_technology__communications_first_take_on_gtc_2026_read_across.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国科技通信-关于 2026 年 GTC 大会的关联解读-China_Technology__Communications_First_take_on_GTC_2026_read_across",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国科技通信-关于 2026 年 GTC 大会的关联解读-China_Technology__Communications_First_take_on_GTC_2026_read_across/中国科技通信-关于 2026 年 GTC 大会的关联解读-China_Technology__Communications_First_take_on_GTC_2026_read_across.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国科技通信-关于 2026 年 GTC 大会的关联解读-China_Technology__Communications_First_take_on_GTC_2026_read_across/中国科技通信-关于 2026 年 GTC 大会的关联解读-China_Technology__Communications_First_take_on_GTC_2026_read_across+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国科技通信-关于 2026 年 GTC 大会的关联解读-China_Technology__Communications_First_take_on_GTC_2026_read_across/中国科技通信-关于 2026 年 GTC 大会的关联解读-China_Technology__Communications_First_take_on_GTC_2026_read_across+布局.json",
+    "model": ""
+  },
+  "source": "CITI",
+  "source_full_name": "Citi",
+  "source_account": "CITI",
+  "title": "China Technology & Communications: CITI'S TAKE",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "16 Mar 2026 23:09:07 ET",
+  "publish_date_iso": "2026-03-16T23:09:07-05:00",
+  "publish_timezone": "ET",
+  "observation_time": 1773720547,
+  "ingest_time": 1776855884,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 11,
+  "page_count_header": 11,
+  "page_count_consistent": true,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 78,
+      "header": 43,
+      "footer": 2,
+      "list": 2,
+      "page_number": 10,
+      "table": 2
+    },
+    "table_count": 2,
+    "image_count": 0,
+    "text_count": 78,
+    "list_count": 2
+  },
+  "tickers": [
+    "C",
+    "MAR",
+    "NVDA",
+    "TFC",
+    "UBER"
+  ],
+  "primary_ticker": "C",
+  "causal_signals": [
+    "benefit",
+    "tco",
+    "yield",
+    "performance",
+    "latency",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_d742b0f1",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "First take on GTC 2026 read across",
+      "evidence_span": {
+        "start": 73,
+        "end": 108
+      },
+      "section_path": "China Technology & Communications",
+      "section_heading": "China Technology & Communications",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_c3eece85",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "NVDA",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Nvidia CEO Jensen Huang gave the opening keynote held on 2am HKT 17 March, major highlights relevant to our covered supply chain: (1) LPU/LPX rack launch in-line, yet LPU production progress and ratio of Rubin Ultra Rack vs. LPX higher than expected. (2) Backplane adoption in Rubin Ultra in-line;",
+      "evidence_span": {
+        "start": 124,
+        "end": 421
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "nvidia"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "NVDA",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_8fb0bd96",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "pe",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": "2027",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "(3) CPO for scale-up is likely to deploy for Feynman, vs. market expectation of Rubin Ultra in late-2027. We believe WUS should be the first and largest beneficiary in the LPX rack and VGT on backplane, both could see re-rating. Eoptolink would benefit from extending pluggables module demand, followed by DSBJ's progre",
+      "evidence_span": {
+        "start": 421,
+        "end": 741
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.821,
+        "calibrated": 0.8081,
+        "final": 0.8081
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_c325e975",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "PCB — Despite LPU/LPX rack launch as expected, we believe (1) LPU being in production currently and likely to ship in 3Q26 could exceed some investors' expectation. As we mentioned in our previous note, our industry checks indicate that there could be hundreds of LPX racks (256 LPUs per rack, 8 LPUs per tray) shipment",
+      "evidence_span": {
+        "start": 983,
+        "end": 1303
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_e11b885a",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "C",
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "in 2026. (2) Rubin Ultra Rack: LPX rack=16:10 (or 8:5) in the system is beyond market expectation. We believe WUS should be the first and largest beneficiary in the LPX rack. Additionally, backplane adoption in Rubin Ultra is in-line with our expectation and we have already factored it in our VGT 2027 earnings forecast",
+      "evidence_span": {
+        "start": 1303,
+        "end": 1623
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8627,
+        "calibrated": 0.8482,
+        "final": 0.8482
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_e7c7e43a",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ARE",
+      "object": "pe",
+      "value": "15x",
+      "numeric_value": 15.0,
+      "unit": "x",
+      "currency": null,
+      "period": "2027",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ". As both WUS and VGT are only trading at $\\sim 15x$ CitiE 2027 P/E, we expect they could see re-rating ahead.",
+      "evidence_span": {
+        "start": 1623,
+        "end": 1734
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.84,
+        "calibrated": 0.8264,
+        "final": 0.8264
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_3a6cdb79",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2028",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "CPO — Optics for scale-up is likely to be deployed for Feynman (2028) instead of market expectation of late-2027 for Rubin Ultra's Kyber design. We believe it will impact the volume components' ramp schedule. That said, we believe CPO is likely to be the ultimate path for further high-density high-speed AI interconnect",
+      "evidence_span": {
+        "start": 1735,
+        "end": 2055
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.821,
+        "calibrated": 0.8081,
+        "final": 0.8081
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_20d41de9",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TFC",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "solutions in the future. CPO players (TFC, USI and T&S) may see negative share price reaction on the back of this. Yet, Spectrum-X to become available in 2H26 reassures new testing potential for OE/switch ASIC starting this year, while pluggable optical transceiver demand remains solid, both positive to Chroma ATE. CP",
+      "evidence_span": {
+        "start": 2055,
+        "end": 2375
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tfc"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_0cfea7db",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "C",
+      "object": "supply",
+      "value": "10x",
+      "numeric_value": 10.0,
+      "unit": "x",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "O for scale-up represents significant TAM upside potential for our supply chain over the coming years (10x or more).",
+      "evidence_span": {
+        "start": 2375,
+        "end": 2492
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7778,
+        "calibrated": 0.7667,
+        "final": 0.7667
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_5dde8725",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "pe",
+      "value": "3.2",
+      "numeric_value": 3.2,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Pluggables optics and copper — CPO scale-up delay is likely positive to pluggable optical transceiver players given the extension of pluggables in scale-out network and continuous upgrade of 3.2T ahead. Eoptolink is trading at $15\\mathrm{x} / 9\\mathrm{x}2026 / 27$ CitiE P/E, providing good risk reward. DSBJ's progress",
+      "evidence_span": {
+        "start": 2493,
+        "end": 2813
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8627,
+        "calibrated": 0.8482,
+        "final": 0.8482
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_487153c7",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "FAST",
+      "object": "pe",
+      "value": "$1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2027",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "■ AI demand: Jensen Huang said the revenue opportunity for its artificial intelligence chips may reach at least $1 trillion through 2027, as the company outlined a strategy to compete more aggressively in the fast-growing market for running AI systems in real time.",
+      "evidence_span": {
+        "start": 3043,
+        "end": 3309
+      },
+      "section_path": "Key highlights from GTC 2026's first day:",
+      "section_heading": "Key highlights from GTC 2026's first day:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "fast"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.821,
+        "calibrated": 0.8081,
+        "final": 0.8081
+      },
+      "industry_context": {
+        "ticker": "FAST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_db0321dc",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "NVDA",
+      "object": "pe",
+      "value": "336b",
+      "numeric_value": 336.0,
+      "unit": "b",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Vera Rubin GPU architecture officially unveiled: It features 336bn transistors and HBM4, promising 10x performance per watt, on 3nm process. The Vera Rubin platform brings together NVIDIA Vera CPUs, Rubin GPUs, NVLink 6 Switches, ConnectX-9 SuperNICs, BlueField-4 DPUs, Spectrum-6 Ethernet Switches, and a newly integr",
+      "evidence_span": {
+        "start": 3309,
+        "end": 3629
+      },
+      "section_path": "Key highlights from GTC 2026's first day:",
+      "section_heading": "Key highlights from GTC 2026's first day:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "nvidia"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "NVDA",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_9f603e24",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "pe",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ated NVIDIA Groq 3 LPU, all designed to operate as a single unified AI supercomputer. (In-line with our expectations)",
+      "evidence_span": {
+        "start": 3629,
+        "end": 3747
+      },
+      "section_path": "Key highlights from GTC 2026's first day:",
+      "section_heading": "Key highlights from GTC 2026's first day:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "all",
+        "nvidia"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_bd2afde7",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "NVDA",
+      "object": "rating_recommendation",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Groq 3 LPU: Nvidia introduced Groq 3 Language Processing Unit (LPU), it's the first chip from the startup that Nvidia acquired in December. The Groq 3 LPX rack will hold 256 LPUs, it can boost $35\\mathrm{x}$ higher inference throughput (tokens per watt performance) of its Rubin GPUs. (In-line)",
+      "evidence_span": {
+        "start": 3747,
+        "end": 4042
+      },
+      "section_path": "Key highlights from GTC 2026's first day:",
+      "section_heading": "Key highlights from GTC 2026's first day:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "nvidia"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.06,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7778,
+        "calibrated": 0.8267,
+        "final": 0.8267
+      },
+      "industry_context": {
+        "ticker": "NVDA",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EXPECTATION_GAP",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.06
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_798deec4",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "NVDA",
+      "object": "pe",
+      "value": "144",
+      "numeric_value": 144.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "■ Kyber: Nvidia showcased the prototype for Kyber, the next big rack architecture leap after Rubin. It will integrate 144 GPUs in compute trays that sit vertically instead of horizontally in order to boost density and lower latency. The Kyber design will be available in Vera Rubin Ultra, Nvidia's next rack-scale system",
+      "evidence_span": {
+        "start": 4042,
+        "end": 4362
+      },
+      "section_path": "Key highlights from GTC 2026's first day:",
+      "section_heading": "Key highlights from GTC 2026's first day:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "nvidia"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "NVDA",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_070c37cc",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2027",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ", expected to ship in 2027. The midplane and backplane were demoed. (In-line)",
+      "evidence_span": {
+        "start": 4362,
+        "end": 4440
+      },
+      "section_path": "Key highlights from GTC 2026's first day:",
+      "section_heading": "Key highlights from GTC 2026's first day:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_7a4fe595",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "pe",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "CPO: Nvidia has previewed the next-gen Feynman systems. It has a new GPU, new LPU, new CPU called Rosa, Bluefield 5, and Kyber with copper and CPO scale up. (Missed our expectation)",
+      "evidence_span": {
+        "start": 4440,
+        "end": 4622
+      },
+      "section_path": "Key highlights from GTC 2026's first day:",
+      "section_heading": "Key highlights from GTC 2026's first day:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "gen",
+        "has",
+        "nvidia"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_9844504e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "NVDA",
+      "object": "observed_metric",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "DLSS5 AI rendering: Nvidia showcased probabilistic rendering for next generation graphics",
+      "evidence_span": {
+        "start": 4622,
+        "end": 4712
+      },
+      "section_path": "Key highlights from GTC 2026's first day:",
+      "section_heading": "Key highlights from GTC 2026's first day:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "nvidia"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.8606,
+        "final": 0.8606
+      },
+      "industry_context": {
+        "ticker": "NVDA",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_a8dd417a",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "pe",
+      "value": "28",
+      "numeric_value": 28.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "■ Physical AI and robotics: The company expanded AI into physical robots and autonomous vehicles (Uber partnership in 28 cities). Nvidia announced that Nissan, BYD, Geely, Isuzu and Hyundai are building level 4 autonomous vehicles based on Nvidia's Drive Hyperion program. Isuzu and China's Tier IV players are also buil",
+      "evidence_span": {
+        "start": 4712,
+        "end": 5032
+      },
+      "section_path": "Key highlights from GTC 2026's first day:",
+      "section_heading": "Key highlights from GTC 2026's first day:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are",
+        "nvidia",
+        "uber"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_005a0d7d",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "121",
+      "numeric_value": 121.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "BYD (1211.HK;",
+      "evidence_span": {
+        "start": 5321,
+        "end": 5334
+      },
+      "section_path": "Companies Mentioned:",
+      "section_heading": "Companies Mentioned:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-16T23:09:07-05:00",
+        "observation_time": 1773720547
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6559,
+        "calibrated": 0.6496,
+        "final": 0.6496
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "ss in optical chips supporting re-rating. Both copper and CPO for scale-up in Feynman also benefits copper players like Luxshare. Chroma ATE can benefit from both pluggable and CPO progress. We await more updates from GTC and OFC this week.",
+      "evidence_span": {
+        "start": 741,
+        "end": 982
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "in optical chips also supportive of re-rating. We also believe copper players (e.g. Luxshare) will react positively on the CPO delay and both copper and CPO for scale-up in Feynman.",
+      "evidence_span": {
+        "start": 2813,
+        "end": 2995
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "ding autonomous buses using the platform, with help from Nvidia's AGX Thor robotic system chip.",
+      "evidence_span": {
+        "start": 5032,
+        "end": 5128
+      },
+      "reflow_candidate": true,
+      "subject_hint": "C",
+      "section_path": "Key highlights from GTC 2026's first day:",
+      "section_heading": "Key highlights from GTC 2026's first day:",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "- NemoClaw: Jensen Huang introduced an agent toolkit for building specialized agents called NemoClaw, helping to make it \"enterprise ready\" for the OpenClaw community.",
+      "evidence_span": {
+        "start": 5128,
+        "end": 5296
+      },
+      "section_path": "Key highlights from GTC 2026's first day:",
+      "section_heading": "Key highlights from GTC 2026's first day:",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 3,
+      "VALUATION_FACT": 14,
+      "FORECAST_FACT": 1,
+      "SUPPLY_CHAIN_FACT": 1,
+      "RATING_RECOMMENDATION_FACT": 1
+    },
+    "avg_fact_confidence": 0.7978,
+    "high_confidence_count": 1,
+    "medium_confidence_count": 18,
+    "low_confidence_count": 1,
+    "observation_count": 4,
+    "sentinel_block_count": 1,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 310,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 4,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 20,
+      "pattern_counts": {
+        "phone": 5,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 3,
+        "email": 3,
+        "analyst_identity": 10,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 2,
+        "disclaimer": 2
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China Technology & Communications: CITI'S TAKE",
+    "subtitle": null,
+    "source": "CITI",
+    "source_full_name": "Citi",
+    "publish_date_iso": "2026-03-16T23:09:07-05:00",
+    "publish_timezone": "ET",
+    "observation_time": 1773720547,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

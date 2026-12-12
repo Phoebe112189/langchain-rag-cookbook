@@ -1,0 +1,107 @@
+# 删除报告：算力网络基础知识全解（收藏版）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/算力网络基础知识全解（收藏版）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__doc__dd6ac8e8.md
+
+## 统计
+- 原始行数: 355
+- 正则后行数: 277
+- 最终行数: 277
+- 正则删除行数(估算): 44
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 44
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDps2TpjC4HSwLcKssHD2GvGRIjnITz7wBDXQ4iaepdUC5FNjdnLlJxnJxgd7IStNKxGEBfzcwGqBg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VDBdR5a6p8LzeKmjcgQmUKj50ENWyoffQw5DXcqJs2gZSuxLc6sazyg/640?wx_fmt=png&from=appmsg&wxfrom=13&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- **编者注：**请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭购买记录在微店留言**免费获取**（PDF阅读版本）资料更新，后续所有更新均免费发放（**目前43本资料**）。
+- **知识全解系列**
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- **服务器基础知识全解(终极版)**
+- **SSD闪存技术基础知识全解**
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- 本文来自“[算力网络基础知识全解（收藏版）](https://mp.weixin.qq.com/s?__biz=MzU1NzQ0NjQ3NA==&mid=2247514818&idx=1&sn=aadf64768361eb2941f18c5c3c16fe33&scene=21#wechat_redirect)”，数据经济的发展将推动海量数据产生，数据处理需要云、边、端协同的强大算力和广泛覆盖的网络连接。算力网络就是一种在云、边、端之间按需分配和灵活调度计算资源、存储资源以及网络资源的新型信息基础设施。
+- 5.感知：算力网络中存在海量的应用（算力的需求方）连接，如何为不同的应用提供差异化的SLA保障，又如何为其中重要的应用提供性能的检测和看护，也是算力网络需要考虑的一个关键问题。感知，就是说网络一方面要能够“感知应用”，另一方面还要能够“感知体验”。综合起来，形成算力网络“应用体验感知”能力。        
+-          ![](https://mmbiz.qpic.cn/mmbiz_png/3gor2OtLFJJouyR9pWFxJVV4pJdNjyZeAITt66XeHNRq8rI7ozWIAttjo5I0icKZI6KibegY8aych9fJNHnWlgCQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5Vw6PywnDEd2BicDSyfLkcUE8kRZEGZfSuMC1FG05WjT0BoBoHTLZFUWg/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "HPC和通用算力")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VXlhJqdNGqV27ZlQWibkqo3FnkTAuZcsmIZyl57HP1HuyrlCLKSnibpag/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "智能世界三要素")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VtaWvxUngO1nicd4HeqCXOM4qvw1ycDCJFeBRZ7olMmIop23uYPQVebg/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "云、边、端三级算力架构")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VvlG1PibQ4RpkHkWXop2ZOV8wc6J1MkPibyDIvnwofT8icia227kqbIZhFw/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "边缘计算")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5V2ofWpwxmfk9vxp8LmPZtLEba7bamqonZeG6ibB9rvXDw1fxdje0ue9Q/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "高效算力的三个要素")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VqTDUSomIcdlP0hZXxjOILjXhKn4DONyRFgRxEoJq0fdMktjFU7gq0Q/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "构建数据、算力、智能之间的互联网络")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VxYUhEicRB24xLCvKALaIqcdZ00ia3ib7pat2wRbcFfH2Qlic4GZLAtTWhg/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "算力一张网")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5Vqz2DK8XBtCTmHB7Obsd62tNcCj8TGwiaZcJhyicUxicJCueco4wf6363w/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "算力调度、算力路由、算力交易")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VJ38j5A1GnCPdwThfkVibBXcobwrbCV2FN7Ub1sgus2FKYZfauE2UP7g/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "算力网络的组成")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5Ve3eH3FVmdctcal5D1mtViaHbaDrOpkia6WV0SEun8kmIHObz1E2oGntQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "SRv6满足算力网络的泛在接入和敏捷开通")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VxpjKgtubo5icAJzKNnX6OG3hlgjW3R6icYUaQ7bfZKeEq86jHJIl2f5A/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "网络切片确保算力网络的无损传输和安全隔离")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5V5bcxaXvapuHcEV7cEofwl2S6ICNqubsSqfjbO37icPr9ScDgOUYB4eA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "随流检测实现算力网络的实时看护和智能运维")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VYiaUt1YuKZlIJFRX2zWgmcnIIrC7kFTvBlABqCE9sqyhlicJ29gasRLw/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "东数西算")  
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前43本资料**）。  
+- 全店打包可购买“架构师技术全店资料打包汇总(全)”43本技术打包（含后续更新），或单独购买，获取《SSD闪存技术基础知识全解（**PPT终极版**）》、《SSD闪存技术基础知识全解（**PDF终极版**）》。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**43本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**489**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDps2TpjC4HSwLcKssHD2GvGRIjnITz7wBDXQ4iaepdUC5FNjdnLlJxnJxgd7IStNKxGEBfzcwGqBg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VDBdR5a6p8LzeKmjcgQmUKj50ENWyoffQw5DXcqJs2gZSuxLc6sazyg/640?wx_fmt=png&from=appmsg&wxfrom=13&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- **编者注：**请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭购买记录在微店留言**免费获取**（PDF阅读版本）资料更新，后续所有更新均免费发放（**目前43本资料**）。
+- **知识全解系列**
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- **服务器基础知识全解(终极版)**
+- **SSD闪存技术基础知识全解**
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- 本文来自“[算力网络基础知识全解（收藏版）](https://mp.weixin.qq.com/s?__biz=MzU1NzQ0NjQ3NA==&mid=2247514818&idx=1&sn=aadf64768361eb2941f18c5c3c16fe33&scene=21#wechat_redirect)”，数据经济的发展将推动海量数据产生，数据处理需要云、边、端协同的强大算力和广泛覆盖的网络连接。算力网络就是一种在云、边、端之间按需分配和灵活调度计算资源、存储资源以及网络资源的新型信息基础设施。
+- 5.感知：算力网络中存在海量的应用（算力的需求方）连接，如何为不同的应用提供差异化的SLA保障，又如何为其中重要的应用提供性能的检测和看护，也是算力网络需要考虑的一个关键问题。感知，就是说网络一方面要能够“感知应用”，另一方面还要能够“感知体验”。综合起来，形成算力网络“应用体验感知”能力。        
+-          ![](https://mmbiz.qpic.cn/mmbiz_png/3gor2OtLFJJouyR9pWFxJVV4pJdNjyZeAITt66XeHNRq8rI7ozWIAttjo5I0icKZI6KibegY8aych9fJNHnWlgCQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5Vw6PywnDEd2BicDSyfLkcUE8kRZEGZfSuMC1FG05WjT0BoBoHTLZFUWg/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "HPC和通用算力")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VXlhJqdNGqV27ZlQWibkqo3FnkTAuZcsmIZyl57HP1HuyrlCLKSnibpag/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "智能世界三要素")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VtaWvxUngO1nicd4HeqCXOM4qvw1ycDCJFeBRZ7olMmIop23uYPQVebg/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "云、边、端三级算力架构")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VvlG1PibQ4RpkHkWXop2ZOV8wc6J1MkPibyDIvnwofT8icia227kqbIZhFw/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "边缘计算")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5V2ofWpwxmfk9vxp8LmPZtLEba7bamqonZeG6ibB9rvXDw1fxdje0ue9Q/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "高效算力的三个要素")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VqTDUSomIcdlP0hZXxjOILjXhKn4DONyRFgRxEoJq0fdMktjFU7gq0Q/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "构建数据、算力、智能之间的互联网络")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VxYUhEicRB24xLCvKALaIqcdZ00ia3ib7pat2wRbcFfH2Qlic4GZLAtTWhg/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "算力一张网")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5Vqz2DK8XBtCTmHB7Obsd62tNcCj8TGwiaZcJhyicUxicJCueco4wf6363w/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "算力调度、算力路由、算力交易")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VJ38j5A1GnCPdwThfkVibBXcobwrbCV2FN7Ub1sgus2FKYZfauE2UP7g/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "算力网络的组成")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5Ve3eH3FVmdctcal5D1mtViaHbaDrOpkia6WV0SEun8kmIHObz1E2oGntQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "SRv6满足算力网络的泛在接入和敏捷开通")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VxpjKgtubo5icAJzKNnX6OG3hlgjW3R6icYUaQ7bfZKeEq86jHJIl2f5A/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "网络切片确保算力网络的无损传输和安全隔离")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5V5bcxaXvapuHcEV7cEofwl2S6ICNqubsSqfjbO37icPr9ScDgOUYB4eA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "随流检测实现算力网络的实时看护和智能运维")  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SneRQ9RicQ3oXFc3ffiaEzD5VYiaUt1YuKZlIJFRX2zWgmcnIIrC7kFTvBlABqCE9sqyhlicJ29gasRLw/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1 "东数西算")  
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前43本资料**）。  
+- 全店打包可购买“架构师技术全店资料打包汇总(全)”43本技术打包（含后续更新），或单独购买，获取《SSD闪存技术基础知识全解（**PPT终极版**）》、《SSD闪存技术基础知识全解（**PDF终极版**）》。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**43本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**489**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

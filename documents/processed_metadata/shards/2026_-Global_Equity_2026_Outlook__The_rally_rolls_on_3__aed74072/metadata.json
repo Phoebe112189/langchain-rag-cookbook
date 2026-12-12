@@ -1,0 +1,1764 @@
+{
+  "status": "ok",
+  "doc_id": "5b63a8994ac4",
+  "content_hash": "5b63a8994ac442bbf85b1c4af966f0db06df33a290f5405245de23d069973d2d",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 全球股票展望：涨势延续-Global Equity 2026 Outlook_ The rally rolls on(3)",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 全球股票展望：涨势延续-Global Equity 2026 Outlook_ The rally rolls on(3)/2026 全球股票展望：涨势延续-Global Equity 2026 Outlook_ The rally rolls on(3).md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 全球股票展望：涨势延续-Global Equity 2026 Outlook_ The rally rolls on(3)/2026 全球股票展望：涨势延续-Global Equity 2026 Outlook_ The rally rolls on(3)+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 全球股票展望：涨势延续-Global Equity 2026 Outlook_ The rally rolls on(3)/2026 全球股票展望：涨势延续-Global Equity 2026 Outlook_ The rally rolls on(3)+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 全球股票展望：涨势延续-Global Equity 2026 Outlook_ The rally rolls on(3)/7b8d8c22-24fd-4839-9a61-eee05d5684e3_model.json"
+  },
+  "source": "HSBC",
+  "source_full_name": "HSBC",
+  "source_account": "HSBC",
+  "title": "Global Equity 2026 Outlook",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [
+    "alastair.pinder@us.hsbc.com",
+    "pankajagarwala@hsbc.co.in"
+  ],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "1 December 2025",
+  "publish_date_iso": "2025-12-01T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1764547200,
+  "ingest_time": 1772363597,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 23,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 120,
+      "list": 7,
+      "header": 111,
+      "footer": 12,
+      "page_number": 22,
+      "image": 47,
+      "table": 1
+    },
+    "table_count": 1,
+    "image_count": 47,
+    "text_count": 120,
+    "list_count": 7
+  },
+  "tickers": [
+    "AMZN",
+    "FDS",
+    "MSFT",
+    "NVDA",
+    "TSLA"
+  ],
+  "primary_ticker": "AMZN",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "tco",
+    "yield",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_002_c98d4163",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMZN",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "The rally rolls on",
+      "evidence_span": {
+        "start": 30,
+        "end": 49
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.1688
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      },
+      "llm_review": {
+        "verdict": "unsupported",
+        "confidence_delta": -0.3,
+        "note": "证据文本'The rally rolls on'是标题或引言性描述，不构成关于AMZN的逻辑事实。",
+        "model": "deepseek-chat",
+        "provider": "deepseek"
+      }
+    },
+    {
+      "fact_id": "fact_003_2c20f5cd",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMZN",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "$\\diamond$  Global equity rally can extend in 2026 supported by broadening AI theme, fiscal stimulus, and supportive financial conditions",
+      "evidence_span": {
+        "start": 59,
+        "end": 199
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1388,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "$\\diamond$  Global equity rally can extend in 2026 supported by broadening AI theme, fiscal stimulus,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8583,
+        "final": 0.8583
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_a1e9961c",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "KEY",
+      "object": "risk",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "$\\diamond$  We highlight key themes, risks, and regional preferences for next year",
+      "evidence_span": {
+        "start": 199,
+        "end": 284
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "key"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7394,
+        "calibrated": 0.7299,
+        "final": 0.7299
+      },
+      "industry_context": {
+        "ticker": "KEY",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_60f34c93",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMZN",
+      "object": "valuation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "$\\diamond$  Prefer international markets (EM and Europe ex UK) vs US due to weaker USD, cheaper valuations, and strong growth",
+      "evidence_span": {
+        "start": 284,
+        "end": 410
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.708,
+        "calibrated": 0.6996,
+        "final": 0.6996
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_642ab7dc",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "KEY",
+      "object": "risk",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We remain very constructive on the outlook for global equities in 2026. In our year-ahead outlook we highlight the key market themes, risks, and regional preferences, and ideas for 2026:",
+      "evidence_span": {
+        "start": 411,
+        "end": 598
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "key"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "We remain very constructive on the outlook for global equities in 2026. In our year-ahead outlook we highlight the key market themes, risks,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8038,
+        "calibrated": 0.7917,
+        "final": 0.7917
+      },
+      "industry_context": {
+        "ticker": "KEY",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_cc005f1f",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMZN",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Theme 1: The next leg of the AI trade: AI leadership should expand beyond the hyperscalers as adopters, software infrastructure, and non-US players begin to capture more economic upside.",
+      "evidence_span": {
+        "start": 599,
+        "end": 786
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1425,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "Theme 1: The next leg of the AI trade: AI leadership should expand beyond the hyperscalers as adopters, software infrastructure,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_8acfe38e",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "COST",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Theme 2: US earnings growth and performance broadens out: Earnings growth between Magnificent 7 and S&P 493 should converge as companies lean aggressively on cost control amid top-line momentum.",
+      "evidence_span": {
+        "start": 787,
+        "end": 982
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.1,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "Theme 2: US earnings growth",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_67ebf416",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AMZN",
+      "object": "rating_recommendation",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Theme 3: Cycicals outperform as economy remains resilient: Cycicals look poised to lead in 2026 as AI investment and more fiscal stimulus in US, Japan, Germany, and China supports sentiment.",
+      "evidence_span": {
+        "start": 983,
+        "end": 1174
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1425,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "Theme 3: Cycicals outperform as economy remains resilient: Cycicals look poised to lead in 2026 as AI investment",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.06,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8038,
+        "calibrated": 0.8517,
+        "final": 0.8517
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EXPECTATION_GAP",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.06
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_bff94bdf",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AMZN",
+      "object": "rating_recommendation",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Theme 4: International equities can continue to outperform: A softer USD drives our preference for international vs US markets in 2026 – EM and Europe ex UK stand out.",
+      "evidence_span": {
+        "start": 1175,
+        "end": 1343
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.06,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8038,
+        "calibrated": 0.8517,
+        "final": 0.8517
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EXPECTATION_GAP",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.06
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_59da5955",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ARE",
+      "object": "pe",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Theme 5: Global investors hunt for non-US AI plays: Global funds are shifting to non-US AI stocks, which are cheaper and high growth – EM Asia and Japan offer exposure",
+      "evidence_span": {
+        "start": 1344,
+        "end": 1512
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1388,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "Theme 5: Global investors hunt for non-US AI plays: Global funds are shifting to non-US AI stocks, which are cheaper",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_023af090",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMZN",
+      "object": "valuation",
+      "value": "6",
+      "numeric_value": 6.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Theme 6: Valuations remain well supported: Equity valuations are elevated, but also well supported by rising ROEs and lower cost of equity.",
+      "evidence_span": {
+        "start": 1513,
+        "end": 1653
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "cost",
+        "well"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "Theme 6: Valuations remain well supported: Equity valuations are elevated,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_5a463ade",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "HAS",
+      "object": "rating_recommendation",
+      "value": "7",
+      "numeric_value": 7.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Theme 7: Retail investors should remain the marginal buyer: Equity demand has been robust and we expect retail appetite to continue: Fed easing could release hundreds of billions from time-deposits into equities.",
+      "evidence_span": {
+        "start": 1654,
+        "end": 1867
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Theme 7: Retail investors should remain the marginal buyer: Equity demand has been robust",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_e3265db8",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "AMZN",
+      "object": "risk",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Risks for 2026: (1) Al monetization falls short;",
+      "evidence_span": {
+        "start": 1868,
+        "end": 1916
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.04,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.8129,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "SUPPLY_CHAIN_CONSTRAINT"
+        ],
+        "confidence_bonus": 0.04
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_015_6d0384b6",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMZN",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "(2) a slowdown in Al capex;",
+      "evidence_span": {
+        "start": 1916,
+        "end": 1944
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.2229,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "(2) a slowdown in Al capex",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7595,
+        "calibrated": 0.7491,
+        "final": 0.7491
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_6fe26f6b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMZN",
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "(3) Al hardware replacement costs rise sharply;",
+      "evidence_span": {
+        "start": 1944,
+        "end": 1992
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8583,
+        "final": 0.8583
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_a99741f7",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "AMZN",
+      "object": "macro_policy",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "(4) Fed hawkishness;",
+      "evidence_span": {
+        "start": 1992,
+        "end": 2013
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "(4) Fed hawkishness",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7595,
+        "calibrated": 0.7491,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_018_d5e2bb67",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "(5) Tariff effects intensify",
+      "evidence_span": {
+        "start": 2013,
+        "end": 2043
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6047,
+        "calibrated": 0.6705,
+        "final": 0.6705
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_e265ea78",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AMZN",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "Regional preferences and ideas: Overweight EM (prefer China and South Africa), Europe ex UK (prefer Germany, banks, and industrials), neutral US (prefer cyclicals vs defensives, dislike small caps), underweight Japan (turning cautious on banks, prefer materials).",
+      "evidence_span": {
+        "start": 2044,
+        "end": 2308
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.06,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7855,
+        "calibrated": 0.8341,
+        "final": 0.8341
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EXPECTATION_GAP",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.06
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_09173e0e",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMZN",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Alastair Pinder, CFA",
+      "evidence_span": {
+        "start": 2309,
+        "end": 2330
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Alastair Pinder, CFA",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.1688
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      },
+      "llm_review": {
+        "verdict": "unsupported",
+        "confidence_delta": -0.3,
+        "note": "证据文本'Alastair Pinder, CFA'是作者署名，属于文档元数据，不构成关于AMZN的逻辑事实。",
+        "model": "deepseek-chat",
+        "provider": "deepseek"
+      }
+    },
+    {
+      "fact_id": "fact_021_d97654a4",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMZN",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Head EM and Global Equity Strategist",
+      "evidence_span": {
+        "start": 2331,
+        "end": 2368
+      },
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-12-01T00:00:00+00:00",
+        "observation_time": 1764547200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Global Equity Strategist",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.2259
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      },
+      "llm_review": {
+        "verdict": "unsupported",
+        "confidence_delta": -0.3,
+        "note": "证据文本'Head EM and Global Equity Strategist'是作者职位信息，属于文档元数据，不构成关于AMZN的逻辑事实。",
+        "model": "deepseek-chat",
+        "provider": "deepseek"
+      }
+    }
+  ],
+  "observations_v2": [],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "EVIDENCE_ONLY_FACT": 3,
+      "OBSERVED_METRIC_FACT": 3,
+      "RISK_SCENARIO_FACT": 3,
+      "VALUATION_FACT": 6,
+      "RATING_RECOMMENDATION_FACT": 4,
+      "MACRO_POLICY_FACT": 1
+    },
+    "avg_fact_confidence": 0.6742,
+    "high_confidence_count": 4,
+    "medium_confidence_count": 11,
+    "low_confidence_count": 5,
+    "observation_count": 0,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 5,
+    "fact_candidate_count": 267,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 16,
+      "pattern_counts": {
+        "analyst_identity": 3,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 6,
+        "email": 6,
+        "phone": 7
+      }
+    },
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 5,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 8,
+      "RATE_PATH": 2,
+      "EARNINGS_EXPECTATION": 1,
+      "CAPEX_ALLOCATION": 1
+    },
+    "high_value_observation_count": 0
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Global Equity 2026 Outlook",
+    "subtitle": null,
+    "source": "HSBC",
+    "source_full_name": "HSBC",
+    "publish_date_iso": "2025-12-01T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1764547200,
+    "analyst_names": [],
+    "analyst_emails": [
+      "alastair.pinder@us.hsbc.com",
+      "pankajagarwala@hsbc.co.in"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "llm_fact_review": {
+    "status": "ok",
+    "applied_reviews": 3,
+    "reviewed_candidates": 3,
+    "feedback_cases": [
+      {
+        "fact_id": "fact_002_c98d4163",
+        "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+        "doc_type": "Strategy Outlook",
+        "calibrated_score": 0.4688,
+        "llm_review_score": 0.15,
+        "score_gap": 0.3188,
+        "verdict": "unsupported",
+        "note": "证据文本'The rally rolls on'是标题或引言性描述，不构成关于AMZN的逻辑事实。",
+        "prompt_fix_instruction": "Avoid similar mismatch: if evidence is mostly metadata/header noise, down-rank extraction and grounding. Require stronger numeric/period/entity signals before labeling as logic fact.",
+        "negative_fewshot": {
+          "evidence_text": "The rally rolls on",
+          "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+          "expected_behavior": "Treat as observation or lower confidence unless structured fact signals are present."
+        },
+        "run_id": "20260325_191602",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 全球股票展望：涨势延续-Global Equity 2026 Outlook_ The rally rolls on(3)",
+        "source": "HSBC"
+      },
+      {
+        "fact_id": "fact_020_09173e0e",
+        "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+        "doc_type": "Strategy Outlook",
+        "calibrated_score": 0.4688,
+        "llm_review_score": 0.15,
+        "score_gap": 0.3188,
+        "verdict": "unsupported",
+        "note": "证据文本'Alastair Pinder, CFA'是作者署名，属于文档元数据，不构成关于AMZN的逻辑事实。",
+        "prompt_fix_instruction": "Avoid similar mismatch: if evidence is mostly metadata/header noise, down-rank extraction and grounding. Require stronger numeric/period/entity signals before labeling as logic fact.",
+        "negative_fewshot": {
+          "evidence_text": "Alastair Pinder, CFA",
+          "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+          "expected_behavior": "Treat as observation or lower confidence unless structured fact signals are present."
+        },
+        "run_id": "20260325_191602",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 全球股票展望：涨势延续-Global Equity 2026 Outlook_ The rally rolls on(3)",
+        "source": "HSBC"
+      },
+      {
+        "fact_id": "fact_021_d97654a4",
+        "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+        "doc_type": "Strategy Outlook",
+        "calibrated_score": 0.5259,
+        "llm_review_score": 0.15,
+        "score_gap": 0.3759,
+        "verdict": "unsupported",
+        "note": "证据文本'Head EM and Global Equity Strategist'是作者职位信息，属于文档元数据，不构成关于AMZN的逻辑事实。",
+        "prompt_fix_instruction": "Avoid similar mismatch: if evidence is mostly metadata/header noise, down-rank extraction and grounding. Require stronger numeric/period/entity signals before labeling as logic fact.",
+        "negative_fewshot": {
+          "evidence_text": "Head EM and Global Equity Strategist",
+          "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+          "expected_behavior": "Treat as observation or lower confidence unless structured fact signals are present."
+        },
+        "run_id": "20260325_191602",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 全球股票展望：涨势延续-Global Equity 2026 Outlook_ The rally rolls on(3)",
+        "source": "HSBC"
+      }
+    ],
+    "reflow_result": {
+      "status": "skipped",
+      "reason": "no_observations"
+    },
+    "sampled": true
+  },
+  "feedback_case_count": 3
+}

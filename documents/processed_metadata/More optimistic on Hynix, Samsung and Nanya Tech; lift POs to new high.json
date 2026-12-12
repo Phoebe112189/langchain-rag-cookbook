@@ -1,0 +1,175 @@
+{
+    "company_focus": "BofA Securities (美银证券)",
+    "entities": [
+        {
+            "name": "BofA Securities",
+            "type": "Company"
+        },
+        {
+            "name": "SK Hynix (SK 海力士)",
+            "type": "Company"
+        },
+        {
+            "name": "Samsung Electronics (SEC/三星电子)",
+            "type": "Company"
+        },
+        {
+            "name": "Nanya Tech (南亚科)",
+            "type": "Company"
+        },
+        {
+            "name": "Micron (美光)",
+            "type": "Company"
+        },
+        {
+            "name": "DRAM",
+            "type": "Sector"
+        },
+        {
+            "name": "NAND",
+            "type": "Sector"
+        },
+        {
+            "name": "HBM",
+            "type": "Product"
+        },
+        {
+            "name": "HBM4",
+            "type": "Product"
+        },
+        {
+            "name": "eSSD",
+            "type": "Product"
+        },
+        {
+            "name": "Global DRAM Sales",
+            "type": "Metric"
+        },
+        {
+            "name": "Global NAND Sales",
+            "type": "Metric"
+        },
+        {
+            "name": "DRAM Super-cycle",
+            "type": "Macro"
+        },
+        {
+            "name": "Simon Woo",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "BofA Securities",
+            "target": "SK Hynix (SK 海力士)",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy (Global Top Pick)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Top pick due to HBM4 leadership and strong earnings momentum.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "BofA Securities",
+            "target": "Samsung Electronics (SEC/三星电子)",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Aggressive DRAM price hikes and record-high 2026E OP.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "BofA Securities",
+            "target": "SK Hynix (SK 海力士)",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "W1,000,000",
+                "numeric_value": 1000000.0,
+                "unit": "KRW",
+                "logic": "Derived from 3.9x 2026E P/B.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "BofA Securities",
+            "target": "Samsung Electronics (SEC/三星电子)",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "W170,000",
+                "numeric_value": 170000.0,
+                "unit": "KRW",
+                "logic": "Raised from W150,000 based on 2.4x 2026E P/B.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Global DRAM Sales",
+            "target": "DRAM Super-cycle",
+            "type": "REVENUE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "US$ 210bn",
+                "numeric_value": 210000000000.0,
+                "unit": "USD",
+                "logic": "Up 61% YoY, confirming the super-cycle driven by AI and tight supply.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Global NAND Sales",
+            "target": "DRAM Super-cycle",
+            "type": "REVENUE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "US$ 118bn",
+                "numeric_value": 118000000000.0,
+                "unit": "USD",
+                "logic": "Record-high sales assumed due to high ASP.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "BofA Securities",
+            "target": "Nanya Tech (南亚科)",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Beneficiary of legacy DRAM shortage as major players focus on HBM.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "DRAM",
+            "target": "Contract Price",
+            "type": "PRICE_EXPECTATION",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "15% + QoQ increase",
+                "numeric_value": 0.15,
+                "unit": "percentage",
+                "logic": "Tier-1 OEMs agreed on 30%+ / 15%+ QoQ increases for 4Q25 / 1Q26.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        }
+    ]
+}

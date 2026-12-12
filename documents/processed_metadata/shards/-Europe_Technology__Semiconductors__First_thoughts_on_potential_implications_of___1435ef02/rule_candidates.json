@@ -1,0 +1,134 @@
+{
+  "status": "ok",
+  "doc_id": "b1534a64e21b",
+  "content_hash": "b1534a64e21b6ffbfe430b17b0682ac51d4f8c3dabd34be91f7a8ed8a3747978",
+  "source_folder": "documents/研报/欧洲科技_半导体_对美国关税对我们覆盖领域潜在影响的初步看法-Europe Technology_ Semiconductors_ First thoughts on potential implications of US tariffs on our coverage",
+  "source_files": {
+    "md": "documents/研报/欧洲科技_半导体_对美国关税对我们覆盖领域潜在影响的初步看法-Europe Technology_ Semiconductors_ First thoughts on potential implications of US tariffs on our coverage/欧洲科技_半导体_对美国关税对我们覆盖领域潜在影响的初步看法-Europe Technology_ Semiconductors_ First thoughts on potential implications of US tariffs on our coverage.md",
+    "content_list": "documents/研报/欧洲科技_半导体_对美国关税对我们覆盖领域潜在影响的初步看法-Europe Technology_ Semiconductors_ First thoughts on potential implications of US tariffs on our coverage/欧洲科技_半导体_对美国关税对我们覆盖领域潜在影响的初步看法-Europe Technology_ Semiconductors_ First thoughts on potential implications of US tariffs on our coverage+内容列表.json",
+    "layout": "documents/研报/欧洲科技_半导体_对美国关税对我们覆盖领域潜在影响的初步看法-Europe Technology_ Semiconductors_ First thoughts on potential implications of US tariffs on our coverage/欧洲科技_半导体_对美国关税对我们覆盖领域潜在影响的初步看法-Europe Technology_ Semiconductors_ First thoughts on potential implications of US tariffs on our coverage+布局.json",
+    "model": "documents/研报/欧洲科技_半导体_对美国关税对我们覆盖领域潜在影响的初步看法-Europe Technology_ Semiconductors_ First thoughts on potential implications of US tariffs on our coverage/6db937d6-da59-4c30-a8c3-342bb65b35c9_model.json"
+  },
+  "source": "GS",
+  "source_full_name": "Goldman Sachs",
+  "source_account": "GS",
+  "title": "Europe Technology: Semiconductors: First thoughts on potential implications of US tariffs on our coverage",
+  "subtitle": "Implications",
+  "language": "en",
+  "publish_date_raw": "7 August 2025",
+  "publish_date_iso": "2025-08-07T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1754524800,
+  "ingest_time": 1771156165,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 8,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 96,
+      "image": 8,
+      "list": 2,
+      "header": 25,
+      "footer": 8,
+      "page_number": 7,
+      "table": 2
+    },
+    "table_count": 2,
+    "image_count": 8,
+    "text_count": 96,
+    "list_count": 2
+  },
+  "tickers": [
+    "ASML",
+    "GS",
+    "REG"
+  ],
+  "primary_ticker": "ASML",
+  "causal_signals": [
+    "cost",
+    "capacity",
+    "performance",
+    "worse",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "ASML"
+    ],
+    "candidate_count": 1,
+    "relation_type_counts": {
+      "FORECAST_METRIC": 1
+    },
+    "mapped_enum_counts": {
+      "FORECAST_METRIC": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 1,
+        "accepted_candidate_count": 1,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "ASML",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "ASML: We are Buy-rated on ASML (€592.9) with a 12-month price target of €935 based on a 32x 2HCY26+1HCY27 P/E multiple. Key risks to our view and price target include EUV delays, capex cyclicality and unfavourable market share shifts.",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1754524800,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

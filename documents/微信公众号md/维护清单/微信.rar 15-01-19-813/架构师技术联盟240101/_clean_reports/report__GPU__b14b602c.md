@@ -1,0 +1,177 @@
+# 删除报告：这颗芯片_真的要革GPU的命_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/这颗芯片_真的要革GPU的命_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__GPU__b14b602c.md
+
+## 统计
+- 原始行数: 221
+- 正则后行数: 6
+- 最终行数: 6
+- 正则删除行数(估算): 79
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 79
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBk8YDMLjIq60uJ3fTWB7W4jdYUglujRI4ha6eGfic8hIqGuzSsdp0knORFbNWuQFt9FbZiaEXpoqeg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSgS2VwWBgRJVzFt5Vicoe5uaTEMfpjXpxpSy7ANp2WayHrt8WR1p5VDMebWxXu4j7WsXNpwBx4ia9A/640?wx_fmt=jpeg&wxfrom=13&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- 每个人都在谈论 Nvidia 那令人瞠目结舌的盈利业绩——比一年前增长了 265%。但也不要忽视Groq这家总部位于硅谷的公司正在为大型语言模型 (LLM) 推理（对现有模型做出决策或预测，而不是训练）开发新的 AI 芯片。上周末，Groq 突然迎来了大多数初创公司梦寐以求爆发时刻。 
+- **下载链接：[走进芯时代系列](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247516842&idx=1&sn=fd8b4a9dbac2befd875b4218563c7f7b&scene=21#wechat_redirect)  
+- **
+- 走进芯时代（76）：HBM迭代，3D混合键合成设备材料发力点
+- 走进芯时代（75）：“半导核心材料”：万丈高楼材料起，夯实中国“芯”地基”
+- 走进芯时代（74）：以芯助先进算法，以算驱万物智能
+- 走进芯时代（60）：AI算力GPU，AI产业化再加速，智能大时代已开启
+- 走进芯时代（58）：高性能模拟替代渐入深水区，工业汽车重点突破
+- 走进芯时代（57）：算力大时代，处理器SOC厂商综合对比
+- 走进芯时代（49）：“AI芯片”，AI领强算力时代，GPU启新场景落地
+- 走进芯时代（46）：“新能源芯”，乘碳中和之风，基础元件腾飞
+- 走进芯时代（43）：显示驱动芯—面板国产化最后一公里
+- 走进芯时代（40）：半导体设备，再迎黄金时代
+- 当然，它并没有像埃隆·马斯克（Elon Musk）那样，关于完全不相关的大型语言模型Grok的一篇帖子在社交媒体上引起轰动。但我确信 Nvidia 的员工注意到了HyperWrite首席执行官 Matt Shumer在 X 上发布的有关 Groq 的“狂野技术”的信息，该技术“以近 500 tok/s 的速度为Mixtral提供服务”，并给出了“即时的”答案。 
+- Shumer 在 X 上进行了一个“快如闪电的答案引擎”的公开演示，展示了“不到一秒的数百个单词的事实引用答案”——突然之间，人工智能领域的每个人都在谈论并尝试 Groq 的解决方案。其网站上的聊天应用程序，用户可以从 Llama 和 Mistral 大模型士提供的输出中进行选择。
+- 这一切都发生在一周前的CNN 采访中，Groq 首席执行官兼创始人 Jonathan Ross 展示了 Groq 为“打破速度记录”的音频聊天界面提供支持。
+- 虽然目前没有公司可以挑战 Nvidia 的主导地位，但 Nvidia 占据了高端芯片市场80% 以上的份额；其他人工智能芯片初创公司，如 SambaNova 和 Cerebras，即使在人工智能推理方面也尚未取得太大进展；Nvidia刚刚报告第四季度收入为 220 亿美元——Groq 首席执行官兼创始人乔纳森·罗斯 (Jonathan Ross) 在接受采访时告诉我，令人瞠目结舌的推理成本使得他的初创公司专门为 LLM 使用提供了“超快”、更便宜的选择。
+- 罗斯大胆地告诉我，“到今年年底，我们可能会成为大多数初创公司使用的基础设施”，并补充说，“我们非常支持初创公司——伸出援手，我们将确保你支付的费用不像其他地方那么多。”
+- **Groq LPU 与 Nvidia GPU 对比**
+- Groq 的网站将其 LPU（即“语言处理单元”）描述为“一种新型的端到端处理单元系统，可为具有顺序组件的计算密集型应用程序提供最快的推理，例如 AI 语言应用程序 (LLM) ）”。 
+- 相比之下，Nvidia GPU 针对并行图形处理进行了优化，而不是 LLM。由于 Groq 的 LPU 是专门为处理数据序列（如代码和自然语言）而设计的，因此它们可以比 GPU 更快地提供 LLM 输出，从而绕过GPU 或 CPU 难以解决的两个领域：计算密度和内存带宽。
+- 此外，在谈到聊天界面时，Ross 声称 Groq 也与 OpenAI 等公司不同，因为 Groq 不训练模型，因此不需要记录任何数据，并且可以保持聊天查询的私密性。 
+- 如果 ChatGPT 采用Groq 芯片，预计运行速度将提高 13 倍以上，OpenAI 会成为 Groq 的潜在合作伙伴吗？Ross 没有具体说明，但 Groq 音频聊天界面的演示版本告诉我，“如果互惠互利，他们有可能进行合作。开放 AI 可能有兴趣在其语言处理项目中利用 LPU 的独特功能。如果他们有着相似的目标，这可能会是一次令人兴奋的合作。”
+- **Groq 的 LPU 真的能改变 AI 推理游戏规则吗？**
+- 自从该公司的公关代表在 12 月中旬联系我，称 Groq 是“准备赢得人工智能竞赛的美国芯片制造商”后，我本应在几个月前与 Ross 交谈。我很好奇，但一直没有时间接电话。 
+- 但现在我确实抽出了时间：我想知道 Groq 是否只是快速发展的“公关关注就是你所需要的”人工智能炒作周期中的最新参与者？Groq 的 LPU 真的能改变 AI 推理游戏规则吗？在科技硬件成名的特定时刻之后，罗斯和他的 200 人小团队（他们称自己为“ Groqsters”）过去一周的 生活是什么样的？
+- 罗斯在巴黎一家酒店的视频电话中告诉我，舒默的帖子是“点燃导火索的火柴”，他刚刚在那里与Mistral的团队共进午餐。Mistral 是一家法国开源大模型初创公司，已经享有多个自己的病毒式传播过去几个月的 时刻。
+- 他估计，在 Shumer 发帖后 24 小时内，就有超过 3000 人联系 Groq 请求 API 访问，但他笑着补充道，“我们不会向他们收费，因为我们没有设置收费。目前我们只是让人们免费使用它。”
+- 但罗斯对于在硅谷经营一家初创公司的细节并不陌生——自 2016 年成立以来，他一直在大力宣传 Groq 技术的潜力。谷歌快速搜索发现了 2021 年福布斯的一篇报道其中详细介绍了 Groq 的 3 亿美元融资轮，以及罗斯帮助发明谷歌张量处理单元（TPU），然后在 2016 年离开谷歌推出 Groq 的背景故事。 
+- 在 Groq，Ross 和他的团队开发了他所说的“一种非常不寻常的芯片，因为如果你正在制造一辆汽车，你可以从发动机开始，也可以从驾驶体验开始。我们从驾驶体验开始——在设计芯片之前，我们花了前六个月的时间开发编译器。”
+- **满足对 Nvidia GPU 访问的渴望已成为一项大生意**
+- 正如我上周报道的那样，满足人们对 Nvidia GPU 的广泛渴望（去年夏天硅谷的头号八卦）已成为整个人工智能行业的大生意。
+- 它已经催生了新的 GPU 云独角兽（Lamda、Together AI 和 Coreweave），而 GitHub 前首席执行官 Nat Friedman 昨天宣布，他的团队甚至为 GPU 集群创建了 Craigslist。当然，《华尔街日报》报道称，OpenAI 首席执行官 Sam Altman 希望通过重塑 AI 芯片世界来应对需求——这个项目可能耗资数万亿美元，且具有复杂的地缘政治背景。
+- Ross 声称 GPU 领域现在发生的一些事情实际上是对 Groq 正在做的事情的回应。“这是一个良性循环，”他说。例如，“英伟达发现主权国家是他们正在做的一件事，我正在进行为期五周的巡演，试图与这些国家达成一些交易……当你虽然我们在外面，但有很多东西一直在跟踪我们。”
+- 他还大胆反对 Altman为大型人工智能芯片项目筹集高达 7 万亿美元的努力。“我想说的是，我们可以用 7000 亿美元来做到这一点，”他说。“我们很划算。” 
+- 他补充说，Groq还将为AI芯片的供应做出贡献，产能充足。 
+- 来源：半导体行业观察
+- 原文链接：
+- https://venturebeat.com/ai/ai-chip-race-groq-ceo-takes-on-nvidia-claims-most-startups-will-use-speedy-lpus-by-end-of-2024/
+- 相关阅读：
+- *   [Arm架构升级，v9与v8版本有何差异？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738550&idx=1&sn=cf73968d18217e41c346a7ece631b3bc&chksm=83e8c917b49f40015f35a2747e62955b436314c17994647a4dc051f0f8153fadb9c1873850e5&scene=21#wechat_redirect)
+- *   [从X86到ARM，跨越CPU架构鸿沟](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745252&idx=1&sn=7b6bf25a5a5bfe2fc705f89f44060699&chksm=83e8efc5b49f66d3d8e91018d473844378216ce70bfa2b1825d0ace4be904b8245037d040d77&scene=21#wechat_redirect)
+- *   [ARM vs x86云数据库性能深度测评与对比](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746193&idx=1&sn=984ea1bc0d5fc7f2ac1923a0275e05a5&chksm=83e8eb30b49f62262719ab5d4df7e2704644fa823324ce7193340276bb27f408207dcee5d3f1&scene=21#wechat_redirect)
+- *   [从Arm v8到v9，服务器发展之路](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745268&idx=1&sn=76c3f16bd65ef7aaddaededee336503b&chksm=83e8efd5b49f66c337c12b8bf0e191e0ed105900cfe56884a59de517f4a90b997673a3aa4e0f&scene=21#wechat_redirect)
+- *   [ARM与x86：有何区别？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744890&idx=1&sn=16a070431e1b54ea72b58d2e9f99d90e&chksm=83e8ee5bb49f674db5f6a0c1ad2817c0c94ab7b844355a5af2c30f5abd634e14636864df6e56&scene=21#wechat_redirect)
+- *   [Arm增长突出，中国服务器市场占比达16%](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742882&idx=1&sn=7f6aa73f59dd8a09c8bb775a9f82fcd1&chksm=83e8e603b49f6f15e1026ec2a1ea8a92c56aa83896b5ddb22153a3a777b19616e7391df92466&scene=21#wechat_redirect)
+- *   [分布式软件：X86/ARM CPU混合部署](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740044&idx=1&sn=12fd329afa89faf3465f1564c53deae2&chksm=83e8d32db49f5a3b683947b22f002f8293a4e6746163b0aa683d74421395ccf8346fa81c34c4&scene=21#wechat_redirect)
+- *   [Arm竞争加剧，全球众多巨头涌入](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739873&idx=1&sn=3a8245b54e335e36cbe36267e06b8dde&chksm=83e8d2c0b49f5bd615d14488aafb30349bbca0fa19c15ff8caabe5be407856986b3024badd77&scene=21#wechat_redirect)
+- *   [ARM处理器架构和天梯图解析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739689&idx=2&sn=4193845c0742a3bb4ea9ec9fe209e3cc&chksm=83e8d588b49f5c9e87db5b359d024e0ca1f3277db58a7248eac10cde4188fae782d86c683009&scene=21#wechat_redirect)
+- *   [信创始于芯：Arm64体系结构编程与实践](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739584&idx=1&sn=934483d9011f7a43a16a4551076c53a7&chksm=83e8d5e1b49f5cf73a3e5818a63635fdd776c375aad74af7a665ffd1cbb6e1adb3f503e6c337&scene=21#wechat_redirect)
+- *   [ARM v8处理器概述、架构、及技术介绍](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738653&idx=1&sn=dd7265ce3fe259dd52c715b41cfbe99e&chksm=83e8c9bcb49f40aac470a0b08e029627eac9380be9406aad2cf54bcff013c9651b26c742bd4d&scene=21#wechat_redirect)  
+- *   [飞腾系和鲲鹏系：国产Arm架构CPU服务器正在崛起](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738520&idx=1&sn=ad8788ebcdcda9349a6526273f1cbbb3&chksm=83e8c939b49f402fa431ba2bf9a96272cd8565d81684f230096005f2067e8f552e24de2d5b25&scene=21#wechat_redirect)  
+- *   [Fujitsu A64FX：继承SPARC64架构的Arm超级处理器](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736886&idx=1&sn=b03c2219c0c36f62e2eb1473ab3e857c&chksm=83e8ce97b49f47812898bcc949a182095b983fc0ca8fcb7a0275eb6b25d10f1025c5aab5e2ea&scene=21#wechat_redirect)  
+- *   [收藏：从全球超算战略看ARM指令架构在HPC领域的发展](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736880&idx=1&sn=d504e7c6d365d2ac6e8bee43e942a8da&chksm=83e8ce91b49f47871be00311f65092c0e455fb55087dc8d69b3846a8f496fb5877488959e044&scene=21#wechat_redirect)  
+- *   [众多科技巨头涌入ARM，国内研发进展及玩家详解](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650735166&idx=1&sn=3e5e33787ac2a01e8cb6adbaca790397&chksm=83e8c45fb49f4d498f05514d8c1d199303be246ded7e36036025b7707add58c246f52c4d64b5&scene=21#wechat_redirect)  
+- *   [亚马逊最新Arm服务器芯片详解](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650732900&idx=1&sn=4fc485f5c67e03624c546c3e34211697&chksm=83e93f05b49eb6137db05be3485ce7de54c53ec26a6218807f594cd9bc10bb6ab69684c02194&scene=21#wechat_redirect)
+- *   [计算芯片变革：ARM取代x86成为趋势](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650731153&idx=1&sn=14fe9dd5f36753bdecc7ff28193ebe5e&chksm=83e934f0b49ebde6e767277548de1b490731494d864e07f16717192853c0b015a667af32c933&scene=21#wechat_redirect)
+- *   [国内外AI芯片、算力综合对比](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509458&idx=1&sn=48a7c63eda411253f0f0682a8d6a0b6f&chksm=faa25dd8cdd5d4ceaa1a068e2cc74549f6fbb9c44ab99e40c58d5292ff63545719af497e3914&scene=21#wechat_redirect)  
+- *   [华为算力编年史（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509448&idx=1&sn=fda4e35dea46150f4a8257718e390c1a&chksm=faa25dc2cdd5d4d430a557b5f46fe2b95dd175354ab640998959d8dea37922403f59fdbdf828&scene=21#wechat_redirect)  
+- *   [AI算力研究框架（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509385&idx=1&sn=22ed54b57074757a11538bbe112dc29e&chksm=faa25d83cdd5d495464596116ab37230a5aa1c8d387577037b4254d38e3cce31eb305d2bbc8b&scene=21#wechat_redirect)  
+- *   [大模型训练，英伟达Turing、Ampere和Hopper算力分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508159&idx=1&sn=22d1f54197c3f7239a75a514d5f2d6a7&chksm=faa258b5cdd5d1a342ec69a1f7a651241b7bd0ccd7e177bc2e30ef988ec38d2cdc479edb93be&scene=21#wechat_redirect)  
+- *   [AI大语言模型原理、演进及算力测算](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508158&idx=1&sn=560b50436efd9a197b0ff7ce78c64b8f&chksm=faa258b4cdd5d1a2b48bdd5044446f5b599ad1ac0fed6240d3d213b4ca0555db676210a4515d&scene=21#wechat_redirect)
+- *   [大算力模型，HBM、Chiplet和CPO等技术打破技术瓶颈](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507557&idx=1&sn=b4b69bea6ab5b1379484e0416b682f21&chksm=faa2266fcdd5af79d60e95fc699ad1728fd975d2c39f1318bc78e6a823e972fc76d9522d8c62&scene=21#wechat_redirect)  
+- *   [走进芯时代：AI算力GPU行业深度报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507158&idx=1&sn=9f4a370567cb973c021ccc56d61e1406&chksm=faa224dccdd5adca29edbe3ee98e3544db7a827685f9ffc0c5000a6e0e4bcc7291a27e547d0e&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**399**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBk8YDMLjIq60uJ3fTWB7W4jdYUglujRI4ha6eGfic8hIqGuzSsdp0knORFbNWuQFt9FbZiaEXpoqeg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSgS2VwWBgRJVzFt5Vicoe5uaTEMfpjXpxpSy7ANp2WayHrt8WR1p5VDMebWxXu4j7WsXNpwBx4ia9A/640?wx_fmt=jpeg&wxfrom=13&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- 每个人都在谈论 Nvidia 那令人瞠目结舌的盈利业绩——比一年前增长了 265%。但也不要忽视Groq这家总部位于硅谷的公司正在为大型语言模型 (LLM) 推理（对现有模型做出决策或预测，而不是训练）开发新的 AI 芯片。上周末，Groq 突然迎来了大多数初创公司梦寐以求爆发时刻。 
+- **下载链接：[走进芯时代系列](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247516842&idx=1&sn=fd8b4a9dbac2befd875b4218563c7f7b&scene=21#wechat_redirect)  
+- **
+- 走进芯时代（76）：HBM迭代，3D混合键合成设备材料发力点
+- 走进芯时代（75）：“半导核心材料”：万丈高楼材料起，夯实中国“芯”地基”
+- 走进芯时代（74）：以芯助先进算法，以算驱万物智能
+- 走进芯时代（60）：AI算力GPU，AI产业化再加速，智能大时代已开启
+- 走进芯时代（58）：高性能模拟替代渐入深水区，工业汽车重点突破
+- 走进芯时代（57）：算力大时代，处理器SOC厂商综合对比
+- 走进芯时代（49）：“AI芯片”，AI领强算力时代，GPU启新场景落地
+- 走进芯时代（46）：“新能源芯”，乘碳中和之风，基础元件腾飞
+- 走进芯时代（43）：显示驱动芯—面板国产化最后一公里
+- 走进芯时代（40）：半导体设备，再迎黄金时代
+- 当然，它并没有像埃隆·马斯克（Elon Musk）那样，关于完全不相关的大型语言模型Grok的一篇帖子在社交媒体上引起轰动。但我确信 Nvidia 的员工注意到了HyperWrite首席执行官 Matt Shumer在 X 上发布的有关 Groq 的“狂野技术”的信息，该技术“以近 500 tok/s 的速度为Mixtral提供服务”，并给出了“即时的”答案。 
+- Shumer 在 X 上进行了一个“快如闪电的答案引擎”的公开演示，展示了“不到一秒的数百个单词的事实引用答案”——突然之间，人工智能领域的每个人都在谈论并尝试 Groq 的解决方案。其网站上的聊天应用程序，用户可以从 Llama 和 Mistral 大模型士提供的输出中进行选择。
+- 这一切都发生在一周前的CNN 采访中，Groq 首席执行官兼创始人 Jonathan Ross 展示了 Groq 为“打破速度记录”的音频聊天界面提供支持。
+- 虽然目前没有公司可以挑战 Nvidia 的主导地位，但 Nvidia 占据了高端芯片市场80% 以上的份额；其他人工智能芯片初创公司，如 SambaNova 和 Cerebras，即使在人工智能推理方面也尚未取得太大进展；Nvidia刚刚报告第四季度收入为 220 亿美元——Groq 首席执行官兼创始人乔纳森·罗斯 (Jonathan Ross) 在接受采访时告诉我，令人瞠目结舌的推理成本使得他的初创公司专门为 LLM 使用提供了“超快”、更便宜的选择。
+- 罗斯大胆地告诉我，“到今年年底，我们可能会成为大多数初创公司使用的基础设施”，并补充说，“我们非常支持初创公司——伸出援手，我们将确保你支付的费用不像其他地方那么多。”
+- **Groq LPU 与 Nvidia GPU 对比**
+- Groq 的网站将其 LPU（即“语言处理单元”）描述为“一种新型的端到端处理单元系统，可为具有顺序组件的计算密集型应用程序提供最快的推理，例如 AI 语言应用程序 (LLM) ）”。 
+- 相比之下，Nvidia GPU 针对并行图形处理进行了优化，而不是 LLM。由于 Groq 的 LPU 是专门为处理数据序列（如代码和自然语言）而设计的，因此它们可以比 GPU 更快地提供 LLM 输出，从而绕过GPU 或 CPU 难以解决的两个领域：计算密度和内存带宽。
+- 此外，在谈到聊天界面时，Ross 声称 Groq 也与 OpenAI 等公司不同，因为 Groq 不训练模型，因此不需要记录任何数据，并且可以保持聊天查询的私密性。 
+- 如果 ChatGPT 采用Groq 芯片，预计运行速度将提高 13 倍以上，OpenAI 会成为 Groq 的潜在合作伙伴吗？Ross 没有具体说明，但 Groq 音频聊天界面的演示版本告诉我，“如果互惠互利，他们有可能进行合作。开放 AI 可能有兴趣在其语言处理项目中利用 LPU 的独特功能。如果他们有着相似的目标，这可能会是一次令人兴奋的合作。”
+- **Groq 的 LPU 真的能改变 AI 推理游戏规则吗？**
+- 自从该公司的公关代表在 12 月中旬联系我，称 Groq 是“准备赢得人工智能竞赛的美国芯片制造商”后，我本应在几个月前与 Ross 交谈。我很好奇，但一直没有时间接电话。 
+- 但现在我确实抽出了时间：我想知道 Groq 是否只是快速发展的“公关关注就是你所需要的”人工智能炒作周期中的最新参与者？Groq 的 LPU 真的能改变 AI 推理游戏规则吗？在科技硬件成名的特定时刻之后，罗斯和他的 200 人小团队（他们称自己为“ Groqsters”）过去一周的 生活是什么样的？
+- 罗斯在巴黎一家酒店的视频电话中告诉我，舒默的帖子是“点燃导火索的火柴”，他刚刚在那里与Mistral的团队共进午餐。Mistral 是一家法国开源大模型初创公司，已经享有多个自己的病毒式传播过去几个月的 时刻。
+- 他估计，在 Shumer 发帖后 24 小时内，就有超过 3000 人联系 Groq 请求 API 访问，但他笑着补充道，“我们不会向他们收费，因为我们没有设置收费。目前我们只是让人们免费使用它。”
+- 但罗斯对于在硅谷经营一家初创公司的细节并不陌生——自 2016 年成立以来，他一直在大力宣传 Groq 技术的潜力。谷歌快速搜索发现了 2021 年福布斯的一篇报道其中详细介绍了 Groq 的 3 亿美元融资轮，以及罗斯帮助发明谷歌张量处理单元（TPU），然后在 2016 年离开谷歌推出 Groq 的背景故事。 
+- 在 Groq，Ross 和他的团队开发了他所说的“一种非常不寻常的芯片，因为如果你正在制造一辆汽车，你可以从发动机开始，也可以从驾驶体验开始。我们从驾驶体验开始——在设计芯片之前，我们花了前六个月的时间开发编译器。”
+- **满足对 Nvidia GPU 访问的渴望已成为一项大生意**
+- 正如我上周报道的那样，满足人们对 Nvidia GPU 的广泛渴望（去年夏天硅谷的头号八卦）已成为整个人工智能行业的大生意。
+- 它已经催生了新的 GPU 云独角兽（Lamda、Together AI 和 Coreweave），而 GitHub 前首席执行官 Nat Friedman 昨天宣布，他的团队甚至为 GPU 集群创建了 Craigslist。当然，《华尔街日报》报道称，OpenAI 首席执行官 Sam Altman 希望通过重塑 AI 芯片世界来应对需求——这个项目可能耗资数万亿美元，且具有复杂的地缘政治背景。
+- Ross 声称 GPU 领域现在发生的一些事情实际上是对 Groq 正在做的事情的回应。“这是一个良性循环，”他说。例如，“英伟达发现主权国家是他们正在做的一件事，我正在进行为期五周的巡演，试图与这些国家达成一些交易……当你虽然我们在外面，但有很多东西一直在跟踪我们。”
+- 他还大胆反对 Altman为大型人工智能芯片项目筹集高达 7 万亿美元的努力。“我想说的是，我们可以用 7000 亿美元来做到这一点，”他说。“我们很划算。” 
+- 他补充说，Groq还将为AI芯片的供应做出贡献，产能充足。 
+- 来源：半导体行业观察
+- 原文链接：
+- https://venturebeat.com/ai/ai-chip-race-groq-ceo-takes-on-nvidia-claims-most-startups-will-use-speedy-lpus-by-end-of-2024/
+- 相关阅读：
+- *   [Arm架构升级，v9与v8版本有何差异？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738550&idx=1&sn=cf73968d18217e41c346a7ece631b3bc&chksm=83e8c917b49f40015f35a2747e62955b436314c17994647a4dc051f0f8153fadb9c1873850e5&scene=21#wechat_redirect)
+- *   [从X86到ARM，跨越CPU架构鸿沟](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745252&idx=1&sn=7b6bf25a5a5bfe2fc705f89f44060699&chksm=83e8efc5b49f66d3d8e91018d473844378216ce70bfa2b1825d0ace4be904b8245037d040d77&scene=21#wechat_redirect)
+- *   [ARM vs x86云数据库性能深度测评与对比](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746193&idx=1&sn=984ea1bc0d5fc7f2ac1923a0275e05a5&chksm=83e8eb30b49f62262719ab5d4df7e2704644fa823324ce7193340276bb27f408207dcee5d3f1&scene=21#wechat_redirect)
+- *   [从Arm v8到v9，服务器发展之路](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745268&idx=1&sn=76c3f16bd65ef7aaddaededee336503b&chksm=83e8efd5b49f66c337c12b8bf0e191e0ed105900cfe56884a59de517f4a90b997673a3aa4e0f&scene=21#wechat_redirect)
+- *   [ARM与x86：有何区别？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744890&idx=1&sn=16a070431e1b54ea72b58d2e9f99d90e&chksm=83e8ee5bb49f674db5f6a0c1ad2817c0c94ab7b844355a5af2c30f5abd634e14636864df6e56&scene=21#wechat_redirect)
+- *   [Arm增长突出，中国服务器市场占比达16%](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742882&idx=1&sn=7f6aa73f59dd8a09c8bb775a9f82fcd1&chksm=83e8e603b49f6f15e1026ec2a1ea8a92c56aa83896b5ddb22153a3a777b19616e7391df92466&scene=21#wechat_redirect)
+- *   [分布式软件：X86/ARM CPU混合部署](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740044&idx=1&sn=12fd329afa89faf3465f1564c53deae2&chksm=83e8d32db49f5a3b683947b22f002f8293a4e6746163b0aa683d74421395ccf8346fa81c34c4&scene=21#wechat_redirect)
+- *   [Arm竞争加剧，全球众多巨头涌入](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739873&idx=1&sn=3a8245b54e335e36cbe36267e06b8dde&chksm=83e8d2c0b49f5bd615d14488aafb30349bbca0fa19c15ff8caabe5be407856986b3024badd77&scene=21#wechat_redirect)
+- *   [ARM处理器架构和天梯图解析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739689&idx=2&sn=4193845c0742a3bb4ea9ec9fe209e3cc&chksm=83e8d588b49f5c9e87db5b359d024e0ca1f3277db58a7248eac10cde4188fae782d86c683009&scene=21#wechat_redirect)
+- *   [信创始于芯：Arm64体系结构编程与实践](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739584&idx=1&sn=934483d9011f7a43a16a4551076c53a7&chksm=83e8d5e1b49f5cf73a3e5818a63635fdd776c375aad74af7a665ffd1cbb6e1adb3f503e6c337&scene=21#wechat_redirect)
+- *   [ARM v8处理器概述、架构、及技术介绍](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738653&idx=1&sn=dd7265ce3fe259dd52c715b41cfbe99e&chksm=83e8c9bcb49f40aac470a0b08e029627eac9380be9406aad2cf54bcff013c9651b26c742bd4d&scene=21#wechat_redirect)  
+- *   [飞腾系和鲲鹏系：国产Arm架构CPU服务器正在崛起](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738520&idx=1&sn=ad8788ebcdcda9349a6526273f1cbbb3&chksm=83e8c939b49f402fa431ba2bf9a96272cd8565d81684f230096005f2067e8f552e24de2d5b25&scene=21#wechat_redirect)  
+- *   [Fujitsu A64FX：继承SPARC64架构的Arm超级处理器](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736886&idx=1&sn=b03c2219c0c36f62e2eb1473ab3e857c&chksm=83e8ce97b49f47812898bcc949a182095b983fc0ca8fcb7a0275eb6b25d10f1025c5aab5e2ea&scene=21#wechat_redirect)  
+- *   [收藏：从全球超算战略看ARM指令架构在HPC领域的发展](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736880&idx=1&sn=d504e7c6d365d2ac6e8bee43e942a8da&chksm=83e8ce91b49f47871be00311f65092c0e455fb55087dc8d69b3846a8f496fb5877488959e044&scene=21#wechat_redirect)  
+- *   [众多科技巨头涌入ARM，国内研发进展及玩家详解](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650735166&idx=1&sn=3e5e33787ac2a01e8cb6adbaca790397&chksm=83e8c45fb49f4d498f05514d8c1d199303be246ded7e36036025b7707add58c246f52c4d64b5&scene=21#wechat_redirect)  
+- *   [亚马逊最新Arm服务器芯片详解](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650732900&idx=1&sn=4fc485f5c67e03624c546c3e34211697&chksm=83e93f05b49eb6137db05be3485ce7de54c53ec26a6218807f594cd9bc10bb6ab69684c02194&scene=21#wechat_redirect)
+- *   [计算芯片变革：ARM取代x86成为趋势](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650731153&idx=1&sn=14fe9dd5f36753bdecc7ff28193ebe5e&chksm=83e934f0b49ebde6e767277548de1b490731494d864e07f16717192853c0b015a667af32c933&scene=21#wechat_redirect)
+- *   [国内外AI芯片、算力综合对比](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509458&idx=1&sn=48a7c63eda411253f0f0682a8d6a0b6f&chksm=faa25dd8cdd5d4ceaa1a068e2cc74549f6fbb9c44ab99e40c58d5292ff63545719af497e3914&scene=21#wechat_redirect)  
+- *   [华为算力编年史（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509448&idx=1&sn=fda4e35dea46150f4a8257718e390c1a&chksm=faa25dc2cdd5d4d430a557b5f46fe2b95dd175354ab640998959d8dea37922403f59fdbdf828&scene=21#wechat_redirect)  
+- *   [AI算力研究框架（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509385&idx=1&sn=22ed54b57074757a11538bbe112dc29e&chksm=faa25d83cdd5d495464596116ab37230a5aa1c8d387577037b4254d38e3cce31eb305d2bbc8b&scene=21#wechat_redirect)  
+- *   [大模型训练，英伟达Turing、Ampere和Hopper算力分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508159&idx=1&sn=22d1f54197c3f7239a75a514d5f2d6a7&chksm=faa258b5cdd5d1a342ec69a1f7a651241b7bd0ccd7e177bc2e30ef988ec38d2cdc479edb93be&scene=21#wechat_redirect)  
+- *   [AI大语言模型原理、演进及算力测算](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508158&idx=1&sn=560b50436efd9a197b0ff7ce78c64b8f&chksm=faa258b4cdd5d1a2b48bdd5044446f5b599ad1ac0fed6240d3d213b4ca0555db676210a4515d&scene=21#wechat_redirect)
+- *   [大算力模型，HBM、Chiplet和CPO等技术打破技术瓶颈](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507557&idx=1&sn=b4b69bea6ab5b1379484e0416b682f21&chksm=faa2266fcdd5af79d60e95fc699ad1728fd975d2c39f1318bc78e6a823e972fc76d9522d8c62&scene=21#wechat_redirect)  
+- *   [走进芯时代：AI算力GPU行业深度报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507158&idx=1&sn=9f4a370567cb973c021ccc56d61e1406&chksm=faa224dccdd5adca29edbe3ee98e3544db7a827685f9ffc0c5000a6e0e4bcc7291a27e547d0e&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**399**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)

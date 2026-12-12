@@ -1,0 +1,111 @@
+# 删除报告：从_GPT_2_到_GPT_oss_架构进步分析以及它们与_Qwen3_的对比.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/从_GPT_2_到_GPT_oss_架构进步分析以及它们与_Qwen3_的对比.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__GPT_2___GPT_oss___Qwen3__b54d7f59.md
+
+## 统计
+- 原始行数: 487
+- 正则后行数: 399
+- 最终行数: 399
+- 正则删除行数(估算): 46
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 46
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNB6HhGjriaElVVjTlh1G3nmov9TLibScwonqlQtwLiaQms0icg3hmdq05Ww/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNEvE3kmxwTrZanU7krl4cVR8icfFRXTEzic46Bq7HFCufSzg2wu2wsuCg/640?wx_fmt=jpeg&from=appmsg)图 1：两个 gpt-oss 模型并排放置。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYN0FcgsvyxxEpwRqKTYbZw5SWBhkHxzzTRoDmA3XBvrZhK8IakCdIerg/640?wx_fmt=jpeg&from=appmsg)图 2：gpt-oss-20b 和 GPT-2 XL 1.5B 的并排比较。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNof9bC23oIiaanwYsoicSBkO9or4LFG1icuaN8ouxTRN9aIjkEqzaBkBsA/640?wx_fmt=png&from=appmsg)图 3：将 Dropout 应用于注意力得分矩阵的示意图。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNYxcmxHAticQOzg9SriazyErdAkAKflAxkYUNtLibPBx0icPJEgwl2GjibCg/640?wx_fmt=jpeg&from=appmsg)图 4：绝对位置嵌入的说明。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNwGMdvCMGr9oZCF5b5PGpk2sVDD64SHD080hpFOo6F3zB1bbia6ZVuuA/640?wx_fmt=jpeg&from=appmsg)图 5：Swish 和 GELU 激活的比较，它们都是 ReLU 的更平滑版本。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNcNFZ0sp5XYTBdjbcm9VCicmhc5anydOaiap9C5ZFlYWKffichHUQ19vnQ/640?wx_fmt=jpeg&from=appmsg)图 6：Swish 和 GELU 及其门控对应物 SwiGLU 和 GEGLU 的比较。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNn2SSgwcjUwVEwkkUSmbpP8Q2zMHJ7LAfdfvfAq8Op9uKCYjMLZtYgg/640?wx_fmt=jpeg&from=appmsg)图 7：常规前馈模块（顶部）和 SwiGLU 变体（底部）彼此相邻。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYN9UZXeuW9azyXrzmcYaNFeQ9F0crk1QBHG4IOo1R5VrXsx0XpQJRfWg/640?wx_fmt=png&from=appmsg)图 8：前馈模块被混合专家 (MoE) 模块取代。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYN4mribomXYABWgomgXqOm3J1MfogpJk7cKLd3ThicENM2yDXWaApmMkgQ/640?wx_fmt=png&from=appmsg)图 9：MHA 与 GQA 的比较。此处，组大小为 2，其中两个查询共享一个键值对。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNKSzIRbvic6q1pYeDez6erKjtqXFXYrCwa5XAzuAFU7hpFIgiaayUbqVA/640?wx_fmt=jpeg&from=appmsg)图 10：常规注意力（左）和滑动窗口注意力（右）的比较。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNMC7iaDSgokN6ZAjYuGYzfSOWfRVREEPrpB2fJjOXEiaCpqlBAOu2zByQ/640?wx_fmt=jpeg&from=appmsg)图 11：小型线性层的 LayerNorm（左）和 RMSNorm（右）的比较。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNibvoFdicGICcclVicOo3FsibsHlJBmJlhZu9RpPowHlTHHqjCCePMLeVLg/640?wx_fmt=jpeg&from=appmsg)图 12：LayerNorm 和 RMNSorm 的代码实现表明 RMNSorm 在计算上更简单。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNqY3LDylSCw0ApfJZ9T2OC50AXVNZdhPr0tgkZvicNHAiaCyxLicjgjl2A/640?wx_fmt=jpeg&from=appmsg)图 13：并排放置大小相当的 gpt-oss 和 Qwen3 模型。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNhukIaAicicOmZcEhSWV7vZddVAvYhWZM1FtmEicDvYwboGd4Q8Fia0D2Bw/640?wx_fmt=jpeg&from=appmsg)图 14：Qwen3 的变压器块数量是 gpt-oss-20b 的两倍。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNFjl7X1bF3vwzDJq7ia5jibKuqaquHtjdklu0r8IAoiaSMseNJCtRNrRPQ/640?wx_fmt=jpeg&from=appmsg)图 15：来自“DeepSeekMoE：迈向混合专家语言模型中的终极专家专业化”的注释图，https://arxiv.org/abs/2401.06066
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNlpibUccSzaEh0QysbUwlLuUcPhPUsIJQxQwo0h4zefTVSOMIHXc6xTw/640?wx_fmt=jpeg&from=appmsg)图 16：两个 gpt-oss 架构并排放置，其中较大的 120B 模型仅扩展了 Transformer 块的数量和专家的数量。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYN2hxqbE2lCvIMd8EsP07GhpwbxuDwdSCcS8icAkuC38woib2lsUxKMAnQ/640?wx_fmt=jpeg&from=appmsg)图 17：不同 Qwen3 型号的架构差异。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNzkNCfH38icicqCmtniaAhgAq3M3TUOej5L2bP1oNv8BhbOeQu3uVb8yGw/640?wx_fmt=jpeg&from=appmsg)图 18：GPT-OSS 模型在注意层中使用了偏差单元。代码示例请见此处。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNBHgFCj7FIzyMIjzlKSJCwBfHT1H5o2f6LrFWRmibChEWecfYlcd6bVQ/640?wx_fmt=jpeg&from=appmsg)图 19：来自https://arxiv.org/pdf/2302.08626的表格，显示了使用和不使用偏差单元从头开始训练模型时的平均测试损失。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNcsedK6FIzoNUUuOSPXCLWTWoKKlPOIQVsDwRbIwwNaBVeUyJ6FMThA/640?wx_fmt=jpeg&from=appmsg)图 20：gpt-oss 中注意力池的使用；基于此处的Hugging Face 代码。
+- ### 
+- ### 
+- > 
+- > 
+- > 
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNpGfjicFiaIr7XXibznYXBibgz76RcmxUwHUbmBCFyrULfLe7mCVwk3pdhA/640?wx_fmt=jpeg&from=appmsg)图21：不同推理力度下GPT-OSS模型的响应长度和质量（模型卡中的注释图）
+- ### 
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNoJxoyLicRrZq7Wg5vkW8Rd27SFMPJpcgvwPwKsndYjGRJWjdUdLyWibA/640?wx_fmt=png&from=appmsg)图 22： LM Arena 排行榜当前视图（截至 2025 年 8 月 8 日）
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNaFwRVGXcoqHWIYzQWKYZv21bCJTcfqqKLSD1En9KxRW5mR097CfzZA/640?wx_fmt=png&from=appmsg)图 23：主要基准测试图表来自官方 gpt-oss公告帖。“无工具” gpt-oss-120b 数据取自官方模型卡论文，Qwen3 数字取自官方Qwen3 存储库。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNxMCKIBia8wSjMFfRTW4iaHI2tWmQqjhiagbsZHekCaYXXZcSVsIeeFNzQ/640?wx_fmt=jpeg&from=appmsg)图 24：主要基准图表来自 GPT-5 官方公告帖。gpt-oss 数据取自官方模型卡论文和公告帖，Qwen3 数字取自官方Qwen3-Coder 存储库。
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNB6HhGjriaElVVjTlh1G3nmov9TLibScwonqlQtwLiaQms0icg3hmdq05Ww/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNEvE3kmxwTrZanU7krl4cVR8icfFRXTEzic46Bq7HFCufSzg2wu2wsuCg/640?wx_fmt=jpeg&from=appmsg)图 1：两个 gpt-oss 模型并排放置。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYN0FcgsvyxxEpwRqKTYbZw5SWBhkHxzzTRoDmA3XBvrZhK8IakCdIerg/640?wx_fmt=jpeg&from=appmsg)图 2：gpt-oss-20b 和 GPT-2 XL 1.5B 的并排比较。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNof9bC23oIiaanwYsoicSBkO9or4LFG1icuaN8ouxTRN9aIjkEqzaBkBsA/640?wx_fmt=png&from=appmsg)图 3：将 Dropout 应用于注意力得分矩阵的示意图。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNYxcmxHAticQOzg9SriazyErdAkAKflAxkYUNtLibPBx0icPJEgwl2GjibCg/640?wx_fmt=jpeg&from=appmsg)图 4：绝对位置嵌入的说明。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNwGMdvCMGr9oZCF5b5PGpk2sVDD64SHD080hpFOo6F3zB1bbia6ZVuuA/640?wx_fmt=jpeg&from=appmsg)图 5：Swish 和 GELU 激活的比较，它们都是 ReLU 的更平滑版本。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNcNFZ0sp5XYTBdjbcm9VCicmhc5anydOaiap9C5ZFlYWKffichHUQ19vnQ/640?wx_fmt=jpeg&from=appmsg)图 6：Swish 和 GELU 及其门控对应物 SwiGLU 和 GEGLU 的比较。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNn2SSgwcjUwVEwkkUSmbpP8Q2zMHJ7LAfdfvfAq8Op9uKCYjMLZtYgg/640?wx_fmt=jpeg&from=appmsg)图 7：常规前馈模块（顶部）和 SwiGLU 变体（底部）彼此相邻。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYN9UZXeuW9azyXrzmcYaNFeQ9F0crk1QBHG4IOo1R5VrXsx0XpQJRfWg/640?wx_fmt=png&from=appmsg)图 8：前馈模块被混合专家 (MoE) 模块取代。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYN4mribomXYABWgomgXqOm3J1MfogpJk7cKLd3ThicENM2yDXWaApmMkgQ/640?wx_fmt=png&from=appmsg)图 9：MHA 与 GQA 的比较。此处，组大小为 2，其中两个查询共享一个键值对。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNKSzIRbvic6q1pYeDez6erKjtqXFXYrCwa5XAzuAFU7hpFIgiaayUbqVA/640?wx_fmt=jpeg&from=appmsg)图 10：常规注意力（左）和滑动窗口注意力（右）的比较。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNMC7iaDSgokN6ZAjYuGYzfSOWfRVREEPrpB2fJjOXEiaCpqlBAOu2zByQ/640?wx_fmt=jpeg&from=appmsg)图 11：小型线性层的 LayerNorm（左）和 RMSNorm（右）的比较。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNibvoFdicGICcclVicOo3FsibsHlJBmJlhZu9RpPowHlTHHqjCCePMLeVLg/640?wx_fmt=jpeg&from=appmsg)图 12：LayerNorm 和 RMNSorm 的代码实现表明 RMNSorm 在计算上更简单。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNqY3LDylSCw0ApfJZ9T2OC50AXVNZdhPr0tgkZvicNHAiaCyxLicjgjl2A/640?wx_fmt=jpeg&from=appmsg)图 13：并排放置大小相当的 gpt-oss 和 Qwen3 模型。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNhukIaAicicOmZcEhSWV7vZddVAvYhWZM1FtmEicDvYwboGd4Q8Fia0D2Bw/640?wx_fmt=jpeg&from=appmsg)图 14：Qwen3 的变压器块数量是 gpt-oss-20b 的两倍。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNFjl7X1bF3vwzDJq7ia5jibKuqaquHtjdklu0r8IAoiaSMseNJCtRNrRPQ/640?wx_fmt=jpeg&from=appmsg)图 15：来自“DeepSeekMoE：迈向混合专家语言模型中的终极专家专业化”的注释图，https://arxiv.org/abs/2401.06066
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNlpibUccSzaEh0QysbUwlLuUcPhPUsIJQxQwo0h4zefTVSOMIHXc6xTw/640?wx_fmt=jpeg&from=appmsg)图 16：两个 gpt-oss 架构并排放置，其中较大的 120B 模型仅扩展了 Transformer 块的数量和专家的数量。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYN2hxqbE2lCvIMd8EsP07GhpwbxuDwdSCcS8icAkuC38woib2lsUxKMAnQ/640?wx_fmt=jpeg&from=appmsg)图 17：不同 Qwen3 型号的架构差异。
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNzkNCfH38icicqCmtniaAhgAq3M3TUOej5L2bP1oNv8BhbOeQu3uVb8yGw/640?wx_fmt=jpeg&from=appmsg)图 18：GPT-OSS 模型在注意层中使用了偏差单元。代码示例请见此处。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNBHgFCj7FIzyMIjzlKSJCwBfHT1H5o2f6LrFWRmibChEWecfYlcd6bVQ/640?wx_fmt=jpeg&from=appmsg)图 19：来自https://arxiv.org/pdf/2302.08626的表格，显示了使用和不使用偏差单元从头开始训练模型时的平均测试损失。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNcsedK6FIzoNUUuOSPXCLWTWoKKlPOIQVsDwRbIwwNaBVeUyJ6FMThA/640?wx_fmt=jpeg&from=appmsg)图 20：gpt-oss 中注意力池的使用；基于此处的Hugging Face 代码。
+- ### 
+- ### 
+- > 
+- > 
+- > 
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNpGfjicFiaIr7XXibznYXBibgz76RcmxUwHUbmBCFyrULfLe7mCVwk3pdhA/640?wx_fmt=jpeg&from=appmsg)图21：不同推理力度下GPT-OSS模型的响应长度和质量（模型卡中的注释图）
+- ### 
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNoJxoyLicRrZq7Wg5vkW8Rd27SFMPJpcgvwPwKsndYjGRJWjdUdLyWibA/640?wx_fmt=png&from=appmsg)图 22： LM Arena 排行榜当前视图（截至 2025 年 8 月 8 日）
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNaFwRVGXcoqHWIYzQWKYZv21bCJTcfqqKLSD1En9KxRW5mR097CfzZA/640?wx_fmt=png&from=appmsg)图 23：主要基准测试图表来自官方 gpt-oss公告帖。“无工具” gpt-oss-120b 数据取自官方模型卡论文，Qwen3 数字取自官方Qwen3 存储库。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKQ9rjlpjh8XKibKjlavdHYNxMCKIBia8wSjMFfRTW4iaHI2tWmQqjhiagbsZHekCaYXXZcSVsIeeFNzQ/640?wx_fmt=jpeg&from=appmsg)图 24：主要基准图表来自 GPT-5 官方公告帖。gpt-oss 数据取自官方模型卡论文和公告帖，Qwen3 数字取自官方Qwen3-Coder 存储库。

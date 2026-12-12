@@ -1,0 +1,129 @@
+{
+  "status": "ok",
+  "doc_id": "57fb74e10616",
+  "content_hash": "57fb74e10616d8d2e8d5e04828aba5c7e264cf265f58dfddfd8c99264b8378c8",
+  "source_folder": "documents/研报/碳经济-深入剖析燃料电池人工智能数据中心机遇-Carbonomics_ Deep dive into the fuel cell AI data center opportunity",
+  "source_files": {
+    "md": "documents/研报/碳经济-深入剖析燃料电池人工智能数据中心机遇-Carbonomics_ Deep dive into the fuel cell AI data center opportunity/碳经济-深入剖析燃料电池人工智能数据中心机遇-Carbonomics_ Deep dive into the fuel cell AI data center opportunity.md",
+    "content_list": "documents/研报/碳经济-深入剖析燃料电池人工智能数据中心机遇-Carbonomics_ Deep dive into the fuel cell AI data center opportunity/碳经济-深入剖析燃料电池人工智能数据中心机遇-Carbonomics_ Deep dive into the fuel cell AI data center opportunity+内容列表.json",
+    "layout": "documents/研报/碳经济-深入剖析燃料电池人工智能数据中心机遇-Carbonomics_ Deep dive into the fuel cell AI data center opportunity/碳经济-深入剖析燃料电池人工智能数据中心机遇-Carbonomics_ Deep dive into the fuel cell AI data center opportunity+布局.json",
+    "model": "documents/研报/碳经济-深入剖析燃料电池人工智能数据中心机遇-Carbonomics_ Deep dive into the fuel cell AI data center opportunity/e07187d4-3b2c-41eb-a46b-85bf26d8d877_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "CARBONOMICS: Deep dive into the fuel cell AI data center opportunity",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "31 October 2025",
+  "publish_date_iso": "2025-10-31T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1761868800,
+  "ingest_time": 1771156192,
+  "doc_type": "Market Data",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 38,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 205,
+      "header": 115,
+      "footer": 38,
+      "image": 58,
+      "page_number": 37,
+      "table": 9,
+      "list": 4
+    },
+    "table_count": 9,
+    "image_count": 58,
+    "text_count": 205,
+    "list_count": 4
+  },
+  "tickers": [
+    "AEP",
+    "AMP",
+    "AMZN",
+    "CSCO",
+    "EQIX",
+    "GEV",
+    "GS",
+    "INTC",
+    "LH",
+    "MSFT",
+    "ORCL"
+  ],
+  "primary_ticker": "GS",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "capacity",
+    "shortage",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "GEV"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

@@ -1,0 +1,261 @@
+# 删除报告：MI300X_与_H100_与_H200_基准测试_训练___CUDA_护城河依然存在.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/MI300X_与_H100_与_H200_基准测试_训练___CUDA_护城河依然存在.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__MI300X___H100___H200_______CUDA__55ad275b.md
+
+## 统计
+- 原始行数: 666
+- 正则后行数: 466
+- 最终行数: 466
+- 正则删除行数(估算): 141
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 141
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm6pLEPfpE6KEq1hLMjDS9xpSibmosHibjZ5Bryxr1ZOEhPy6GicddsSTtg/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm2t40rVPp0tDt4MUseYUR1EpJibflxofIaTEtZvxYIk7nHbLBGvsbRjA/640?wx_fmt=png&from=appmsg)
+- SemiAnalysis 花了五个月时间才弄清 MI300X 的真正原因。理论上，MI300X 在规格和总拥有成本 (TCO) 方面应该比 Nvidia 的 H100 和 H200 具有巨大优势。然而，实际情况是，下面给出的纸面规格并不代表在实际环境中可以预期的性能。如果 AMD 能够用这款内存实现低于市场预期的性能，它将成为市场上非常强大的竞争对手。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmEef4Qk3gPr8xEeQHlOd47lEFNuc6P1jlXwyOvndR99aeWcibwLZRgzQ/640?wx_fmt=jpeg&from=appmsg)
+- 今天，我们将介绍我们与 NVIDIA 和 AMD 合作对 MI300X、H100 和 H200 进行独立分析和以培训为重点的基准测试的五个月历程。我们将详细概述我们运行的众多低级基准测试，请参阅目录以了解摘要。此外，我们将比较 Nvidia 和 AMD GPU 的总拥有成本并考虑性能。最终，我们所做的大部分工作是公开向 AMD 提供全面的公开建议，告诉他们需要做些什么才能保持竞争力并在提交和消除错误五个月后修复他们的软件问题。这不仅仅是因为它的软件不成熟，他们需要改变他们的开发方式。 
+- 我们与 Nvidia 和 AMD 分享了 GEMM 基准测试和单节点训练的基准测试源代码和中间测试结果，并召开电话会议和进行讨论以征求反馈意见并实施基准测试的改进，我们还与 AMD 合作实施了软件堆栈的错误修复。 
+- 我们进行这种高度迭代的交互的目的是确保我们的测试能够对真实用户的体验做出公正的评估。 
+- 我们最初计划在几个月前发布这篇文章，但想花更多时间与 AMD 团队交流并探讨可能的修复或开发工作。我们花了相当多的时间来识别和修复 AMD 软件错误，以便让 AMD 有机会展示不受 AMD 软件堆栈错误阻碍的 MI300X，而不是只展示开箱即用的性能问题。为了给人留下一个公平的印象，我们还解释了为实现这一目标所进行的大量调整和错误消除工作。我们认为这种方法为用户提供了尽可能高的透明度。  
+- 如果 Lisa Su 和 AMD 领导层加倍投资，专注于软件和测试堆栈，他们就有机会在培训方面与 Nvidia 竞争。我们认为 AMD 的工程师非常有能力，正在尽最大努力推进 AMD 生态系统——事实上，这些工程师以错误修复、配置帮助和自定义图像的形式提供的支持改善了我们从 MI300X 获得的结果。 
+- 为了将我们的基准测试流程推向尾声，我们于 2024 年 11 月 15 日向Nvidia 和 AMD 发送了大部分主要 GEMM 和单节点基准测试代码和结果的草稿，以供评论、验证和微调。我们要求在 11 月 25 日之前提交任何最终评论、修复、反馈和任何性能改进。我们设定这个时间范围是为了明确测试结果，以便有时间撰写深入的分析和评论，并进行多轮内部和外部审查，所有这些步骤可能需要不定且通常无法预知的时间，通常需要 2-4 周。 
+- 几天前，在我们通知他们已确认文章发布日期为 12 月 20 日之后， AMD 要求我们推迟发布，以包含基于 AMD 开发人员分支上的测试版 WIP 开发版本的结果。我们对 Nvidia 的所有基准测试都是在公开可用的稳定版本上进行的。本着透明和公平的精神，我们将这些结果以及更新的测试工具结果作为原始 11 月 25 日截止 图像和最新的公开可用软件包括在内。但是，我们认为解释结果的正确方法是查看 AMD/Nvidia 软件的公开稳定版本的性能。 
+- 我们非常感谢 AMD 和 Nvidia 在整个过程中提供的技术支持，但我们在发布结果时保持独立性。我们要大声感谢我们的 AMD 合作伙伴 Anush Elangovan（AMD 人工智能副总裁）、Hui Liu 以及数十位出色的 AMD 首席/高级工程师、AMD 工程副总裁、AMD 工程研究员、AMD 工程 CVP 和 AMD 工程总监、AMD 软件库负责人，感谢他们分类和修复了我们的各种错误报告。在 Nvidia 方面，我们感谢 Kedar Potdar、Ian Buck、Sylvain Jeaugey 和 NVIDIA 的 NCCL 团队提供的出色支持。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmjQpic0sTN2cD8jROPBDfr5u7WibGe0tp15OibLBxftwk1fblP97oz6tyA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 7.  与 H100/H200 相比，MI300X 的总拥有成本 (TCO) 较低，但使用 AMD 软件的公共稳定版本时，MI300X 的每 TCO 训练性能更高。如果使用 AMD 软件的定制开发版本，情况就会发生变化。 
+- 7.  不要再期望最终用户使用 PYTORCH\_TUNABLE\_OPS，这是一个原型错误功能，并且不尊重最终用户的时间，因为每次最终用户想要对其代码进行任何更改时，最终用户都需要大约 1 小时进行调整。 
+- MI300X 于 2023 年底推出，具有一组令人兴奋的纸面规格——具有 1,307 TFLOP/s 的 FP16 计算能力（比 H100 的 989 TFLOP/s 更强）、5.3 TB/s 的内存带宽和 192GB 的 HBM3、3.35 TB/s 的内存带宽和 80GB 的 HBM3。这些规格超过了 H200，而 H200 本身实际上是 H100 的内存规格升级版，可提供 4.8TB/s 的内存带宽和 141GB 的 HBM3e。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmEef4Qk3gPr8xEeQHlOd47lEFNuc6P1jlXwyOvndR99aeWcibwLZRgzQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmVeEiaEias8hsaMpfBibfMDN6L3NwstXZKSgdana3XNyD1ic2BHicC9yrsBA/640?wx_fmt=jpeg&from=appmsg)
+- 来源：  SemiAnalysis AI TCO 模型
+- 之前乐观的推理就像从杂志上购买某种车型，而没有试驾或征求该车型车主的反馈或阅读任何评论。但不用担心——SemiAnalysis 已经对 MI300X、H100 和 H200 进行了大规模测试，并且可以说明为什么 AMD 当前的软件堆栈问题决定性地推翻了这种推理。 
+- 基于 Transformer 的架构（例如 ChatGPT、Llama 等）中的大多数 FLOPS 都用于矩阵乘法，也称为 GEMM。因此，  **GEMM 性能可以很好地衡量前沿 Transformer（例如 ChatGPT、Llama、Claude、Grok 等）在硬件上的训练效果**。 
+- GEMM 采用两个输入矩阵，矩阵 A 和矩阵 B，其中矩阵 A 的形状为 (M, K)，有 M 行和 K 列，矩阵 B 的形状为 (K,N)，以产生形状为 (M,N) 的输出矩阵。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmic0yaAr8sRBCLFbNLHGMrO577Wq9t5fbc8rX9xwTyDV4K0xj68DfqAw/640?wx_fmt=png&from=appmsg)
+- 来源：Nvidia
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmwyxCLLtMSAwibqYUDEGib9PNDZAJ1oqauVujhLMsxppe6SZiaicjia9drPg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 下面，我们测试了以下真实世界的形状，形式为 (M,N,K)——将维度为 (M,K) 和 (K,N) 的矩阵相乘的缩写。 
+- 对于 BF16，我们可以看到 H100 和 H200 实现了大约 720 TFLOP/s，而其市场宣传为 989.5 TFLOP/s，而 MI300X 仅达到了 ~620 TFLOP/s，而其市场宣传为 1,307 TFLOP/s。 
+- 这意味着，尽管 MI300X 的市场 BF16 TFLOP/s 更高，但它比 H100 和 H200 慢 14%。AMD 的这个结果使用了由 AMD 首席工程师手工制作的自定义 docker 镜像，但性能仍然比 Nvidia 的 GPU 慢。对于我们对 MI300X 的开箱即用测试，TFLOP/s 吞吐量甚至比这还慢！除了自定义镜像之外，AMD 还要求用户设置许多默认情况下未设置的环境标志才能达到这些性能结果。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm6O3YFiaDia0gKUxdwcuus6hwc81qHKlWjGiaNdTrA2qrTkwRZyrs0zH3g/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 不幸的是，FP8 的情况更糟。H100/H200 实现了约 1,280 TFLOP/s，而市场宣传的为 1979 TFLOP/s。相比之下，MI300X 仅达到约 990 TFLOP/s。因此，对于 FP8，MI300X 比 H100 慢 22%。这是因为两个输入都是 e4m3 FP8（即 4 个指数位和 3 个尾数位）数据类型。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmdb5Mkp9icbE4PkcdY7c1EEVj2n0gRtPhWfs92Xgicjy9LIhHiaw6dibKSw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 这是一个奇怪的错误，因为 torch.matmul 和 F.Linear 都是硬件供应商 GEMM 库的包装器，因此它们应该达到相同的性能水平。F.Linear 尤其重要，因为这是 PyTorch 中大多数最终用户启动 GEMM 内核的方式。 
+- 当我们五个月前开始测试 AMD 时，公开的 AMD PyTorch 仍然存在此错误。根本原因是 AMD 实际上有两个不同的底层 GEMM 库，rocBLAS 和 hipBLASLt，其中 HipBLASLt 针对 MI300X 进行了更多优化。错误在于 torch.matmul 使用优化的 hipBLASLt，但 AMD 默认没有更改 F.Linear，让它使用未优化的 rocBLAS 库。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmqUL7LZzyRjTichbVSDMz5aqhuCApP5q5H73JWeZ01faicCUKvwPN2Irg/640?wx_fmt=png&from=appmsg)
+- 来源：  SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmdWeLC733IeibR4bAkRjZ5ZCteU2rZr2BZiant4Au146zGwia3zRuf8FXg/640?wx_fmt=png&from=appmsg)
+- 来源：Stas Bekman
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmERBELS4GctchPMKPYgiaW1RhU1KwiaPvRXXweYDxOcqiaozKHWvhCJTgg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmquMkCiciclx7hxAM8BySk0PH7uOYqVXfIicWXvmV12xR0ABcenSDUDx2Q/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmoXAgKutzmSaBbShodzpDiaR1o4xKKIibu9mPM4eVPSciaw48sesawreEw/640?wx_fmt=png&from=appmsg)
+- 来源：  SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm1EQHfZwNAdXMBDgCl1V6Nm7iajU6GPBOURWs7F8GKQPbicXVUTVs0tbA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、AMD
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmTWrxdXRQemnYehUWD6m14yGvApwmvVyJCWjeoG9olQh2ia1Plekuib3w/640?wx_fmt=png&from=appmsg)
+- 来源：Nvidia
+- 令人欣喜的是，Nvidia 的 Docker 镜像包含分析和调试所需的全套开发工具，如 Nsight Compute 和 Nsight Systems。相比之下，AMD 并未提供开箱即用的 OmniTrace 开发工具。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmytOSlGgEh7CP5lQ7xhhEJBuRK66mD2TLJLFC8Ukysib1Tea5YedtpnA/640?wx_fmt=png&from=appmsg)
+- 来源：Nvidia
+-  此外， AMD 开发版本 没有通过 PyTorch 原生用户友好的 torch.scaled\_dot\_product\_attention API 使用 Flash Attention，而是导入了另一个库（也是开发分支）注意力实现。我们看到更多用户通过 PyTorch 原生torch.scaled\_dot\_product\_attention  API 使用 Flash Attention，因为它更加用户友好并且捆绑到开箱即用的 PyTorch 中。 甚至 AMD 自己的公开文档也建议通过 torch.scaled\_dot\_product\_attention API 使用 Flash Attention。我们希望这些内核能够合并到 PyTorch flash 注意力中，而不是让最终用户安装单独的库，花费数小时的时间来构建。这不是一种用户友好的体验。此外，AMD 必须支持 FlexAttention，因为它已迅速成为业界的首选。 
+- 话虽如此，我们还是将这些开发版本结果纳入其中，因为它可以预示 AMD 公共稳定版本软件在 1-2 个季度后的发展情况。然而，与此同时，在竞争中，从现在起 1-2 个季度后，Nvidia Blackwell 将得到广泛部署，而 AMD MI355X 要到 2025 年下半年才会开始出货。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmqV4OKers6O4HFuSNeiamS5UvkQE4R5kJDQMPybh5BseKTWnOHjUrnog/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm1EQHfZwNAdXMBDgCl1V6Nm7iajU6GPBOURWs7F8GKQPbicXVUTVs0tbA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、AMD
+- 另外，许多 AI 从业者表示，他们不使用 Megatron、NeMo 或 3D Parallelism，因为这些库的复杂性很高，而且缺乏灵活性，其僵化性和复杂性使得它们无法用于 ML 研究。请注意，就 3D Parallelism 而言，Nvidia 和 AMD 都将获得更高的性能，前提是他们的软件堆栈可以正常工作，这对 AMD 来说是一个很大的假设。AMD Megatron 是 Nvidia Megatron 的一个分支，评分不到 10 颗星，这意味着它可能没有得到很好的测试。提交错误报告需要 **额外几个月的时间** 才能让 AMD Megatron 为简单模型工作。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm5RGzibn2NIJ9K6c5Z7mX60Q2cM9FaujwDdtAZCzFhyfh9r7t36qvh4A/640?wx_fmt=png&from=appmsg)
+- 来源：Imgur
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm32ibaicYIrb2hJ05XnqFZrO8nojeKiawg4sOnhffYEBqFhibzEqQIAibN2Q/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 对于 12 月 21 日MI300X 内部 WIP 开发分支版本，我们仍然发现它在 GPT 1.5B 上的表现不如 H100/H200。此外，它在 Mistral 7B 上的 H100 上的表现略差。对于 Llama3 8B 和 Llama3 70B Proxy，12 月 21 日MI300X  WIP 开发版本的表现优于 H100/H200，但请注意，这是由于 MI300X WIP 开发使用了 AMD 工程师的开发分支，而该分支甚至尚未合并到 AMD 主分支。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmOKadaRzcaO0NXrlFQvpChqlj6Uxene1MGQsSMv1ibTPdJNu5Qnl9pzw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmEwaelwNW3zMqAbqnOVy6AINcO9bIewQibnOVCLRPAuTojeaicZiaCglkg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmJBKIvNdlbWIiaphJFNiaGjhh4R1Uyb4bVJicCT2xSfQEe4rE5P0icfpiaJQ/640?wx_fmt=png&from=appmsg)
+- 来源：  SemiAnalysis
+- 为了让 AMD 训练顺利运行，用户需要使用 PYTORCH\_TUNABLE\_OPS，这是一个 AMD 特定的原型标志，供最终用户调整 GEMM。由于这是一个原型功能（即不稳定），过去该功能出现了很多错误，包括但不限于 段错误、HBM 内存泄漏，以及一大堆  其他 问题 ，例如许多 单元测试被禁用。这些已知的可调操作错误现已修复，但可能还有更多未知的 AMD 软件错误。 
+- 此外，即使用户没有遇到任何错误，因此这个原型 AMD 标志的运行路径很清晰，用户仍然需要 1-2 小时来调整任何现代 LLM 模型。虽然这些 GEMM 可以由最终用户缓存，但对最终用户代码的任何微小更改都会导致用户需要再花 1-2 小时进行调整。可以想象，这会减慢 ML 科学家在尝试进行模型研发和消融实验时的迭代周期速度。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmeX7b5a8A82oq1A9QEp1IbxOgapy4hhiafN83LEDulqTb1h60pKpMRAQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm154RrcXHVXGT2vqCJFNibJ5HOP8wvrvaY49dRnZWHmJgSqVZicqwnsog/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 我们将展示 Nvidia H100/H200 和 AMD MI300 的纵向扩展和横向扩展网络的基准测试。我们将测试的集合是 Frontier LLM 训练中使用的主要集合：all\_reduce、all\_gather、reduce\_scatter 和 all to all。All Reduce 用于数据并行和张量并行，All Gather 用于 ZeRO/FSDP 并行（以及张量并行），Reduce Scatter 用于 ZeRO/FSDP 并行。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmic7iaUCic0KiapmttKNQWDx0JibonJZvHKqt39yau0ic5IhmA3iaWaYbVhQNg/640?wx_fmt=png&from=appmsg)
+- 来源：DeepSpeed
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmnYgyIdMrTTicRdNsicYuaguWqjgp2gIsKELpABsCU8pXFjVz5pWqSyTA/640?wx_fmt=png&from=appmsg)
+- 来源：Meta
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmDpU7AJaAqNbubzfsZTEYgeyBqPQ5pHa3fkVkHw1au6VuJpjmhyZemA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmmyvUmfHLEP11CI4Bx6bdjWwVouibPr5kS6zF7RPzVOPUPvf6SSSq47Q/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmv09hkfR5sicjcw8kW3o57gr5Qd8M50pRzbWpgF5oh82QmrQPSmtiaLeQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm5kuDORicDUxAd2OSKINaibfPyr4noOBwsEP0QiaEgwj2iaTKWUS9u99uwg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 要重现此测试，您可以使用我们开发的开源 ClusterMax-NCCL/RCCL 基准测试，只需一行 Bash 即可轻松运行。ClusterMax 是我们即将推出的评估定量性能和定性用户体验，用于对 H100/B200/GB200/MI300X Neocloud 集群进行排名。敬请期待我们即将推出的 _“ClusterMax Neocloud 评估 | 如何租用 GPU”_ 文章。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmhLPJiaGu4ynEgyIwenjZrRvtf3NPGkLZIL7M2hJdQEMeUHYiclydSqgQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 在 Nvidia 的 H100/H200 和 MI300X 上，每个 GPU 都使用 400G 网络接口卡 (NIC) 通过横向扩展网络连接到其他节点，每个 GPU 都直接连接。H100/H200 参考设计通常使用 ConnectX-7 NIC 实现 InfiniBand NDR 或使用 BlueField-3 实现 Spectrum-X 以太网。Spectrum-X 是 NVIDIA 专为 AI 工作负载打造的定制以太网解决方案。在 MI300X 上，参考设计建议使用带有 Broadcom Thor-2 NIC 的 RoCEv2 以太网。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmI8YB3fPxTlJC1YullhFH5j8eRhlKFdFEqR0s2LyOLYgPOo7ZULac3Q/640?wx_fmt=png&from=appmsg)
+- 来源：Nvidia
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmlyEY55YXNatVg1YgG6C4x15XzwiazKIxMmxpzGE19yj0qibeXLqfjviaw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 正如 Nvidia 的 NVLink 为其扩展网络提供 NVLS 一样，Nvidia 的 H100/H200 InfiniBand 扩展网络也提供 InfiniBand SHARP 网络内缩减功能，这也是 Nvidia 独有的功能。AMD 没有针对 MI300X 的类似产品。InfiniBand SHARP 的工作原理与 NVLink SHARP 网络内缩减类似，因为它们都提供了一种减少通过网络的流量的方法，对于 InfiniBand SHARP，缩减是在 Quantum-2 InfiniBand 交换机内部进行的。 
+- 下面我们展示了 32 GPU 全部减少的集体测试。您可以看到，与普通 InfiniBand H100 和启用 SHARP 的 InfiniBand H100 相比，MI300X RoCEv2 排名垫底。简而言之，全减少性能不佳会导致横向扩展训练不佳。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmAsic5KBz945jjjd6kFcvkgYeYaUdFUw9SCbAydfNe05PcIYicThmDTNg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 如果扩展（即增加）参与集体的 GPU 数量，MI300X 的性能会下降。可以想象，现代前沿训练是在至少 100,000 个 GPU 的集群上进行的。与 InfiniBand Non-SHARP 的基线相比，MI300X RoCEv2 对于所有 16MiB 到 256MiB 的实际消息大小的运行速度只有后者的一半。如下图所示，由于 Spectrum-X 与 NCCL 集体库的垂直集成以及其良好的拥塞控制和自适应路由的使用，Nvidia Spectrum-X 以太网性能非常接近 InfiniBand Non-SHARP 的性能。AMD 正试图在明年与即将推出的支持超级以太网的 Pollara 400G NIC 进行垂直整合，希望能够与 Nvidia 竞争。与往常一样，Nvidia 不会停滞不前，到明年年底，它将准备投入生产 800G ConnectX-8 NIC，该 NIC 的线路速率是 AMD Pollara NIC 的两倍。 
+- 这与 Nvidia 的 NCCL 团队形成了鲜明对比，该团队可以使用 Nvidia 的 11,000 H100 内部 EOS 集群的研发资源。此外，Nvidia 还拥有 Sylvain Jeaugey，他是集体通信方面的主题专家。Nvidia 还有很多其他世界级的集体专家，不幸的是，由于薪酬和资源吸引力较小，AMD 在很大程度上未能吸引集体库人才——而 Nvidia 的工程师则不同，由于 RSU 价值的升值，工程师年薪超过 100 万美元的情况并不罕见。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm3cnANaj2NKZSqkbTJtPZICiaaPTPIEbOfXbkLwxVn0niagk34MrcOOHw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 对于所有收集、所有到所有和减少散射集合，MI300X 比 InfiniBand 慢 2-4 倍。不幸的是，我们无法访问 Spectrum-X 或 InfiniBand SHARP 基准数据，用于所有收集或减少散射。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmBd3G3cGIroSxWIuIJygkl6jVdqHQhC9I6vUHKwL9PRp8ibmLWWiaKKPA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm2HbBrqQbgFQmcga7v7SWGwFnakP2X3YMkyBxkMCYIu0Ql5Juk7w9ug/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmP5Unlz1hvPgd4nVeiaJBHbWl9p1Vw7cwPc2c8awiacYpbLAWzJRmxkKQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmWbibsqnLYNQEqia1lN06tzMpBbaCCYsLv1DLDaicvAlAZGNuxwwJhQ4eQ/640?wx_fmt=png&from=appmsg)
+- 来源：  SemiAnalysis
+- 由于内部测试不佳（即“内部测试”）以及 AMD 缺乏自动化测试，MI300 无法开箱即用，需要大量的工作和调整。2024 年 11 月，在 AMD 的“Advancing AI”上，AMD 的 AI 高级副总裁 表示，AMD 内部每晚都会运行超过 20 万次测试。然而，这似乎并没有改善我们遇到的许多 AMD 软件错误，我们怀疑 AMD 是否进行了适当的 CI/CD 测试，包括适当的性能回归或功能和收敛/数值测试。我们将在这里概述几个示例，让读者了解我们遇到的 AMD 软件错误的性质，以及我们为什么认为它们非常妨碍 AMD 的良好用户体验。 
+- 尽管 AMD 自己的文档建议使用 PyTorch 原生 Flash Attention，但今年夏天的几个月里，AMD 的 PyTorch 原生 Flash Attention 内核的运行速度不到 20 TFLOP/s，这意味着现代 CPU 计算注意后向层的 _速度比 MI300X GPU 快_。有一段时间，基本上所有在 MI300X 上使用 PyTorch 进行的 Transformer/GPT 模型训练都以乌龟的速度运行。AMD 内部没有人注意到这一点，直到在深度 PyTorch/Perfetto 分析之后提交了一份错误报告，该报告显示后向传递（紫色/棕色内核）比前向传递（深绿色部分）花费的时间远远多。正常情况下，后向部分所花费的时间应该只是前向传递的约 2 倍（如果使用激活检查点，则略多一些）。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmRHr4WdkKYEHWGJ44zRWCZV4oJAbx5zf12B0YI8h0SNibY7JC6ZaychQ/640?wx_fmt=png&from=appmsg)
+- ...(其余 21 行省略)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm6pLEPfpE6KEq1hLMjDS9xpSibmosHibjZ5Bryxr1ZOEhPy6GicddsSTtg/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm2t40rVPp0tDt4MUseYUR1EpJibflxofIaTEtZvxYIk7nHbLBGvsbRjA/640?wx_fmt=png&from=appmsg)
+- SemiAnalysis 花了五个月时间才弄清 MI300X 的真正原因。理论上，MI300X 在规格和总拥有成本 (TCO) 方面应该比 Nvidia 的 H100 和 H200 具有巨大优势。然而，实际情况是，下面给出的纸面规格并不代表在实际环境中可以预期的性能。如果 AMD 能够用这款内存实现低于市场预期的性能，它将成为市场上非常强大的竞争对手。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmEef4Qk3gPr8xEeQHlOd47lEFNuc6P1jlXwyOvndR99aeWcibwLZRgzQ/640?wx_fmt=jpeg&from=appmsg)
+- 今天，我们将介绍我们与 NVIDIA 和 AMD 合作对 MI300X、H100 和 H200 进行独立分析和以培训为重点的基准测试的五个月历程。我们将详细概述我们运行的众多低级基准测试，请参阅目录以了解摘要。此外，我们将比较 Nvidia 和 AMD GPU 的总拥有成本并考虑性能。最终，我们所做的大部分工作是公开向 AMD 提供全面的公开建议，告诉他们需要做些什么才能保持竞争力并在提交和消除错误五个月后修复他们的软件问题。这不仅仅是因为它的软件不成熟，他们需要改变他们的开发方式。 
+- 我们与 Nvidia 和 AMD 分享了 GEMM 基准测试和单节点训练的基准测试源代码和中间测试结果，并召开电话会议和进行讨论以征求反馈意见并实施基准测试的改进，我们还与 AMD 合作实施了软件堆栈的错误修复。 
+- 我们进行这种高度迭代的交互的目的是确保我们的测试能够对真实用户的体验做出公正的评估。 
+- 我们最初计划在几个月前发布这篇文章，但想花更多时间与 AMD 团队交流并探讨可能的修复或开发工作。我们花了相当多的时间来识别和修复 AMD 软件错误，以便让 AMD 有机会展示不受 AMD 软件堆栈错误阻碍的 MI300X，而不是只展示开箱即用的性能问题。为了给人留下一个公平的印象，我们还解释了为实现这一目标所进行的大量调整和错误消除工作。我们认为这种方法为用户提供了尽可能高的透明度。  
+- 如果 Lisa Su 和 AMD 领导层加倍投资，专注于软件和测试堆栈，他们就有机会在培训方面与 Nvidia 竞争。我们认为 AMD 的工程师非常有能力，正在尽最大努力推进 AMD 生态系统——事实上，这些工程师以错误修复、配置帮助和自定义图像的形式提供的支持改善了我们从 MI300X 获得的结果。 
+- 为了将我们的基准测试流程推向尾声，我们于 2024 年 11 月 15 日向Nvidia 和 AMD 发送了大部分主要 GEMM 和单节点基准测试代码和结果的草稿，以供评论、验证和微调。我们要求在 11 月 25 日之前提交任何最终评论、修复、反馈和任何性能改进。我们设定这个时间范围是为了明确测试结果，以便有时间撰写深入的分析和评论，并进行多轮内部和外部审查，所有这些步骤可能需要不定且通常无法预知的时间，通常需要 2-4 周。 
+- 几天前，在我们通知他们已确认文章发布日期为 12 月 20 日之后， AMD 要求我们推迟发布，以包含基于 AMD 开发人员分支上的测试版 WIP 开发版本的结果。我们对 Nvidia 的所有基准测试都是在公开可用的稳定版本上进行的。本着透明和公平的精神，我们将这些结果以及更新的测试工具结果作为原始 11 月 25 日截止 图像和最新的公开可用软件包括在内。但是，我们认为解释结果的正确方法是查看 AMD/Nvidia 软件的公开稳定版本的性能。 
+- 我们非常感谢 AMD 和 Nvidia 在整个过程中提供的技术支持，但我们在发布结果时保持独立性。我们要大声感谢我们的 AMD 合作伙伴 Anush Elangovan（AMD 人工智能副总裁）、Hui Liu 以及数十位出色的 AMD 首席/高级工程师、AMD 工程副总裁、AMD 工程研究员、AMD 工程 CVP 和 AMD 工程总监、AMD 软件库负责人，感谢他们分类和修复了我们的各种错误报告。在 Nvidia 方面，我们感谢 Kedar Potdar、Ian Buck、Sylvain Jeaugey 和 NVIDIA 的 NCCL 团队提供的出色支持。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmjQpic0sTN2cD8jROPBDfr5u7WibGe0tp15OibLBxftwk1fblP97oz6tyA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 7.  与 H100/H200 相比，MI300X 的总拥有成本 (TCO) 较低，但使用 AMD 软件的公共稳定版本时，MI300X 的每 TCO 训练性能更高。如果使用 AMD 软件的定制开发版本，情况就会发生变化。 
+- 7.  不要再期望最终用户使用 PYTORCH\_TUNABLE\_OPS，这是一个原型错误功能，并且不尊重最终用户的时间，因为每次最终用户想要对其代码进行任何更改时，最终用户都需要大约 1 小时进行调整。 
+- MI300X 于 2023 年底推出，具有一组令人兴奋的纸面规格——具有 1,307 TFLOP/s 的 FP16 计算能力（比 H100 的 989 TFLOP/s 更强）、5.3 TB/s 的内存带宽和 192GB 的 HBM3、3.35 TB/s 的内存带宽和 80GB 的 HBM3。这些规格超过了 H200，而 H200 本身实际上是 H100 的内存规格升级版，可提供 4.8TB/s 的内存带宽和 141GB 的 HBM3e。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmEef4Qk3gPr8xEeQHlOd47lEFNuc6P1jlXwyOvndR99aeWcibwLZRgzQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmVeEiaEias8hsaMpfBibfMDN6L3NwstXZKSgdana3XNyD1ic2BHicC9yrsBA/640?wx_fmt=jpeg&from=appmsg)
+- 来源：  SemiAnalysis AI TCO 模型
+- 之前乐观的推理就像从杂志上购买某种车型，而没有试驾或征求该车型车主的反馈或阅读任何评论。但不用担心——SemiAnalysis 已经对 MI300X、H100 和 H200 进行了大规模测试，并且可以说明为什么 AMD 当前的软件堆栈问题决定性地推翻了这种推理。 
+- 基于 Transformer 的架构（例如 ChatGPT、Llama 等）中的大多数 FLOPS 都用于矩阵乘法，也称为 GEMM。因此，  **GEMM 性能可以很好地衡量前沿 Transformer（例如 ChatGPT、Llama、Claude、Grok 等）在硬件上的训练效果**。 
+- GEMM 采用两个输入矩阵，矩阵 A 和矩阵 B，其中矩阵 A 的形状为 (M, K)，有 M 行和 K 列，矩阵 B 的形状为 (K,N)，以产生形状为 (M,N) 的输出矩阵。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmic0yaAr8sRBCLFbNLHGMrO577Wq9t5fbc8rX9xwTyDV4K0xj68DfqAw/640?wx_fmt=png&from=appmsg)
+- 来源：Nvidia
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmwyxCLLtMSAwibqYUDEGib9PNDZAJ1oqauVujhLMsxppe6SZiaicjia9drPg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 下面，我们测试了以下真实世界的形状，形式为 (M,N,K)——将维度为 (M,K) 和 (K,N) 的矩阵相乘的缩写。 
+- 对于 BF16，我们可以看到 H100 和 H200 实现了大约 720 TFLOP/s，而其市场宣传为 989.5 TFLOP/s，而 MI300X 仅达到了 ~620 TFLOP/s，而其市场宣传为 1,307 TFLOP/s。 
+- 这意味着，尽管 MI300X 的市场 BF16 TFLOP/s 更高，但它比 H100 和 H200 慢 14%。AMD 的这个结果使用了由 AMD 首席工程师手工制作的自定义 docker 镜像，但性能仍然比 Nvidia 的 GPU 慢。对于我们对 MI300X 的开箱即用测试，TFLOP/s 吞吐量甚至比这还慢！除了自定义镜像之外，AMD 还要求用户设置许多默认情况下未设置的环境标志才能达到这些性能结果。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm6O3YFiaDia0gKUxdwcuus6hwc81qHKlWjGiaNdTrA2qrTkwRZyrs0zH3g/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 不幸的是，FP8 的情况更糟。H100/H200 实现了约 1,280 TFLOP/s，而市场宣传的为 1979 TFLOP/s。相比之下，MI300X 仅达到约 990 TFLOP/s。因此，对于 FP8，MI300X 比 H100 慢 22%。这是因为两个输入都是 e4m3 FP8（即 4 个指数位和 3 个尾数位）数据类型。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmdb5Mkp9icbE4PkcdY7c1EEVj2n0gRtPhWfs92Xgicjy9LIhHiaw6dibKSw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 这是一个奇怪的错误，因为 torch.matmul 和 F.Linear 都是硬件供应商 GEMM 库的包装器，因此它们应该达到相同的性能水平。F.Linear 尤其重要，因为这是 PyTorch 中大多数最终用户启动 GEMM 内核的方式。 
+- 当我们五个月前开始测试 AMD 时，公开的 AMD PyTorch 仍然存在此错误。根本原因是 AMD 实际上有两个不同的底层 GEMM 库，rocBLAS 和 hipBLASLt，其中 HipBLASLt 针对 MI300X 进行了更多优化。错误在于 torch.matmul 使用优化的 hipBLASLt，但 AMD 默认没有更改 F.Linear，让它使用未优化的 rocBLAS 库。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmqUL7LZzyRjTichbVSDMz5aqhuCApP5q5H73JWeZ01faicCUKvwPN2Irg/640?wx_fmt=png&from=appmsg)
+- 来源：  SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmdWeLC733IeibR4bAkRjZ5ZCteU2rZr2BZiant4Au146zGwia3zRuf8FXg/640?wx_fmt=png&from=appmsg)
+- 来源：Stas Bekman
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmERBELS4GctchPMKPYgiaW1RhU1KwiaPvRXXweYDxOcqiaozKHWvhCJTgg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmquMkCiciclx7hxAM8BySk0PH7uOYqVXfIicWXvmV12xR0ABcenSDUDx2Q/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmoXAgKutzmSaBbShodzpDiaR1o4xKKIibu9mPM4eVPSciaw48sesawreEw/640?wx_fmt=png&from=appmsg)
+- 来源：  SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm1EQHfZwNAdXMBDgCl1V6Nm7iajU6GPBOURWs7F8GKQPbicXVUTVs0tbA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、AMD
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmTWrxdXRQemnYehUWD6m14yGvApwmvVyJCWjeoG9olQh2ia1Plekuib3w/640?wx_fmt=png&from=appmsg)
+- 来源：Nvidia
+- 令人欣喜的是，Nvidia 的 Docker 镜像包含分析和调试所需的全套开发工具，如 Nsight Compute 和 Nsight Systems。相比之下，AMD 并未提供开箱即用的 OmniTrace 开发工具。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmytOSlGgEh7CP5lQ7xhhEJBuRK66mD2TLJLFC8Ukysib1Tea5YedtpnA/640?wx_fmt=png&from=appmsg)
+- 来源：Nvidia
+-  此外， AMD 开发版本 没有通过 PyTorch 原生用户友好的 torch.scaled\_dot\_product\_attention API 使用 Flash Attention，而是导入了另一个库（也是开发分支）注意力实现。我们看到更多用户通过 PyTorch 原生torch.scaled\_dot\_product\_attention  API 使用 Flash Attention，因为它更加用户友好并且捆绑到开箱即用的 PyTorch 中。 甚至 AMD 自己的公开文档也建议通过 torch.scaled\_dot\_product\_attention API 使用 Flash Attention。我们希望这些内核能够合并到 PyTorch flash 注意力中，而不是让最终用户安装单独的库，花费数小时的时间来构建。这不是一种用户友好的体验。此外，AMD 必须支持 FlexAttention，因为它已迅速成为业界的首选。 
+- 话虽如此，我们还是将这些开发版本结果纳入其中，因为它可以预示 AMD 公共稳定版本软件在 1-2 个季度后的发展情况。然而，与此同时，在竞争中，从现在起 1-2 个季度后，Nvidia Blackwell 将得到广泛部署，而 AMD MI355X 要到 2025 年下半年才会开始出货。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmqV4OKers6O4HFuSNeiamS5UvkQE4R5kJDQMPybh5BseKTWnOHjUrnog/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm1EQHfZwNAdXMBDgCl1V6Nm7iajU6GPBOURWs7F8GKQPbicXVUTVs0tbA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、AMD
+- 另外，许多 AI 从业者表示，他们不使用 Megatron、NeMo 或 3D Parallelism，因为这些库的复杂性很高，而且缺乏灵活性，其僵化性和复杂性使得它们无法用于 ML 研究。请注意，就 3D Parallelism 而言，Nvidia 和 AMD 都将获得更高的性能，前提是他们的软件堆栈可以正常工作，这对 AMD 来说是一个很大的假设。AMD Megatron 是 Nvidia Megatron 的一个分支，评分不到 10 颗星，这意味着它可能没有得到很好的测试。提交错误报告需要 **额外几个月的时间** 才能让 AMD Megatron 为简单模型工作。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm5RGzibn2NIJ9K6c5Z7mX60Q2cM9FaujwDdtAZCzFhyfh9r7t36qvh4A/640?wx_fmt=png&from=appmsg)
+- 来源：Imgur
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm32ibaicYIrb2hJ05XnqFZrO8nojeKiawg4sOnhffYEBqFhibzEqQIAibN2Q/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 对于 12 月 21 日MI300X 内部 WIP 开发分支版本，我们仍然发现它在 GPT 1.5B 上的表现不如 H100/H200。此外，它在 Mistral 7B 上的 H100 上的表现略差。对于 Llama3 8B 和 Llama3 70B Proxy，12 月 21 日MI300X  WIP 开发版本的表现优于 H100/H200，但请注意，这是由于 MI300X WIP 开发使用了 AMD 工程师的开发分支，而该分支甚至尚未合并到 AMD 主分支。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmOKadaRzcaO0NXrlFQvpChqlj6Uxene1MGQsSMv1ibTPdJNu5Qnl9pzw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmEwaelwNW3zMqAbqnOVy6AINcO9bIewQibnOVCLRPAuTojeaicZiaCglkg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmJBKIvNdlbWIiaphJFNiaGjhh4R1Uyb4bVJicCT2xSfQEe4rE5P0icfpiaJQ/640?wx_fmt=png&from=appmsg)
+- 来源：  SemiAnalysis
+- 为了让 AMD 训练顺利运行，用户需要使用 PYTORCH\_TUNABLE\_OPS，这是一个 AMD 特定的原型标志，供最终用户调整 GEMM。由于这是一个原型功能（即不稳定），过去该功能出现了很多错误，包括但不限于 段错误、HBM 内存泄漏，以及一大堆  其他 问题 ，例如许多 单元测试被禁用。这些已知的可调操作错误现已修复，但可能还有更多未知的 AMD 软件错误。 
+- 此外，即使用户没有遇到任何错误，因此这个原型 AMD 标志的运行路径很清晰，用户仍然需要 1-2 小时来调整任何现代 LLM 模型。虽然这些 GEMM 可以由最终用户缓存，但对最终用户代码的任何微小更改都会导致用户需要再花 1-2 小时进行调整。可以想象，这会减慢 ML 科学家在尝试进行模型研发和消融实验时的迭代周期速度。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmeX7b5a8A82oq1A9QEp1IbxOgapy4hhiafN83LEDulqTb1h60pKpMRAQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm154RrcXHVXGT2vqCJFNibJ5HOP8wvrvaY49dRnZWHmJgSqVZicqwnsog/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 我们将展示 Nvidia H100/H200 和 AMD MI300 的纵向扩展和横向扩展网络的基准测试。我们将测试的集合是 Frontier LLM 训练中使用的主要集合：all\_reduce、all\_gather、reduce\_scatter 和 all to all。All Reduce 用于数据并行和张量并行，All Gather 用于 ZeRO/FSDP 并行（以及张量并行），Reduce Scatter 用于 ZeRO/FSDP 并行。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmic7iaUCic0KiapmttKNQWDx0JibonJZvHKqt39yau0ic5IhmA3iaWaYbVhQNg/640?wx_fmt=png&from=appmsg)
+- 来源：DeepSpeed
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmnYgyIdMrTTicRdNsicYuaguWqjgp2gIsKELpABsCU8pXFjVz5pWqSyTA/640?wx_fmt=png&from=appmsg)
+- 来源：Meta
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmDpU7AJaAqNbubzfsZTEYgeyBqPQ5pHa3fkVkHw1au6VuJpjmhyZemA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmmyvUmfHLEP11CI4Bx6bdjWwVouibPr5kS6zF7RPzVOPUPvf6SSSq47Q/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmv09hkfR5sicjcw8kW3o57gr5Qd8M50pRzbWpgF5oh82QmrQPSmtiaLeQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm5kuDORicDUxAd2OSKINaibfPyr4noOBwsEP0QiaEgwj2iaTKWUS9u99uwg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 要重现此测试，您可以使用我们开发的开源 ClusterMax-NCCL/RCCL 基准测试，只需一行 Bash 即可轻松运行。ClusterMax 是我们即将推出的评估定量性能和定性用户体验，用于对 H100/B200/GB200/MI300X Neocloud 集群进行排名。敬请期待我们即将推出的 _“ClusterMax Neocloud 评估 | 如何租用 GPU”_ 文章。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmhLPJiaGu4ynEgyIwenjZrRvtf3NPGkLZIL7M2hJdQEMeUHYiclydSqgQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 在 Nvidia 的 H100/H200 和 MI300X 上，每个 GPU 都使用 400G 网络接口卡 (NIC) 通过横向扩展网络连接到其他节点，每个 GPU 都直接连接。H100/H200 参考设计通常使用 ConnectX-7 NIC 实现 InfiniBand NDR 或使用 BlueField-3 实现 Spectrum-X 以太网。Spectrum-X 是 NVIDIA 专为 AI 工作负载打造的定制以太网解决方案。在 MI300X 上，参考设计建议使用带有 Broadcom Thor-2 NIC 的 RoCEv2 以太网。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmI8YB3fPxTlJC1YullhFH5j8eRhlKFdFEqR0s2LyOLYgPOo7ZULac3Q/640?wx_fmt=png&from=appmsg)
+- 来源：Nvidia
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmlyEY55YXNatVg1YgG6C4x15XzwiazKIxMmxpzGE19yj0qibeXLqfjviaw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 正如 Nvidia 的 NVLink 为其扩展网络提供 NVLS 一样，Nvidia 的 H100/H200 InfiniBand 扩展网络也提供 InfiniBand SHARP 网络内缩减功能，这也是 Nvidia 独有的功能。AMD 没有针对 MI300X 的类似产品。InfiniBand SHARP 的工作原理与 NVLink SHARP 网络内缩减类似，因为它们都提供了一种减少通过网络的流量的方法，对于 InfiniBand SHARP，缩减是在 Quantum-2 InfiniBand 交换机内部进行的。 
+- 下面我们展示了 32 GPU 全部减少的集体测试。您可以看到，与普通 InfiniBand H100 和启用 SHARP 的 InfiniBand H100 相比，MI300X RoCEv2 排名垫底。简而言之，全减少性能不佳会导致横向扩展训练不佳。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmAsic5KBz945jjjd6kFcvkgYeYaUdFUw9SCbAydfNe05PcIYicThmDTNg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 如果扩展（即增加）参与集体的 GPU 数量，MI300X 的性能会下降。可以想象，现代前沿训练是在至少 100,000 个 GPU 的集群上进行的。与 InfiniBand Non-SHARP 的基线相比，MI300X RoCEv2 对于所有 16MiB 到 256MiB 的实际消息大小的运行速度只有后者的一半。如下图所示，由于 Spectrum-X 与 NCCL 集体库的垂直集成以及其良好的拥塞控制和自适应路由的使用，Nvidia Spectrum-X 以太网性能非常接近 InfiniBand Non-SHARP 的性能。AMD 正试图在明年与即将推出的支持超级以太网的 Pollara 400G NIC 进行垂直整合，希望能够与 Nvidia 竞争。与往常一样，Nvidia 不会停滞不前，到明年年底，它将准备投入生产 800G ConnectX-8 NIC，该 NIC 的线路速率是 AMD Pollara NIC 的两倍。 
+- 这与 Nvidia 的 NCCL 团队形成了鲜明对比，该团队可以使用 Nvidia 的 11,000 H100 内部 EOS 集群的研发资源。此外，Nvidia 还拥有 Sylvain Jeaugey，他是集体通信方面的主题专家。Nvidia 还有很多其他世界级的集体专家，不幸的是，由于薪酬和资源吸引力较小，AMD 在很大程度上未能吸引集体库人才——而 Nvidia 的工程师则不同，由于 RSU 价值的升值，工程师年薪超过 100 万美元的情况并不罕见。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm3cnANaj2NKZSqkbTJtPZICiaaPTPIEbOfXbkLwxVn0niagk34MrcOOHw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 对于所有收集、所有到所有和减少散射集合，MI300X 比 InfiniBand 慢 2-4 倍。不幸的是，我们无法访问 Spectrum-X 或 InfiniBand SHARP 基准数据，用于所有收集或减少散射。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmBd3G3cGIroSxWIuIJygkl6jVdqHQhC9I6vUHKwL9PRp8ibmLWWiaKKPA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbm2HbBrqQbgFQmcga7v7SWGwFnakP2X3YMkyBxkMCYIu0Ql5Juk7w9ug/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmP5Unlz1hvPgd4nVeiaJBHbWl9p1Vw7cwPc2c8awiacYpbLAWzJRmxkKQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmWbibsqnLYNQEqia1lN06tzMpBbaCCYsLv1DLDaicvAlAZGNuxwwJhQ4eQ/640?wx_fmt=png&from=appmsg)
+- 来源：  SemiAnalysis
+- 由于内部测试不佳（即“内部测试”）以及 AMD 缺乏自动化测试，MI300 无法开箱即用，需要大量的工作和调整。2024 年 11 月，在 AMD 的“Advancing AI”上，AMD 的 AI 高级副总裁 表示，AMD 内部每晚都会运行超过 20 万次测试。然而，这似乎并没有改善我们遇到的许多 AMD 软件错误，我们怀疑 AMD 是否进行了适当的 CI/CD 测试，包括适当的性能回归或功能和收敛/数值测试。我们将在这里概述几个示例，让读者了解我们遇到的 AMD 软件错误的性质，以及我们为什么认为它们非常妨碍 AMD 的良好用户体验。 
+- 尽管 AMD 自己的文档建议使用 PyTorch 原生 Flash Attention，但今年夏天的几个月里，AMD 的 PyTorch 原生 Flash Attention 内核的运行速度不到 20 TFLOP/s，这意味着现代 CPU 计算注意后向层的 _速度比 MI300X GPU 快_。有一段时间，基本上所有在 MI300X 上使用 PyTorch 进行的 Transformer/GPT 模型训练都以乌龟的速度运行。AMD 内部没有人注意到这一点，直到在深度 PyTorch/Perfetto 分析之后提交了一份错误报告，该报告显示后向传递（紫色/棕色内核）比前向传递（深绿色部分）花费的时间远远多。正常情况下，后向部分所花费的时间应该只是前向传递的约 2 倍（如果使用激活检查点，则略多一些）。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKaicBsl2EC1pu8qaibEgJlbmRHr4WdkKYEHWGJ44zRWCZV4oJAbx5zf12B0YI8h0SNibY7JC6ZaychQ/640?wx_fmt=png&from=appmsg)
+- ...(其余 21 行省略)

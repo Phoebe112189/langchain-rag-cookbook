@@ -1,0 +1,149 @@
+# 删除报告：AI网络中GPU与光模块的比例和需求分析.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/AI网络中GPU与光模块的比例和需求分析.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__AI_GPU__05f3d31e.md
+
+## 统计
+- 原始行数: 235
+- 正则后行数: 110
+- 最终行数: 110
+- 正则删除行数(估算): 65
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 65
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZA1P8IZsdbB8O7a6NaEnwoAwJich7dkS3a82RTx42GW7PjEkkHga3Zrtnn1hrlhjRZvKQ3pGr1wX9g/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEsenc3Tvylhprq5Uu2tMftV1qpsXKmPpURy9l7DcpuOBXchvlFXjk3FjQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- **相关链接：**
+- *   [GPU深度报告：英伟达GB200 NVL72全互联技术，铜缆方案或将成为未来趋势？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247517802&idx=1&sn=2e19cbf2cfea54915d67379285f17f3f&scene=21#wechat_redirect)
+- *   [国产AI算力行业报告：浪潮汹涌，势不可挡（2024）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247517836&idx=1&sn=071e0e34ec5ae6ba1f97faf4f7fe2644&scene=21#wechat_redirect)
+- *   [高性能GPU服务器AI网络架构（上篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748393&idx=1&sn=1f32d8cce582a38b2b7ebde8f4ef8ef0&chksm=83e8f388b49f7a9ec84db6868903aa39870bd1408ee9113a828b73fa0328634e439eeabb9af2&token=520391728&lang=zh_CN&scene=21#wechat_redirect)  
+- *   [高性能GPU服务器AI网络架构（下篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748413&idx=1&sn=1c7c3bb296f9b9348c90a180065ae3ab&chksm=83e8f39cb49f7a8a25a4c3a0916d2b1f24f565d8682a59c98042b9b401fbbecec1be1fe63e17&token=520391728&lang=zh_CN&scene=21#wechat_redirect)  
+- *   [英伟达AI服务器NVLink版与PCIe版的差异与选择](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747853&idx=1&sn=095694fe5022cbcad9b6cb16cae0d585&chksm=83e8f5acb49f7cbaa49f2684d5a21601f8c46e7ecd32670394297b495624f07dfb709e739b3d&token=520391728&lang=zh_CN&scene=21#wechat_redirect)  
+- *   [Nvidia AI芯片路线图分析与解读](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747559&idx=1&sn=5313ec3a1ee599961cf3ca15e99c4f5c&scene=21#wechat_redirect)、[Nvidia芯片工艺洞察和推演](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747604&idx=1&sn=de2583ab17f409dc42314599d420c32d&scene=21#wechat_redirect)、[Nvidia AI芯片架构分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747707&idx=1&sn=6d83c54cd3557fbeecb3d3d00d25f950&scene=21#wechat_redirect)
+- *   [InfiniBand网络、HDR和IB在超算中的应用实践](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748553&idx=1&sn=6cd8df824e111e15c938622af8f0c90b&chksm=83e8f0e8b49f79fe73c2dea112f81e9b793b1875ea70409319cdd2c33da8867efdeed5fa87ee&scene=21#wechat_redirect)
+- *   [英伟达NVLink技术深度分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748517&idx=1&sn=d68c05290409c342f007d8feebe80a2c&chksm=83e8f004b49f7912dc97762a9a8d713c130b0f4d045e7795288412cbcaccc428db7815166b50&scene=21#wechat_redirect)
+- *   [改变AI服务器：互连芯片技术创新和突破](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748533&idx=1&sn=067866e6fb4a67518c47a508a8edeba8&chksm=83e8f014b49f79029c8d438e2c7b31329186252c829bbe6946a11d2a99835307ed6965db57f0&scene=21#wechat_redirect)
+- *   [高性能GPU服务器硬件拓扑与集群组网](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748495&idx=1&sn=5e6dcb5511d9fff000a712e31239857c&chksm=83e8f02eb49f79389948b00b4196be2e292c8ad6bc5750f3112bf0c44c1b569e10bc1c0ae1a1&scene=21#wechat_redirect)
+- *   [机密计算：鲲鹏芯片及通用机密计算平台技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748415&idx=1&sn=da67092816b616450df2cce8f699b828&chksm=83e8f39eb49f7a88fe7d38baed1f244e52fe2e54640ccfc1d75882a40b099493c392e3671448&scene=21#wechat_redirect)
+- *   [大模型训练：如何解决GPU万卡互联挑战？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748153&idx=1&sn=4ad7ea74002fff4e5f50797a0e72566f&chksm=83e8f298b49f7b8e5e57d558c1e6f2f49cc2ae4251d4cccf10ff1d9facbb7bb0915a43a7a545&scene=21#wechat_redirect)
+- *   [InfiniBand与RoCE对比分析：AI数据中心网络选择指南](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748147&idx=1&sn=f4c6d367eb8ccc048ddc805c2b975cd8&chksm=83e8f292b49f7b849def4924824d35f016563f20f1857bb8ba660496c0debeac671ff6f4c65d&scene=21#wechat_redirect)
+- *   [A100/H100/GH200集群：网络架构及光模块需求](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748111&idx=1&sn=ae405d3a842308508005769bc3dbc2d1&chksm=83e8f2aeb49f7bb80d88f91498486faac62dfbcfe726525186f894829b8c24c43ca297e9a162&scene=21#wechat_redirect)  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEsetjw5F1IKmqhGK60QtFgoq8ria2kgrHYpox0zdP2oLyYnbJ0eMPezSPA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEseGlFmLOE6ibDybjoPEhG1pGiciayBW2guHlEKxPZfUntiauNKylVGO51n5A/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEseGlFmLOE6ibDybjoPEhG1pGiciayBW2guHlEKxPZfUntiauNKylVGO51n5A/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEsenc3Tvylhprq5Uu2tMftV1qpsXKmPpURy9l7DcpuOBXchvlFXjk3FjQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEseF9JP2qeYGuciavZyzGkLlcqCu5jJwBZMqTvdfZjUVFvic9ua2MCdia6mQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEsePpFIvOw9x7QzEwrCDicsPBsHibsa1BF9epMusicbSNX5EObH6TGBm47Zg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEselS1S1aGjYzGJn8mIheP89TptQjJ0JhicBsRQicy8ibdttktnJaCeOPdoQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEsefzTwQ98MY5DicRdj7WDxBw3y7dclpQhiaecsUpNib9rlpQ8dhiaM653Mrg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEseJqDGka48IoYQUeN6fQ0J28Q62ZBkc0npJTyrE9bVpjC2b40RJgbDJw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEsemwJWQRicXNtSnLZw8btZD2WOLlt4o6l5jCYeA8w5mIb8QaUhpSULI8Q/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- **下载链接：**
+- *   [Arm架构升级，v9与v8版本有何差异？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738550&idx=1&sn=cf73968d18217e41c346a7ece631b3bc&chksm=83e8c917b49f40015f35a2747e62955b436314c17994647a4dc051f0f8153fadb9c1873850e5&scene=21#wechat_redirect)
+- *   [从X86到ARM，跨越CPU架构鸿沟](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745252&idx=1&sn=7b6bf25a5a5bfe2fc705f89f44060699&chksm=83e8efc5b49f66d3d8e91018d473844378216ce70bfa2b1825d0ace4be904b8245037d040d77&scene=21#wechat_redirect)
+- *   [ARM vs x86云数据库性能深度测评与对比](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746193&idx=1&sn=984ea1bc0d5fc7f2ac1923a0275e05a5&chksm=83e8eb30b49f62262719ab5d4df7e2704644fa823324ce7193340276bb27f408207dcee5d3f1&scene=21#wechat_redirect)
+- *   [从Arm v8到v9，服务器发展之路](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745268&idx=1&sn=76c3f16bd65ef7aaddaededee336503b&chksm=83e8efd5b49f66c337c12b8bf0e191e0ed105900cfe56884a59de517f4a90b997673a3aa4e0f&scene=21#wechat_redirect)
+- *   [ARM与x86：有何区别？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744890&idx=1&sn=16a070431e1b54ea72b58d2e9f99d90e&chksm=83e8ee5bb49f674db5f6a0c1ad2817c0c94ab7b844355a5af2c30f5abd634e14636864df6e56&scene=21#wechat_redirect)
+- *   [Arm增长突出，中国服务器市场占比达16%](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742882&idx=1&sn=7f6aa73f59dd8a09c8bb775a9f82fcd1&chksm=83e8e603b49f6f15e1026ec2a1ea8a92c56aa83896b5ddb22153a3a777b19616e7391df92466&scene=21#wechat_redirect)
+- *   [分布式软件：X86/ARM CPU混合部署](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740044&idx=1&sn=12fd329afa89faf3465f1564c53deae2&chksm=83e8d32db49f5a3b683947b22f002f8293a4e6746163b0aa683d74421395ccf8346fa81c34c4&scene=21#wechat_redirect)
+- *   [Arm竞争加剧，全球众多巨头涌入](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739873&idx=1&sn=3a8245b54e335e36cbe36267e06b8dde&chksm=83e8d2c0b49f5bd615d14488aafb30349bbca0fa19c15ff8caabe5be407856986b3024badd77&scene=21#wechat_redirect)
+- *   [ARM处理器架构和天梯图解析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739689&idx=2&sn=4193845c0742a3bb4ea9ec9fe209e3cc&chksm=83e8d588b49f5c9e87db5b359d024e0ca1f3277db58a7248eac10cde4188fae782d86c683009&scene=21#wechat_redirect)
+- *   [信创始于芯：Arm64体系结构编程与实践](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739584&idx=1&sn=934483d9011f7a43a16a4551076c53a7&chksm=83e8d5e1b49f5cf73a3e5818a63635fdd776c375aad74af7a665ffd1cbb6e1adb3f503e6c337&scene=21#wechat_redirect)
+- *   [ARM v8处理器概述、架构、及技术介绍](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738653&idx=1&sn=dd7265ce3fe259dd52c715b41cfbe99e&chksm=83e8c9bcb49f40aac470a0b08e029627eac9380be9406aad2cf54bcff013c9651b26c742bd4d&scene=21#wechat_redirect)  
+- *   [飞腾系和鲲鹏系：国产Arm架构CPU服务器正在崛起](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738520&idx=1&sn=ad8788ebcdcda9349a6526273f1cbbb3&chksm=83e8c939b49f402fa431ba2bf9a96272cd8565d81684f230096005f2067e8f552e24de2d5b25&scene=21#wechat_redirect)  
+- *   [Fujitsu A64FX：继承SPARC64架构的Arm超级处理器](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736886&idx=1&sn=b03c2219c0c36f62e2eb1473ab3e857c&chksm=83e8ce97b49f47812898bcc949a182095b983fc0ca8fcb7a0275eb6b25d10f1025c5aab5e2ea&scene=21#wechat_redirect)  
+- *   [收藏：从全球超算战略看ARM指令架构在HPC领域的发展](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736880&idx=1&sn=d504e7c6d365d2ac6e8bee43e942a8da&chksm=83e8ce91b49f47871be00311f65092c0e455fb55087dc8d69b3846a8f496fb5877488959e044&scene=21#wechat_redirect)  
+- *   [众多科技巨头涌入ARM，国内研发进展及玩家详解](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650735166&idx=1&sn=3e5e33787ac2a01e8cb6adbaca790397&chksm=83e8c45fb49f4d498f05514d8c1d199303be246ded7e36036025b7707add58c246f52c4d64b5&scene=21#wechat_redirect)  
+- *   [亚马逊最新Arm服务器芯片详解](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650732900&idx=1&sn=4fc485f5c67e03624c546c3e34211697&chksm=83e93f05b49eb6137db05be3485ce7de54c53ec26a6218807f594cd9bc10bb6ab69684c02194&scene=21#wechat_redirect)
+- *   [计算芯片变革：ARM取代x86成为趋势](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650731153&idx=1&sn=14fe9dd5f36753bdecc7ff28193ebe5e&chksm=83e934f0b49ebde6e767277548de1b490731494d864e07f16717192853c0b015a667af32c933&scene=21#wechat_redirect)
+- *   [国内外AI芯片、算力综合对比](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509458&idx=1&sn=48a7c63eda411253f0f0682a8d6a0b6f&chksm=faa25dd8cdd5d4ceaa1a068e2cc74549f6fbb9c44ab99e40c58d5292ff63545719af497e3914&scene=21#wechat_redirect)  
+- *   [华为算力编年史（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509448&idx=1&sn=fda4e35dea46150f4a8257718e390c1a&chksm=faa25dc2cdd5d4d430a557b5f46fe2b95dd175354ab640998959d8dea37922403f59fdbdf828&scene=21#wechat_redirect)  
+- *   [AI算力研究框架（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509385&idx=1&sn=22ed54b57074757a11538bbe112dc29e&chksm=faa25d83cdd5d495464596116ab37230a5aa1c8d387577037b4254d38e3cce31eb305d2bbc8b&scene=21#wechat_redirect)  
+- *   [大模型训练，英伟达Turing、Ampere和Hopper算力分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508159&idx=1&sn=22d1f54197c3f7239a75a514d5f2d6a7&chksm=faa258b5cdd5d1a342ec69a1f7a651241b7bd0ccd7e177bc2e30ef988ec38d2cdc479edb93be&scene=21#wechat_redirect)  
+- *   [AI大语言模型原理、演进及算力测算](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508158&idx=1&sn=560b50436efd9a197b0ff7ce78c64b8f&chksm=faa258b4cdd5d1a2b48bdd5044446f5b599ad1ac0fed6240d3d213b4ca0555db676210a4515d&scene=21#wechat_redirect)
+- *   [大算力模型，HBM、Chiplet和CPO等技术打破技术瓶颈](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507557&idx=1&sn=b4b69bea6ab5b1379484e0416b682f21&chksm=faa2266fcdd5af79d60e95fc699ad1728fd975d2c39f1318bc78e6a823e972fc76d9522d8c62&scene=21#wechat_redirect)  
+- *   [走进芯时代：AI算力GPU行业深度报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507158&idx=1&sn=9f4a370567cb973c021ccc56d61e1406&chksm=faa224dccdd5adca29edbe3ee98e3544db7a827685f9ffc0c5000a6e0e4bcc7291a27e547d0e&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**399**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZA1P8IZsdbB8O7a6NaEnwoAwJich7dkS3a82RTx42GW7PjEkkHga3Zrtnn1hrlhjRZvKQ3pGr1wX9g/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEsenc3Tvylhprq5Uu2tMftV1qpsXKmPpURy9l7DcpuOBXchvlFXjk3FjQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- **相关链接：**
+- *   [GPU深度报告：英伟达GB200 NVL72全互联技术，铜缆方案或将成为未来趋势？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247517802&idx=1&sn=2e19cbf2cfea54915d67379285f17f3f&scene=21#wechat_redirect)
+- *   [国产AI算力行业报告：浪潮汹涌，势不可挡（2024）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247517836&idx=1&sn=071e0e34ec5ae6ba1f97faf4f7fe2644&scene=21#wechat_redirect)
+- *   [高性能GPU服务器AI网络架构（上篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748393&idx=1&sn=1f32d8cce582a38b2b7ebde8f4ef8ef0&chksm=83e8f388b49f7a9ec84db6868903aa39870bd1408ee9113a828b73fa0328634e439eeabb9af2&token=520391728&lang=zh_CN&scene=21#wechat_redirect)  
+- *   [高性能GPU服务器AI网络架构（下篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748413&idx=1&sn=1c7c3bb296f9b9348c90a180065ae3ab&chksm=83e8f39cb49f7a8a25a4c3a0916d2b1f24f565d8682a59c98042b9b401fbbecec1be1fe63e17&token=520391728&lang=zh_CN&scene=21#wechat_redirect)  
+- *   [英伟达AI服务器NVLink版与PCIe版的差异与选择](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747853&idx=1&sn=095694fe5022cbcad9b6cb16cae0d585&chksm=83e8f5acb49f7cbaa49f2684d5a21601f8c46e7ecd32670394297b495624f07dfb709e739b3d&token=520391728&lang=zh_CN&scene=21#wechat_redirect)  
+- *   [Nvidia AI芯片路线图分析与解读](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747559&idx=1&sn=5313ec3a1ee599961cf3ca15e99c4f5c&scene=21#wechat_redirect)、[Nvidia芯片工艺洞察和推演](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747604&idx=1&sn=de2583ab17f409dc42314599d420c32d&scene=21#wechat_redirect)、[Nvidia AI芯片架构分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747707&idx=1&sn=6d83c54cd3557fbeecb3d3d00d25f950&scene=21#wechat_redirect)
+- *   [InfiniBand网络、HDR和IB在超算中的应用实践](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748553&idx=1&sn=6cd8df824e111e15c938622af8f0c90b&chksm=83e8f0e8b49f79fe73c2dea112f81e9b793b1875ea70409319cdd2c33da8867efdeed5fa87ee&scene=21#wechat_redirect)
+- *   [英伟达NVLink技术深度分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748517&idx=1&sn=d68c05290409c342f007d8feebe80a2c&chksm=83e8f004b49f7912dc97762a9a8d713c130b0f4d045e7795288412cbcaccc428db7815166b50&scene=21#wechat_redirect)
+- *   [改变AI服务器：互连芯片技术创新和突破](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748533&idx=1&sn=067866e6fb4a67518c47a508a8edeba8&chksm=83e8f014b49f79029c8d438e2c7b31329186252c829bbe6946a11d2a99835307ed6965db57f0&scene=21#wechat_redirect)
+- *   [高性能GPU服务器硬件拓扑与集群组网](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748495&idx=1&sn=5e6dcb5511d9fff000a712e31239857c&chksm=83e8f02eb49f79389948b00b4196be2e292c8ad6bc5750f3112bf0c44c1b569e10bc1c0ae1a1&scene=21#wechat_redirect)
+- *   [机密计算：鲲鹏芯片及通用机密计算平台技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748415&idx=1&sn=da67092816b616450df2cce8f699b828&chksm=83e8f39eb49f7a88fe7d38baed1f244e52fe2e54640ccfc1d75882a40b099493c392e3671448&scene=21#wechat_redirect)
+- *   [大模型训练：如何解决GPU万卡互联挑战？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748153&idx=1&sn=4ad7ea74002fff4e5f50797a0e72566f&chksm=83e8f298b49f7b8e5e57d558c1e6f2f49cc2ae4251d4cccf10ff1d9facbb7bb0915a43a7a545&scene=21#wechat_redirect)
+- *   [InfiniBand与RoCE对比分析：AI数据中心网络选择指南](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748147&idx=1&sn=f4c6d367eb8ccc048ddc805c2b975cd8&chksm=83e8f292b49f7b849def4924824d35f016563f20f1857bb8ba660496c0debeac671ff6f4c65d&scene=21#wechat_redirect)
+- *   [A100/H100/GH200集群：网络架构及光模块需求](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748111&idx=1&sn=ae405d3a842308508005769bc3dbc2d1&chksm=83e8f2aeb49f7bb80d88f91498486faac62dfbcfe726525186f894829b8c24c43ca297e9a162&scene=21#wechat_redirect)  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEsetjw5F1IKmqhGK60QtFgoq8ria2kgrHYpox0zdP2oLyYnbJ0eMPezSPA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEseGlFmLOE6ibDybjoPEhG1pGiciayBW2guHlEKxPZfUntiauNKylVGO51n5A/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEseGlFmLOE6ibDybjoPEhG1pGiciayBW2guHlEKxPZfUntiauNKylVGO51n5A/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEsenc3Tvylhprq5Uu2tMftV1qpsXKmPpURy9l7DcpuOBXchvlFXjk3FjQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEseF9JP2qeYGuciavZyzGkLlcqCu5jJwBZMqTvdfZjUVFvic9ua2MCdia6mQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEsePpFIvOw9x7QzEwrCDicsPBsHibsa1BF9epMusicbSNX5EObH6TGBm47Zg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEselS1S1aGjYzGJn8mIheP89TptQjJ0JhicBsRQicy8ibdttktnJaCeOPdoQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEsefzTwQ98MY5DicRdj7WDxBw3y7dclpQhiaecsUpNib9rlpQ8dhiaM653Mrg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEseJqDGka48IoYQUeN6fQ0J28Q62ZBkc0npJTyrE9bVpjC2b40RJgbDJw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoSbVBDAjHfAe4k4K9XMAEsemwJWQRicXNtSnLZw8btZD2WOLlt4o6l5jCYeA8w5mIb8QaUhpSULI8Q/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- **下载链接：**
+- *   [Arm架构升级，v9与v8版本有何差异？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738550&idx=1&sn=cf73968d18217e41c346a7ece631b3bc&chksm=83e8c917b49f40015f35a2747e62955b436314c17994647a4dc051f0f8153fadb9c1873850e5&scene=21#wechat_redirect)
+- *   [从X86到ARM，跨越CPU架构鸿沟](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745252&idx=1&sn=7b6bf25a5a5bfe2fc705f89f44060699&chksm=83e8efc5b49f66d3d8e91018d473844378216ce70bfa2b1825d0ace4be904b8245037d040d77&scene=21#wechat_redirect)
+- *   [ARM vs x86云数据库性能深度测评与对比](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746193&idx=1&sn=984ea1bc0d5fc7f2ac1923a0275e05a5&chksm=83e8eb30b49f62262719ab5d4df7e2704644fa823324ce7193340276bb27f408207dcee5d3f1&scene=21#wechat_redirect)
+- *   [从Arm v8到v9，服务器发展之路](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745268&idx=1&sn=76c3f16bd65ef7aaddaededee336503b&chksm=83e8efd5b49f66c337c12b8bf0e191e0ed105900cfe56884a59de517f4a90b997673a3aa4e0f&scene=21#wechat_redirect)
+- *   [ARM与x86：有何区别？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744890&idx=1&sn=16a070431e1b54ea72b58d2e9f99d90e&chksm=83e8ee5bb49f674db5f6a0c1ad2817c0c94ab7b844355a5af2c30f5abd634e14636864df6e56&scene=21#wechat_redirect)
+- *   [Arm增长突出，中国服务器市场占比达16%](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742882&idx=1&sn=7f6aa73f59dd8a09c8bb775a9f82fcd1&chksm=83e8e603b49f6f15e1026ec2a1ea8a92c56aa83896b5ddb22153a3a777b19616e7391df92466&scene=21#wechat_redirect)
+- *   [分布式软件：X86/ARM CPU混合部署](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740044&idx=1&sn=12fd329afa89faf3465f1564c53deae2&chksm=83e8d32db49f5a3b683947b22f002f8293a4e6746163b0aa683d74421395ccf8346fa81c34c4&scene=21#wechat_redirect)
+- *   [Arm竞争加剧，全球众多巨头涌入](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739873&idx=1&sn=3a8245b54e335e36cbe36267e06b8dde&chksm=83e8d2c0b49f5bd615d14488aafb30349bbca0fa19c15ff8caabe5be407856986b3024badd77&scene=21#wechat_redirect)
+- *   [ARM处理器架构和天梯图解析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739689&idx=2&sn=4193845c0742a3bb4ea9ec9fe209e3cc&chksm=83e8d588b49f5c9e87db5b359d024e0ca1f3277db58a7248eac10cde4188fae782d86c683009&scene=21#wechat_redirect)
+- *   [信创始于芯：Arm64体系结构编程与实践](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739584&idx=1&sn=934483d9011f7a43a16a4551076c53a7&chksm=83e8d5e1b49f5cf73a3e5818a63635fdd776c375aad74af7a665ffd1cbb6e1adb3f503e6c337&scene=21#wechat_redirect)
+- *   [ARM v8处理器概述、架构、及技术介绍](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738653&idx=1&sn=dd7265ce3fe259dd52c715b41cfbe99e&chksm=83e8c9bcb49f40aac470a0b08e029627eac9380be9406aad2cf54bcff013c9651b26c742bd4d&scene=21#wechat_redirect)  
+- *   [飞腾系和鲲鹏系：国产Arm架构CPU服务器正在崛起](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738520&idx=1&sn=ad8788ebcdcda9349a6526273f1cbbb3&chksm=83e8c939b49f402fa431ba2bf9a96272cd8565d81684f230096005f2067e8f552e24de2d5b25&scene=21#wechat_redirect)  
+- *   [Fujitsu A64FX：继承SPARC64架构的Arm超级处理器](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736886&idx=1&sn=b03c2219c0c36f62e2eb1473ab3e857c&chksm=83e8ce97b49f47812898bcc949a182095b983fc0ca8fcb7a0275eb6b25d10f1025c5aab5e2ea&scene=21#wechat_redirect)  
+- *   [收藏：从全球超算战略看ARM指令架构在HPC领域的发展](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736880&idx=1&sn=d504e7c6d365d2ac6e8bee43e942a8da&chksm=83e8ce91b49f47871be00311f65092c0e455fb55087dc8d69b3846a8f496fb5877488959e044&scene=21#wechat_redirect)  
+- *   [众多科技巨头涌入ARM，国内研发进展及玩家详解](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650735166&idx=1&sn=3e5e33787ac2a01e8cb6adbaca790397&chksm=83e8c45fb49f4d498f05514d8c1d199303be246ded7e36036025b7707add58c246f52c4d64b5&scene=21#wechat_redirect)  
+- *   [亚马逊最新Arm服务器芯片详解](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650732900&idx=1&sn=4fc485f5c67e03624c546c3e34211697&chksm=83e93f05b49eb6137db05be3485ce7de54c53ec26a6218807f594cd9bc10bb6ab69684c02194&scene=21#wechat_redirect)
+- *   [计算芯片变革：ARM取代x86成为趋势](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650731153&idx=1&sn=14fe9dd5f36753bdecc7ff28193ebe5e&chksm=83e934f0b49ebde6e767277548de1b490731494d864e07f16717192853c0b015a667af32c933&scene=21#wechat_redirect)
+- *   [国内外AI芯片、算力综合对比](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509458&idx=1&sn=48a7c63eda411253f0f0682a8d6a0b6f&chksm=faa25dd8cdd5d4ceaa1a068e2cc74549f6fbb9c44ab99e40c58d5292ff63545719af497e3914&scene=21#wechat_redirect)  
+- *   [华为算力编年史（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509448&idx=1&sn=fda4e35dea46150f4a8257718e390c1a&chksm=faa25dc2cdd5d4d430a557b5f46fe2b95dd175354ab640998959d8dea37922403f59fdbdf828&scene=21#wechat_redirect)  
+- *   [AI算力研究框架（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509385&idx=1&sn=22ed54b57074757a11538bbe112dc29e&chksm=faa25d83cdd5d495464596116ab37230a5aa1c8d387577037b4254d38e3cce31eb305d2bbc8b&scene=21#wechat_redirect)  
+- *   [大模型训练，英伟达Turing、Ampere和Hopper算力分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508159&idx=1&sn=22d1f54197c3f7239a75a514d5f2d6a7&chksm=faa258b5cdd5d1a342ec69a1f7a651241b7bd0ccd7e177bc2e30ef988ec38d2cdc479edb93be&scene=21#wechat_redirect)  
+- *   [AI大语言模型原理、演进及算力测算](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508158&idx=1&sn=560b50436efd9a197b0ff7ce78c64b8f&chksm=faa258b4cdd5d1a2b48bdd5044446f5b599ad1ac0fed6240d3d213b4ca0555db676210a4515d&scene=21#wechat_redirect)
+- *   [大算力模型，HBM、Chiplet和CPO等技术打破技术瓶颈](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507557&idx=1&sn=b4b69bea6ab5b1379484e0416b682f21&chksm=faa2266fcdd5af79d60e95fc699ad1728fd975d2c39f1318bc78e6a823e972fc76d9522d8c62&scene=21#wechat_redirect)  
+- *   [走进芯时代：AI算力GPU行业深度报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507158&idx=1&sn=9f4a370567cb973c021ccc56d61e1406&chksm=faa224dccdd5adca29edbe3ee98e3544db7a827685f9ffc0c5000a6e0e4bcc7291a27e547d0e&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**399**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

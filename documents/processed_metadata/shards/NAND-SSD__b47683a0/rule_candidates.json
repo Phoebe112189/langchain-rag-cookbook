@@ -1,0 +1,160 @@
+{
+  "status": "ok",
+  "doc_id": "244c3530e15f",
+  "content_hash": "244c3530e15fd52a7fe018e98a2a8fed0502ac097218e46a33944cc017a556f4",
+  "source_folder": "documents/研报/NAND-SSD",
+  "source_files": {
+    "md": "documents/研报/NAND-SSD/NAND-SSD.md",
+    "content_list": "documents/研报/NAND-SSD/NAND-SSD+内容列表.json",
+    "layout": "documents/研报/NAND-SSD/NAND-SSD+布局.json",
+    "model": "documents/研报/NAND-SSD/fbd87225-13c0-4b16-bfd4-5ee4c52c2234_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Global Technology: NAND – AI Era Finally Comes to NAND",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "September 10, 2025 09:28 PM GMT",
+  "publish_date_iso": "2025-09-10T21:28:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1757539680,
+  "ingest_time": 1771155662,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 45,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 432,
+      "image": 56,
+      "header": 103,
+      "page_number": 43,
+      "table": 14,
+      "footer": 23,
+      "list": 15
+    },
+    "table_count": 14,
+    "image_count": 56,
+    "text_count": 432,
+    "list_count": 15
+  },
+  "tickers": [
+    "AMP",
+    "FDS",
+    "KIM",
+    "LRCX",
+    "META",
+    "MS",
+    "MSFT",
+    "NVDA",
+    "ORCL",
+    "STX",
+    "WDC"
+  ],
+  "primary_ticker": "KIM",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "capacity",
+    "shortage",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "STX",
+      "WDC"
+    ],
+    "candidate_count": 2,
+    "relation_type_counts": {
+      "SUPPLIES": 1,
+      "USES_TECHNOLOGY": 1
+    },
+    "mapped_enum_counts": {
+      "SUPPLIES": 1,
+      "USES_TECHNOLOGY": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 2,
+        "accepted_candidate_count": 2,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "WDC",
+        "target_eid_candidate": "STX",
+        "relation_type_candidate": "SUPPLIES",
+        "mapped_enum_type": "SUPPLIES",
+        "evidence": "Reiterate OW on both WDC (Top Pick) and STX. HDDs remain the most attractive end-market within our US IT hardware coverage. Our bullishness is underpinned by vendor and end-market consolidation, demand strength outpacing limited supply, (capacity) growth, more",
+        "confidence_rule": 0.88,
+        "pattern_id": "sent_supply_directional_pair",
+        "observation_time": 1757539680,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "WDC",
+        "target_eid_candidate": "STX",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "surge in AI-related data center investment has reignited discussions around whether eSSD will start to displace NL HDDs in cloud environments. Meta (covered by Brain Nowak) has cited QLC SSDs as a potential emerging replacement for 16-20TB NL HDDs as a new tie",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1757539680,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

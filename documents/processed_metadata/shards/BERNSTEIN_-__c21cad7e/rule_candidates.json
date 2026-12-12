@@ -1,0 +1,149 @@
+{
+  "status": "ok",
+  "doc_id": "9f4cffb52b87",
+  "content_hash": "9f4cffb52b8762d3e34e0bd9a6ab2035da32eb028393e0a0a2c191c6991cf4da",
+  "source_folder": "documents/研报/BERNSTEIN：美国半导体 - 从关税低迷中觉醒之时",
+  "source_files": {
+    "md": "documents/研报/BERNSTEIN：美国半导体 - 从关税低迷中觉醒之时/BERNSTEIN：美国半导体 - 从关税低迷中觉醒之时.md",
+    "content_list": "documents/研报/BERNSTEIN：美国半导体 - 从关税低迷中觉醒之时/BERNSTEIN：美国半导体 - 从关税低迷中觉醒之时+内容列表.json",
+    "layout": "documents/研报/BERNSTEIN：美国半导体 - 从关税低迷中觉醒之时/BERNSTEIN：美国半导体 - 从关税低迷中觉醒之时+布局.json",
+    "model": "documents/研报/BERNSTEIN：美国半导体 - 从关税低迷中觉醒之时/b2d0c785-4191-48ff-8a15-2834c8e91f26_model.json"
+  },
+  "source": "BERNSTEIN",
+  "source_full_name": "Bernstein",
+  "source_account": "BERNSTEIN",
+  "title": "U.S. Semiconductors and Semiconductor Capital Equipment",
+  "subtitle": "U.S. Semiconductors - Time to awaken from tariff slumber?",
+  "language": "en",
+  "publish_date_raw": "7 Jul 2025",
+  "publish_date_iso": "2025-07-07T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1751846400,
+  "ingest_time": 1771155624,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 17,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 108,
+      "image": 19,
+      "header": 52,
+      "footer": 36,
+      "table": 3,
+      "page_number": 16,
+      "list": 8
+    },
+    "table_count": 3,
+    "image_count": 19,
+    "text_count": 108,
+    "list_count": 8
+  },
+  "tickers": [
+    "AAPL",
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AVGO",
+    "INTC",
+    "LRCX",
+    "MAR",
+    "NVDA",
+    "NXPI",
+    "QCOM",
+    "TXN"
+  ],
+  "primary_ticker": "TXN",
+  "causal_signals": [
+    "performance"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AAPL",
+      "ADI",
+      "AMAT",
+      "AMD",
+      "AVGO",
+      "INTC",
+      "LRCX",
+      "NVDA",
+      "NXPI",
+      "QCOM",
+      "TXN"
+    ],
+    "candidate_count": 1,
+    "relation_type_counts": {
+      "COMPETES_WITH": 1
+    },
+    "mapped_enum_counts": {
+      "COMPETES_WITH": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 1,
+        "accepted_candidate_count": 1,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "QCOM",
+        "target_eid_candidate": "AAPL",
+        "relation_type_candidate": "COMPETES_WITH",
+        "mapped_enum_type": "COMPETES_WITH",
+        "evidence": "QCOM (Outperform, $185): AAPL headwinds likely approaching but are known, but the product portfolio is stronger than ever, option value exists, and the shares remain inexpensive.",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_compare_pair",
+        "observation_time": 1751846400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

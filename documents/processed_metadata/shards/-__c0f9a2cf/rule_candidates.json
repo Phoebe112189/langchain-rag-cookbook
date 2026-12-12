@@ -1,0 +1,312 @@
+{
+  "status": "ok",
+  "doc_id": "11c8a01af92c",
+  "content_hash": "11c8a01af92c1ff95cb01f51ece4c64411749e543f67cea69030d70bc6cdc9b3",
+  "source_folder": "documents/研报/瑞银：美国电气设备与多元工业-“一个巨大而美好的” 展望",
+  "source_files": {
+    "md": "documents/研报/瑞银：美国电气设备与多元工业-“一个巨大而美好的” 展望/瑞银：美国电气设备与多元工业-“一个巨大而美好的” 展望.md",
+    "content_list": "documents/研报/瑞银：美国电气设备与多元工业-“一个巨大而美好的” 展望/瑞银：美国电气设备与多元工业-“一个巨大而美好的” 展望+内容列表.json",
+    "layout": "documents/研报/瑞银：美国电气设备与多元工业-“一个巨大而美好的” 展望/瑞银：美国电气设备与多元工业-“一个巨大而美好的” 展望+布局.json",
+    "model": "documents/研报/瑞银：美国电气设备与多元工业-“一个巨大而美好的” 展望/06e46b35-2042-418d-ad65-1d095ebf6f4e_model.json"
+  },
+  "source": "UBS",
+  "source_full_name": "UBS",
+  "source_account": "UBS",
+  "title": "US Electrical Equipment & Multi-Industry \"ONE BIG BEAUTIFUL\" OUTLOOK...",
+  "subtitle": "Equities",
+  "language": "en",
+  "publish_date_raw": "7 July 2025",
+  "publish_date_iso": "2025-07-07T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1751846400,
+  "ingest_time": 1771156180,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 30,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 169,
+      "header": 66,
+      "footer": 58,
+      "image": 17,
+      "list": 8,
+      "table": 7,
+      "page_number": 4
+    },
+    "table_count": 7,
+    "image_count": 17,
+    "text_count": 169,
+    "list_count": 8
+  },
+  "tickers": [
+    "AMP",
+    "CARR",
+    "DOV",
+    "EMR",
+    "ETN",
+    "FDS",
+    "FTV",
+    "GEV",
+    "GWW",
+    "IR",
+    "JCI",
+    "MMM",
+    "OTIS",
+    "PEG",
+    "ROK",
+    "TT"
+  ],
+  "primary_ticker": "ETN",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "yield"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "CARR",
+      "DOV",
+      "EMR",
+      "ETN",
+      "FTV",
+      "GEV",
+      "GWW",
+      "JCI",
+      "MMM",
+      "OTIS",
+      "PEG",
+      "ROK"
+    ],
+    "candidate_count": 14,
+    "relation_type_counts": {
+      "RATING_ACTION": 14
+    },
+    "mapped_enum_counts": {
+      "RATING_ACTION": 14
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 14,
+        "accepted_candidate_count": 14,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "CARR",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "EE/MI Comparative Valuation | CARR Carrier $65 $75 $76 Buy $81 16.1x 17.0x 15.4x 23.3x 24.9x 21.9x 24.1x 25.4x 23.0x 0.6x 1.2%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1751846400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "DOV",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "EE/MI Comparative Valuation | DOV Dover $26 $27 $189 Neutral $211 14.0x 14.8x 13.3x 19.3x 20.2x 18.4x 20.8x 21.6x 20.0x 0.8x 1.1%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1751846400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "EMR",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "EE/MI Comparative Valuation | EMR Emerson Electric $79 $92 $140 Neutral $131 16.5x 17.5x 16.1x 21.9x 23.4x 21.5x 22.2x 24.9x 21.5x 1.2x 1.5%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1751846400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "ETN",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "EE/MI Comparative Valuation | ETN Eaton $142 $151 $362 Buy $377 21.9x 23.2x 20.7x 28.3x 30.1x 26.7x 33.9x 36.7x 31.5x 1.0x 1.1%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1751846400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "FTV",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "EE/MI Comparative Valuation | FTV Fortive $18 $21 $53 Neutral $75 11.4x 12.2x 10.7x 17.3x 18.1x 16.6x 12.9x 13.6x 12.2x 1.8x 0.6%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1751846400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "GEV",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "EE/MI Comparative Valuation | GEV GE Vernova $141 $133 $517 Buy $614 15.9x 41.9x 27.8x 56.3x 73.5x 45.7x 50.6x 56.4x 45.9x 0.0x 0.2%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1751846400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "GWW",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "EE/MI Comparative Valuation | GWW W.W. Grainger $50 $52 $1,050 Neutral $1,160 16.7x 17.5x 16.0x 24.7x 25.9x 23.5x 28.8x 29.8x 28.0x 1.6x 0.9%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1751846400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "JCI",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "EE/MI Comparative Valuation | JCI Johnson Controls $70 $81 $107 Buy $116 18.6x 19.4x 18.3x 26.0x 29.5x 25.1x 28.6x 28.5x 28.7x 1.6x 1.4%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1751846400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "MMM",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "EE/MI Comparative Valuation | MMM 3M $82 $89 $153 Buy $184 13.0x 13.4x 12.6x 19.0x 19.9x 18.2x 25.7x 33.0x 21.0x 1.2x 1.9%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1751846400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "OTIS",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "EE/MI Comparative Valuation | OTIS Otis $39 $46 $100 Neutral $102 16.8x 17.5x 16.1x 23.3x 24.7x 22.1x 24.0x 26.3x 22.1x 1.3x 1.7%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1751846400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "ROK",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "EE/MI Comparative Valuation | ROK Rockwell Automation $39 $43 $347 Neutral $322 22.6x 25.4x 21.8x 31.3x 35.3x 30.1x 32.4x 35.9x 31.4x 1.6x 1.5%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1751846400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "MMM",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Company Disclosures | 3M Company16,28 MMM.N Buy US$152.94 03 Jul 2025",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1751846400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "ETN",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Company Disclosures | Eaton Corporation PLC16,28,7 ETN.N Buy US$362.22 03 Jul 2025",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1751846400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "JCI",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Company Disclosures | Johnson Controls International plc16,28,7 JCI.N Buy US$106.71 03 Jul 2025",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1751846400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

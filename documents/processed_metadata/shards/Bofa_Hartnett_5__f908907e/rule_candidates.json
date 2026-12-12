@@ -1,0 +1,109 @@
+{
+  "status": "ok",
+  "doc_id": "274f4af89454",
+  "content_hash": "274f4af894545aadf88ecf83ce6a0ed2ee99a0c41d82c55cf7066630f6fc4449",
+  "source_folder": "documents/研报/Bofa Hartnett：做空市场泡沫的5个信号",
+  "source_files": {
+    "md": "documents/研报/Bofa Hartnett：做空市场泡沫的5个信号/Bofa Hartnett：做空市场泡沫的5个信号.md",
+    "content_list": "documents/研报/Bofa Hartnett：做空市场泡沫的5个信号/Bofa Hartnett：做空市场泡沫的5个信号+内容列表.json",
+    "layout": "documents/研报/Bofa Hartnett：做空市场泡沫的5个信号/Bofa Hartnett：做空市场泡沫的5个信号+布局.json",
+    "model": "documents/研报/Bofa Hartnett：做空市场泡沫的5个信号/c4bd3f9d-fda8-487e-bd16-81381f336787_model.json"
+  },
+  "source": "BOFA",
+  "source_full_name": "BofA Securities",
+  "source_account": "BOFA",
+  "title": "Bofa Hartnett 做空市场泡沫的 5 个信号",
+  "subtitle": null,
+  "language": "zh",
+  "publish_date_raw": "September 16, 2025",
+  "publish_date_iso": "2025-09-16T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1757980800,
+  "ingest_time": 1771155633,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 10,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 36,
+      "image": 11,
+      "header": 10,
+      "list": 2,
+      "table": 1
+    },
+    "table_count": 1,
+    "image_count": 11,
+    "text_count": 36,
+    "list_count": 2
+  },
+  "tickers": [
+    "META",
+    "ORCL"
+  ],
+  "primary_ticker": "META",
+  "causal_signals": [
+    "vs",
+    "成本"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

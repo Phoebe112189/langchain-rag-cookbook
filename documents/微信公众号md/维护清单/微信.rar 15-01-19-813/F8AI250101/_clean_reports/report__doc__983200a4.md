@@ -1,0 +1,103 @@
+# 删除报告：没有科学_就没有创业.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/没有科学_就没有创业.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/_clean_reports/report__doc__983200a4.md
+
+## 统计
+- 原始行数: 178
+- 正则后行数: 167
+- 最终行数: 167
+- 正则删除行数(估算): 42
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 42
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDfnWiaSnLpIedWK6NdJJnHCMEkPWevt37qP0uLlz6Tes0HmuicT6PyTHnA/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- **科学是如何运作的当我终于明白  
+- **科学家  
+- **![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDf2fLFwutbia0TY8fibKmgvLbVf6Ykwa6wzdX5A3vtNJsmwEWU6aUicCKcA/640?wx_fmt=jpeg&from=appmsg)理论家  
+- _物理学_                    量子场论、弦理论、量子力学 生物学  
+- _神经_                     科学与认知、系统生物学、基因调控  
+- _化学_                分子动力学、量子化学  
+- _计算机科学_   设计算法、证明计算极限  
+- _经济学_               建立市场或决策模型  
+- 20世纪最著名的理论家是阿尔伯特·爱因斯坦。他的工具是一块黑板和他的大脑。1905年，他写下了方程式E=MC²，告诉世人，少量的质量可以转化为巨大的能量。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDfN4GSiaPcHv5KnrfPcOGtzSu3uuenhjS6Cf7LcZqibO20Vn3Ubhm3cZnQ/640?wx_fmt=jpeg&from=appmsg)  
+- **实验学家  
+- **除了理论物理学家之外，还有其他科学家——被称为_实验学家_——在实验室里设计和进行实验。你看到的那些身着实验服、站在显微镜、试管、粒子加速器或NASA航天器前的科学家很可能就是实验学家。他们通过设计和执行实验来检验假设。例如NASA的詹姆斯·韦伯望远镜或LIGO引力波天文台实验。（我们稍后会看到，实验学家使用的设备通常是由工程师制造的。）  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDfGpOK21vand0gh0ucA6RXskh8EZgly5ibAJK8OUQicb0S79tVId6dgicpg/640?wx_fmt=jpeg&from=appmsg)
+- **![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDfsbvoWtX0WMnBZVqnXFbJDM5I0xHbcFgbrUlrlAHyTOQcPNl7PYgI6w/640?wx_fmt=jpeg&from=appmsg)  
+- 美国  
+- _企业研究中心_  
+- _研究型大学  
+- **R1：****187所大学——科研活动非常活跃。**  
+- 开展广泛的研究，并授予许多博士学位。  
+- **R2：****139所大学——研究活动活跃  
+- **，研究规模较大但规模较小。  
+- **R3：****216所研究型学院/大学，**  
+- 研究重点有限；博士项目以教学为主。  
+- **大学对科学的重要性**  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDf80ZYYoiceKMDeXlH9VbLx0r51JYichsvH3bWHJ0SXjRSOMZuNbEKkP6Q/640?wx_fmt=jpeg&from=appmsg)教授（尤其是在科学、技术、工程和数学领域）运营的实验室就像小型初创企业一样。他们提出研究问题，然后聘请研究生、博士后和员工，并撰写拨款申请书来资助他们的工作，通常要花费 30% 到 50% 的时间来撰写和管理拨款申请书。当他们获得拨款时，首席研究员（通常是教员/实验室负责人）被称为首席研究员 (PI)。
+- **工程师在科学家工作的基础上继续发展。工程师  
+- **科学家与工程师**![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDfiaTwLQol4jVMRkiaicKSQ8KNiaibSlhZsdAehKccibchdPe01fVAQB1gp0Tw/640?wx_fmt=jpeg&from=appmsg)
+- 例如，Nvidia的 GPU 芯片是在芯片工厂（台积电）制造的，采用了应用材料等公司的_应用_科学，而这些应用科学又基于半导体研究人员的_基础_科学。而 OpenAI、微软、谷歌等使用 Nvidia 芯片的大型数据中心则是由机械工程师和其他类型的工程师建造的。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDf5oibOdfybiaicOOZ2ib29UVMQ6zpgOricWUsnSngONgEUibQtpxhb0ibB76MA/640?wx_fmt=jpeg&from=appmsg)
+- **创业型企业家以迭代和渐进的方式构建  
+- **风险投资家为企业家提供资金风险投资家 (VC) 是为  
+- **为什么要有科学家？为什么不只是一个由工程师、企业家和风险投资家（或人工智能）组成的国家？  
+- > 
+- > 
+- > 
+- > 
+- > 
+- **附录 – 科学是如何运作的？ – 科学方法**  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDf5XEByjpwYh2ibqUGMLfHGaHKMgel4I6VPGfTbLiccXQ2jODecTrmGVyg/640?wx_fmt=jpeg&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDfnWiaSnLpIedWK6NdJJnHCMEkPWevt37qP0uLlz6Tes0HmuicT6PyTHnA/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- **科学是如何运作的当我终于明白  
+- **科学家  
+- **![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDf2fLFwutbia0TY8fibKmgvLbVf6Ykwa6wzdX5A3vtNJsmwEWU6aUicCKcA/640?wx_fmt=jpeg&from=appmsg)理论家  
+- _物理学_                    量子场论、弦理论、量子力学 生物学  
+- _神经_                     科学与认知、系统生物学、基因调控  
+- _化学_                分子动力学、量子化学  
+- _计算机科学_   设计算法、证明计算极限  
+- _经济学_               建立市场或决策模型  
+- 20世纪最著名的理论家是阿尔伯特·爱因斯坦。他的工具是一块黑板和他的大脑。1905年，他写下了方程式E=MC²，告诉世人，少量的质量可以转化为巨大的能量。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDfN4GSiaPcHv5KnrfPcOGtzSu3uuenhjS6Cf7LcZqibO20Vn3Ubhm3cZnQ/640?wx_fmt=jpeg&from=appmsg)  
+- **实验学家  
+- **除了理论物理学家之外，还有其他科学家——被称为_实验学家_——在实验室里设计和进行实验。你看到的那些身着实验服、站在显微镜、试管、粒子加速器或NASA航天器前的科学家很可能就是实验学家。他们通过设计和执行实验来检验假设。例如NASA的詹姆斯·韦伯望远镜或LIGO引力波天文台实验。（我们稍后会看到，实验学家使用的设备通常是由工程师制造的。）  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDfGpOK21vand0gh0ucA6RXskh8EZgly5ibAJK8OUQicb0S79tVId6dgicpg/640?wx_fmt=jpeg&from=appmsg)
+- **![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDfsbvoWtX0WMnBZVqnXFbJDM5I0xHbcFgbrUlrlAHyTOQcPNl7PYgI6w/640?wx_fmt=jpeg&from=appmsg)  
+- 美国  
+- _企业研究中心_  
+- _研究型大学  
+- **R1：****187所大学——科研活动非常活跃。**  
+- 开展广泛的研究，并授予许多博士学位。  
+- **R2：****139所大学——研究活动活跃  
+- **，研究规模较大但规模较小。  
+- **R3：****216所研究型学院/大学，**  
+- 研究重点有限；博士项目以教学为主。  
+- **大学对科学的重要性**  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDf80ZYYoiceKMDeXlH9VbLx0r51JYichsvH3bWHJ0SXjRSOMZuNbEKkP6Q/640?wx_fmt=jpeg&from=appmsg)教授（尤其是在科学、技术、工程和数学领域）运营的实验室就像小型初创企业一样。他们提出研究问题，然后聘请研究生、博士后和员工，并撰写拨款申请书来资助他们的工作，通常要花费 30% 到 50% 的时间来撰写和管理拨款申请书。当他们获得拨款时，首席研究员（通常是教员/实验室负责人）被称为首席研究员 (PI)。
+- **工程师在科学家工作的基础上继续发展。工程师  
+- **科学家与工程师**![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDfiaTwLQol4jVMRkiaicKSQ8KNiaibSlhZsdAehKccibchdPe01fVAQB1gp0Tw/640?wx_fmt=jpeg&from=appmsg)
+- 例如，Nvidia的 GPU 芯片是在芯片工厂（台积电）制造的，采用了应用材料等公司的_应用_科学，而这些应用科学又基于半导体研究人员的_基础_科学。而 OpenAI、微软、谷歌等使用 Nvidia 芯片的大型数据中心则是由机械工程师和其他类型的工程师建造的。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDf5oibOdfybiaicOOZ2ib29UVMQ6zpgOricWUsnSngONgEUibQtpxhb0ibB76MA/640?wx_fmt=jpeg&from=appmsg)
+- **创业型企业家以迭代和渐进的方式构建  
+- **风险投资家为企业家提供资金风险投资家 (VC) 是为  
+- **为什么要有科学家？为什么不只是一个由工程师、企业家和风险投资家（或人工智能）组成的国家？  
+- > 
+- > 
+- > 
+- > 
+- > 
+- **附录 – 科学是如何运作的？ – 科学方法**  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhK5sSWcjHkBw1AYrr39WKDf5XEByjpwYh2ibqUGMLfHGaHKMgel4I6VPGfTbLiccXQ2jODecTrmGVyg/640?wx_fmt=jpeg&from=appmsg)

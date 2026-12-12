@@ -1,0 +1,159 @@
+# 删除报告：提示工程已死_是吗_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/提示工程已死_是吗_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__doc__106db101.md
+
+## 统计
+- 原始行数: 381
+- 正则后行数: 312
+- 最终行数: 312
+- 正则删除行数(估算): 70
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 70
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6QytlhBflpaJMSJKO1PQ9QvBicpic9zjltKrLZlMiaC22KTibpiccRg1fJeQ/0?wx_fmt=jpeg)
+- 原创 马克西米利安 马克西米利安 [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6XwRrx8L9c12pHYb32eTAnNmbQGzgfV1p9qy6jWEHOrbgtH419ibM5gA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6HWiakpshXxkdic91icibB0Frn5bhgSESqXhPsfSpqsUAic8HgxYtuJ1jibUg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6zCHibnSwbY3b7FNy6iaFjKexEO2Qe61YXCajQr0eHW2vnKiaibcibK8jbWw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6DnCt63TTvibqFr0eJFT0pia9yweI0cT6Lb6UVmJJ2yLm14827XINibndQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib62d6A2qP8ibcF3R5LcHDIYEPkCw3AYibdQHicN591nfBk7ypjrR1wJicvicA/640?wx_fmt=png&from=appmsg)
+- \### Instruction  
+- Act as a smart prompt engineer. Write a prompt for me, that could translate   
+- all of the following inputs into the outputs.  
+- If it makes sense for your, add more input / output examples which are not   
+- too close to the existing examples.  
+- Format everything to a well crafted prompt  
+- \### Input / Output  
+- Input: 'Fagoideae', Output: 'Fagaceae'  
+- Input: 'Washington', Output: '<WRONG INPUT>'  
+- Input: 'Ciconiidae', Output: 'Ciconiiformes'  
+- Input: 'Pizza', Output: '<WRONG INPUT>'  
+- Input: 'Fungi', Output: 'Eukaryota'  
+- \### Prompt  
+- You are a highly accurate biological classification translator. Your task is  
+- to translate inputs representing biological taxa into their correct higher   
+- taxonomic group. If the input does not represent a valid biological taxon,   
+- respond with '<WRONG INPUT>'. Here are some examples to guide you:  
+- Input: 'Fagoideae'  
+- Output: 'Fagaceae'  
+- Input: 'Washington'  
+- Output: '<WRONG INPUT>'  
+- Input: 'Ciconiidae'  
+- Output: 'Ciconiiformes'  
+- Input: 'Pizza'  
+- Output: '<WRONG INPUT>'  
+- Input: 'Fungi'  
+- Output: 'Eukaryota'  
+- Additional Examples:  
+- Input: 'Felidae'  
+- Output: 'Carnivora'  
+- Input: 'Hominidae'  
+- Output: 'Primates'  
+- Input: 'Canis'  
+- Output: 'Carnivora'  
+- Input: 'Table'  
+- Output: '<WRONG INPUT>'  
+- Input: 'Chordata'  
+- Output: 'Animalia'  
+- Translate the following input accordingly:  
+- Your task is to translate inputs representing biological taxa into their   
+- correct higher taxonomic group. If the input does not represent a valid   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6nf4JsHn2DIqtZ5P6fBRdgiaQNcsbcZGWnSFSVLp5icmGorP5rxoU3IsA/640?wx_fmt=png&from=appmsg)
+- “请给我三条关于哥本哈根美食周末的建议，包括从伦敦出发的旅行，并附上确切的日期和价格。我的预算是 2 人 800 欧元左右。”
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6oVgAQ1PhYsibJVfexlpVpVQVEgPoVEFml5tDnly6FLEeBWRMic2wgDww/640?wx_fmt=png&from=appmsg)
+- class CoT(dspy.Module):  
+-     def \_\_init\_\_(self):  
+-         super().\_\_init\_\_()  
+-         self.prog = dspy.ChainOfThought("question -> answer")  
+-     def forward(self, question):  
+- import appl  
+- from appl import gen, ppl  
+- appl.init()  \# initialize APPL  
+- @ppl  \# the @ppl decorator marks the function as an \`APPL function\`  
+- def greeting(name: str):  
+-     f"Hello World! My name is {name}."  \# Add text to the prompt  
+-     return gen()  \# call the default LLM with the current prompt  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib61BrgYHoUOPKiaBGBiatXfV97gJOcItuiaOcUwhTurghK8WCGLQzTiaU4icw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib69qgfLttFmEZWudfapoXUINhq2KaSRcA9heLFsVsOa3AshhToxFfAeQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib68Cb3hMXP7dsB1pic82IPLiaic3tthZLHuIjfsqsIK8I4ap5F5D5gzI0ug/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6ZsdaWspMhHETBhLq4XvmasgPnP5zdKSwjKvbVky4OqsKhOicC31x3nQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6q6zfON5HtrwicZnDUtlvZHiaKmxjYBickFbaicvxErasaA3nMiaukvwmM8Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6aRjfCUk3qHup2Ym7CvJtFibVZWH4moUlg95REDZhicqia2iaFMyX0mSvng/640?wx_fmt=png&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6QytlhBflpaJMSJKO1PQ9QvBicpic9zjltKrLZlMiaC22KTibpiccRg1fJeQ/0?wx_fmt=jpeg)
+- 原创 马克西米利安 马克西米利安 [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6XwRrx8L9c12pHYb32eTAnNmbQGzgfV1p9qy6jWEHOrbgtH419ibM5gA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6HWiakpshXxkdic91icibB0Frn5bhgSESqXhPsfSpqsUAic8HgxYtuJ1jibUg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6zCHibnSwbY3b7FNy6iaFjKexEO2Qe61YXCajQr0eHW2vnKiaibcibK8jbWw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6DnCt63TTvibqFr0eJFT0pia9yweI0cT6Lb6UVmJJ2yLm14827XINibndQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib62d6A2qP8ibcF3R5LcHDIYEPkCw3AYibdQHicN591nfBk7ypjrR1wJicvicA/640?wx_fmt=png&from=appmsg)
+- \### Instruction  
+- Act as a smart prompt engineer. Write a prompt for me, that could translate   
+- all of the following inputs into the outputs.  
+- If it makes sense for your, add more input / output examples which are not   
+- too close to the existing examples.  
+- Format everything to a well crafted prompt  
+- \### Input / Output  
+- Input: 'Fagoideae', Output: 'Fagaceae'  
+- Input: 'Washington', Output: '<WRONG INPUT>'  
+- Input: 'Ciconiidae', Output: 'Ciconiiformes'  
+- Input: 'Pizza', Output: '<WRONG INPUT>'  
+- Input: 'Fungi', Output: 'Eukaryota'  
+- \### Prompt  
+- You are a highly accurate biological classification translator. Your task is  
+- to translate inputs representing biological taxa into their correct higher   
+- taxonomic group. If the input does not represent a valid biological taxon,   
+- respond with '<WRONG INPUT>'. Here are some examples to guide you:  
+- Input: 'Fagoideae'  
+- Output: 'Fagaceae'  
+- Input: 'Washington'  
+- Output: '<WRONG INPUT>'  
+- Input: 'Ciconiidae'  
+- Output: 'Ciconiiformes'  
+- Input: 'Pizza'  
+- Output: '<WRONG INPUT>'  
+- Input: 'Fungi'  
+- Output: 'Eukaryota'  
+- Additional Examples:  
+- Input: 'Felidae'  
+- Output: 'Carnivora'  
+- Input: 'Hominidae'  
+- Output: 'Primates'  
+- Input: 'Canis'  
+- Output: 'Carnivora'  
+- Input: 'Table'  
+- Output: '<WRONG INPUT>'  
+- Input: 'Chordata'  
+- Output: 'Animalia'  
+- Translate the following input accordingly:  
+- Your task is to translate inputs representing biological taxa into their   
+- correct higher taxonomic group. If the input does not represent a valid   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6nf4JsHn2DIqtZ5P6fBRdgiaQNcsbcZGWnSFSVLp5icmGorP5rxoU3IsA/640?wx_fmt=png&from=appmsg)
+- “请给我三条关于哥本哈根美食周末的建议，包括从伦敦出发的旅行，并附上确切的日期和价格。我的预算是 2 人 800 欧元左右。”
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6oVgAQ1PhYsibJVfexlpVpVQVEgPoVEFml5tDnly6FLEeBWRMic2wgDww/640?wx_fmt=png&from=appmsg)
+- class CoT(dspy.Module):  
+-     def \_\_init\_\_(self):  
+-         super().\_\_init\_\_()  
+-         self.prog = dspy.ChainOfThought("question -> answer")  
+-     def forward(self, question):  
+- import appl  
+- from appl import gen, ppl  
+- appl.init()  \# initialize APPL  
+- @ppl  \# the @ppl decorator marks the function as an \`APPL function\`  
+- def greeting(name: str):  
+-     f"Hello World! My name is {name}."  \# Add text to the prompt  
+-     return gen()  \# call the default LLM with the current prompt  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib61BrgYHoUOPKiaBGBiatXfV97gJOcItuiaOcUwhTurghK8WCGLQzTiaU4icw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib69qgfLttFmEZWudfapoXUINhq2KaSRcA9heLFsVsOa3AshhToxFfAeQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib68Cb3hMXP7dsB1pic82IPLiaic3tthZLHuIjfsqsIK8I4ap5F5D5gzI0ug/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6ZsdaWspMhHETBhLq4XvmasgPnP5zdKSwjKvbVky4OqsKhOicC31x3nQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6q6zfON5HtrwicZnDUtlvZHiaKmxjYBickFbaicvxErasaA3nMiaukvwmM8Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKULrNhGodaRpO0JBicBcIib6aRjfCUk3qHup2Ym7CvJtFibVZWH4moUlg95REDZhicqia2iaFMyX0mSvng/640?wx_fmt=png&from=appmsg)

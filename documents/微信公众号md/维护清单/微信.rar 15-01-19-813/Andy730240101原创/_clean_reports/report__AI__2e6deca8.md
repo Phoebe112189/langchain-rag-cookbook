@@ -1,0 +1,115 @@
+# 删除报告：_AI超级计算机发展趋势_报告.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_AI超级计算机发展趋势_报告.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__AI__2e6deca8.md
+
+## 统计
+- 原始行数: 920
+- 正则后行数: 878
+- 最终行数: 878
+- 正则删除行数(估算): 48
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 48
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpb0c6E7JHQzXazuibUL7mBWGKiaGlVe9KJlP6iaq6ssxygLR0osPJmAaQIQ/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 谷歌TPU v4  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbh74NoBedkYW1ot1tmMNPaDLNy0OSDWWCrdsOPEvyk1gEXpMlaKwpMA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbkadWYwv50g82HPtXdg8j1MnCkJWtlkQRgzDmlwQM8RTdHZj3hc2u4Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbNqnINHf3ribx78J6uibOkE9nTrZh9xbaic1WAOFTStcKERo5B9JhGjlCQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbRtBJw0wfAicV0k3YmVhNctkPczfVWQmgqGOPY21be0CnfGYSyfQ6kqg/640?wx_fmt=png&from=appmsg)
+- *   1 引言  
+- *   2 方法  
+- *   3 结果  
+- *   3.1 领先AI超级计算机的计算性能每九个月翻倍  
+- *   3.1.1 性能提升依赖于AI超级计算机使用更多且更优的专用AI芯片  
+- *   3.1.2 AI超级计算机的性能增长快于传统超级计算机  
+- *   3.1.3 私营行业的AI超级计算机已超越政府或学术机构  
+- *   3.1.4 AI超级计算机与最大训练任务的4-5倍年增长率保持同步  
+- *   3.2 领先AI超级计算机的功耗需求每13个月翻倍  
+- *   3.2.1 领先AI超级计算机的能效每年提升1.34倍  
+- *   3.3 领先AI超级计算机的硬件成本每年翻倍  
+- *   3.4 数据覆盖的局限性  
+- *   3.5 企业现拥有大多数AI超级计算机  
+- *   3.6 美国占据全球AI超级计算机性能的主导地位，中国位居第二  
+- *   4 讨论  
+- *   4.1 AI计算能力的快速增长依赖并推动了AI产业的经济重要性  
+- *   4.2 观察到的趋势能否持续？  
+- *   4.2.1 到2030年，最大的AI超级计算机可能需要200万个专用AI芯片  
+- *   4.2.2 到2030年，最大的AI超级计算机的硬件成本可能达2000亿美元  
+- *   4.2.3 到2030年，最大的AI超级计算机可能需要9吉瓦（GW）的功耗  
+- *   4.2.4 结论：功耗限制可能成为持续增长的主要制约因素  
+- *   4.3 美国在全球AI超级计算机分布中的主导地位  
+- *   4.3.1 美国的主导地位源于其在云计算和AI开发中的领先  
+- *   4.3.2 美国可能继续在AI超级计算机领域保持领先  
+- *   4.4 私营部门主导地位增强的后果  
+- *   5 结论 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpb7PY1atfZYbN5y73p8nUfTDTf0b6VHnwuwTVvsvYBSAMZnQ9eqMJgVg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbB93SN8icLEdvVXaB4t6n426PtbMibxNdoyJhicibfCOeIfJ7LDKKpz2p7w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbbehUxbNriafefOO0CQCu56OleWyeDia4NVL7vlPBibFHEz2py6VJhW2Cw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbpQdT5VWRxfR7mrBmnMAGJK4LXJBJTT2HnKEnCLju0sF2qrYnOlgPUQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbxfVReInBerlLzLA98K9IrFjBRBerrN7icy9jzcJrq6E3bMuT4Avicatw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbwdJ5bzDUyv86eLhmcYzfjkA5L9JYK9hHS9sic3Cq1fBn9vJaoHA2Rjw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbceib8dNqZ6jOcepOnPKCviavuibkHzK1oOicuziaru1jcjAJe7A9SQX9VTg/640?wx_fmt=png&from=appmsg)
+- 我们分析了领先AI超级计算机（AI Supercomputer）硬件成本的年增长率，基于公开报告的成本数据，或在无报告数据时，通过使用的专用AI芯片（AI Chip）数量和公开价格数据估算总硬件成本。我们进一步纳入了中央处理器（CPU）、网络交换机等附加硬件的估算成本，但未考虑电力生成或数据中心建设成本。所有成本均按2025年1月的美元价值进行通货膨胀调整。我们的成本估算与所有者报告的值存在显著差异，这可能是因为报告值主要来自公共项目，这些项目通常在硬件采购中获得更高折扣。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbXoA9Inib54WOXXBEibtFLEDD4u1c0oOHAAJgz4UbjNLc1U1Hon6zarNw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbxdjp8KUIibWcA0VDsuiawXxick6t6XthjWyaE9yC65zPqul1xSULmciclQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbzf0LY3icInzIw1ibVtJLp95xkAsjD3rrqPYxia5u4lbWyg9RIsH72hxAA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbqW7X6PnrGCr6EbrqCOVqlmdXadibSWUcQlZ3gOMEdmNZ3FBfEbdbAPw/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpb0c6E7JHQzXazuibUL7mBWGKiaGlVe9KJlP6iaq6ssxygLR0osPJmAaQIQ/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 谷歌TPU v4  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbh74NoBedkYW1ot1tmMNPaDLNy0OSDWWCrdsOPEvyk1gEXpMlaKwpMA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbkadWYwv50g82HPtXdg8j1MnCkJWtlkQRgzDmlwQM8RTdHZj3hc2u4Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbNqnINHf3ribx78J6uibOkE9nTrZh9xbaic1WAOFTStcKERo5B9JhGjlCQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbRtBJw0wfAicV0k3YmVhNctkPczfVWQmgqGOPY21be0CnfGYSyfQ6kqg/640?wx_fmt=png&from=appmsg)
+- *   1 引言  
+- *   2 方法  
+- *   3 结果  
+- *   3.1 领先AI超级计算机的计算性能每九个月翻倍  
+- *   3.1.1 性能提升依赖于AI超级计算机使用更多且更优的专用AI芯片  
+- *   3.1.2 AI超级计算机的性能增长快于传统超级计算机  
+- *   3.1.3 私营行业的AI超级计算机已超越政府或学术机构  
+- *   3.1.4 AI超级计算机与最大训练任务的4-5倍年增长率保持同步  
+- *   3.2 领先AI超级计算机的功耗需求每13个月翻倍  
+- *   3.2.1 领先AI超级计算机的能效每年提升1.34倍  
+- *   3.3 领先AI超级计算机的硬件成本每年翻倍  
+- *   3.4 数据覆盖的局限性  
+- *   3.5 企业现拥有大多数AI超级计算机  
+- *   3.6 美国占据全球AI超级计算机性能的主导地位，中国位居第二  
+- *   4 讨论  
+- *   4.1 AI计算能力的快速增长依赖并推动了AI产业的经济重要性  
+- *   4.2 观察到的趋势能否持续？  
+- *   4.2.1 到2030年，最大的AI超级计算机可能需要200万个专用AI芯片  
+- *   4.2.2 到2030年，最大的AI超级计算机的硬件成本可能达2000亿美元  
+- *   4.2.3 到2030年，最大的AI超级计算机可能需要9吉瓦（GW）的功耗  
+- *   4.2.4 结论：功耗限制可能成为持续增长的主要制约因素  
+- *   4.3 美国在全球AI超级计算机分布中的主导地位  
+- *   4.3.1 美国的主导地位源于其在云计算和AI开发中的领先  
+- *   4.3.2 美国可能继续在AI超级计算机领域保持领先  
+- *   4.4 私营部门主导地位增强的后果  
+- *   5 结论 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpb7PY1atfZYbN5y73p8nUfTDTf0b6VHnwuwTVvsvYBSAMZnQ9eqMJgVg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbB93SN8icLEdvVXaB4t6n426PtbMibxNdoyJhicibfCOeIfJ7LDKKpz2p7w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbbehUxbNriafefOO0CQCu56OleWyeDia4NVL7vlPBibFHEz2py6VJhW2Cw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbpQdT5VWRxfR7mrBmnMAGJK4LXJBJTT2HnKEnCLju0sF2qrYnOlgPUQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbxfVReInBerlLzLA98K9IrFjBRBerrN7icy9jzcJrq6E3bMuT4Avicatw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbwdJ5bzDUyv86eLhmcYzfjkA5L9JYK9hHS9sic3Cq1fBn9vJaoHA2Rjw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbceib8dNqZ6jOcepOnPKCviavuibkHzK1oOicuziaru1jcjAJe7A9SQX9VTg/640?wx_fmt=png&from=appmsg)
+- 我们分析了领先AI超级计算机（AI Supercomputer）硬件成本的年增长率，基于公开报告的成本数据，或在无报告数据时，通过使用的专用AI芯片（AI Chip）数量和公开价格数据估算总硬件成本。我们进一步纳入了中央处理器（CPU）、网络交换机等附加硬件的估算成本，但未考虑电力生成或数据中心建设成本。所有成本均按2025年1月的美元价值进行通货膨胀调整。我们的成本估算与所有者报告的值存在显著差异，这可能是因为报告值主要来自公共项目，这些项目通常在硬件采购中获得更高折扣。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbXoA9Inib54WOXXBEibtFLEDD4u1c0oOHAAJgz4UbjNLc1U1Hon6zarNw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbxdjp8KUIibWcA0VDsuiawXxick6t6XthjWyaE9yC65zPqul1xSULmciclQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbzf0LY3icInzIw1ibVtJLp95xkAsjD3rrqPYxia5u4lbWyg9RIsH72hxAA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piblhr7PSjYS89Nic4TWXwKpbqW7X6PnrGCr6EbrqCOVqlmdXadibSWUcQlZ3gOMEdmNZ3FBfEbdbAPw/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

@@ -1,0 +1,191 @@
+{
+    "company_focus": "Citigroup",
+    "entities": [
+        {
+            "name": "TSMC",
+            "type": "Company"
+        },
+        {
+            "name": "Citigroup",
+            "type": "Company"
+        },
+        {
+            "name": "AI",
+            "type": "Metric"
+        },
+        {
+            "name": "Advanced Node Foundry",
+            "type": "Sector"
+        },
+        {
+            "name": "Advanced Packaging",
+            "type": "Product"
+        },
+        {
+            "name": "Arizona Fab",
+            "type": "Product"
+        },
+        {
+            "name": "CSPs",
+            "type": "Company"
+        },
+        {
+            "name": "Revenue Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "Capex",
+            "type": "Metric"
+        },
+        {
+            "name": "Gross Margin",
+            "type": "Metric"
+        },
+        {
+            "name": "EPS",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Citigroup",
+            "target": "TSMC",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy (Focus List)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Reiterated Buy with increased confidence in long-term AI demand visibility and strong execution.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Citigroup",
+            "target": "TSMC",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "NT$ 2,600",
+                "numeric_value": 2600.0,
+                "unit": "TWD",
+                "logic": "Target price raised from NT$2,450 based on 25x average of 2026/27 EPS.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "TSMC",
+            "target": "Revenue Growth",
+            "type": "GROWTH_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "Nearing 30% YoY",
+                "numeric_value": 0.3,
+                "unit": "percentage",
+                "logic": "Promising advanced node demand, particularly for AI applications.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "TSMC",
+            "target": "Capex",
+            "type": "FISCAL_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "US$ 52-56 billion",
+                "numeric_value": 54000000000.0,
+                "unit": "USD",
+                "logic": "70-80% for advanced node, 10-20% for advanced packaging, 10% for specialty process.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "TSMC",
+            "target": "Gross Margin",
+            "type": "PERFORMANCE_TARGET",
+            "properties": {
+                "year": "Long-term",
+                "value": "56%+",
+                "numeric_value": 0.56,
+                "unit": "percentage",
+                "logic": "Long-term GM target lifted from 53%+ due to efficiency improvements and node migration.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI",
+            "target": "TSMC",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "Long-term",
+                "value": "Mid-to-high 50% CAGR",
+                "numeric_value": 0.55,
+                "unit": "percentage",
+                "logic": "AI revenue growth CAGR expectation raised based on validation from customers and CSPs.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Arizona Fab",
+            "target": "Gross Margin",
+            "type": "MARGIN_IMPACT",
+            "properties": {
+                "year": "Early-stage",
+                "value": "2-4ppts dilution",
+                "numeric_value": -0.03,
+                "unit": "percentage_points",
+                "logic": "Overseas fabs introduce manageable and temporary margin dilution during ramping.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Advanced Node Foundry",
+            "target": "TSMC",
+            "type": "MARKET_DYNAMICS",
+            "properties": {
+                "year": "2026-2027",
+                "value": "Prolonged shortage",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Tight supply status for advanced nodes expected to persist despite higher utilization.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "TSMC",
+            "target": "EPS",
+            "type": "EARNINGS_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "NT$ 90.89",
+                "numeric_value": 90.89,
+                "unit": "TWD",
+                "logic": "Projected earnings reflecting strong AI-driven demand and margin expansion.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "CSPs",
+            "target": "Capex",
+            "type": "INVESTMENT_VALIDATION",
+            "properties": {
+                "year": "2026",
+                "value": "Confirmed returns",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Direct validation from customers and cloud service providers confirms AI financial returns.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+# 删除报告：不仅仅是我们_人工智能模型面临着过度思考的困扰_推理模型中的过度思考会导致计算成本增加.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/F8AI250101/不仅仅是我们_人工智能模型面临着过度思考的困扰_推理模型中的过度思考会导致计算成本增加.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/F8AI250101/_clean_reports/report__doc__981be43d.md
+
+## 统计
+- 原始行数: 53
+- 正则后行数: 53
+- 最终行数: 53
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

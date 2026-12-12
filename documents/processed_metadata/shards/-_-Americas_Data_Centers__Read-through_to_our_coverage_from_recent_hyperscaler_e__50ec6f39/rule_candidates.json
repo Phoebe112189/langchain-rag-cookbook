@@ -1,0 +1,192 @@
+{
+  "status": "ok",
+  "doc_id": "b5ef3f45f719",
+  "content_hash": "b5ef3f45f71963bd9761e1f12c606db41d197c8ba273e8874488928df5ba2157",
+  "source_folder": "documents/研报/美洲数据中心 - 从近期超大规模数据中心运营商财报评论中解读对我们覆盖领域的影响-Americas Data Centers_ Read-through to our coverage from recent hyperscaler earnings commentary",
+  "source_files": {
+    "md": "documents/研报/美洲数据中心 - 从近期超大规模数据中心运营商财报评论中解读对我们覆盖领域的影响-Americas Data Centers_ Read-through to our coverage from recent hyperscaler earnings commentary/美洲数据中心 - 从近期超大规模数据中心运营商财报评论中解读对我们覆盖领域的影响-Americas Data Centers_ Read-through to our coverage from recent hyperscaler earnings commentary.md",
+    "content_list": "documents/研报/美洲数据中心 - 从近期超大规模数据中心运营商财报评论中解读对我们覆盖领域的影响-Americas Data Centers_ Read-through to our coverage from recent hyperscaler earnings commentary/美洲数据中心 - 从近期超大规模数据中心运营商财报评论中解读对我们覆盖领域的影响-Americas Data Centers_ Read-through to our coverage from recent hyperscaler earnings commentary+内容列表.json",
+    "layout": "documents/研报/美洲数据中心 - 从近期超大规模数据中心运营商财报评论中解读对我们覆盖领域的影响-Americas Data Centers_ Read-through to our coverage from recent hyperscaler earnings commentary/美洲数据中心 - 从近期超大规模数据中心运营商财报评论中解读对我们覆盖领域的影响-Americas Data Centers_ Read-through to our coverage from recent hyperscaler earnings commentary+布局.json",
+    "model": "documents/研报/美洲数据中心 - 从近期超大规模数据中心运营商财报评论中解读对我们覆盖领域的影响-Americas Data Centers_ Read-through to our coverage from recent hyperscaler earnings commentary/36233558-493b-4d98-84cd-953aaf7c5145_model.json"
+  },
+  "source": "GS",
+  "source_full_name": "Goldman Sachs",
+  "source_account": "GS",
+  "title": "Americas Data Centers: Read-through to our coverage from recent hyperscaler earnings commentary",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "4 August 2025",
+  "publish_date_iso": "2025-08-04T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1754265600,
+  "ingest_time": 1771156240,
+  "doc_type": "Earnings Preview",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 8,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 95,
+      "header": 26,
+      "footer": 8,
+      "table": 2,
+      "image": 4,
+      "page_number": 7
+    },
+    "table_count": 2,
+    "image_count": 4,
+    "text_count": 95,
+    "list_count": 0
+  },
+  "tickers": [
+    "ACN",
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AMT",
+    "AMZN",
+    "AVGO",
+    "CCI",
+    "CDNS",
+    "CHTR",
+    "CTSH",
+    "DLR",
+    "EPAM",
+    "EQIX",
+    "GS",
+    "KLAC",
+    "LRCX",
+    "MCHP",
+    "META",
+    "MRVL",
+    "MSFT",
+    "MU",
+    "NVDA",
+    "NXPI",
+    "REG",
+    "SBAC",
+    "SNPS",
+    "STX",
+    "SWKS",
+    "T",
+    "TER",
+    "TMUS",
+    "TXN",
+    "VZ",
+    "WDC"
+  ],
+  "primary_ticker": "GS",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "capacity",
+    "performance"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "DLR",
+      "EPAM",
+      "EQIX"
+    ],
+    "candidate_count": 3,
+    "relation_type_counts": {
+      "SUPPLIES": 1,
+      "FORECAST_METRIC": 2
+    },
+    "mapped_enum_counts": {
+      "SUPPLIES": 1,
+      "FORECAST_METRIC": 2
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 3,
+        "accepted_candidate_count": 3,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "DLR",
+        "target_eid_candidate": "EQIX",
+        "relation_type_candidate": "SUPPLIES",
+        "mapped_enum_type": "SUPPLIES",
+        "evidence": "Implications for the stocks: We continue to see a constructive read-across for our datacenter coverage, and we believe Buy-rated Digital Realty (DLR) and Equinix (EQIX) are well positioned to benefit from datacenter market supply/demand tightness over the medi",
+        "confidence_rule": 0.88,
+        "pattern_id": "sent_supply_directional_pair",
+        "observation_time": 1754265600,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "DLR",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We remain Buy rated on DLR, and update estimates for the company's published 10-Q, leaving Core FFO estimates unchanged at 2,510mn, 2,861mn, and 3,216mn for 2025/26/27. Our 12-month price target of $205 is based on an equal weighting of",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1754265600,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "EQIX",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We remain Buy rated on EQIX. Our 12-month target price of $880 reflects a 50/50 blend of our Price/AFFO (22X) and DCF methodology. Key downside risks: (1) Excess supply-side dynamics in the datacenter market",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1754265600,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

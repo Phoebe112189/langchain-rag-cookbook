@@ -1,0 +1,125 @@
+{
+  "status": "ok",
+  "doc_id": "208c3114282c",
+  "content_hash": "208c3114282cf9589f74b66f902893a6cd81f3c73814036482e17826243472d4",
+  "source_folder": "documents/研报/制药与生物技术板块_截至 7 月 31 日的海外公司收益发布-Pharmaceuticals and biotech sectors_ Overseas companies‘ earnings releases through 31 July",
+  "source_files": {
+    "md": "documents/研报/制药与生物技术板块_截至 7 月 31 日的海外公司收益发布-Pharmaceuticals and biotech sectors_ Overseas companies‘ earnings releases through 31 July/制药与生物技术板块_截至 7 月 31 日的海外公司收益发布-Pharmaceuticals and biotech sectors_ Overseas companies‘ earnings releases through 31 July.md",
+    "content_list": "documents/研报/制药与生物技术板块_截至 7 月 31 日的海外公司收益发布-Pharmaceuticals and biotech sectors_ Overseas companies‘ earnings releases through 31 July/制药与生物技术板块_截至 7 月 31 日的海外公司收益发布-Pharmaceuticals and biotech sectors_ Overseas companies‘ earnings releases through 31 July+内容列表.json",
+    "layout": "documents/研报/制药与生物技术板块_截至 7 月 31 日的海外公司收益发布-Pharmaceuticals and biotech sectors_ Overseas companies‘ earnings releases through 31 July/制药与生物技术板块_截至 7 月 31 日的海外公司收益发布-Pharmaceuticals and biotech sectors_ Overseas companies‘ earnings releases through 31 July+布局.json",
+    "model": "documents/研报/制药与生物技术板块_截至 7 月 31 日的海外公司收益发布-Pharmaceuticals and biotech sectors_ Overseas companies‘ earnings releases through 31 July/2f0ffc7a-b2f6-4ff6-a494-3c23b2244f31_model.json"
+  },
+  "source": "NOMURA",
+  "source_full_name": "Nomura",
+  "source_account": "NOMURA",
+  "title": "Pharmaceuticals and biotech sectors: Overseas companies' earnings releases through 31 July",
+  "subtitle": "AbbVie : Skyrizi and other in-house products benefiting from switches from Humira",
+  "language": "en",
+  "publish_date_raw": "31 August 2025",
+  "publish_date_iso": "2025-08-31T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1756598400,
+  "ingest_time": 1771156078,
+  "doc_type": "Market Data",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 9,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 106,
+      "header": 20,
+      "footer": 1,
+      "page_number": 8,
+      "table": 1,
+      "list": 1,
+      "image": 1
+    },
+    "table_count": 1,
+    "image_count": 1,
+    "text_count": 106,
+    "list_count": 1
+  },
+  "tickers": [
+    "ABBV",
+    "BIIB",
+    "BMY",
+    "FDS",
+    "KEYS",
+    "MAR",
+    "NSC",
+    "PAYC"
+  ],
+  "primary_ticker": "ABBV",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "yield",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "MSCI",
+      "NSC"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

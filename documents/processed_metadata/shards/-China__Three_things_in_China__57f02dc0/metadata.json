@@ -1,0 +1,1618 @@
+{
+  "status": "ok",
+  "doc_id": "bec82b38e0bf",
+  "doc_id_v2": "4f4b16c4ae34b163b21f",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "bec82b38e0bf68d7387c59e63c9a84368f2a37599dd58707b9bf107a1a3ff9a0",
+  "source_path_canonical": "documents/研报/ah股/中国市场三大核心议题-china_ three things in china/中国市场三大核心议题-china_ three things in china.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国市场三大核心议题-China_ Three things in China",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国市场三大核心议题-China_ Three things in China/中国市场三大核心议题-China_ Three things in China.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国市场三大核心议题-China_ Three things in China/中国市场三大核心议题-China_ Three things in China+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国市场三大核心议题-China_ Three things in China/中国市场三大核心议题-China_ Three things in China+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "China: Three things in China",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "9 April 2026",
+  "publish_date_iso": "2026-04-09T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1775692800,
+  "ingest_time": 1776855822,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 6,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 77,
+      "image": 2,
+      "header": 19,
+      "footer": 6,
+      "page_number": 5,
+      "list": 4
+    },
+    "table_count": 0,
+    "image_count": 2,
+    "text_count": 77,
+    "list_count": 4
+  },
+  "tickers": [
+    "MAS",
+    "MPC"
+  ],
+  "primary_ticker": "MAS",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "performance"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_002_3c935463",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MAS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Three quick highlights from China:",
+      "evidence_span": {
+        "start": 32,
+        "end": 67
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_003_b833c7a4",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "MAS",
+      "object": "forecast",
+      "value": "0.5",
+      "numeric_value": 0.5,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Year-over-year PPI inflation turned positive: In the March inflation data released last week, China's PPI inflation came in at $+0.5\\%$ yoy, turning positive for the first time after 41 consecutive months. On a sequential basis, PPI increased by $10.4\\%$ mom annualised, driven primarily by higher prices in energy and c",
+      "evidence_span": {
+        "start": 68,
+        "end": 388
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1894,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "Year-over-year PPI inflation turned positive: In the March inflation data released last week, China's PPI inflation came in at $+0.5\\%$ yoy, turning positive for the first time after 41 consecutive mo",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_55fddbb3",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MAS",
+      "object": "inflation",
+      "value": "$1.0",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "hemical products. Headline and core CPI inflation were $1.0\\%$ and $1.1\\%$ yoy, respectively, reversing the Lunar New Year boost seen in February ( $1.3\\%$ and $1.8\\%$ yoy, respectively). High-frequency tracking shows that gasoline and diesel prices at the pump have increased by around $20\\%$ since late February.",
+      "evidence_span": {
+        "start": 388,
+        "end": 703
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.3267,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "core CPI inflation were $1.0\\%$",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8058,
+        "calibrated": 0.7936,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_005_399afba9",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MAS",
+      "object": "inflation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "China PPI inflation turned positive year-on-year in March",
+      "evidence_span": {
+        "start": 705,
+        "end": 763
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.26,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "China PPI inflation turned positive year-on-year in March",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5831,
+        "calibrated": 0.5798,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_006_9ab7da4f",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAS",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "Q2 2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Lessons from the Hong Kong property market: Since Q2 2025, Hong Kong residential property prices have risen by nearly $10\\%$ , while Tier-1 cities in Mainland China have yet to show signs of recovery after approximately $40\\%$ declines from their peaks. Our recent research discusses these differences. On the demand sid",
+      "evidence_span": {
+        "start": 764,
+        "end": 1084
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Lessons from the Hong Kong property market: Since Q2 2025, Hong Kong residential property prices have risen by nearly $10\\%$ , while Tier-1 cities in Mainland China have yet to show signs of recovery ",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_80658bf8",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAS",
+      "object": "observed_metric",
+      "value": "-1",
+      "numeric_value": -1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "prices in Tier-1 and Tier-2 cities may take another 1–2 years to bottom out.",
+      "evidence_span": {
+        "start": 1404,
+        "end": 1481
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_441bc091",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAS",
+      "object": "pe",
+      "value": "$10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2025Q2",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Hong Kong residential property prices have increased by nearly $10\\%$ since 2025Q2",
+      "evidence_span": {
+        "start": 1482,
+        "end": 1565
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_e5736e9f",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAS",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2021",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Peak month refers to November 2021 for Hong Kong, May 2023 for Beijing, January 2022 for Shanghai, June 2022 for Guangzhou and August 2021 for Shenzhen, based on Centaline secondary home price data.",
+      "evidence_span": {
+        "start": 1646,
+        "end": 1845
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Peak month refers to November 2021 for Hong Kong, May 2023 for Beijing, January 2022 for Shanghai, June 2022 for Guangzhou",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_22d05039",
+      "canonical_fact_type": "EVENT_CATALYST_FACT",
+      "raw_type": "EVENT_CATALYST_FACT",
+      "subject": "MAS",
+      "object": "event_catalyst",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Macro Data Preview: The upcoming week features several key macro data releases in China, including March money and credit figures, trade and activity data, and Q1 real GDP. Many monthly indicators are likely influenced by technical factors. For example, higher energy prices and an increased number of working days lead",
+      "evidence_span": {
+        "start": 1847,
+        "end": 2167
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "key"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.736,
+        "calibrated": 0.7266,
+        "final": 0.7266
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_95856953",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "MAS",
+      "object": "forecast",
+      "value": "18%",
+      "numeric_value": 18.0,
+      "unit": "%",
+      "currency": null,
+      "period": "Q1 2025",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "us to expect robust import growth (+18% yoy). We anticipate Q1 real GDP to rise by 4.7% yoy, despite a high base in Q1 2025. With strong production data for January and February, and our forecast for another solid print of industrial production in March (+5.6% yoy), the risk to our Q1 real GDP projection is tilted to t",
+      "evidence_span": {
+        "start": 2167,
+        "end": 2487
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8579,
+        "calibrated": 0.8436,
+        "final": 0.8436
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_5e477767",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAS",
+      "object": "pe",
+      "value": "-1",
+      "numeric_value": -1.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Asia in Focus: Lessons of Hong Kong's Property Market Stabilization for Mainland Tier-1 Cities, 9 April 2026",
+      "evidence_span": {
+        "start": 2573,
+        "end": 2682
+      },
+      "section_path": "Property market and monetary policy:",
+      "section_heading": "Property market and monetary policy:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Asia in Focus: Lessons of Hong Kong's Property Market Stabilization for Mainland Tier-1 Cities, 9 April 2026",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_56347e39",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MPC",
+      "object": "observed_metric",
+      "value": "1 M",
+      "numeric_value": 1.0,
+      "unit": "M",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "China: PBOC reaffirms its measured easing stance at Q1 MPC meeting;",
+      "evidence_span": {
+        "start": 2683,
+        "end": 2750
+      },
+      "section_path": "Property market and monetary policy:",
+      "section_heading": "Property market and monetary policy:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mpc"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_2237e27a",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MAS",
+      "object": "rate",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "we drop our 2026 rate cut call, 1 April 2026",
+      "evidence_span": {
+        "start": 2750,
+        "end": 2796
+      },
+      "section_path": "Property market and monetary policy:",
+      "section_heading": "Property market and monetary policy:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "we drop our 2026 rate cut call, 1 April 2026",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_021_9a6295a0",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAS",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "AEJ Week Ahead: China March trade and activity data, Q1 GDP in",
+      "evidence_span": {
+        "start": 2828,
+        "end": 2891
+      },
+      "section_path": "Data comments and trackers:",
+      "section_heading": "Data comments and trackers:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_c8ffad97",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAS",
+      "object": "observed_metric",
+      "value": "10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "China/Malaysia/Singapore, MAS Meeting, 10 April 2026",
+      "evidence_span": {
+        "start": 2892,
+        "end": 2945
+      },
+      "section_path": "Data comments and trackers:",
+      "section_heading": "Data comments and trackers:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mas"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_e5bc5a76",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MAS",
+      "object": "policy",
+      "value": "10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "China Economic Activity and Policy Tracker: April 10, April 10, 2026",
+      "evidence_span": {
+        "start": 2946,
+        "end": 3015
+      },
+      "section_path": "Data comments and trackers:",
+      "section_heading": "Data comments and trackers:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "POLICY_EXPECTATION_GAP",
+        "best_score": 0.0909,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Policy Tracker: April 10, April 10, 2026",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_context_resolved"
+      }
+    },
+    {
+      "fact_id": "fact_024_235b7077",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MAS",
+      "object": "inflation",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2022",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "China: Year-over-year PPI inflation turned positive in March for the first time since late 2022, 10 April 2026",
+      "evidence_span": {
+        "start": 3016,
+        "end": 3127
+      },
+      "section_path": "Data comments and trackers:",
+      "section_heading": "Data comments and trackers:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.2156,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "China: Year-over-year PPI inflation turned positive in March for the first time since late 2022, 10 April 2026",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_context_resolved"
+      }
+    },
+    {
+      "fact_id": "fact_025_912fb3f1",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAS",
+      "object": "observed_metric",
+      "value": "8",
+      "numeric_value": 8.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Hong Kong: PMI fell sharply in March, 8 April 2026",
+      "evidence_span": {
+        "start": 3128,
+        "end": 3179
+      },
+      "section_path": "Data comments and trackers:",
+      "section_heading": "Data comments and trackers:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_00e0b5ae",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAS",
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "China: Unofficial services PMI fell in March, 3 April 2026",
+      "evidence_span": {
+        "start": 3180,
+        "end": 3239
+      },
+      "section_path": "Data comments and trackers:",
+      "section_heading": "Data comments and trackers:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_9ac28fe2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAS",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Hong Kong: Retail sales rose in February, 1 April 2026",
+      "evidence_span": {
+        "start": 3240,
+        "end": 3295
+      },
+      "section_path": "Data comments and trackers:",
+      "section_heading": "Data comments and trackers:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-09T00:00:00+00:00",
+        "observation_time": 1775692800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Hong Kong: Retail sales rose in February, 1 April 2026",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "e, Hong Kong has benefited from population inflows, a stronger domestic economy, and significant demand-side policy easing. On the supply side, Hong Kong's oversupply problem has been much less severe than that of Mainland China. Although Shenzhen and Shanghai may lead the recovery, our analysis suggests that property",
+      "evidence_span": {
+        "start": 1084,
+        "end": 1404
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "significant demand-side policy easing. On the supply side, Hong Kong's oversupply problem has been much less severe than that of Mainland China. Although Shenzhen",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/db240dae65760d815fb203de88b9e8a637ff6108cb6546ae75e8ba8a550db3b6.jpg)",
+      "evidence_span": {
+        "start": 1566,
+        "end": 1646
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "he upside.",
+      "evidence_span": {
+        "start": 2487,
+        "end": 2498
+      },
+      "section_path": "China: Three things in China",
+      "section_heading": "China: Three things in China",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "EVIDENCE_ONLY_FACT": 1,
+      "FORECAST_FACT": 2,
+      "MACRO_POLICY_FACT": 5,
+      "VALUATION_FACT": 4,
+      "OBSERVED_METRIC_FACT": 7,
+      "EVENT_CATALYST_FACT": 1
+    },
+    "avg_fact_confidence": 0.6865,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 14,
+    "low_confidence_count": 6,
+    "observation_count": 3,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 6,
+    "fact_candidate_count": 184,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 5,
+    "shadow_scored_observation_count": 1,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 5,
+      "INFLATION_EXPECTATION": 4,
+      "RATE_PATH": 1,
+      "POLICY_EXPECTATION_GAP": 1
+    },
+    "section_index_count": 12,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 28,
+      "pattern_counts": {
+        "phone": 10,
+        "analyst_identity": 14,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 3,
+        "email": 3,
+        "disclaimer": 3
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China: Three things in China",
+    "subtitle": null,
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-04-09T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1775692800,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

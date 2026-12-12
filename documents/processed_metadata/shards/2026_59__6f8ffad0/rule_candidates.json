@@ -1,0 +1,115 @@
+{
+  "status": "ok",
+  "doc_id": "12a5fce2f46f",
+  "content_hash": "12a5fce2f46f87411903b6e3b0acf1272509078d8e45199ec5ddb64a074684e5",
+  "source_folder": "documents/研报/华虹半导体：对 2026 年晶圆平均销售价格回升前景更为谨慎，评级下调至中性；新目标价 59 港元",
+  "source_files": {
+    "md": "documents/研报/华虹半导体：对 2026 年晶圆平均销售价格回升前景更为谨慎，评级下调至中性；新目标价 59 港元/华虹半导体：对 2026 年晶圆平均销售价格回升前景更为谨慎，评级下调至中性；新目标价 59 港元.md",
+    "content_list": "documents/研报/华虹半导体：对 2026 年晶圆平均销售价格回升前景更为谨慎，评级下调至中性；新目标价 59 港元/华虹半导体：对 2026 年晶圆平均销售价格回升前景更为谨慎，评级下调至中性；新目标价 59 港元+内容列表.json",
+    "layout": "documents/研报/华虹半导体：对 2026 年晶圆平均销售价格回升前景更为谨慎，评级下调至中性；新目标价 59 港元/华虹半导体：对 2026 年晶圆平均销售价格回升前景更为谨慎，评级下调至中性；新目标价 59 港元+布局.json",
+    "model": "documents/研报/华虹半导体：对 2026 年晶圆平均销售价格回升前景更为谨慎，评级下调至中性；新目标价 59 港元/88b15ee2-a6b5-4858-867d-5e70532ce849_model.json"
+  },
+  "source": "BOFA",
+  "source_full_name": "BofA Securities",
+  "source_account": "BOFA",
+  "title": "Hua Hong Semi: More cautious on 2026 wafer ASP recovery outlook, downgrade to U/P; new PO HK$59",
+  "subtitle": "Cautious on 2026 ASP/margin outlook, downgrade to U/P",
+  "language": "en",
+  "publish_date_raw": "1 Sep 2025",
+  "publish_date_iso": "2025-09-01T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1756684800,
+  "ingest_time": 1771156089,
+  "doc_type": "Rating Change",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 22,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 137,
+      "table": 27,
+      "header": 45,
+      "page_number": 21,
+      "footer": 43,
+      "image": 29
+    },
+    "table_count": 27,
+    "image_count": 29,
+    "text_count": 137,
+    "list_count": 0
+  },
+  "tickers": [
+    "AMP",
+    "AVGO",
+    "BAC"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "yield",
+    "capacity",
+    "performance",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

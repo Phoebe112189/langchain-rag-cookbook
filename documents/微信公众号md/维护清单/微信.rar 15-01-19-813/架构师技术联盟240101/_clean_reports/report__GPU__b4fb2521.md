@@ -1,0 +1,261 @@
+# 删除报告：GPU虚拟化_常见技术实现解析.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/GPU虚拟化_常见技术实现解析.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__GPU__b4fb2521.md
+
+## 统计
+- 原始行数: 398
+- 正则后行数: 112
+- 最终行数: 112
+- 正则删除行数(估算): 128
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 128
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCt920guuOseg9BdoCKzibMnKPH9kK73VmtJ6OzRLc57eN34E0z6U1CM7dnT4lLM9w0HV4r6RsAAiaQ/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCt920guuOseg9BdoCKzibMna0SCB7Qs2hmgZwkFYIFZahWort02XtkgNsIcNDEhHFKIkgV7VaI0Xw/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- **下载链接：**
+- *   **全店铺技术资料打包(全)**
+- *   ****架构师技术全店资料打包汇总(全)****
+- *   **服务器基础知识全解(终极版)**
+- *   **存储系统基础知识全解**
+- **GPU虚拟化实现**
+- ============
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHgeruZy8DtKMQJVBnE4tMIrnXoicbYesPphBuicEmGfdzQbbofccnIibP6g/640?wx_fmt=other&from=appmsg)
+- 1.  为什么需要GPU虚拟化：
+- *   资源共享：GPU性能过强，资源浪费
+- *   资源隔离：显存，算力隔离
+- 2.  隔离场景：容器、虚机
+- 3.  应用场景：虚拟桌面、渲染、AI计算
+- **用户层虚拟化**
+- ----------
+- 1.  本地API拦截和APIforwarding
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHg2IZoDrgk6Vf8s14XRnic851CVyOKPJ75NkicqKPmwvhpKwibUbghW2lmA/640?wx_fmt=other&from=appmsg)
+- 1.  在用户态实现一个函数，然后实现底层库的所有API
+- **远程API forwarding**
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHgib29dstDBsbrB7x1BZGY3Nca0Ry0sC3FBOGjFPBsOVRbAHjvnCWURUw/640?wx_fmt=other&from=appmsg)
+- 2.  传输过程中可能需要进行序列化和反序列化
+- 远程API调用(Remote API Forwarding)的一般过程是:
+- 1.  客服端程序(虚拟机中的应用程序)通过特定语言(如REST)调用预定义的API接口。
+- 2.  调用请求送到客服端操作系统的接口模块。
+- 3.  接口模块将请求进行封装编码,通过网络发送给虚拟化管理程序。
+- 4.  虚拟化管理程序(通常在服务端)接收请求,解析请求参数,执行相应动作。
+- 5.  执行完成后,虚拟化管理程序将结果编码封装成应答包。
+- 6.  将应答包通过网络发送给客服端操作系统。
+- 7.  接口模块在客服端操作系统接收到应答包,进行解码解析。
+- 8.  将执行结果返回给发起调用的客服端应用程序。
+- **半虚拟API forwarding**
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHgA1gIUSFGicWZOzX8fWocWucBFcNVYicAwjc0IvKd1QaYbYfTJ2guEF6Q/640?wx_fmt=other&from=appmsg)
+- 1.  APP 和 libwrapper 运行在虚机中；
+- 2.  在虚机内核里面要实现virtio的前端
+- 3.  host端需要实现virtio的后端
+- 4.  通过这两个前后端进行通信，然后由host端调用真实的功能
+- 5.  virtio通过共享内存的方式在guest和host端共享数据，减少了数据拷贝
+- 运行过程：
+- 1.  客服端操作系统(Guest OS)通过特定的指令或者函数调用发起对虚拟化层的请求。这些特定的调用就是半虚拟化API,如hypercall、VMCALL等。
+- 5.  hypervisor接收到请求后,解析请求参数,执行相应的操作,并返回响应结果。
+- 6.  接口层再次拦截返回结果,并根据映射关系翻译成客服端OS可以识别的格式。
+- 7.  最后将结果返回给发起请求的客服端OS或应用程序。
+- 1.  在完全虚拟化(Full Virtualization)中,hypervisor实现了对处理器、内存和设备的模拟,用于为上层的guest操作系统提供一个完全虚拟化的平台。
+- 2.  在像KVM这种基于主机的虚拟化(Hosted Hypervisor)中,hypervisor运行在主机操作系统内核中,利用内核的虚拟化特性。
+- 3.  在半虚拟化(ParaVirtualization)技术下,hypervisor与guest操作系统通过预定义的虚拟化API进行交互。
+- **半虚拟化 vs 远程API调用**
+- 半虚拟化
+- 远程forwarding
+- 实现位置不同
+- 接口实现在guest操作系统内核，本地接口
+- 通过网络实现guestOS与虚拟化管理程序之间的通信
+- 接口位置不同
+- 半虚拟化与guestOS紧密相关
+- 无关
+- 性能差异
+- 接口响应更快，无网络开销
+- 网络通信
+- 兼容性不同
+- 需要修改guest端OS来实现接口
+- 无需对guest端进行更改，更方便迁移
+- 使用范围不同
+- 系统级交互
+- 用户交互
+- **内核层虚拟化**
+- ----------
+-     ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHg5UFcHzZqtmHg5MZFS6carAjVg0Dicl5ib72I2TMvVPUY6NqKVCa4mGNQ/640?wx_fmt=other&from=appmsg)
+- 2.  内核拦截模块实际调用driver
+- 3.  返回的时候内核拦截模块在进行解析
+- 5.  适合容器应用，不适合虚机，因为容器共享宿主操作系统的内核，而虚拟机通常运行独立的操作系统内核。在虚拟机中，由于每个虚拟机都有自己的内核，GPU驱动拦截可能需要更多的复杂性和性能开销。容器中的内核共享可以简化GPU驱动的管理和性能优化
+- **内核层GPU半虚拟化（虚机场景）**
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHgw3PN8m2xb9s9sYaxsCgL1SH5M3fd0R6ib7SduRlMX6p3Cs7Z2iajWONQ/640?wx_fmt=other&from=appmsg)
+- 2.  APP 和底层库都在 VM 里；
+- 3.  结合硬件虚拟化支持类似 vGPU 功能
+- **GPU硬件虚拟化**
+- ------------
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHgIAQDpjicP4J8lkjiaZLHLr6U4ZcdFceDGNw0bkI163ic2tqxkfhicePqicw/640?wx_fmt=other&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHg45jicQd5eFrl0qwzCpAmxZaGKSbmLeU133wpQgeSuicbIQT3Deb13awQ/640?wx_fmt=other&from=appmsg)
+- **3、NVIDIA vGPU（软件切分）**  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHgwcAp493w6hp29pFZrkpYLkfOCPceaBkniayEYD7FUJBJrcOibNxPDXicQ/640?wx_fmt=other&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHgbPQiafQgf0ySf2KicHibongtu97xxy0NJs8XR0iawiaZcwTWSju0aBg0dkA/640?wx_fmt=other&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHg1WUczyic6k3YUrIRHURqqykmgrsz5ofRVEF80vRPS3X5qYqTBSqY0SQ/640?wx_fmt=other&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHgdW3g50kFaClgGT3OvfyNg2CwDB3NAdfP6BeyYia2JLKgVnKSLVd7g4A/640?wx_fmt=other&from=appmsg)
+- 作者：脑容量不足  
+- 链接：https://juejin.cn/post/7321410893680787493  
+- **GPU技术篇**  
+- *   [GPU分析：全球竞争格局与未来发展](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514143&idx=1&sn=4cebf523260f0a61fd3baf14d8d301b9&chksm=faa24015cdd5c903f5ac2d6297ae77204312775bf317123b2186636e856dbd9b1e9be8bb1c5e&scene=21#wechat_redirect)  
+- *   [2023年GPU显卡技术词条报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513898&idx=1&sn=2ee545c10f3717c7fb2e529870430e5b&chksm=faa24f20cdd5c6365eceba7db775b9390cb3e98b1696c8938afae0d189f87496c5803c129735&scene=21#wechat_redirect)  
+- *   [英伟达GPU龙头稳固，国内逐步追赶（详解）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247512085&idx=1&sn=6ae114f463ab94cbfc7124f88942d318&chksm=faa2481fcdd5c10902de362a30cd7db7fc1b90921c1c9acd749c234ae2b8027f9568c20b4465&scene=21#wechat_redirect)  
+- *   [GPU/CPU领域散热工艺的发展与路径演绎](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510156&idx=1&sn=a08984a7196a9c666e56c79cdcd96d8a&chksm=faa25086cdd5d990a0b01a97c5f7af309dab1a69e3c5361369655fc486893e8509c8255a9481&scene=21#wechat_redirect)  
+- *   [探析ARM第五代GPU架构](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509654&idx=1&sn=7e4922d34dc9dc59ab1c873ce9b052a5&chksm=faa25e9ccdd5d78a83f710e0452795874b267b37ef16a87bf602854d90190306ca7b8f13e22e&scene=21#wechat_redirect)  
+- *   [新型GPU云桌面发展白皮书](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509640&idx=1&sn=7d112db9e4ca01957059345e3ef88ec1&chksm=faa25e82cdd5d7942050c59c831e117e79ba457b1e058b44b1e5bf8b7a26ace7822ccfc21f1d&scene=21#wechat_redirect)  
+- *   [十大国产GPU产品及规格概述](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509584&idx=1&sn=1ba56b863b96478ca91f4e6ae1de5e4b&chksm=faa25e5acdd5d74c4b3646c4f84880f2d0b4ca5eb72dbd8971199b392b2a5813fc09eefcfadf&scene=21#wechat_redirect)  
+- *   [GPU平台生态：英伟达CUDA和AMD ROCm对比分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508827&idx=1&sn=5befbf93a19518cafadc353bc915e717&chksm=faa25b51cdd5d247b3cd1debc9f6d4bfb265983b41b5cbc45d54b962e4b494a51616872bbb55&scene=21#wechat_redirect)  
+- *   [GPU竞争壁垒：微架构和平台生态](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508253&idx=1&sn=a1811a1c11ba6e29936bf8440badc426&chksm=faa25917cdd5d001081afcacb44149b8c550eb10ba60c0581745348465827ccfdfc50260fb9e&scene=21#wechat_redirect)  
+- *   [GPU微架构、性能指标、场景、生态链及竞争格局（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508015&idx=1&sn=ccfceba7f964886bd2f152c8d3495b05&chksm=faa25825cdd5d133d0aa68d3510065bf089ce1035672c130d690afaec1edeabd19c9d7363d32&scene=21#wechat_redirect)  
+- *   [大模型训练，绕不开GPU和英伟达](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507549&idx=1&sn=732da6c9dee7405da66cd773deeb4b47&chksm=faa22657cdd5af41b089e73250d7404a5b59b72ef5882ad40ef73975e7bd509b0b157bd0e9bf&scene=21#wechat_redirect)  
+- *   [Nvidia/AMD竞争：GPU架构创新和新兴领域前瞻探索](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247506257&idx=1&sn=02822bc3e60b0e13ca32ccde8b85f772&chksm=faa2215bcdd5a84d61de3c7329a15339c637ba5b9e372e3fca673828310ebf4e66f5778baf5f&scene=21#wechat_redirect)  
+- *   [走进芯时代：AI算力GPU行业深度报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507158&idx=1&sn=9f4a370567cb973c021ccc56d61e1406&chksm=faa224dccdd5adca29edbe3ee98e3544db7a827685f9ffc0c5000a6e0e4bcc7291a27e547d0e&scene=21#wechat_redirect)  
+- *   [独立GPU市场，AMD份额大跌？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505915&idx=1&sn=9494422c159a126b013ce8662f7a4633&chksm=faa22ff1cdd5a6e7f9b3f6b301f8d96ade9f7b82d3f214686f4907cb4f1c77af1690eb615da2&scene=21#wechat_redirect)  
+- *   [CPU渲染和GPU渲染优劣分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505875&idx=1&sn=4df17f8620ab1ecbb3a7e90379a54c99&chksm=faa22fd9cdd5a6cfc92c54e74da2b22b2f36eb4cc6e84909b94f54ddad9d4941306ba4712b7e&scene=21#wechat_redirect)  
+- *   [NVIDIA Hopper GPU：芯片三围、架构、成本和性能分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505715&idx=2&sn=4f79ac9ace79109fc20c1cc743eece87&chksm=faa22f39cdd5a62fcdaa93bfb161f5b288c53ce146dcb5297c1b1851ba92d4a8a3193fcea575&scene=21#wechat_redirect)  
+- *   [国内GPU厂商及细分行业前景（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505711&idx=1&sn=fa01a833977f8533e1227c701c357ee6&chksm=faa22f25cdd5a633849175e8055f5dcf912d22e76538d684b16bde925f9bac92a5496c75b19d&scene=21#wechat_redirect)  
+- *   [ChatGPT对GPU算力的需求测算与分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505639&idx=1&sn=b4c392a2a1476d3ce8d00c8a61856d62&chksm=faa22eedcdd5a7fbf1dbd36cf7d1bfe3e231e01d5560a529603f2c5a4fbe20c78336915dce2f&scene=21#wechat_redirect)  
+- *   [AMD RDNA2 GPU架构详解](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505675&idx=1&sn=8c10b255e602bd6730df78890aa072c7&chksm=faa22f01cdd5a61710c8793538c24eed56034f285237f2f410e098441806e303d0e10536ab57&scene=21#wechat_redirect)  
+- *   [GPU研究框架（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505410&idx=1&sn=d83f375bc0e0a5b3fbaa9b9f4c1127de&chksm=faa22e08cdd5a71ec147c6395bb54b9e14ea5f6fcaa0f7c0a19414b14a2495b5bc472ff74990&scene=21#wechat_redirect)
+- **下载链接：**
+- 《2024 云栖大会技术分享合集（4）》
+- 《2024 云栖大会技术分享合集（3）》
+- 《2024 云栖大会技术分享合集（2）》
+- 《2024 云栖大会技术分享合集（1）》
+- **《2024年中国AI Agent研究合集》**
+- 1、2024年中国AI Agent研究：创新驱动，智能技术革新 
+- 1、面向办公自动化领域的 AI Agent 建设思考与分享 
+- 2、AI Agent 在企业经营分析场景的落地 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ...(其余 8 行省略)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCt920guuOseg9BdoCKzibMnKPH9kK73VmtJ6OzRLc57eN34E0z6U1CM7dnT4lLM9w0HV4r6RsAAiaQ/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCt920guuOseg9BdoCKzibMna0SCB7Qs2hmgZwkFYIFZahWort02XtkgNsIcNDEhHFKIkgV7VaI0Xw/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- **下载链接：**
+- *   **全店铺技术资料打包(全)**
+- *   ****架构师技术全店资料打包汇总(全)****
+- *   **服务器基础知识全解(终极版)**
+- *   **存储系统基础知识全解**
+- **GPU虚拟化实现**
+- ============
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHgeruZy8DtKMQJVBnE4tMIrnXoicbYesPphBuicEmGfdzQbbofccnIibP6g/640?wx_fmt=other&from=appmsg)
+- 1.  为什么需要GPU虚拟化：
+- *   资源共享：GPU性能过强，资源浪费
+- *   资源隔离：显存，算力隔离
+- 2.  隔离场景：容器、虚机
+- 3.  应用场景：虚拟桌面、渲染、AI计算
+- **用户层虚拟化**
+- ----------
+- 1.  本地API拦截和APIforwarding
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHg2IZoDrgk6Vf8s14XRnic851CVyOKPJ75NkicqKPmwvhpKwibUbghW2lmA/640?wx_fmt=other&from=appmsg)
+- 1.  在用户态实现一个函数，然后实现底层库的所有API
+- **远程API forwarding**
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHgib29dstDBsbrB7x1BZGY3Nca0Ry0sC3FBOGjFPBsOVRbAHjvnCWURUw/640?wx_fmt=other&from=appmsg)
+- 2.  传输过程中可能需要进行序列化和反序列化
+- 远程API调用(Remote API Forwarding)的一般过程是:
+- 1.  客服端程序(虚拟机中的应用程序)通过特定语言(如REST)调用预定义的API接口。
+- 2.  调用请求送到客服端操作系统的接口模块。
+- 3.  接口模块将请求进行封装编码,通过网络发送给虚拟化管理程序。
+- 4.  虚拟化管理程序(通常在服务端)接收请求,解析请求参数,执行相应动作。
+- 5.  执行完成后,虚拟化管理程序将结果编码封装成应答包。
+- 6.  将应答包通过网络发送给客服端操作系统。
+- 7.  接口模块在客服端操作系统接收到应答包,进行解码解析。
+- 8.  将执行结果返回给发起调用的客服端应用程序。
+- **半虚拟API forwarding**
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHgA1gIUSFGicWZOzX8fWocWucBFcNVYicAwjc0IvKd1QaYbYfTJ2guEF6Q/640?wx_fmt=other&from=appmsg)
+- 1.  APP 和 libwrapper 运行在虚机中；
+- 2.  在虚机内核里面要实现virtio的前端
+- 3.  host端需要实现virtio的后端
+- 4.  通过这两个前后端进行通信，然后由host端调用真实的功能
+- 5.  virtio通过共享内存的方式在guest和host端共享数据，减少了数据拷贝
+- 运行过程：
+- 1.  客服端操作系统(Guest OS)通过特定的指令或者函数调用发起对虚拟化层的请求。这些特定的调用就是半虚拟化API,如hypercall、VMCALL等。
+- 5.  hypervisor接收到请求后,解析请求参数,执行相应的操作,并返回响应结果。
+- 6.  接口层再次拦截返回结果,并根据映射关系翻译成客服端OS可以识别的格式。
+- 7.  最后将结果返回给发起请求的客服端OS或应用程序。
+- 1.  在完全虚拟化(Full Virtualization)中,hypervisor实现了对处理器、内存和设备的模拟,用于为上层的guest操作系统提供一个完全虚拟化的平台。
+- 2.  在像KVM这种基于主机的虚拟化(Hosted Hypervisor)中,hypervisor运行在主机操作系统内核中,利用内核的虚拟化特性。
+- 3.  在半虚拟化(ParaVirtualization)技术下,hypervisor与guest操作系统通过预定义的虚拟化API进行交互。
+- **半虚拟化 vs 远程API调用**
+- 半虚拟化
+- 远程forwarding
+- 实现位置不同
+- 接口实现在guest操作系统内核，本地接口
+- 通过网络实现guestOS与虚拟化管理程序之间的通信
+- 接口位置不同
+- 半虚拟化与guestOS紧密相关
+- 无关
+- 性能差异
+- 接口响应更快，无网络开销
+- 网络通信
+- 兼容性不同
+- 需要修改guest端OS来实现接口
+- 无需对guest端进行更改，更方便迁移
+- 使用范围不同
+- 系统级交互
+- 用户交互
+- **内核层虚拟化**
+- ----------
+-     ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHg5UFcHzZqtmHg5MZFS6carAjVg0Dicl5ib72I2TMvVPUY6NqKVCa4mGNQ/640?wx_fmt=other&from=appmsg)
+- 2.  内核拦截模块实际调用driver
+- 3.  返回的时候内核拦截模块在进行解析
+- 5.  适合容器应用，不适合虚机，因为容器共享宿主操作系统的内核，而虚拟机通常运行独立的操作系统内核。在虚拟机中，由于每个虚拟机都有自己的内核，GPU驱动拦截可能需要更多的复杂性和性能开销。容器中的内核共享可以简化GPU驱动的管理和性能优化
+- **内核层GPU半虚拟化（虚机场景）**
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHgw3PN8m2xb9s9sYaxsCgL1SH5M3fd0R6ib7SduRlMX6p3Cs7Z2iajWONQ/640?wx_fmt=other&from=appmsg)
+- 2.  APP 和底层库都在 VM 里；
+- 3.  结合硬件虚拟化支持类似 vGPU 功能
+- **GPU硬件虚拟化**
+- ------------
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHgIAQDpjicP4J8lkjiaZLHLr6U4ZcdFceDGNw0bkI163ic2tqxkfhicePqicw/640?wx_fmt=other&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHg45jicQd5eFrl0qwzCpAmxZaGKSbmLeU133wpQgeSuicbIQT3Deb13awQ/640?wx_fmt=other&from=appmsg)
+- **3、NVIDIA vGPU（软件切分）**  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHgwcAp493w6hp29pFZrkpYLkfOCPceaBkniayEYD7FUJBJrcOibNxPDXicQ/640?wx_fmt=other&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHgbPQiafQgf0ySf2KicHibongtu97xxy0NJs8XR0iawiaZcwTWSju0aBg0dkA/640?wx_fmt=other&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHg1WUczyic6k3YUrIRHURqqykmgrsz5ofRVEF80vRPS3X5qYqTBSqY0SQ/640?wx_fmt=other&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCMJK0iaOjHj63ichkUXOuSHgdW3g50kFaClgGT3OvfyNg2CwDB3NAdfP6BeyYia2JLKgVnKSLVd7g4A/640?wx_fmt=other&from=appmsg)
+- 作者：脑容量不足  
+- 链接：https://juejin.cn/post/7321410893680787493  
+- **GPU技术篇**  
+- *   [GPU分析：全球竞争格局与未来发展](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514143&idx=1&sn=4cebf523260f0a61fd3baf14d8d301b9&chksm=faa24015cdd5c903f5ac2d6297ae77204312775bf317123b2186636e856dbd9b1e9be8bb1c5e&scene=21#wechat_redirect)  
+- *   [2023年GPU显卡技术词条报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513898&idx=1&sn=2ee545c10f3717c7fb2e529870430e5b&chksm=faa24f20cdd5c6365eceba7db775b9390cb3e98b1696c8938afae0d189f87496c5803c129735&scene=21#wechat_redirect)  
+- *   [英伟达GPU龙头稳固，国内逐步追赶（详解）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247512085&idx=1&sn=6ae114f463ab94cbfc7124f88942d318&chksm=faa2481fcdd5c10902de362a30cd7db7fc1b90921c1c9acd749c234ae2b8027f9568c20b4465&scene=21#wechat_redirect)  
+- *   [GPU/CPU领域散热工艺的发展与路径演绎](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510156&idx=1&sn=a08984a7196a9c666e56c79cdcd96d8a&chksm=faa25086cdd5d990a0b01a97c5f7af309dab1a69e3c5361369655fc486893e8509c8255a9481&scene=21#wechat_redirect)  
+- *   [探析ARM第五代GPU架构](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509654&idx=1&sn=7e4922d34dc9dc59ab1c873ce9b052a5&chksm=faa25e9ccdd5d78a83f710e0452795874b267b37ef16a87bf602854d90190306ca7b8f13e22e&scene=21#wechat_redirect)  
+- *   [新型GPU云桌面发展白皮书](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509640&idx=1&sn=7d112db9e4ca01957059345e3ef88ec1&chksm=faa25e82cdd5d7942050c59c831e117e79ba457b1e058b44b1e5bf8b7a26ace7822ccfc21f1d&scene=21#wechat_redirect)  
+- *   [十大国产GPU产品及规格概述](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509584&idx=1&sn=1ba56b863b96478ca91f4e6ae1de5e4b&chksm=faa25e5acdd5d74c4b3646c4f84880f2d0b4ca5eb72dbd8971199b392b2a5813fc09eefcfadf&scene=21#wechat_redirect)  
+- *   [GPU平台生态：英伟达CUDA和AMD ROCm对比分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508827&idx=1&sn=5befbf93a19518cafadc353bc915e717&chksm=faa25b51cdd5d247b3cd1debc9f6d4bfb265983b41b5cbc45d54b962e4b494a51616872bbb55&scene=21#wechat_redirect)  
+- *   [GPU竞争壁垒：微架构和平台生态](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508253&idx=1&sn=a1811a1c11ba6e29936bf8440badc426&chksm=faa25917cdd5d001081afcacb44149b8c550eb10ba60c0581745348465827ccfdfc50260fb9e&scene=21#wechat_redirect)  
+- *   [GPU微架构、性能指标、场景、生态链及竞争格局（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508015&idx=1&sn=ccfceba7f964886bd2f152c8d3495b05&chksm=faa25825cdd5d133d0aa68d3510065bf089ce1035672c130d690afaec1edeabd19c9d7363d32&scene=21#wechat_redirect)  
+- *   [大模型训练，绕不开GPU和英伟达](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507549&idx=1&sn=732da6c9dee7405da66cd773deeb4b47&chksm=faa22657cdd5af41b089e73250d7404a5b59b72ef5882ad40ef73975e7bd509b0b157bd0e9bf&scene=21#wechat_redirect)  
+- *   [Nvidia/AMD竞争：GPU架构创新和新兴领域前瞻探索](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247506257&idx=1&sn=02822bc3e60b0e13ca32ccde8b85f772&chksm=faa2215bcdd5a84d61de3c7329a15339c637ba5b9e372e3fca673828310ebf4e66f5778baf5f&scene=21#wechat_redirect)  
+- *   [走进芯时代：AI算力GPU行业深度报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507158&idx=1&sn=9f4a370567cb973c021ccc56d61e1406&chksm=faa224dccdd5adca29edbe3ee98e3544db7a827685f9ffc0c5000a6e0e4bcc7291a27e547d0e&scene=21#wechat_redirect)  
+- *   [独立GPU市场，AMD份额大跌？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505915&idx=1&sn=9494422c159a126b013ce8662f7a4633&chksm=faa22ff1cdd5a6e7f9b3f6b301f8d96ade9f7b82d3f214686f4907cb4f1c77af1690eb615da2&scene=21#wechat_redirect)  
+- *   [CPU渲染和GPU渲染优劣分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505875&idx=1&sn=4df17f8620ab1ecbb3a7e90379a54c99&chksm=faa22fd9cdd5a6cfc92c54e74da2b22b2f36eb4cc6e84909b94f54ddad9d4941306ba4712b7e&scene=21#wechat_redirect)  
+- *   [NVIDIA Hopper GPU：芯片三围、架构、成本和性能分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505715&idx=2&sn=4f79ac9ace79109fc20c1cc743eece87&chksm=faa22f39cdd5a62fcdaa93bfb161f5b288c53ce146dcb5297c1b1851ba92d4a8a3193fcea575&scene=21#wechat_redirect)  
+- *   [国内GPU厂商及细分行业前景（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505711&idx=1&sn=fa01a833977f8533e1227c701c357ee6&chksm=faa22f25cdd5a633849175e8055f5dcf912d22e76538d684b16bde925f9bac92a5496c75b19d&scene=21#wechat_redirect)  
+- *   [ChatGPT对GPU算力的需求测算与分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505639&idx=1&sn=b4c392a2a1476d3ce8d00c8a61856d62&chksm=faa22eedcdd5a7fbf1dbd36cf7d1bfe3e231e01d5560a529603f2c5a4fbe20c78336915dce2f&scene=21#wechat_redirect)  
+- *   [AMD RDNA2 GPU架构详解](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505675&idx=1&sn=8c10b255e602bd6730df78890aa072c7&chksm=faa22f01cdd5a61710c8793538c24eed56034f285237f2f410e098441806e303d0e10536ab57&scene=21#wechat_redirect)  
+- *   [GPU研究框架（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505410&idx=1&sn=d83f375bc0e0a5b3fbaa9b9f4c1127de&chksm=faa22e08cdd5a71ec147c6395bb54b9e14ea5f6fcaa0f7c0a19414b14a2495b5bc472ff74990&scene=21#wechat_redirect)
+- **下载链接：**
+- 《2024 云栖大会技术分享合集（4）》
+- 《2024 云栖大会技术分享合集（3）》
+- 《2024 云栖大会技术分享合集（2）》
+- 《2024 云栖大会技术分享合集（1）》
+- **《2024年中国AI Agent研究合集》**
+- 1、2024年中国AI Agent研究：创新驱动，智能技术革新 
+- 1、面向办公自动化领域的 AI Agent 建设思考与分享 
+- 2、AI Agent 在企业经营分析场景的落地 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ...(其余 8 行省略)

@@ -1,0 +1,25 @@
+# 删除报告：以后是不是都_侧重垂类配置呀_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/小熊跑的快240101转载/以后是不是都_侧重垂类配置呀_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/小熊跑的快240101转载/_clean_reports/report__doc__6bd08438.md
+
+## 统计
+- 原始行数: 23
+- 正则后行数: 17
+- 最终行数: 17
+- 正则删除行数(估算): 3
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 3
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/uxibl4xKBs7ic5Rm7DwEhr7GzgkIpO3Gdwj9eL64Jj4b9iazOhqqiaAajLTiagrIgg1uvTlSbsotVic75MpRAtJHRtfg/0?wx_fmt=jpeg)
+- [小熊跑的快](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/uxibl4xKBs7ic5Rm7DwEhr7GzgkIpO3Gdwj9eL64Jj4b9iazOhqqiaAajLTiagrIgg1uvTlSbsotVic75MpRAtJHRtfg/0?wx_fmt=jpeg)
+- [小熊跑的快](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读

@@ -1,0 +1,149 @@
+{
+    "company_focus": "xAI (Colossus 1 & 2) / AI Datacenter Water Consumption",
+    "entities": [
+        {
+            "name": "xAI",
+            "type": "Company"
+        },
+        {
+            "name": "Elon Musk",
+            "type": "Person"
+        },
+        {
+            "name": "In-N-Out",
+            "type": "Company"
+        },
+        {
+            "name": "Colossus 1",
+            "type": "Product"
+        },
+        {
+            "name": "Colossus 2",
+            "type": "Product"
+        },
+        {
+            "name": "Nvidia H100",
+            "type": "Product"
+        },
+        {
+            "name": "Nvidia Blackwell",
+            "type": "Product"
+        },
+        {
+            "name": "Water Consumption",
+            "type": "Metric"
+        },
+        {
+            "name": "Tokens per Gallon",
+            "type": "Metric"
+        },
+        {
+            "name": "Water Recycling Plant",
+            "type": "Product"
+        },
+        {
+            "name": "T.E. Maxson",
+            "type": "Macro"
+        }
+    ],
+    "relations": [
+        {
+            "source": "xAI",
+            "target": "Colossus 1",
+            "type": "PRODUCT_OPERATED",
+            "properties": {
+                "year": "2026",
+                "value": "100k H100 GPUs",
+                "numeric_value": 100000.0,
+                "unit": "count",
+                "logic": "Colossus 1 is the world's largest datacenter with 100k H100 GPUs",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "xAI",
+            "target": "Colossus 2",
+            "type": "PRODUCT_LAUNCH",
+            "properties": {
+                "year": "2026",
+                "value": "Blackwell transition",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Colossus 2 is expected to transition to Nvidia Blackwell GPUs",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Colossus 1",
+            "target": "Water Consumption",
+            "type": "RESOURCE_USAGE",
+            "properties": {
+                "year": "2026",
+                "value": "1.0-1.1 million gallons/day",
+                "numeric_value": 1050000.0,
+                "unit": "gallons/day",
+                "logic": "Colossus 1 consumes approximately 1.0 to 1.1 million gallons of water per day for cooling",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "xAI",
+            "target": "Water Recycling Plant",
+            "type": "INFRASTRUCTURE_BUILD",
+            "properties": {
+                "year": "2026",
+                "value": "Net zero water",
+                "numeric_value": 0.0,
+                "unit": "net_usage",
+                "logic": "xAI is building a water recycling plant to recycle municipal wastewater from T.E. Maxson, potentially making Colossus 2 a net zero water datacenter",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "In-N-Out",
+            "target": "Water Consumption",
+            "type": "RESOURCE_USAGE",
+            "properties": {
+                "year": "2026",
+                "value": "245 gallons/burger",
+                "numeric_value": 245.0,
+                "unit": "gallons/burger",
+                "logic": "An average burger requires 245 gallons of water to produce",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Colossus 1",
+            "target": "In-N-Out",
+            "type": "COMPARATIVE_ANALYSIS",
+            "properties": {
+                "year": "2026",
+                "value": "4,285 burgers/day",
+                "numeric_value": 4285.0,
+                "unit": "burgers_equivalent",
+                "logic": "The daily water usage of Colossus 1 is equivalent to the water footprint of roughly 4,285 burgers",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Tokens per Gallon",
+            "target": "Colossus 1",
+            "type": "EFFICIENCY_METRIC",
+            "properties": {
+                "year": "2026",
+                "value": "11,202,930 tokens/gal",
+                "numeric_value": 11202930.0,
+                "unit": "tokens/gallon",
+                "logic": "Total output tokens per gallon of water used is estimated at over 11 million",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        }
+    ]
+}

@@ -1,0 +1,103 @@
+# 删除报告：性能对比_GPGPU与ASIC之争.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/性能对比_GPGPU与ASIC之争.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__GPGPU_ASIC__7796498d.md
+
+## 统计
+- 原始行数: 159
+- 正则后行数: 94
+- 最终行数: 94
+- 正则删除行数(估算): 42
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 42
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDUSVwn7ZjzXDz6jsMZIkANBQFjFXAJduBcLor4yft1ZPxdGZGCiaicgV5Lr2KswAmicT5uBa0f4NqicA/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDUSVwn7ZjzXDz6jsMZIkAN71QKwxibUWYL5fKtPE74AgBlPYA4UNRokZQJkEC6yNRKqCDLRvnva2Q/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 1）算力方面，多数 ASIC 较少涉及高精度浮点数数据，聚焦于低精度领域且拥有相对而言更可观的功耗控制与能效比，但尽管在低精度领域，算力性能部分指标仍难以与同时期的 GPGPU 相媲美。  
+- 2）存力方面，ASIC 算力密度高，算数强度迭代快，但在显存带宽和容量上与 GPGPU仍有较大差距，近期表现亮眼的 LPU 则通过超高内存带宽突破性化解传统 GPU 的内存瓶颈。  
+- \-------《更新下载提醒》\------
+- 更新下载！《服务器基础知识全解终极版（第二版)》（含PPT和PDF）近日完成更新，请购买过“[服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754944&idx=1&sn=43255a8f03334140df2c2c5f1d819fb8&scene=21#wechat_redirect)”和“架构师技术全店资料打包汇总(全)（46份）”的读者，请在微店留言获免费取更新。
+- 本次主要更新内容：
+- *   1、CPU更新（Intel/AMD架构演进，国产CPU架构）
+- *   2、GPU更新（英伟达GPU架构，从Fermi到Hopper，Rubin Ultra）
+- *   3、内存技术、操作系统、存储技术等更新
+- *   4、已知问题修正
+- *   5、更新内容40+页PPT
+- （持续更新中...）
+- 1）从精度范围来看，ASIC 较少涉及高精度浮点数数据，主要聚焦于低精度领域，这与其主要应用于大模型训练的定位相符。大模型训练过程中，低精度数据类型（如INT8、FP16 等）足以满足大部分计算需求，并且能够在一定程度上减少计算量和存储需求，提高训练效率。  
+- 2）就低精度部分的算力性能而言，大厂自研的 ASIC 在一些指标上也难以与同时期的 GPGPU 相媲美。以英伟达 GB200 为例，FP16 达 5000，远超同时期 ASIC 数值。  
+- 3）在功耗和能效比方面，多数 ASIC 拥有相对而言更可观的功耗控制与能效比。通常，ASIC 由于其定制化的设计，专为特定任务（如大模型训练）优化，在执行特定任务时可能具有相对较低的功耗。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSn9ODF12DQEicUvWJ822axibXeFu1AJ60A2NHuWaMuGJAp2oPk1JSZE9xQuyoib72SsTo97o7xNHrSw/640?wx_fmt=png&from=appmsg)
+- 1）从显存性能来看，自研 ASIC 在显存带宽和容量上与 GPGPU 仍有较大差距。GB200 依靠 HBM3e 技术拥有高达 16384GB/s 的带宽，这使其在处理大规模数据时能更高效地运行复杂任务。  
+- 2）从算力密度（算力/显存容量）来看，GPGPU 单位显存算力相对有限，ASIC 则以高算力密度在特定任务凸显优势。在实际应用中，较高的算力密度意味着在相同的显存资源下，芯片能够完成更多的计算任务。以谷歌 TPU v6e 为例，FP16 算力 1852，显存容量 32GB，算力密度约 57.88，展现出显存利用效率高、存力与算力协同性好的特征。  
+- 3）从算术强度（算力/显存带宽）来看，早期 ASIC 弱于同时期 GPU，但技术迭代速度快，22 年后实现反超。至 24 年，ASIC 芯片如 Meta MTIA v2算术强度达 885 FLOPs/Byte，是同期 GB200 算术强度的 2.8 倍。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSn9ODF12DQEicUvWJ822axibO60BXB7Zu1fw41kr9lNhP1pibCUg5gYc36A5KZs2tdHGDTUIZEB0y6Q/640?wx_fmt=png&from=appmsg)
+- 1）单从纸面性能来看，英伟达 NVLink 所能实现的 Scale-up 互连能力一骑绝尘。GB200 所依赖的 NVLink5.0 技术能够实现 1.8TB/s 的互连速度，而其他厂商的 Scale-up互连大多以 PCIe 协议为基础，目前 PCIe5.0 技术单通道双向速率为 8GB/s，16 通道可达 128GB/s，远远低于 NVLink 同代技术。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSn9ODF12DQEicUvWJ822axibiaCwPngvUkPnCrHdbtedibmf9qKdwiaWiaMs4LrbPks1N5oCBPibkl42qGA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSn9ODF12DQEicUvWJ822axibKQY6R62S3XEkmT2BvelBD5la0fTsfeD51AJPPrNxtLHIGdeL9MDowA/640?wx_fmt=png&from=appmsg)
+- 头部大厂的万卡集群建设未曾停歇，完全有望覆盖自研 ASIC 的前期投入。  
+- 1）训练端：从训练集群的规模上看，单一集群的需求量已逐渐超过 10 万卡。2023-24H1，各厂商陆续建成万卡集群，其中比较有代表性的是 Meta 于 24/03 月宣布的两个 24k GPU集群（共 49152 个 H100）。24H2 以来市场最为关注的是 xAI 建设的 10 万卡 H100 集群，明年目标或将扩展至 100 万卡。  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前46本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**46本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**259**元(原总价**499**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&tp=webp&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDUSVwn7ZjzXDz6jsMZIkANBQFjFXAJduBcLor4yft1ZPxdGZGCiaicgV5Lr2KswAmicT5uBa0f4NqicA/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDUSVwn7ZjzXDz6jsMZIkAN71QKwxibUWYL5fKtPE74AgBlPYA4UNRokZQJkEC6yNRKqCDLRvnva2Q/640?wx_fmt=jpeg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 1）算力方面，多数 ASIC 较少涉及高精度浮点数数据，聚焦于低精度领域且拥有相对而言更可观的功耗控制与能效比，但尽管在低精度领域，算力性能部分指标仍难以与同时期的 GPGPU 相媲美。  
+- 2）存力方面，ASIC 算力密度高，算数强度迭代快，但在显存带宽和容量上与 GPGPU仍有较大差距，近期表现亮眼的 LPU 则通过超高内存带宽突破性化解传统 GPU 的内存瓶颈。  
+- \-------《更新下载提醒》\------
+- 更新下载！《服务器基础知识全解终极版（第二版)》（含PPT和PDF）近日完成更新，请购买过“[服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754944&idx=1&sn=43255a8f03334140df2c2c5f1d819fb8&scene=21#wechat_redirect)”和“架构师技术全店资料打包汇总(全)（46份）”的读者，请在微店留言获免费取更新。
+- 本次主要更新内容：
+- *   1、CPU更新（Intel/AMD架构演进，国产CPU架构）
+- *   2、GPU更新（英伟达GPU架构，从Fermi到Hopper，Rubin Ultra）
+- *   3、内存技术、操作系统、存储技术等更新
+- *   4、已知问题修正
+- *   5、更新内容40+页PPT
+- （持续更新中...）
+- 1）从精度范围来看，ASIC 较少涉及高精度浮点数数据，主要聚焦于低精度领域，这与其主要应用于大模型训练的定位相符。大模型训练过程中，低精度数据类型（如INT8、FP16 等）足以满足大部分计算需求，并且能够在一定程度上减少计算量和存储需求，提高训练效率。  
+- 2）就低精度部分的算力性能而言，大厂自研的 ASIC 在一些指标上也难以与同时期的 GPGPU 相媲美。以英伟达 GB200 为例，FP16 达 5000，远超同时期 ASIC 数值。  
+- 3）在功耗和能效比方面，多数 ASIC 拥有相对而言更可观的功耗控制与能效比。通常，ASIC 由于其定制化的设计，专为特定任务（如大模型训练）优化，在执行特定任务时可能具有相对较低的功耗。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSn9ODF12DQEicUvWJ822axibXeFu1AJ60A2NHuWaMuGJAp2oPk1JSZE9xQuyoib72SsTo97o7xNHrSw/640?wx_fmt=png&from=appmsg)
+- 1）从显存性能来看，自研 ASIC 在显存带宽和容量上与 GPGPU 仍有较大差距。GB200 依靠 HBM3e 技术拥有高达 16384GB/s 的带宽，这使其在处理大规模数据时能更高效地运行复杂任务。  
+- 2）从算力密度（算力/显存容量）来看，GPGPU 单位显存算力相对有限，ASIC 则以高算力密度在特定任务凸显优势。在实际应用中，较高的算力密度意味着在相同的显存资源下，芯片能够完成更多的计算任务。以谷歌 TPU v6e 为例，FP16 算力 1852，显存容量 32GB，算力密度约 57.88，展现出显存利用效率高、存力与算力协同性好的特征。  
+- 3）从算术强度（算力/显存带宽）来看，早期 ASIC 弱于同时期 GPU，但技术迭代速度快，22 年后实现反超。至 24 年，ASIC 芯片如 Meta MTIA v2算术强度达 885 FLOPs/Byte，是同期 GB200 算术强度的 2.8 倍。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSn9ODF12DQEicUvWJ822axibO60BXB7Zu1fw41kr9lNhP1pibCUg5gYc36A5KZs2tdHGDTUIZEB0y6Q/640?wx_fmt=png&from=appmsg)
+- 1）单从纸面性能来看，英伟达 NVLink 所能实现的 Scale-up 互连能力一骑绝尘。GB200 所依赖的 NVLink5.0 技术能够实现 1.8TB/s 的互连速度，而其他厂商的 Scale-up互连大多以 PCIe 协议为基础，目前 PCIe5.0 技术单通道双向速率为 8GB/s，16 通道可达 128GB/s，远远低于 NVLink 同代技术。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSn9ODF12DQEicUvWJ822axibiaCwPngvUkPnCrHdbtedibmf9qKdwiaWiaMs4LrbPks1N5oCBPibkl42qGA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSn9ODF12DQEicUvWJ822axibKQY6R62S3XEkmT2BvelBD5la0fTsfeD51AJPPrNxtLHIGdeL9MDowA/640?wx_fmt=png&from=appmsg)
+- 头部大厂的万卡集群建设未曾停歇，完全有望覆盖自研 ASIC 的前期投入。  
+- 1）训练端：从训练集群的规模上看，单一集群的需求量已逐渐超过 10 万卡。2023-24H1，各厂商陆续建成万卡集群，其中比较有代表性的是 Meta 于 24/03 月宣布的两个 24k GPU集群（共 49152 个 H100）。24H2 以来市场最为关注的是 xAI 建设的 10 万卡 H100 集群，明年目标或将扩展至 100 万卡。  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前46本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**46本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**259**元(原总价**499**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&tp=webp&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)

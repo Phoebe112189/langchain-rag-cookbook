@@ -1,0 +1,109 @@
+# 删除报告：AMD战略发布会纪要_从追随到引领的计算范式转移.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/AMD战略发布会纪要_从追随到引领的计算范式转移.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__AMD__7016564f.md
+
+## 统计
+- 原始行数: 999
+- 正则后行数: 942
+- 最终行数: 942
+- 正则删除行数(估算): 45
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 45
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE8xwGia9Ubm82bn1AcB5PN3y7gYYuiaHYIkfD6GGsib961Z8iaVEpVpdxvA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEN4aebNCKbK5gWEzviaLNS2B8tSNRn4DP2h5LHcyqVHNToaib4bDSa75g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bENG2DOPhjicWYnOO0OemmRicEw1rLEpMJdB3vaEuhwsB8JciaO1Gx3ibP8g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEcibXkp1Mg7J3gSnkBicyqhjJjguUzXibIPIr6icdW5rv59iaic2OUFzuhIUA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEkbwxCUW5TMibPtXFhINCe8T6Vibytyx6zjUGI02gJOLibV90sQAwlyXwA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEVsOAXJ83BdmlJkbqvElEpIkGReQz78vo2uGiaGkAOvAlNt4Haf2nkkg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEqjrdT2zDJNvAmFCV30N0GmoTYk1HqHrEia0akce1gfXkhQkgXzdvEgw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEBMRibopwkTec9207Dz9Oks6ia2Vj8LLW0gjlRSkT9uKdT2DEnVEmRdgA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE6ic426uPRhYcic5pd38cVvB33bqvV6bdFZvxUhlJNeNNpllV0jAf7I4w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE27czN1MAjKOFGMxviaIb33iac6eq9DF5ZjgspE6xJ7qpIgPyxAicxeTPQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEplHfDabIUaoQoibBQKHjBRbGtw5PnbG3OVb33Sby5C57Lzm0taxTia1A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE4ctrn1abjyXMk7pS08YXjVJ850ricRlY5Vmlnuct47c8xOwxeDqhPtA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEM6FDpIU7ia3pVHgFQyicQXowZlWTMcrCaZDYOZlppcMZETaxYGnFGDCA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEduqKuzFqhias26Zib80BADiakdIEfwJCzA5NE4KICU8HWjWyVDXNpYUuA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEnVaTPanXH8pJ8WdVicRdVhA1ACD9o0TIIQfIrwSIrYXhHPTlbiab9orw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE6ZCY7tQY2geDK9MWd6mmJBfJ4ldorsvy4UEBqIhickq2Otw4f6Hp0ew/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEia2R3cwiaaTJAn5nOnEkWPypicSGljK169l7iarDlibrS8oyYGuAurjx9iaw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEezehOj4VID5vaZoqmsLTnjWyUibqV0RYEJr56uvRn6ZUn4SzsULlEpg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEiaRvCzhGjspndpia9o741WSfr8RymnXfKeYuAy3r7xCKdFYmR5ia3n52g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bErfbY1pXDRXWxd5MgPCxcM504eqQSv8nMPRMDC26CBGibH259PKZiaG4Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEKibZia8dVP6BuCBREbHV0XsKzY33eMd1VFY5DoUH5VLf6wiaoibkEYafNg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bENkZeRzrquo2TvrGn3a7iaeBAH2MXowVT9ib8FmWw42NP1L8icMVqwJRvg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE4a5b0wrSYXALhsJSfLibVPHdZE6OV253n3iaSPGkUA466U2lYwPzLDkw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEaEAuzhwuDgrLgNMz5IsmhthtreHF91nnPmne3QYrH4Qc3SZjgIEAuA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEXSswaytwdFuZZbw7HmRNeNJ2G30bZg6ic08tpkQcia16ZIpOe5UhqChw/640?wx_fmt=jpeg&from=appmsg)
+- 以上为大家描绘了我们正在讨论的增长图景。这是一个令我们振奋的增长轨道。财务模型的其余部分，我将交给Jean来阐述。在会议接近尾声时，她将有许多内容要与大家分享。但这一切仅仅是让大家感受一下，为什么我们对当前行业以及AMD所处的时点如此兴奋。我认为我们拥有所有理想要素的汇聚。如果你身处科技行业，对吧？我们在数据中心层面拥有一个庞大且持续增长的潜在市场（TAM），规模超过1万亿美元，这进一步提升了公司的整体市场潜力。我认为我们拥有一个出色的产品组合。我认为作为一个团队，我希望各位能看到我们精于执行力——我们说到做到。我们拥有坚实的基础和深度的战略伙伴关系；数据中心市场正在经历大规模扩张，而我们也在同步扩展自身的业务能力。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bECF8ScAtwzVWytsbk0Z5oKwu98KecrvYF8B0uPWgmqnArJTkXDws7XA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEoiaAuSa3OfablnydJlZibBpRbJiaO74A0Vv8ZdCurh80DUeEINgU3obVg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEHrKeqEKsQxD1zycV8wBUS1A25hMm9iaiaNzFXrwQkLeiaiatM8YrtibqdJg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEzwgSdyiawZYD8Yg1trDicjRwltK1H7lb0LjN8n5ICbGqlutRKvdg2YrA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEuKLtlakRTrhYQgbL260ybuwGmVPuSY9AGwLfVm88Q7LTTwJ4mppCqg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEtdlU9feTcCDpmwycfficibpwbKv8VLgicFXWcCZxIQ10lymVnwcEXOqyg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE7ZTGg3Nk5RJX05vhEV6VQB108l5EwycNpGZicljibRBOia4AF8rxUYW7w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEDHWVGtHJia03P3NWx3pnLYvNrBFu62jUFIhr67ZrQukkz1CeMw5pUXw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEDsqh3Z2LUcw1q6Qmw8Ngf4pQWKUAiasQUATFVv0HQ6Ne3sPwI1fvHBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEVds6NY0bQg8VxE2gz8v77IQib9PFDy9MibYvpXd0as6kiaIu691dmLz9A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEACDUhzAiaNFQ1OKzZA3AfNg6ySiaIhFmt6yVCEDu5icUf1svE8VPPmdJg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEcibNkia1m6iaENeoQydxFnFBGhDdPzfHgaDR1NTEfr84pTRktAFBT8msw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE2myjr0BGTWYAYM0Uh0h00OUP3JiaXiahW9Oe1tmIcLjwsKT6mFxJiatlA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE3JVcYBWE38KyTEwcAY5FeTG861z8tYIVQibcQibb2icWVZymZicJHFt1RQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bETaBMMkjdRqWHYMicrbkMDsLCiahtnQufA0ssnVqqPb4VmrkiaDRic405Qw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEwibRqy3jTusr9qQ6ricicfnB2xrwUsAD21ibON84AvEQHWnfQq5Qfxlh8Q/640?wx_fmt=png&from=appmsg)
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=3)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE8xwGia9Ubm82bn1AcB5PN3y7gYYuiaHYIkfD6GGsib961Z8iaVEpVpdxvA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEN4aebNCKbK5gWEzviaLNS2B8tSNRn4DP2h5LHcyqVHNToaib4bDSa75g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bENG2DOPhjicWYnOO0OemmRicEw1rLEpMJdB3vaEuhwsB8JciaO1Gx3ibP8g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEcibXkp1Mg7J3gSnkBicyqhjJjguUzXibIPIr6icdW5rv59iaic2OUFzuhIUA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEkbwxCUW5TMibPtXFhINCe8T6Vibytyx6zjUGI02gJOLibV90sQAwlyXwA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEVsOAXJ83BdmlJkbqvElEpIkGReQz78vo2uGiaGkAOvAlNt4Haf2nkkg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEqjrdT2zDJNvAmFCV30N0GmoTYk1HqHrEia0akce1gfXkhQkgXzdvEgw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEBMRibopwkTec9207Dz9Oks6ia2Vj8LLW0gjlRSkT9uKdT2DEnVEmRdgA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE6ic426uPRhYcic5pd38cVvB33bqvV6bdFZvxUhlJNeNNpllV0jAf7I4w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE27czN1MAjKOFGMxviaIb33iac6eq9DF5ZjgspE6xJ7qpIgPyxAicxeTPQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEplHfDabIUaoQoibBQKHjBRbGtw5PnbG3OVb33Sby5C57Lzm0taxTia1A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE4ctrn1abjyXMk7pS08YXjVJ850ricRlY5Vmlnuct47c8xOwxeDqhPtA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEM6FDpIU7ia3pVHgFQyicQXowZlWTMcrCaZDYOZlppcMZETaxYGnFGDCA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEduqKuzFqhias26Zib80BADiakdIEfwJCzA5NE4KICU8HWjWyVDXNpYUuA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEnVaTPanXH8pJ8WdVicRdVhA1ACD9o0TIIQfIrwSIrYXhHPTlbiab9orw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE6ZCY7tQY2geDK9MWd6mmJBfJ4ldorsvy4UEBqIhickq2Otw4f6Hp0ew/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEia2R3cwiaaTJAn5nOnEkWPypicSGljK169l7iarDlibrS8oyYGuAurjx9iaw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEezehOj4VID5vaZoqmsLTnjWyUibqV0RYEJr56uvRn6ZUn4SzsULlEpg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEiaRvCzhGjspndpia9o741WSfr8RymnXfKeYuAy3r7xCKdFYmR5ia3n52g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bErfbY1pXDRXWxd5MgPCxcM504eqQSv8nMPRMDC26CBGibH259PKZiaG4Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEKibZia8dVP6BuCBREbHV0XsKzY33eMd1VFY5DoUH5VLf6wiaoibkEYafNg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bENkZeRzrquo2TvrGn3a7iaeBAH2MXowVT9ib8FmWw42NP1L8icMVqwJRvg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE4a5b0wrSYXALhsJSfLibVPHdZE6OV253n3iaSPGkUA466U2lYwPzLDkw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEaEAuzhwuDgrLgNMz5IsmhthtreHF91nnPmne3QYrH4Qc3SZjgIEAuA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEXSswaytwdFuZZbw7HmRNeNJ2G30bZg6ic08tpkQcia16ZIpOe5UhqChw/640?wx_fmt=jpeg&from=appmsg)
+- 以上为大家描绘了我们正在讨论的增长图景。这是一个令我们振奋的增长轨道。财务模型的其余部分，我将交给Jean来阐述。在会议接近尾声时，她将有许多内容要与大家分享。但这一切仅仅是让大家感受一下，为什么我们对当前行业以及AMD所处的时点如此兴奋。我认为我们拥有所有理想要素的汇聚。如果你身处科技行业，对吧？我们在数据中心层面拥有一个庞大且持续增长的潜在市场（TAM），规模超过1万亿美元，这进一步提升了公司的整体市场潜力。我认为我们拥有一个出色的产品组合。我认为作为一个团队，我希望各位能看到我们精于执行力——我们说到做到。我们拥有坚实的基础和深度的战略伙伴关系；数据中心市场正在经历大规模扩张，而我们也在同步扩展自身的业务能力。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bECF8ScAtwzVWytsbk0Z5oKwu98KecrvYF8B0uPWgmqnArJTkXDws7XA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEoiaAuSa3OfablnydJlZibBpRbJiaO74A0Vv8ZdCurh80DUeEINgU3obVg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEHrKeqEKsQxD1zycV8wBUS1A25hMm9iaiaNzFXrwQkLeiaiatM8YrtibqdJg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEzwgSdyiawZYD8Yg1trDicjRwltK1H7lb0LjN8n5ICbGqlutRKvdg2YrA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEuKLtlakRTrhYQgbL260ybuwGmVPuSY9AGwLfVm88Q7LTTwJ4mppCqg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEtdlU9feTcCDpmwycfficibpwbKv8VLgicFXWcCZxIQ10lymVnwcEXOqyg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE7ZTGg3Nk5RJX05vhEV6VQB108l5EwycNpGZicljibRBOia4AF8rxUYW7w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEDHWVGtHJia03P3NWx3pnLYvNrBFu62jUFIhr67ZrQukkz1CeMw5pUXw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEDsqh3Z2LUcw1q6Qmw8Ngf4pQWKUAiasQUATFVv0HQ6Ne3sPwI1fvHBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEVds6NY0bQg8VxE2gz8v77IQib9PFDy9MibYvpXd0as6kiaIu691dmLz9A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEACDUhzAiaNFQ1OKzZA3AfNg6ySiaIhFmt6yVCEDu5icUf1svE8VPPmdJg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEcibNkia1m6iaENeoQydxFnFBGhDdPzfHgaDR1NTEfr84pTRktAFBT8msw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE2myjr0BGTWYAYM0Uh0h00OUP3JiaXiahW9Oe1tmIcLjwsKT6mFxJiatlA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bE3JVcYBWE38KyTEwcAY5FeTG861z8tYIVQibcQibb2icWVZymZicJHFt1RQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bETaBMMkjdRqWHYMicrbkMDsLCiahtnQufA0ssnVqqPb4VmrkiaDRic405Qw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8KtQGRibYtMTiaJdCCdvO3bEwibRqy3jTusr9qQ6ricicfnB2xrwUsAD21ibON84AvEQHWnfQq5Qfxlh8Q/640?wx_fmt=png&from=appmsg)
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=3)

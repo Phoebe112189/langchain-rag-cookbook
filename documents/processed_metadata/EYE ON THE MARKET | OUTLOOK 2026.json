@@ -1,0 +1,117 @@
+{
+    "company_focus": "J.P. Morgan Asset & Wealth Management",
+    "entities": [
+        {
+            "name": "J.P. Morgan",
+            "type": "Company"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Metric"
+        },
+        {
+            "name": "AI Related Companies",
+            "type": "Sector"
+        },
+        {
+            "name": "Hyperscalers",
+            "type": "Company"
+        },
+        {
+            "name": "ChatGPT",
+            "type": "Product"
+        },
+        {
+            "name": "US Power Generation",
+            "type": "Macro"
+        },
+        {
+            "name": "China",
+            "type": "Macro"
+        },
+        {
+            "name": "Taiwan",
+            "type": "Macro"
+        },
+        {
+            "name": "Capex",
+            "type": "Metric"
+        },
+        {
+            "name": "Michael Cembalest",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "J.P. Morgan",
+            "target": "S&P 500",
+            "type": "MARKET_ANALYSIS",
+            "properties": {
+                "year": "2025-2026",
+                "value": "65%-75% of returns/profits",
+                "numeric_value": 0.7,
+                "unit": "percentage",
+                "logic": "Since ChatGPT launch, 42 AI-related companies generated 65%-75% of S&P 500 earnings, profits, and capex.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AI Related Companies",
+            "target": "S&P 500",
+            "type": "CONCENTRATION_RISK",
+            "properties": {
+                "year": "2026",
+                "value": "Smothering the rest of market",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "The generative AI theme has 'smothered' the rest of the US equity market; without these 42 stocks, S&P 500 would have underperformed Europe, Japan, and China.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Hyperscalers",
+            "target": "Capex",
+            "type": "INVESTMENT_TREND",
+            "properties": {
+                "year": "2026",
+                "value": "$1.3 trillion",
+                "numeric_value": 1300000000000.0,
+                "unit": "USD",
+                "logic": "Hyperscalers and the semiconductor ecosystem grown from $3tn to $18tn in market cap, following $1.3tn in capex and R&D.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Tech Capital Spending",
+            "target": "US GDP Growth",
+            "type": "ECONOMIC_IMPACT",
+            "properties": {
+                "year": "2025-Q3",
+                "value": "40%-45% contribution",
+                "numeric_value": 0.425,
+                "unit": "percentage",
+                "logic": "Tech sector capex contributed 40%-45% of US GDP growth over the last three quarters, up from <5% in early 2023.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "US Power Generation",
+            "target": "AI Related Companies",
+            "type": "MEDIUM_TERM_RISK",
+            "properties": {
+                "year": "2026-Beyond",
+                "value": "Constraints",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "US power generation constraints identified as a key risk for the sustainability of the AI moat.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        }
+    ]
+}

@@ -1,0 +1,227 @@
+{
+    "company_focus": "Asia Technology Hardware Sector / Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "TSMC",
+            "type": "Company"
+        },
+        {
+            "name": "Nvidia",
+            "type": "Company"
+        },
+        {
+            "name": "Samsung Electronics",
+            "type": "Company"
+        },
+        {
+            "name": "SK Hynix",
+            "type": "Company"
+        },
+        {
+            "name": "MediaTek",
+            "type": "Company"
+        },
+        {
+            "name": "Google",
+            "type": "Company"
+        },
+        {
+            "name": "ASE Technology Holding",
+            "type": "Company"
+        },
+        {
+            "name": "KYEC",
+            "type": "Company"
+        },
+        {
+            "name": "BizLink",
+            "type": "Company"
+        },
+        {
+            "name": "Vanguard",
+            "type": "Company"
+        },
+        {
+            "name": "Unimicron",
+            "type": "Company"
+        },
+        {
+            "name": "HBM4",
+            "type": "Product"
+        },
+        {
+            "name": "TPU",
+            "type": "Product"
+        },
+        {
+            "name": "CoWoS",
+            "type": "Product"
+        },
+        {
+            "name": "ABF Substrate",
+            "type": "Product"
+        },
+        {
+            "name": "DRAM",
+            "type": "Sector"
+        },
+        {
+            "name": "NAND",
+            "type": "Sector"
+        },
+        {
+            "name": "Pricing",
+            "type": "Metric"
+        },
+        {
+            "name": "Capital Expenditure",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "TSMC",
+            "target": "Capital Expenditure",
+            "type": "STRATEGIC_ACTION",
+            "properties": {
+                "year": "2026",
+                "value": "Increase",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "台积电增加资本支出，利好需求与供应",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "DRAM",
+            "target": "Pricing",
+            "type": "PRICING_TREND",
+            "properties": {
+                "year": "2026-1Q",
+                "value": "+50 - 60% qoq",
+                "numeric_value": 0.55,
+                "unit": "percentage",
+                "logic": "DRAM价格预计Q1环比上涨 50 - 60%",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "HBM4",
+            "target": "Nvidia",
+            "type": "PRODUCT_CERTIFICATION",
+            "properties": {
+                "year": "2026-03",
+                "value": "Expected certification",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "HBM4预计3月通过英伟达认证",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Samsung Electronics",
+            "target": "HBM4",
+            "type": "CAPACITY_EXPANSION",
+            "properties": {
+                "year": "2026",
+                "value": "200K - 250K",
+                "numeric_value": 225000.0,
+                "unit": "count",
+                "logic": "三星计划将其HBM4产能从180K提升至200K-250K",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "MediaTek",
+            "target": "TPU",
+            "type": "PRODUCT_OUTPUT_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "400K units",
+                "numeric_value": 400000.0,
+                "unit": "count",
+                "logic": "MediaTek预计2026年小批量生产40万个TPU",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "MediaTek",
+            "target": "TPU",
+            "type": "PRODUCT_OUTPUT_FORECAST",
+            "properties": {
+                "year": "2027",
+                "value": "5M units",
+                "numeric_value": 5000000.0,
+                "unit": "count",
+                "logic": "MediaTek预计2027年TPU产量达500万单位",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "ASE Technology Holding",
+            "target": "Pricing",
+            "type": "PRICING_TREND",
+            "properties": {
+                "year": "2026",
+                "value": "+5% - 20%",
+                "numeric_value": 0.125,
+                "unit": "percentage",
+                "logic": "月光计划涨价 5% - 20%",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "ABF Substrate",
+            "target": "TPU",
+            "type": "SUPPLY_CHAIN_BOTTLENECK",
+            "properties": {
+                "year": "2026",
+                "value": "Shortage",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "MediaTek TPU项目最大的瓶颈是ABF substrate缺货问题",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Vanguard",
+            "target": "TSMC",
+            "type": "MARKET_OPPORTUNITY",
+            "properties": {
+                "year": "2026",
+                "value": "Order transfer",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "受益较明显的是Vanger，能够承接台积电转移的部分成熟制程订单",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "BizLink",
+            "target": "Nvidia",
+            "type": "SUPPLY_CHAIN_STABILITY",
+            "properties": {
+                "year": "2026",
+                "value": "Minimal impact from design change",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "BizLink主要产品与compute tray设计无关，对转向过度悲观是不必要的",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

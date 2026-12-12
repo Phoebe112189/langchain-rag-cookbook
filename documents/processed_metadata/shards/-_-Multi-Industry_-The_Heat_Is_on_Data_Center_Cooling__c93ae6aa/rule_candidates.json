@@ -1,0 +1,171 @@
+{
+  "status": "ok",
+  "doc_id": "97778926dad1",
+  "content_hash": "97778926dad178997ccd3f51e6cbdab0689c966155872a044135c858ba66ac39",
+  "source_folder": "documents/研报/跨行业 - 数据中心散热压力凸显-Multi-Industry -The Heat Is on Data Center Cooling",
+  "source_files": {
+    "md": "documents/研报/跨行业 - 数据中心散热压力凸显-Multi-Industry -The Heat Is on Data Center Cooling/跨行业 - 数据中心散热压力凸显-Multi-Industry -The Heat Is on Data Center Cooling.md",
+    "content_list": "documents/研报/跨行业 - 数据中心散热压力凸显-Multi-Industry -The Heat Is on Data Center Cooling/跨行业 - 数据中心散热压力凸显-Multi-Industry -The Heat Is on Data Center Cooling+内容列表.json",
+    "layout": "documents/研报/跨行业 - 数据中心散热压力凸显-Multi-Industry -The Heat Is on Data Center Cooling/跨行业 - 数据中心散热压力凸显-Multi-Industry -The Heat Is on Data Center Cooling+布局.json",
+    "model": "documents/研报/跨行业 - 数据中心散热压力凸显-Multi-Industry -The Heat Is on Data Center Cooling/2a3d2f89-a6df-4633-932a-beba8a93224c_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Multi-Industry | North America: The Heat Is on Data Center Cooling",
+  "subtitle": "What happened?",
+  "language": "en",
+  "publish_date_raw": "January 7, 2026 10:51 AM GMT",
+  "publish_date_iso": "2026-01-07T10:51:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1767783060,
+  "ingest_time": 1771156261,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 8,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 91,
+      "header": 26,
+      "page_number": 7,
+      "footer": 3,
+      "table": 3
+    },
+    "table_count": 3,
+    "image_count": 0,
+    "text_count": 91,
+    "list_count": 0
+  },
+  "tickers": [
+    "ALLE",
+    "AME",
+    "AMP",
+    "CARR",
+    "DOV",
+    "EMR",
+    "EQR",
+    "ETN",
+    "FTV",
+    "GWW",
+    "HUBB",
+    "IR",
+    "JCI",
+    "LII",
+    "MMM",
+    "MS",
+    "NVDA",
+    "OTIS",
+    "ROK",
+    "SWK",
+    "TT"
+  ],
+  "primary_ticker": "AME",
+  "causal_signals": [
+    "cost",
+    "tco",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "CARR",
+      "EMR",
+      "ETN",
+      "HUBB",
+      "JCI",
+      "NVDA",
+      "ROK"
+    ],
+    "candidate_count": 2,
+    "relation_type_counts": {
+      "USES_TECHNOLOGY": 1,
+      "FORECAST_METRIC": 1
+    },
+    "mapped_enum_counts": {
+      "USES_TECHNOLOGY": 1,
+      "FORECAST_METRIC": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 2,
+        "accepted_candidate_count": 2,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "JCI",
+        "target_eid_candidate": "ROK",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "We have received a very high number of incomings in response to NVIDIA CEO Jensen Huang's commentary at CES 2026, which spoke to a reduction in cooling requirements for future chip releases (i.e., Rubin) – an update that weighed on the entire Data Center cooli",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1767783060,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NVDA",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "end markets, including Data Center. We estimate Data Center to be  $10 - 15\\%$  of the Commercial HVAC market and revenue exposure in the space to be  $\\sim 60\\%$  chillers,  $30\\%$  air handling,  $10\\%$  controls / service. If we assume a 50/50 split of air ",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1767783060,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

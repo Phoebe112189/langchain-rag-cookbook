@@ -1,0 +1,237 @@
+{
+    "company_focus": "Bank of America",
+    "entities": [
+        {
+            "name": "Bank of America",
+            "type": "Company"
+        },
+        {
+            "name": "BofA Bull & Bear Indicator",
+            "type": "Metric"
+        },
+        {
+            "name": "Michael Hartnett",
+            "type": "Person"
+        },
+        {
+            "name": "Bank of Greenland",
+            "type": "Company"
+        },
+        {
+            "name": "Bitcoin",
+            "type": "Metric"
+        },
+        {
+            "name": "Gold",
+            "type": "Metric"
+        },
+        {
+            "name": "Global Stocks",
+            "type": "Sector"
+        },
+        {
+            "name": "US Stocks",
+            "type": "Sector"
+        },
+        {
+            "name": "Commodities",
+            "type": "Sector"
+        },
+        {
+            "name": "USD",
+            "type": "Metric"
+        },
+        {
+            "name": "High Yield Bonds",
+            "type": "Sector"
+        },
+        {
+            "name": "Investment Grade Bonds",
+            "type": "Sector"
+        },
+        {
+            "name": "Government Bonds",
+            "type": "Sector"
+        },
+        {
+            "name": "Oil",
+            "type": "Metric"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "Donald Trump",
+            "type": "Person"
+        },
+        {
+            "name": "Cash",
+            "type": "Sector"
+        },
+        {
+            "name": "Crypto",
+            "type": "Sector"
+        },
+        {
+            "name": "Copper",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Bank of America",
+            "target": "BofA Bull & Bear Indicator",
+            "type": "METRIC_MONITOR",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "9.0",
+                "numeric_value": 9.0,
+                "unit": "score",
+                "logic": "BofA Bull & Bear Indicator stays at 9.0 (Chart 1).",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Bank of Greenland",
+            "target": "Bank of Greenland",
+            "type": "PRICE_ACTION",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "+33%",
+                "numeric_value": 0.33,
+                "unit": "percentage",
+                "logic": "Bank of Greenland stock price up 33% in past 4 days; investors chasing geopolitical hedges.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Bitcoin",
+            "target": "Bitcoin",
+            "type": "YTD_RETURN",
+            "properties": {
+                "year": "2026-YTD",
+                "value": "4.1%",
+                "numeric_value": 0.041,
+                "unit": "percentage",
+                "logic": "Scores on the Doors: bitcoin 4.1% YTD.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Gold",
+            "target": "Gold",
+            "type": "YTD_RETURN",
+            "properties": {
+                "year": "2026-YTD",
+                "value": "2.9%",
+                "numeric_value": 0.029,
+                "unit": "percentage",
+                "logic": "Scores on the Doors: gold 2.9% YTD.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "US Stocks",
+            "target": "US Stocks",
+            "type": "YTD_RETURN",
+            "properties": {
+                "year": "2026-YTD",
+                "value": "1.5%",
+                "numeric_value": 0.015,
+                "unit": "percentage",
+                "logic": "Scores on the Doors: US stocks 1.5% YTD.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Oil",
+            "target": "Oil",
+            "type": "WAR_IMPACT",
+            "properties": {
+                "year": "2026-E",
+                "value": "+8.3%",
+                "numeric_value": 0.083,
+                "unit": "percentage",
+                "logic": "Since '39 best performing assets 3 months following war = oil 8.3%.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Donald Trump",
+            "target": "Donald Trump",
+            "type": "APPROVAL_RATING",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "43%",
+                "numeric_value": 0.43,
+                "unit": "percentage",
+                "logic": "Trump approval 43% (Chart 4 - economy 41%, inflation 36%).",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Federal Reserve",
+            "target": "Federal Reserve",
+            "type": "MONETARY_POLICY",
+            "properties": {
+                "year": "2026-E",
+                "value": "T-bill QE",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Monetary policy to reduce price of money (Fed T-bill QE, Trump MBS QE).",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Bank of America",
+            "target": "Cash",
+            "type": "WEEKLY_FLOW",
+            "properties": {
+                "year": "2026-W1",
+                "value": "$148.5bn",
+                "numeric_value": 148500000000.0,
+                "unit": "USD",
+                "logic": "Weekly Flows: $148.5bn to cash.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Bank of America",
+            "target": "Crypto",
+            "type": "WEEKLY_FLOW",
+            "properties": {
+                "year": "2026-W1",
+                "value": "$1.1bn",
+                "numeric_value": 1100000000.0,
+                "unit": "USD",
+                "logic": "Weekly Flows: $1.1bn to crypto.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Copper",
+            "target": "Copper",
+            "type": "WAR_IMPACT",
+            "properties": {
+                "year": "2026-E",
+                "value": "+6.7%",
+                "numeric_value": 0.067,
+                "unit": "percentage",
+                "logic": "After 6 months copper 6.7% following war.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        }
+    ]
+}

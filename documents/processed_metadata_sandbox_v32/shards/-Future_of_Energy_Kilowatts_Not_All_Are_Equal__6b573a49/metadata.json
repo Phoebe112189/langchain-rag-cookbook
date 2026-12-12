@@ -1,0 +1,1739 @@
+{
+  "status": "ok",
+  "doc_id": "1428e3125513",
+  "content_hash": "1428e31255130aba0360b51fd0745a9cc3439874759bbbc0c5da5e7ba0d08e14",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/能源的未来：并非所有电力都等价-Future of Energy Kilowatts Not All Are Equal",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/能源的未来：并非所有电力都等价-Future of Energy Kilowatts Not All Are Equal/能源的未来：并非所有电力都等价-Future of Energy Kilowatts Not All Are Equal.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/能源的未来：并非所有电力都等价-Future of Energy Kilowatts Not All Are Equal/能源的未来：并非所有电力都等价-Future of Energy Kilowatts Not All Are Equal+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/能源的未来：并非所有电力都等价-Future of Energy Kilowatts Not All Are Equal/能源的未来：并非所有电力都等价-Future of Energy Kilowatts Not All Are Equal+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/能源的未来：并非所有电力都等价-Future of Energy Kilowatts Not All Are Equal/406fef06-9c83-448d-9741-06f6a10657d0_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Future of Energy: Kilowatts: Not All Are Equal",
+  "subtitle": "Mayank Maheshwari",
+  "analyst_names": [],
+  "analyst_emails": [
+    "Mayank.Maheshwari@morganstanley.com",
+    "Ryan.Heng@morganstanley.com",
+    "Stephen.Byrd@morganstanley.com",
+    "David.Arcaro@morganstanley.com",
+    "Robert.Pulleyn@morganstanley.com",
+    "Reiji.Ogino@morganstanleymufg.com",
+    "Eva.Hou@morganstanley.com",
+    "Rob.Koh@morganstanley.com",
+    "Young.Shin@morganstanley.com"
+  ],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "fallback_mtime:2026-01-22",
+  "publish_date_iso": "2026-01-22T14:06:04+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1769090764,
+  "ingest_time": 1772561524,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 12,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 186,
+      "header": 41,
+      "image": 31,
+      "page_number": 11,
+      "footer": 7,
+      "list": 3,
+      "table": 3
+    },
+    "table_count": 3,
+    "image_count": 31,
+    "text_count": 186,
+    "list_count": 3
+  },
+  "tickers": [
+    "AES",
+    "AMP",
+    "EQT",
+    "GEV",
+    "IEX",
+    "KIM",
+    "MAR",
+    "MMM",
+    "MS",
+    "MSFT",
+    "NEE",
+    "PAYC",
+    "SRE",
+    "VST"
+  ],
+  "primary_ticker": "IEX",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "capacity",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_44b3b33b",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "IEX",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "Tiered power pricing is going global much faster than expected, reshaping the powering AI theme and helping lower household bills. It benefits generators and grids as high load users like AI datacenters pay more and also lowers regulatory risks. US, Japan, and Malaysia are leading the shift.",
+      "evidence_span": {
+        "start": 52,
+        "end": 345
+      },
+      "section_path": "Kilowatts: Not All Are Equal",
+      "section_heading": "Kilowatts: Not All Are Equal",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "pay"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1569,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "grids as high load users like AI datacenters pay more",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7394,
+        "calibrated": 0.7299,
+        "final": 0.7299
+      },
+      "industry_context": {
+        "ticker": "IEX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_0377f5d4",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "IEX",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "Power markets are evolving and reliable power is premiumising as demand inflects from AI adoption, as highlighted in Power: Changing Face with AI. Tighter power markets are pushing new bulk buyers like datacenters to pay more for power, while indirectly lowering household bills by subsidizing new grid investments. Whil",
+      "evidence_span": {
+        "start": 346,
+        "end": 666
+      },
+      "section_path": "Kilowatts: Not All Are Equal",
+      "section_heading": "Kilowatts: Not All Are Equal",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "pay"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1113,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "reliable power is premiumising as demand inflects from AI adoption, as highlighted in Power: Changing Face with AI. Tighter power markets are pushing new bulk buyers like datacenters to pay more for p",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7954,
+        "calibrated": 0.7836,
+        "final": 0.7836
+      },
+      "industry_context": {
+        "ticker": "IEX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_bd73721d",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ARE",
+      "object": "pe",
+      "value": "$15",
+      "numeric_value": 15.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "e exact details on pricing differentials are being worked out in multiple countries, Malaysia already sees DCs paying  $15 - 20\\%$  higher prices, and the US could see up to  $30 - 40\\%$  higher ASPs as datacenters step up to foot the bill. Additionally, the widening spread between peak and trough power prices puts pre",
+      "evidence_span": {
+        "start": 666,
+        "end": 986
+      },
+      "section_path": "Kilowatts: Not All Are Equal",
+      "section_heading": "Kilowatts: Not All Are Equal",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "e exact details on pricing differentials are being worked out in multiple countries, Malaysia already sees DCs paying  $15",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_d17c1221",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "IEX",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "ssure on consumers;",
+      "evidence_span": {
+        "start": 986,
+        "end": 1005
+      },
+      "section_path": "Kilowatts: Not All Are Equal",
+      "section_heading": "Kilowatts: Not All Are Equal",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "IEX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_009_cc3406d4",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "IEX",
+      "object": "forecast",
+      "value": "30",
+      "numeric_value": 30.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "As echoed by MSFT (covered by Keith Weiss) in its \"Community-First AI Infrastructure\" framework, we estimate that prices could be  $\\sim 30 - 40\\%$  higher in cases where new generation must be built, equating to  $\\sim$ US\\ $30/MWh higher than the$ \\sim $US\\$ 80-85/MWh average price for data centers, for an all-in pri",
+      "evidence_span": {
+        "start": 1343,
+        "end": 1663
+      },
+      "section_path": "Kilowatts: Not All Are Equal",
+      "section_heading": "Kilowatts: Not All Are Equal",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "all",
+        "msft"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1326,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "As echoed by MSFT (covered by Keith Weiss) in its \"Community-First AI Infrastructure\" framework, we estimate that prices could be  $\\sim 30",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "IEX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_f5f596fa",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "IEX",
+      "object": "capacity",
+      "value": "$110",
+      "numeric_value": 110.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ce of around US \\ $110-120/MWh. The rise in round-the-clock data center power demand and higher bilateral corporate PPAs has also reduced available generation capacity for the rest of the market, driving up capacity payments from US\\$ 29/MW-day in the tight PJM market to between US\\ $270/MW-day and US\\$ 329/MW-day. The",
+      "evidence_span": {
+        "start": 1663,
+        "end": 1983
+      },
+      "section_path": "Kilowatts: Not All Are Equal",
+      "section_heading": "Kilowatts: Not All Are Equal",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "day",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "higher bilateral corporate PPAs has also reduced available generation capacity for the rest of the market, driving up capacity payments from US\\$ 29/MW-day in the tight PJM market to between US\\ $270/",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "IEX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_2748c31c",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "IEX",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "se changes aim to protect households and small businesses from grid upgrade costs while making heavy users pay cost-reflective rates and, in some cases, help fund clean, firm supply.",
+      "evidence_span": {
+        "start": 1983,
+        "end": 2166
+      },
+      "section_path": "Kilowatts: Not All Are Equal",
+      "section_heading": "Kilowatts: Not All Are Equal",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "cost",
+        "pay"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "se changes aim to protect households",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7394,
+        "calibrated": 0.7299,
+        "final": 0.7299
+      },
+      "industry_context": {
+        "ticker": "IEX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_7a44bd4f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ARE",
+      "object": "observed_metric",
+      "value": "$5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "In Malaysia, regulators are also using tiered pricing to support critical industries and drive industrial growth. High-efficiency medium-voltage users in Malaysia could see  $5 - 13\\%$  lower bills, e.g. for high load factor industrial manufacturers. By contrast, an ultra-high-voltage grid user, like a datacenter, coul",
+      "evidence_span": {
+        "start": 2167,
+        "end": 2487
+      },
+      "section_path": "Kilowatts: Not All Are Equal",
+      "section_heading": "Kilowatts: Not All Are Equal",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_3cf8069c",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "IEX",
+      "object": "observed_metric",
+      "value": "14",
+      "numeric_value": 14.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d see a  $\\sim 14\\%$  increase in its power bill. This differentiation aims to protect retail customers from bearing the full infrastructure costs of data center expansion. In Ireland, the CRU's differentiated pricing structures for LEUs reward efficient consumption and ensure each customer category contributes its fai",
+      "evidence_span": {
+        "start": 2487,
+        "end": 2807
+      },
+      "section_path": "Kilowatts: Not All Are Equal",
+      "section_heading": "Kilowatts: Not All Are Equal",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "d see a  $\\sim 14\\%$  increase in its power bill. This differentiation aims to protect retail customers from bearing the full infrastructure costs of data center expansion. In Ireland, the CRU's diffe",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "IEX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_b5f243d1",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "COST",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "r share to grid usage, enabling better cost recovery and providing greater certainty for grid expansion investments.",
+      "evidence_span": {
+        "start": 2807,
+        "end": 2924
+      },
+      "section_path": "Kilowatts: Not All Are Equal",
+      "section_heading": "Kilowatts: Not All Are Equal",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "providing greater certainty for grid expansion investments.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_015_ef255882",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY ASIA (SINGAPORE) PTE.+",
+      "evidence_span": {
+        "start": 2925,
+        "end": 2963
+      },
+      "section_path": "Kilowatts: Not All Are Equal",
+      "section_heading": "Kilowatts: Not All Are Equal",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_018_4c8c29ea",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY & CO. LLC",
+      "evidence_span": {
+        "start": 3006,
+        "end": 3031
+      },
+      "section_path": "Ryan M Heng",
+      "section_heading": "Ryan M Heng",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_021_37144656",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY & CO. INTERNATIONAL PLC+",
+      "evidence_span": {
+        "start": 3077,
+        "end": 3117
+      },
+      "section_path": "David Arcaro, CFA",
+      "section_heading": "David Arcaro, CFA",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_024_ecb491b3",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY MUFG SECURITIES CO.,LTD.+",
+      "evidence_span": {
+        "start": 3179,
+        "end": 3220
+      },
+      "section_path": "Robert Pulleyn",
+      "section_heading": "Robert Pulleyn",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_026_e088303c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY ASIA LIMITED+",
+      "evidence_span": {
+        "start": 3239,
+        "end": 3268
+      },
+      "section_path": "Reiji Ogino",
+      "section_heading": "Reiji Ogino",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_027_ed6acdc5",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY INDIA COMPANY PRIVATE LIMITED",
+      "evidence_span": {
+        "start": 3282,
+        "end": 3327
+      },
+      "section_path": "Eva Hou",
+      "section_heading": "Eva Hou",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_029_bd26055e",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "IEX",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Girish Achipaladimorganstanley.com",
+      "evidence_span": {
+        "start": 3349,
+        "end": 3384
+      },
+      "section_path": "Girish Achipalia",
+      "section_heading": "Girish Achipalia",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "IEX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_031_125de92e",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY & CO. INTERNATIONAL PLC, SEOUL BRANCH+",
+      "evidence_span": {
+        "start": 3435,
+        "end": 3489
+      },
+      "section_path": "Rob Koh",
+      "section_heading": "Rob Koh",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_035_cf7e3f04",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+      "evidence_span": {
+        "start": 3575,
+        "end": 3895
+      },
+      "section_path": "Asia Pacific",
+      "section_heading": "Asia Pacific",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_036_91962e53",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "IEX",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "making their investment decision.",
+      "evidence_span": {
+        "start": 3895,
+        "end": 3929
+      },
+      "section_path": "Asia Pacific",
+      "section_heading": "Asia Pacific",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-01-22T14:06:04+00:00",
+        "observation_time": 1769090764
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "IEX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "therefore, if datacenters and other high-load users shift to battery storage (charging during low-demand, low-price periods), this could help contain power costs. See our thematic outlook here.",
+      "evidence_span": {
+        "start": 1005,
+        "end": 1200
+      },
+      "section_path": "Kilowatts: Not All Are Equal",
+      "section_heading": "Kilowatts: Not All Are Equal",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "other high-load users shift to battery storage (charging during low-demand, low-price periods), this could help contain power costs. See our thematic outlook here.",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_008",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Key global stock picks: EQT, Vistra, NextEra, Reliance, Adani Power, RWE, CATL, Tenaga, Korea Electric Power, Keppel Ltd, Hokkaido Electric.",
+      "evidence_span": {
+        "start": 1201,
+        "end": 1342
+      },
+      "section_path": "Kilowatts: Not All Are Equal",
+      "section_heading": "Kilowatts: Not All Are Equal",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Key global stock picks: EQT, Vistra, NextEra, Reliance, Adani Power, RWE, CATL, Tenaga, Korea Electric Power, Keppel Ltd, Hokkaido Electric.",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Equity Analyst and Commodity Strategist",
+      "evidence_span": {
+        "start": 3136,
+        "end": 3176
+      },
+      "section_path": "Robert Pulleyn",
+      "section_heading": "Robert Pulleyn",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Commodity Strategist",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "MORGAN STANLEY AUSTRALIA LIMITED+",
+      "evidence_span": {
+        "start": 3386,
+        "end": 3420
+      },
+      "section_path": "Girish Achipalia",
+      "section_heading": "Girish Achipalia",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "RATING_RECOMMENDATION_FACT": 3,
+      "VALUATION_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 12,
+      "FORECAST_FACT": 1,
+      "SUPPLY_CHAIN_FACT": 1,
+      "OBSERVED_METRIC_FACT": 2
+    },
+    "avg_fact_confidence": 0.6174,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 8,
+    "low_confidence_count": 12,
+    "observation_count": 4,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 12,
+    "fact_candidate_count": 286,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 2,
+    "shadow_scored_observation_count": 4,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 10,
+      "RATE_PATH": 1
+    },
+    "section_index_count": 16,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 111,
+      "pattern_counts": {
+        "analyst_identity": 55,
+        "email": 27,
+        "phone": 29,
+        "disclaimer": 2
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Future of Energy: Kilowatts: Not All Are Equal",
+    "subtitle": "Mayank Maheshwari",
+    "source": "MS",
+    "source_full_name": "Morgan Stanley",
+    "publish_date_iso": "2026-01-22T14:06:04+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1769090764,
+    "analyst_names": [],
+    "analyst_emails": [
+      "Mayank.Maheshwari@morganstanley.com",
+      "Ryan.Heng@morganstanley.com",
+      "Stephen.Byrd@morganstanley.com",
+      "David.Arcaro@morganstanley.com",
+      "Robert.Pulleyn@morganstanley.com",
+      "Reiji.Ogino@morganstanleymufg.com",
+      "Eva.Hou@morganstanley.com",
+      "Rob.Koh@morganstanley.com",
+      "Young.Shin@morganstanley.com"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

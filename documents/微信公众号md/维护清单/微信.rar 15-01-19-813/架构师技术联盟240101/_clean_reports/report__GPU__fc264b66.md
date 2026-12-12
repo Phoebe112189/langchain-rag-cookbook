@@ -1,0 +1,197 @@
+# 删除报告：GPU架构和渲染技术.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/GPU架构和渲染技术.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__GPU__fc264b66.md
+
+## 统计
+- 原始行数: 727
+- 正则后行数: 613
+- 最终行数: 613
+- 正则删除行数(估算): 89
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 89
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDjGnkQvpeN9LsuSJGSw2RSR6vr6YuicawO0UVbXrMRicESGwh2fmwzD8mp6EBy8C7GMbe5CvQ5kGyw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQYIO1UVlZfW8PcPUJwNicLMaxWqLXIYWBBeMQqMxqh1ouOPLLmpjh7krI5FumIk0tKXneYB1GCedQ/640?wx_fmt=jpeg&wxfrom=13&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- **GPU技术篇**  
+- *   [GPU分析：全球竞争格局与未来发展](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514143&idx=1&sn=4cebf523260f0a61fd3baf14d8d301b9&chksm=faa24015cdd5c903f5ac2d6297ae77204312775bf317123b2186636e856dbd9b1e9be8bb1c5e&scene=21#wechat_redirect)  
+- *   [2023年GPU显卡技术词条报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513898&idx=1&sn=2ee545c10f3717c7fb2e529870430e5b&chksm=faa24f20cdd5c6365eceba7db775b9390cb3e98b1696c8938afae0d189f87496c5803c129735&scene=21#wechat_redirect)  
+- *   [英伟达GPU龙头稳固，国内逐步追赶（详解）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247512085&idx=1&sn=6ae114f463ab94cbfc7124f88942d318&chksm=faa2481fcdd5c10902de362a30cd7db7fc1b90921c1c9acd749c234ae2b8027f9568c20b4465&scene=21#wechat_redirect)  
+- *   [GPU/CPU领域散热工艺的发展与路径演绎](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510156&idx=1&sn=a08984a7196a9c666e56c79cdcd96d8a&chksm=faa25086cdd5d990a0b01a97c5f7af309dab1a69e3c5361369655fc486893e8509c8255a9481&scene=21#wechat_redirect)  
+- *   [探析ARM第五代GPU架构](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509654&idx=1&sn=7e4922d34dc9dc59ab1c873ce9b052a5&chksm=faa25e9ccdd5d78a83f710e0452795874b267b37ef16a87bf602854d90190306ca7b8f13e22e&scene=21#wechat_redirect)  
+- *   [新型GPU云桌面发展白皮书](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509640&idx=1&sn=7d112db9e4ca01957059345e3ef88ec1&chksm=faa25e82cdd5d7942050c59c831e117e79ba457b1e058b44b1e5bf8b7a26ace7822ccfc21f1d&scene=21#wechat_redirect)  
+- *   [十大国产GPU产品及规格概述](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509584&idx=1&sn=1ba56b863b96478ca91f4e6ae1de5e4b&chksm=faa25e5acdd5d74c4b3646c4f84880f2d0b4ca5eb72dbd8971199b392b2a5813fc09eefcfadf&scene=21#wechat_redirect)  
+- *   [GPU平台生态：英伟达CUDA和AMD ROCm对比分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508827&idx=1&sn=5befbf93a19518cafadc353bc915e717&chksm=faa25b51cdd5d247b3cd1debc9f6d4bfb265983b41b5cbc45d54b962e4b494a51616872bbb55&scene=21#wechat_redirect)  
+- *   [GPU竞争壁垒：微架构和平台生态](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508253&idx=1&sn=a1811a1c11ba6e29936bf8440badc426&chksm=faa25917cdd5d001081afcacb44149b8c550eb10ba60c0581745348465827ccfdfc50260fb9e&scene=21#wechat_redirect)  
+- *   [GPU微架构、性能指标、场景、生态链及竞争格局（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508015&idx=1&sn=ccfceba7f964886bd2f152c8d3495b05&chksm=faa25825cdd5d133d0aa68d3510065bf089ce1035672c130d690afaec1edeabd19c9d7363d32&scene=21#wechat_redirect)  
+- *   [大模型训练，绕不开GPU和英伟达](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507549&idx=1&sn=732da6c9dee7405da66cd773deeb4b47&chksm=faa22657cdd5af41b089e73250d7404a5b59b72ef5882ad40ef73975e7bd509b0b157bd0e9bf&scene=21#wechat_redirect)  
+- *   [Nvidia/AMD竞争：GPU架构创新和新兴领域前瞻探索](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247506257&idx=1&sn=02822bc3e60b0e13ca32ccde8b85f772&chksm=faa2215bcdd5a84d61de3c7329a15339c637ba5b9e372e3fca673828310ebf4e66f5778baf5f&scene=21#wechat_redirect)  
+- *   [走进芯时代：AI算力GPU行业深度报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507158&idx=1&sn=9f4a370567cb973c021ccc56d61e1406&chksm=faa224dccdd5adca29edbe3ee98e3544db7a827685f9ffc0c5000a6e0e4bcc7291a27e547d0e&scene=21#wechat_redirect)  
+- *   [独立GPU市场，AMD份额大跌？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505915&idx=1&sn=9494422c159a126b013ce8662f7a4633&chksm=faa22ff1cdd5a6e7f9b3f6b301f8d96ade9f7b82d3f214686f4907cb4f1c77af1690eb615da2&scene=21#wechat_redirect)  
+- *   [CPU渲染和GPU渲染优劣分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505875&idx=1&sn=4df17f8620ab1ecbb3a7e90379a54c99&chksm=faa22fd9cdd5a6cfc92c54e74da2b22b2f36eb4cc6e84909b94f54ddad9d4941306ba4712b7e&scene=21#wechat_redirect)  
+- *   [NVIDIA Hopper GPU：芯片三围、架构、成本和性能分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505715&idx=2&sn=4f79ac9ace79109fc20c1cc743eece87&chksm=faa22f39cdd5a62fcdaa93bfb161f5b288c53ce146dcb5297c1b1851ba92d4a8a3193fcea575&scene=21#wechat_redirect)  
+- *   [国内GPU厂商及细分行业前景（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505711&idx=1&sn=fa01a833977f8533e1227c701c357ee6&chksm=faa22f25cdd5a633849175e8055f5dcf912d22e76538d684b16bde925f9bac92a5496c75b19d&scene=21#wechat_redirect)  
+- *   [ChatGPT对GPU算力的需求测算与分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505639&idx=1&sn=b4c392a2a1476d3ce8d00c8a61856d62&chksm=faa22eedcdd5a7fbf1dbd36cf7d1bfe3e231e01d5560a529603f2c5a4fbe20c78336915dce2f&scene=21#wechat_redirect)  
+- *   [AMD RDNA2 GPU架构详解](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505675&idx=1&sn=8c10b255e602bd6730df78890aa072c7&chksm=faa22f01cdd5a61710c8793538c24eed56034f285237f2f410e098441806e303d0e10536ab57&scene=21#wechat_redirect)  
+- *   [GPU研究框架（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505410&idx=1&sn=d83f375bc0e0a5b3fbaa9b9f4c1127de&chksm=faa22e08cdd5a71ec147c6395bb54b9e14ea5f6fcaa0f7c0a19414b14a2495b5bc472ff74990&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfT3QQbNM1OwB7taMeEhCbBibWMXdsc1rxSrouicJySt2bQaSbC7WSdw6Q/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfA73j2ykicTlZfBOAISb2jvI0rrpJFFnraPMaFymQX4xozsfRysdCT4Q/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfxv2pV24TWszqGt734bVkNng73IJ4w8LFDjUdPicejfO1mBiaZjqJxYhA/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfXnaXJFR1pOxd9ibFTg4OMISQga6yy5GmXSrhSziawZibtKfhOFeP8kdyg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- *     
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfrG0ZOeicwqxKcopagibH8ujGiazXT3apGV3UM1icDibjp6xOwfAx2z4NiaJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfX8W2Hiatt4FwVHxh81iabQvZuEOtwJOaAU8IApFUMR9Ds3HUibWUf8hkg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfZCdQL7GQ3ZWZUTostPXYj1rfZE3AYb2lnWzEmterJkWrsiaey7BTtWA/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfs7P7MjWbeCrmWEdJaX0M35H4LSk3QoIRA3CaQ1UlAzcdiaJvhQ86KOQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfuWIFhpxkmnHILzId7UYx0DAGLde6x5ap5pRXoLC0z3m2C69RGsAzrg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmf1DCuEPtlmNubiaoCvUKkskLwGc6ct2Tb8FyQcKB9IciaCKaY6OJQq8Pw/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfBZs7eGwvcee1Reiap6rrXdyZL3KPIEd6AZT7lg1TEd7qwXF1Iia2f7ZQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfDqVUfImsvrSNZwp1DxWdz1QnRGZyYsaYia1Fdu1VqK3jYrlLw9KWQng/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfwNsSc5CR7P2icicx6X5psDia3g0u4kh1xIX2k232R1M7qhU3fWwj9Ls4A/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- // warp id  
+- float lightness = gl\\\_WarpIDNV / gl\\\_WarpsPerSMNV;  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfWsXjokwC79xtvpYcRxRyt96MNXQJ8z9cRiawoiaosRU64lqBWwlqkSfg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfXGvOnnhNPt1Qke4y3AIGwG0GL24B1VrNSTYMtG9KzM1wibibI5VbEicPg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmf8Y5B2WI6fVCkVoxCpWiaqH9gOiaqaVAJjPVsQJY6cy0raIkjZiawibcNCA/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- for (draw in renderPass)  
+- {  
+-     for (primitive in draw)  
+-     {  
+-         execute\\\_vertex\\\_shader(vertex);  
+-     }  
+-     if (primitive is culled)  
+-         break;  
+-     for (fragment in primitive)  
+-     {  
+-         execute\\\_fragment\\\_shader(fragment);  
+-     }  
+- }  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfUO7kA2ibTicd3GDMEDBsIrWzOAAQftGHXnib8v73VxmsbjILbMTuBkDGw/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfvY4MPct08B5ia8WKwX5DQrQPyzA3q5lAXUJQZpq2eS512qmoIWLiciaEA/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ADD c.x, a.x, b.x  
+- ADD c.y, a.y, b.y  
+- ADD c.z, a.z, b.z  
+- // Transforms 2D UV by scale/bias property  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfZKefSRFWc9XGzaRBPKzlrV0kNjA8TKyYicl5EOSbb4tkY40h6ibe8oXg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfiaIgxGSfV5kO2E0LWImhmYT6yIsic73ib3ibKnR2Y0FL0rhF4dblZGMrFA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfZ1kAY1pAkwP21fGn4oDZdTmaBkCx5zuy5DS1lQ1KvxOHl7WsYLzhTA/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfACUt70uicNfYmuBhOZCbOdQrJCAjVboAVFicicyq202We7BuIagAjazOw/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- long long sum = 0;  
+- for (unsigned i = 0; i < 1000000; ++i)  
+- {  
+-     for (unsigned c = 0; c < arraySize; ++c)  
+-     {  
+-         if (data\[c\] >= 128)  
+-             sum += data\[c\];  
+-     }  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfhvSrkXz3EKZ33EIUcc4CMAlqSDxyT1bLY7QXt6B3ymwSLDRqJI4znw/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfYY2eMCL2ktmKibYHGe8QlNRHwgVpIkSnKdHZHibHia7ibyhZExJZyibE1Kg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfTg6HKQkvD4wUcC9zzlEOBmhaJ6N8zVs1OP2osgdMnxooPPFATZqUQw/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**339**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDjGnkQvpeN9LsuSJGSw2RSR6vr6YuicawO0UVbXrMRicESGwh2fmwzD8mp6EBy8C7GMbe5CvQ5kGyw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoQYIO1UVlZfW8PcPUJwNicLMaxWqLXIYWBBeMQqMxqh1ouOPLLmpjh7krI5FumIk0tKXneYB1GCedQ/640?wx_fmt=jpeg&wxfrom=13&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- **GPU技术篇**  
+- *   [GPU分析：全球竞争格局与未来发展](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514143&idx=1&sn=4cebf523260f0a61fd3baf14d8d301b9&chksm=faa24015cdd5c903f5ac2d6297ae77204312775bf317123b2186636e856dbd9b1e9be8bb1c5e&scene=21#wechat_redirect)  
+- *   [2023年GPU显卡技术词条报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513898&idx=1&sn=2ee545c10f3717c7fb2e529870430e5b&chksm=faa24f20cdd5c6365eceba7db775b9390cb3e98b1696c8938afae0d189f87496c5803c129735&scene=21#wechat_redirect)  
+- *   [英伟达GPU龙头稳固，国内逐步追赶（详解）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247512085&idx=1&sn=6ae114f463ab94cbfc7124f88942d318&chksm=faa2481fcdd5c10902de362a30cd7db7fc1b90921c1c9acd749c234ae2b8027f9568c20b4465&scene=21#wechat_redirect)  
+- *   [GPU/CPU领域散热工艺的发展与路径演绎](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510156&idx=1&sn=a08984a7196a9c666e56c79cdcd96d8a&chksm=faa25086cdd5d990a0b01a97c5f7af309dab1a69e3c5361369655fc486893e8509c8255a9481&scene=21#wechat_redirect)  
+- *   [探析ARM第五代GPU架构](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509654&idx=1&sn=7e4922d34dc9dc59ab1c873ce9b052a5&chksm=faa25e9ccdd5d78a83f710e0452795874b267b37ef16a87bf602854d90190306ca7b8f13e22e&scene=21#wechat_redirect)  
+- *   [新型GPU云桌面发展白皮书](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509640&idx=1&sn=7d112db9e4ca01957059345e3ef88ec1&chksm=faa25e82cdd5d7942050c59c831e117e79ba457b1e058b44b1e5bf8b7a26ace7822ccfc21f1d&scene=21#wechat_redirect)  
+- *   [十大国产GPU产品及规格概述](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509584&idx=1&sn=1ba56b863b96478ca91f4e6ae1de5e4b&chksm=faa25e5acdd5d74c4b3646c4f84880f2d0b4ca5eb72dbd8971199b392b2a5813fc09eefcfadf&scene=21#wechat_redirect)  
+- *   [GPU平台生态：英伟达CUDA和AMD ROCm对比分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508827&idx=1&sn=5befbf93a19518cafadc353bc915e717&chksm=faa25b51cdd5d247b3cd1debc9f6d4bfb265983b41b5cbc45d54b962e4b494a51616872bbb55&scene=21#wechat_redirect)  
+- *   [GPU竞争壁垒：微架构和平台生态](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508253&idx=1&sn=a1811a1c11ba6e29936bf8440badc426&chksm=faa25917cdd5d001081afcacb44149b8c550eb10ba60c0581745348465827ccfdfc50260fb9e&scene=21#wechat_redirect)  
+- *   [GPU微架构、性能指标、场景、生态链及竞争格局（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508015&idx=1&sn=ccfceba7f964886bd2f152c8d3495b05&chksm=faa25825cdd5d133d0aa68d3510065bf089ce1035672c130d690afaec1edeabd19c9d7363d32&scene=21#wechat_redirect)  
+- *   [大模型训练，绕不开GPU和英伟达](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507549&idx=1&sn=732da6c9dee7405da66cd773deeb4b47&chksm=faa22657cdd5af41b089e73250d7404a5b59b72ef5882ad40ef73975e7bd509b0b157bd0e9bf&scene=21#wechat_redirect)  
+- *   [Nvidia/AMD竞争：GPU架构创新和新兴领域前瞻探索](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247506257&idx=1&sn=02822bc3e60b0e13ca32ccde8b85f772&chksm=faa2215bcdd5a84d61de3c7329a15339c637ba5b9e372e3fca673828310ebf4e66f5778baf5f&scene=21#wechat_redirect)  
+- *   [走进芯时代：AI算力GPU行业深度报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507158&idx=1&sn=9f4a370567cb973c021ccc56d61e1406&chksm=faa224dccdd5adca29edbe3ee98e3544db7a827685f9ffc0c5000a6e0e4bcc7291a27e547d0e&scene=21#wechat_redirect)  
+- *   [独立GPU市场，AMD份额大跌？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505915&idx=1&sn=9494422c159a126b013ce8662f7a4633&chksm=faa22ff1cdd5a6e7f9b3f6b301f8d96ade9f7b82d3f214686f4907cb4f1c77af1690eb615da2&scene=21#wechat_redirect)  
+- *   [CPU渲染和GPU渲染优劣分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505875&idx=1&sn=4df17f8620ab1ecbb3a7e90379a54c99&chksm=faa22fd9cdd5a6cfc92c54e74da2b22b2f36eb4cc6e84909b94f54ddad9d4941306ba4712b7e&scene=21#wechat_redirect)  
+- *   [NVIDIA Hopper GPU：芯片三围、架构、成本和性能分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505715&idx=2&sn=4f79ac9ace79109fc20c1cc743eece87&chksm=faa22f39cdd5a62fcdaa93bfb161f5b288c53ce146dcb5297c1b1851ba92d4a8a3193fcea575&scene=21#wechat_redirect)  
+- *   [国内GPU厂商及细分行业前景（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505711&idx=1&sn=fa01a833977f8533e1227c701c357ee6&chksm=faa22f25cdd5a633849175e8055f5dcf912d22e76538d684b16bde925f9bac92a5496c75b19d&scene=21#wechat_redirect)  
+- *   [ChatGPT对GPU算力的需求测算与分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505639&idx=1&sn=b4c392a2a1476d3ce8d00c8a61856d62&chksm=faa22eedcdd5a7fbf1dbd36cf7d1bfe3e231e01d5560a529603f2c5a4fbe20c78336915dce2f&scene=21#wechat_redirect)  
+- *   [AMD RDNA2 GPU架构详解](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505675&idx=1&sn=8c10b255e602bd6730df78890aa072c7&chksm=faa22f01cdd5a61710c8793538c24eed56034f285237f2f410e098441806e303d0e10536ab57&scene=21#wechat_redirect)  
+- *   [GPU研究框架（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505410&idx=1&sn=d83f375bc0e0a5b3fbaa9b9f4c1127de&chksm=faa22e08cdd5a71ec147c6395bb54b9e14ea5f6fcaa0f7c0a19414b14a2495b5bc472ff74990&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfT3QQbNM1OwB7taMeEhCbBibWMXdsc1rxSrouicJySt2bQaSbC7WSdw6Q/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfA73j2ykicTlZfBOAISb2jvI0rrpJFFnraPMaFymQX4xozsfRysdCT4Q/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfxv2pV24TWszqGt734bVkNng73IJ4w8LFDjUdPicejfO1mBiaZjqJxYhA/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfXnaXJFR1pOxd9ibFTg4OMISQga6yy5GmXSrhSziawZibtKfhOFeP8kdyg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- *     
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfrG0ZOeicwqxKcopagibH8ujGiazXT3apGV3UM1icDibjp6xOwfAx2z4NiaJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfX8W2Hiatt4FwVHxh81iabQvZuEOtwJOaAU8IApFUMR9Ds3HUibWUf8hkg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfZCdQL7GQ3ZWZUTostPXYj1rfZE3AYb2lnWzEmterJkWrsiaey7BTtWA/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfs7P7MjWbeCrmWEdJaX0M35H4LSk3QoIRA3CaQ1UlAzcdiaJvhQ86KOQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfuWIFhpxkmnHILzId7UYx0DAGLde6x5ap5pRXoLC0z3m2C69RGsAzrg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmf1DCuEPtlmNubiaoCvUKkskLwGc6ct2Tb8FyQcKB9IciaCKaY6OJQq8Pw/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfBZs7eGwvcee1Reiap6rrXdyZL3KPIEd6AZT7lg1TEd7qwXF1Iia2f7ZQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfDqVUfImsvrSNZwp1DxWdz1QnRGZyYsaYia1Fdu1VqK3jYrlLw9KWQng/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfwNsSc5CR7P2icicx6X5psDia3g0u4kh1xIX2k232R1M7qhU3fWwj9Ls4A/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- // warp id  
+- float lightness = gl\\\_WarpIDNV / gl\\\_WarpsPerSMNV;  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfWsXjokwC79xtvpYcRxRyt96MNXQJ8z9cRiawoiaosRU64lqBWwlqkSfg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfXGvOnnhNPt1Qke4y3AIGwG0GL24B1VrNSTYMtG9KzM1wibibI5VbEicPg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmf8Y5B2WI6fVCkVoxCpWiaqH9gOiaqaVAJjPVsQJY6cy0raIkjZiawibcNCA/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- for (draw in renderPass)  
+- {  
+-     for (primitive in draw)  
+-     {  
+-         execute\\\_vertex\\\_shader(vertex);  
+-     }  
+-     if (primitive is culled)  
+-         break;  
+-     for (fragment in primitive)  
+-     {  
+-         execute\\\_fragment\\\_shader(fragment);  
+-     }  
+- }  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfUO7kA2ibTicd3GDMEDBsIrWzOAAQftGHXnib8v73VxmsbjILbMTuBkDGw/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfvY4MPct08B5ia8WKwX5DQrQPyzA3q5lAXUJQZpq2eS512qmoIWLiciaEA/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ADD c.x, a.x, b.x  
+- ADD c.y, a.y, b.y  
+- ADD c.z, a.z, b.z  
+- // Transforms 2D UV by scale/bias property  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfZKefSRFWc9XGzaRBPKzlrV0kNjA8TKyYicl5EOSbb4tkY40h6ibe8oXg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfiaIgxGSfV5kO2E0LWImhmYT6yIsic73ib3ibKnR2Y0FL0rhF4dblZGMrFA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfZ1kAY1pAkwP21fGn4oDZdTmaBkCx5zuy5DS1lQ1KvxOHl7WsYLzhTA/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfACUt70uicNfYmuBhOZCbOdQrJCAjVboAVFicicyq202We7BuIagAjazOw/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- long long sum = 0;  
+- for (unsigned i = 0; i < 1000000; ++i)  
+- {  
+-     for (unsigned c = 0; c < arraySize; ++c)  
+-     {  
+-         if (data\[c\] >= 128)  
+-             sum += data\[c\];  
+-     }  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfhvSrkXz3EKZ33EIUcc4CMAlqSDxyT1bLY7QXt6B3ymwSLDRqJI4znw/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfYY2eMCL2ktmKibYHGe8QlNRHwgVpIkSnKdHZHibHia7ibyhZExJZyibE1Kg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/l2Uzl9GfAIcQeibyOibFTI0uzem777XWmfTg6HKQkvD4wUcC9zzlEOBmhaJ6N8zVs1OP2osgdMnxooPPFATZqUQw/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1 "null")
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**339**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)

@@ -1,0 +1,123 @@
+# 删除报告：万字长文___大模型与异构算力融合关键技术解析.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/万字长文___大模型与异构算力融合关键技术解析.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__doc__77ce3e3d.md
+
+## 统计
+- 原始行数: 387
+- 正则后行数: 335
+- 最终行数: 335
+- 正则删除行数(估算): 52
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 52
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/FW3bYDODsoyZCNiarc2WSLN43fdhu7ohfjfrngTqGV9sX1NzevpKNQlyIKpqxowcapbazljNYbjIXPPWicpmerbg/0?wx_fmt=jpeg)
+- 原创 suani suani [算泥](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+-  AI大模型与异构算力融合技术白皮书 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onb1S08AsE0zrbQMh8D0Cb525oo7fj6LqE5rJ7R7f1oh9Wcg3OwE79rQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0on4ibes3VBcG0CuicMerWSs2g5kaYTZPdkbuVs3iafRn5ITnLwD0kLXWfZg/640?wx_fmt=png&from=appmsg)
+- 算子融合与指令优化的效果在大模型场景中尤为显著。大模型通常包含大量的矩阵运算、注意力计算等操作，这些操作通过算子融合可以大幅减少内存访问，提高计算效率。同时，大模型对计算资源的需求极高，通过指令优化可以充分利用硬件计算能力，降低单位计算的成本。在实际案例中，经过算子融合和指令优化的模型，其性能可提升数倍甚至数十倍，能效比也有显著改善。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onAXiaoZh5iaicrJBYkkJ186ciciaWqnG29dnMxHbOd5eGrttah43YLWQP1BQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onQW1V9OZf1nMqf9gjMWlNWZFVeRUFSzjRbJDEKWibxwyPibslaOIxeRQg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onBgpIm68CRJVQEcKYBzpM5Ed6aPn2F7p6MdQDIQeF5lxI5FnKejuicQA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0on9XlTxibDWXibBxic3mBQGZTvBsGKhmbD4ibvkZYKgfsjUTmql2P7X36QIg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onxDz1GqUFRKicrrvic8msH4SHiaibyTmlXdFMibB6Bofd6K765waP96PX9iaQ/640?wx_fmt=png&from=appmsg)
+-  AI大模型与异构算力融合技术白皮书 
+- ### **  
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onWCSfI6VaZBkLNSibugtzuTmzFz0eiaPY6q2gnibJKjRYnDWVX1P4K25xw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onGwzZviaeibPw9SoNIlpRWqTmgibUVicz7OicLw6ibicL9YYTJ7C2VoqBCJiaVw/640?wx_fmt=png&from=appmsg)
+- 在实际应用中，数据并行通常与其他并行技术结合使用，形成混合并行策略。例如，可以将模型的不同层分配到不同的设备组上，每个设备组内部采用数据并行，设备组之间采用模型并行。这种混合并行策略可以充分发挥不同并行技术的优势，实现更高效的训练。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onclicNuPWzOmR0xTgnVVXianQzzJtvygiccg417XuamxVzF02pOCCQjSZg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0on9Po5DCIdswvnrric44ZdNy0Feib81ibJhJfLhNGZNlepyrGDMkbAwvib7A/640?wx_fmt=png&from=appmsg)
+- 在实际的大模型训练中，模型并行通常与数据并行结合使用。例如，可以将模型按层分割到多个设备组上（流水线并行），每个设备组内部再对单层进行张量并行，同时每个设备内部还可以采用数据并行。这种多维并行的策略可以充分利用大规模计算集群的资源，实现高效的大模型训练。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onoY1h42fd4vK4PezMWC9OibXKfoiauSnFaBfZUxlB3IibZWTlibLtVRToLA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0on40md0IxfrLS4DRMuwdqEGZMAapibDQW6Iic9moZJwWt9WtIy4kphtLPw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0ongGw5CawENFlaDKMbzlQxwRUReqp4FyY9lcichgEBHtYMFhLLtE8SLLA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onC26PSKSZI1QGdjdlO9ibI8Kq99khYdMaE8gpEq5JnfIEjwHqqpcWbQQ/640?wx_fmt=png&from=appmsg)
+-  AI大模型与异构算力融合技术白皮书 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onxplPAUYOKxQicvdSwbHsbtibGh38QdUojgfV0oY1gZc9lhPgC063O1HA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onKVXcsBYT0omuLJonc9f6Y3tPd8yxw1Odial4qwibW1TlicZXwBBldLzVg/640?wx_fmt=png&from=appmsg)
+- ####   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0on2bVDXGW45hkrOXIPibFKEVoLyReov01Iia6iaQ1M2UkhFKE6hTpW6QSibg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onjdNnicah1u0M3LE6mAyNHsQ6ddiaSYbc7m8984PXtAOutz5twlHetNyA/640?wx_fmt=png&from=appmsg)
+- 在实际应用中，模型压缩技术的选择需要考虑多个因素：硬件特性（如支持的精度、计算能力等）、应用场景（如延迟要求、精度要求等）、模型特性（如结构、敏感度等）。通过合理选择和组合不同的压缩技术，可以在满足应用需求的前提下，最大化压缩效果，实现高效的大模型推理部署。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onyc1aVw2MibC0Hk0xkDdDARibfKUq3XWh9r7qQJsaLcsKfok665FqvF6w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0ongxicCoPWB5f7MUkwOBGzQicHPsxHOibibHCUchViaupavCwaqTEcRR9toKw/640?wx_fmt=png&from=appmsg)
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onvxTkvh253VaVia9TZbVbnkkONLqVJdtvpNYD2atucqXbpIDKiaDZmzyg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onhZZibzWrMNwT2jT3Gh2hMlJgOs6Mn0RJAicJp4VZicLTIOwDLicrr7ZsVw/640?wx_fmt=png&from=appmsg)
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onS0ZVQhsRVFTL1mCg0QZpAZIriaJayu20VsOMeKAovpWt4UGWeSVOTqw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0on4tnPQGicLvnWicTLx7WhszRDZfePsBicxS3qbGNibhmkjFs4xsWyycI2TQ/640?wx_fmt=png&from=appmsg)
+-  AI大模型与异构算力融合技术白皮书 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onvO8Mnk6S9rX2XCK91Ect2cibOuwcb6bZ0IicPl9fGcl2WWDhyp1YX3rw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onqeophQavZr11iciaviat6MjbYEloykG59WC8I4PpaubsiaegfMicaeyB1ibg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onicZXw5QKmIaUO9IqUXtue46cYo46XsoYavb8oENic9F44ZuCT5Lib6TtA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onPuxP0uBC2JIYRgWjhpnwyHa1wjao2nxeVZiapftUkD7KXQVfzRIgHgg/640?wx_fmt=png&from=appmsg)
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onIKvADtcVgkdflMqv2eNpcnHnge8f6ib1PURSPzOlSQ8ejCB1LvfgMTw/640?wx_fmt=png&from=appmsg)
+- 完整版报告，请扫描下方二维码或点击【阅读原文】下载。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsozmK9hMZWbibNQib7oK54oiaspjVTmBC2TDpmJTIGDfhP8iaRwjLrmyL8y5MMPHPZcoRTwygOicDDamHjw/640?wx_fmt=png&from=appmsg)
+- [![图片](https://mmbiz.qpic.cn/mmbiz_jpg/FW3bYDODsozm1f5IVDjbb02aCxUxVtC8EE2H12ScaYS5ibMf6jQe2yIy6vYb2UzwAV3vYicBlvvVH1jspPZ9LtTQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=5)](https://mp.weixin.qq.com/s?__biz=MzE5OTExNjAzNw==&mid=2247485114&idx=1&sn=e1e4d2cbebc62c14833e8607479598ac&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/FW3bYDODsozodDVq67I6Ntb5tZWFiawibwtYicrXagUQ8XUg4yU2wJArw8kqODLHDsnTLq7CaTLibcQ4eokj0aDB0Q/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=6)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/FW3bYDODsoyZCNiarc2WSLN43fdhu7ohfjfrngTqGV9sX1NzevpKNQlyIKpqxowcapbazljNYbjIXPPWicpmerbg/0?wx_fmt=jpeg)
+- 原创 suani suani [算泥](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+-  AI大模型与异构算力融合技术白皮书 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onb1S08AsE0zrbQMh8D0Cb525oo7fj6LqE5rJ7R7f1oh9Wcg3OwE79rQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0on4ibes3VBcG0CuicMerWSs2g5kaYTZPdkbuVs3iafRn5ITnLwD0kLXWfZg/640?wx_fmt=png&from=appmsg)
+- 算子融合与指令优化的效果在大模型场景中尤为显著。大模型通常包含大量的矩阵运算、注意力计算等操作，这些操作通过算子融合可以大幅减少内存访问，提高计算效率。同时，大模型对计算资源的需求极高，通过指令优化可以充分利用硬件计算能力，降低单位计算的成本。在实际案例中，经过算子融合和指令优化的模型，其性能可提升数倍甚至数十倍，能效比也有显著改善。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onAXiaoZh5iaicrJBYkkJ186ciciaWqnG29dnMxHbOd5eGrttah43YLWQP1BQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onQW1V9OZf1nMqf9gjMWlNWZFVeRUFSzjRbJDEKWibxwyPibslaOIxeRQg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onBgpIm68CRJVQEcKYBzpM5Ed6aPn2F7p6MdQDIQeF5lxI5FnKejuicQA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0on9XlTxibDWXibBxic3mBQGZTvBsGKhmbD4ibvkZYKgfsjUTmql2P7X36QIg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onxDz1GqUFRKicrrvic8msH4SHiaibyTmlXdFMibB6Bofd6K765waP96PX9iaQ/640?wx_fmt=png&from=appmsg)
+-  AI大模型与异构算力融合技术白皮书 
+- ### **  
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onWCSfI6VaZBkLNSibugtzuTmzFz0eiaPY6q2gnibJKjRYnDWVX1P4K25xw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onGwzZviaeibPw9SoNIlpRWqTmgibUVicz7OicLw6ibicL9YYTJ7C2VoqBCJiaVw/640?wx_fmt=png&from=appmsg)
+- 在实际应用中，数据并行通常与其他并行技术结合使用，形成混合并行策略。例如，可以将模型的不同层分配到不同的设备组上，每个设备组内部采用数据并行，设备组之间采用模型并行。这种混合并行策略可以充分发挥不同并行技术的优势，实现更高效的训练。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onclicNuPWzOmR0xTgnVVXianQzzJtvygiccg417XuamxVzF02pOCCQjSZg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0on9Po5DCIdswvnrric44ZdNy0Feib81ibJhJfLhNGZNlepyrGDMkbAwvib7A/640?wx_fmt=png&from=appmsg)
+- 在实际的大模型训练中，模型并行通常与数据并行结合使用。例如，可以将模型按层分割到多个设备组上（流水线并行），每个设备组内部再对单层进行张量并行，同时每个设备内部还可以采用数据并行。这种多维并行的策略可以充分利用大规模计算集群的资源，实现高效的大模型训练。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onoY1h42fd4vK4PezMWC9OibXKfoiauSnFaBfZUxlB3IibZWTlibLtVRToLA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0on40md0IxfrLS4DRMuwdqEGZMAapibDQW6Iic9moZJwWt9WtIy4kphtLPw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0ongGw5CawENFlaDKMbzlQxwRUReqp4FyY9lcichgEBHtYMFhLLtE8SLLA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onC26PSKSZI1QGdjdlO9ibI8Kq99khYdMaE8gpEq5JnfIEjwHqqpcWbQQ/640?wx_fmt=png&from=appmsg)
+-  AI大模型与异构算力融合技术白皮书 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onxplPAUYOKxQicvdSwbHsbtibGh38QdUojgfV0oY1gZc9lhPgC063O1HA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onKVXcsBYT0omuLJonc9f6Y3tPd8yxw1Odial4qwibW1TlicZXwBBldLzVg/640?wx_fmt=png&from=appmsg)
+- ####   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0on2bVDXGW45hkrOXIPibFKEVoLyReov01Iia6iaQ1M2UkhFKE6hTpW6QSibg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onjdNnicah1u0M3LE6mAyNHsQ6ddiaSYbc7m8984PXtAOutz5twlHetNyA/640?wx_fmt=png&from=appmsg)
+- 在实际应用中，模型压缩技术的选择需要考虑多个因素：硬件特性（如支持的精度、计算能力等）、应用场景（如延迟要求、精度要求等）、模型特性（如结构、敏感度等）。通过合理选择和组合不同的压缩技术，可以在满足应用需求的前提下，最大化压缩效果，实现高效的大模型推理部署。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onyc1aVw2MibC0Hk0xkDdDARibfKUq3XWh9r7qQJsaLcsKfok665FqvF6w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0ongxicCoPWB5f7MUkwOBGzQicHPsxHOibibHCUchViaupavCwaqTEcRR9toKw/640?wx_fmt=png&from=appmsg)
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onvxTkvh253VaVia9TZbVbnkkONLqVJdtvpNYD2atucqXbpIDKiaDZmzyg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onhZZibzWrMNwT2jT3Gh2hMlJgOs6Mn0RJAicJp4VZicLTIOwDLicrr7ZsVw/640?wx_fmt=png&from=appmsg)
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onS0ZVQhsRVFTL1mCg0QZpAZIriaJayu20VsOMeKAovpWt4UGWeSVOTqw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0on4tnPQGicLvnWicTLx7WhszRDZfePsBicxS3qbGNibhmkjFs4xsWyycI2TQ/640?wx_fmt=png&from=appmsg)
+-  AI大模型与异构算力融合技术白皮书 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onvO8Mnk6S9rX2XCK91Ect2cibOuwcb6bZ0IicPl9fGcl2WWDhyp1YX3rw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onqeophQavZr11iciaviat6MjbYEloykG59WC8I4PpaubsiaegfMicaeyB1ibg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onicZXw5QKmIaUO9IqUXtue46cYo46XsoYavb8oENic9F44ZuCT5Lib6TtA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onPuxP0uBC2JIYRgWjhpnwyHa1wjao2nxeVZiapftUkD7KXQVfzRIgHgg/640?wx_fmt=png&from=appmsg)
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsoyJ3bAyPDRx7MkZYUZma0onIKvADtcVgkdflMqv2eNpcnHnge8f6ib1PURSPzOlSQ8ejCB1LvfgMTw/640?wx_fmt=png&from=appmsg)
+- 完整版报告，请扫描下方二维码或点击【阅读原文】下载。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/FW3bYDODsozmK9hMZWbibNQib7oK54oiaspjVTmBC2TDpmJTIGDfhP8iaRwjLrmyL8y5MMPHPZcoRTwygOicDDamHjw/640?wx_fmt=png&from=appmsg)
+- [![图片](https://mmbiz.qpic.cn/mmbiz_jpg/FW3bYDODsozm1f5IVDjbb02aCxUxVtC8EE2H12ScaYS5ibMf6jQe2yIy6vYb2UzwAV3vYicBlvvVH1jspPZ9LtTQ/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=5)](https://mp.weixin.qq.com/s?__biz=MzE5OTExNjAzNw==&mid=2247485114&idx=1&sn=e1e4d2cbebc62c14833e8607479598ac&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/FW3bYDODsozodDVq67I6Ntb5tZWFiawibwtYicrXagUQ8XUg4yU2wJArw8kqODLHDsnTLq7CaTLibcQ4eokj0aDB0Q/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=6)
+- [阅读原文](javascript:;)

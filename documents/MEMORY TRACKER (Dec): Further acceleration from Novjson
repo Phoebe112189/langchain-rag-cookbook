@@ -1,0 +1,139 @@
+{
+    "company_focus": "Bernstein",
+    "entities": [
+        {
+            "name": "Bernstein",
+            "type": "Company"
+        },
+        {
+            "name": "Samsung Electronics (SEC)",
+            "type": "Company"
+        },
+        {
+            "name": "SK Hynix",
+            "type": "Company"
+        },
+        {
+            "name": "DRAM",
+            "type": "Sector"
+        },
+        {
+            "name": "NAND",
+            "type": "Sector"
+        },
+        {
+            "name": "TrendForce",
+            "type": "Company"
+        },
+        {
+            "name": "HBM",
+            "type": "Product"
+        },
+        {
+            "name": "Enterprise SSD (eSSD)",
+            "type": "Product"
+        },
+        {
+            "name": "Server Demand",
+            "type": "Macro"
+        },
+        {
+            "name": "Contract Price",
+            "type": "Metric"
+        },
+        {
+            "name": "Mark Li",
+            "type": "Person"
+        },
+        {
+            "name": "Mark C. Newman",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Bernstein",
+            "target": "Samsung Electronics (SEC)",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Outperform (O)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Reflected in the ticker table with a target price of KRW 129,300 and positive EPS growth forecast for 2026.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Bernstein",
+            "target": "DRAM",
+            "type": "PRICE_FORECAST",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "55-60% QoQ increase",
+                "numeric_value": 0.575,
+                "unit": "percentage",
+                "logic": "DRAM contract prices are expected to rise further in 1Q26 driven by strong server and HBM demand.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "DRAM",
+            "target": "Contract Price",
+            "type": "MARKET_PERFORMANCE",
+            "properties": {
+                "year": "2025-Dec",
+                "value": "78% above 3Q25",
+                "numeric_value": 0.78,
+                "unit": "percentage",
+                "logic": "By December, overall DRAM contract prices had risen 78% vs 3Q25 levels.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Server Demand",
+            "target": "DRAM",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Supply rationing",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Persistent strong server demand causes suppliers to prioritize server customers and ration supply to others.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Enterprise SSD (eSSD)",
+            "target": "NAND",
+            "type": "PRICE_DRIVER",
+            "properties": {
+                "year": "2025-Dec",
+                "value": "30-40% MoM increase",
+                "numeric_value": 0.35,
+                "unit": "percentage",
+                "logic": "Strong eSSD demand caused NAND wafer contract prices to jump 30-40% in December.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Bernstein",
+            "target": "Memory Supercycle",
+            "type": "CYCLE_FORECAST",
+            "properties": {
+                "year": "2027",
+                "value": "Downcycle onset",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "ASP rise expected through CY26, with a revert to a downcycle in CY27 as supply catches up.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        }
+    ]
+}

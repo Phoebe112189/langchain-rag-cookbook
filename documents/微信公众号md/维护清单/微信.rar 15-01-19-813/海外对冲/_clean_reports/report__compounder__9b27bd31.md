@@ -1,0 +1,149 @@
+# 删除报告：事后诸葛亮__当基金经理失去了compounder.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/海外对冲/事后诸葛亮__当基金经理失去了compounder.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/海外对冲/_clean_reports/report__compounder__9b27bd31.md
+
+## 统计
+- 原始行数: 332
+- 正则后行数: 327
+- 最终行数: 327
+- 正则删除行数(估算): 65
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 65
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qlogo.cn/mmbiz_jpg/uELNJttk9dUIH9I9MKJOjKtf58MlvqaQgvldKia8PEkQXhy1eBcttibkTEV2qr8uibelOHARicVJ4uFMwUQQlkcSCw/0?wx_fmt=jpeg)
+- 原创 事后诸葛亮 事后诸葛亮 [海外对冲](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- **晚发了一个月，市场方向依然没变，还是很应景**![](https://mmbiz.qpic.cn/mmbiz_png/uELNJttk9dUIH9I9MKJOjKtf58MlvqaQBoict7Swib3KxrwFPdicOV0gAiczTflPxsEfqGQfoictibesUuJJJDysGbNQ/640?wx_fmt=png)
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- Mark  
+- 小宋  
+- Alan  
+- Mark  
+- 小宋  
+- Mark  
+- Alan  
+- 小宋  
+- 正好有一个问题，我们自己内部也讨论过，因为美股整体来讲，这几个大票涨得都非常好。  
+- Mark  
+- Alan   
+- Mark  
+- 小宋  
+- 我引出两个问题问大家。  
+- 小宋  
+- Mark  
+- Alan  
+- 小宋  
+- Mark  
+- Alan  
+- 小宋  
+- Alan  
+- Mark  
+- Alan  
+- **这一块，我先谈谈，我觉得期待值对于我来说比较重要的一点是可预测性。  
+- Mark  
+- 小宋  
+- Mark  
+- 小宋  
+- Alan  
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- Alan  
+- 小宋  
+- Mark  
+- 小宋  
+- Alan  
+- Mark  
+- 小宋  
+- Alan  
+- Mark  
+- Alan  
+- 小宋  
+- Mark  
+- Alan  
+- Mark  
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- Mark  
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qlogo.cn/mmbiz_jpg/uELNJttk9dUIH9I9MKJOjKtf58MlvqaQgvldKia8PEkQXhy1eBcttibkTEV2qr8uibelOHARicVJ4uFMwUQQlkcSCw/0?wx_fmt=jpeg)
+- 原创 事后诸葛亮 事后诸葛亮 [海外对冲](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- **晚发了一个月，市场方向依然没变，还是很应景**![](https://mmbiz.qpic.cn/mmbiz_png/uELNJttk9dUIH9I9MKJOjKtf58MlvqaQBoict7Swib3KxrwFPdicOV0gAiczTflPxsEfqGQfoictibesUuJJJDysGbNQ/640?wx_fmt=png)
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- Mark  
+- 小宋  
+- Alan  
+- Mark  
+- 小宋  
+- Mark  
+- Alan  
+- 小宋  
+- 正好有一个问题，我们自己内部也讨论过，因为美股整体来讲，这几个大票涨得都非常好。  
+- Mark  
+- Alan   
+- Mark  
+- 小宋  
+- 我引出两个问题问大家。  
+- 小宋  
+- Mark  
+- Alan  
+- 小宋  
+- Mark  
+- Alan  
+- 小宋  
+- Alan  
+- Mark  
+- Alan  
+- **这一块，我先谈谈，我觉得期待值对于我来说比较重要的一点是可预测性。  
+- Mark  
+- 小宋  
+- Mark  
+- 小宋  
+- Alan  
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- Alan  
+- 小宋  
+- Mark  
+- 小宋  
+- Alan  
+- Mark  
+- 小宋  
+- Alan  
+- Mark  
+- Alan  
+- 小宋  
+- Mark  
+- Alan  
+- Mark  
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- Mark  

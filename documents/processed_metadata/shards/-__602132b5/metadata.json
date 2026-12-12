@@ -1,0 +1,1878 @@
+{
+  "status": "ok",
+  "doc_id": "64374816cfe3",
+  "doc_id_v2": "803c6e39ec7d75a29117",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "64374816cfe304c7369862b1d188b05476f36694af16dd80951319196b1af523",
+  "source_path_canonical": "documents/研报/ah股/中国思考-两会:科技为纲,宏观温和/中国思考-两会:科技为纲,宏观温和.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国思考-两会：科技为纲，宏观温和",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国思考-两会：科技为纲，宏观温和/中国思考-两会：科技为纲，宏观温和.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国思考-两会：科技为纲，宏观温和/中国思考-两会：科技为纲，宏观温和+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国思考-两会：科技为纲，宏观温和/中国思考-两会：科技为纲，宏观温和+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国思考-两会：科技为纲，宏观温和/4dd88a80-dee7-4962-8ae4-ef41e436f575_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "中国思考 Asia Pacific: 两会：科技为纲，宏观温和",
+  "subtitle": "要点",
+  "analyst_names": [
+    "Seoul Branch"
+  ],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "zh",
+  "publish_date_raw": "24 Feb 2026",
+  "publish_date_iso": "2026-02-24T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1771891200,
+  "ingest_time": 1776854826,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 4,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 46,
+      "list": 4,
+      "equation": 4,
+      "table": 1,
+      "image": 3,
+      "header": 14,
+      "footer": 2,
+      "page_number": 3
+    },
+    "table_count": 1,
+    "image_count": 3,
+    "text_count": 46,
+    "list_count": 4
+  },
+  "tickers": [
+    "MS"
+  ],
+  "primary_ticker": "MS",
+  "causal_signals": [
+    "tco",
+    "performance"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_3321e6bd",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "政策",
+      "value": "5%",
+      "numeric_value": 5.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "GDP增速目标5%左右，但政策是托而不举。",
+      "evidence_span": {
+        "start": 37,
+        "end": 58
+      },
+      "section_path": "两会：科技为纲，宏观温和",
+      "section_heading": "两会：科技为纲，宏观温和",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5975,
+        "calibrated": 0.5936,
+        "final": 0.5936
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_2fa45cd0",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "5%",
+      "numeric_value": 5.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "尽管部分省份下调了GDP，全国目标或仍在5%左右，为十五五开年提振信心。",
+      "evidence_span": {
+        "start": 111,
+        "end": 147
+      },
+      "section_path": "要点",
+      "section_heading": "要点",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6532,
+        "calibrated": 0.647,
+        "final": 0.647
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_0665668b",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "macro_policy",
+      "value": "$4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "然而高增长不等于强刺激：两会财政力度或与去年持平：官方赤字率为 $4\\%$ ，而广义赤字率为 $11.6\\%$ 。",
+      "evidence_span": {
+        "start": 148,
+        "end": 205
+      },
+      "section_path": "要点",
+      "section_heading": "要点",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6532,
+        "calibrated": 0.647,
+        "final": 0.647
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_ef5b553e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "0.5",
+      "numeric_value": 0.5,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "■ 若经济动能减弱，决策层或在年中推出GDP0.5个百分点的补充预算来支持部分服务类消费和社会福利。",
+      "evidence_span": {
+        "start": 240,
+        "end": 290
+      },
+      "section_path": "要点",
+      "section_heading": "要点",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6532,
+        "calibrated": 0.647,
+        "final": 0.647
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_9744408a",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "5%",
+      "numeric_value": 5.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "GDP增速目标仍在5%左右：三分之二的省份已下调今年增长目标，市场猜测决策层可能将全国目标下调至4.5-5%。",
+      "evidence_span": {
+        "start": 359,
+        "end": 414
+      },
+      "section_path": "要点",
+      "section_heading": "要点",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6532,
+        "calibrated": 0.647,
+        "final": 0.647
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_c7558f1a",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$5.1",
+      "numeric_value": 5.1,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 加权平均后的省级目标仍在 $5.1\\%$ （去年为 $5.4\\%$ ），意味着将全国增速目标定在 $5\\%$ 左右依然合理。",
+      "evidence_span": {
+        "start": 433,
+        "end": 497
+      },
+      "section_path": "要点",
+      "section_heading": "要点",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6114,
+        "calibrated": 0.6069,
+        "final": 0.6069
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_4158f724",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "201",
+      "numeric_value": 201.0,
+      "unit": null,
+      "currency": null,
+      "period": "2019年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 历史经验来看，区间式的增长目标通常出现在经济压力较大的年份，如2019年中美贸易摩擦高峰期。",
+      "evidence_span": {
+        "start": 529,
+        "end": 577
+      },
+      "section_path": "要点",
+      "section_heading": "要点",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6114,
+        "calibrated": 0.6069,
+        "final": 0.6069
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_50218b0f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "即便全国增速目标维持在 $5\\%$ ，也不会出现大水漫灌的刺激。",
+      "evidence_span": {
+        "start": 635,
+        "end": 667
+      },
+      "section_path": "要点",
+      "section_heading": "要点",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6532,
+        "calibrated": 0.647,
+        "final": 0.647
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_b0e47523",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "政策",
+      "value": "$11.6",
+      "numeric_value": 11.6,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 初始政策力度与去年持平：两会或将广义财政赤字率维持在GDP的 $11.6\\%$ ，其中官方赤字率稳定在 $4\\%$ ，而政府债券额度也和去年大体相近（Exhibit 2）。",
+      "evidence_span": {
+        "start": 674,
+        "end": 762
+      },
+      "section_path": "要点",
+      "section_heading": "要点",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.67,
+        "calibrated": 0.6632,
+        "final": 0.6632
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_cf9c8473",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "This translated report is made available for convenience only and is based on the original research report published in English. In the event of any discrepancy between the translation and the original research report, the content in the original research report will prevail. The original research report can be found h",
+      "evidence_span": {
+        "start": 773,
+        "end": 1093
+      },
+      "section_path": "(下文续)",
+      "section_heading": "(下文续)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "This translated report is made available for convenience only",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5518,
+        "calibrated": 0.5497,
+        "final": 0.5497
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_021_440a0172",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MS",
+      "object": "policy",
+      "value": "24",
+      "numeric_value": 24.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ere: China Musings: NPC Preview: Policy Continuity, Not a Pivot (24 Feb 2026).",
+      "evidence_span": {
+        "start": 1093,
+        "end": 1172
+      },
+      "section_path": "(下文续)",
+      "section_heading": "(下文续)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "POLICY_EXPECTATION_GAP",
+        "best_score": 0.0556,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "ere: China Musings: NPC Preview: Policy Continuity, Not a Pivot (24 Feb 2026).",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_024_0e207b4d",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MS",
+      "object": "policy",
+      "value": "24",
+      "numeric_value": 24.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "原版研究报告可在此处查看：China Musings: NPC Preview: Policy Continuity, Not a Pivot (24 Feb 2026)。",
+      "evidence_span": {
+        "start": 1234,
+        "end": 1320
+      },
+      "section_path": "(下文续)",
+      "section_heading": "(下文续)",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "POLICY_EXPECTATION_GAP",
+        "best_score": 0.05,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "原版研究报告可在此处查看：China Musings: NPC Preview: Policy Continuity, Not a Pivot (24 Feb 2026)",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_026_ccac8296",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 1：3月全国两会前瞻要点",
+      "evidence_span": {
+        "start": 1421,
+        "end": 1442
+      },
+      "section_path": "赵皇冠",
+      "section_heading": "赵皇冠",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5535,
+        "calibrated": 0.5514,
+        "final": 0.5514
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_e2e85da3",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MS",
+      "object": "政策",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>2026年GDP目标</td><td>仍为5%左右，旨在十五开年提振市场信心</td></tr><tr><td>政策立场</td><td>托而不举</td></tr><tr><td rowspan=\"2\">财政政策</td><td>赤字规模：一月初规模与去年持平（GDP的11.6%，其中官方赤字率稳定在4%，而政府债券额度也大体相近一若经济动能走弱，决策层或将在年内追加GDP0.5%的补充预算，用于支持部分服务类消费和社会福利开支</td></tr><tr><td>政策结构：仍以供给侧结构性重点仍在科技自主和基建、公共开支将靠前发力一消费者温和支持，规模大约为5,000-6,000亿人民币。",
+      "evidence_span": {
+        "start": 1443,
+        "end": 1757
+      },
+      "section_path": "赵皇冠",
+      "section_heading": "赵皇冠",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8561,
+        "calibrated": 0.8418,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_028_30d5a1f4",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "政策",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "针对服务类费的政策支持仍需等到今年下半年</td></tr><tr><td>房地产政策</td><td>两会之后，在部分城市实行温和的按揭贴息试点</td></tr><tr><td rowspan=\"2\">十三五规划全文</td><td>全文较刚破题要有哪些新看点：一未来五年量化宏观目标，不再设定GDP增长目标，而是在民生、AI科技自立/数字化、绿色转型等领域设定化指标，若能在消费占GDP比重或社会福利支出上给出明确的目标，则将加强市场对经济再平衡的信心。",
+      "evidence_span": {
+        "start": 1757,
+        "end": 1987
+      },
+      "section_path": "赵皇冠",
+      "section_heading": "赵皇冠",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "而是在民生、AI科技自立/数字化、绿色转型等领域设定化指标",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6532,
+        "calibrated": 0.647,
+        "final": 0.647
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_25adda9f",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MS",
+      "object": "政策",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "</td></tr><tr><td>一行业发展蓝图：人工智能、半导体、绿色能源和生物科技仍将是重中之重，产业政策可能从规模扩张转向强化研发生态以及促进良性竞争，遏制行业内卷</td></tr></table>",
+      "evidence_span": {
+        "start": 1987,
+        "end": 2092
+      },
+      "section_path": "赵皇冠",
+      "section_heading": "赵皇冠",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6627,
+        "calibrated": 0.6562,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_031_95a423e2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 2: 两会赤字力度基本持平",
+      "evidence_span": {
+        "start": 2110,
+        "end": 2132
+      },
+      "section_path": "赵皇冠",
+      "section_heading": "赵皇冠",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5975,
+        "calibrated": 0.5936,
+        "final": 0.5936
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_036_51de164f",
+      "canonical_fact_type": "EVENT_CATALYST_FACT",
+      "raw_type": "EVENT_CATALYST_FACT",
+      "subject": null,
+      "object": "event_catalyst",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "为落实12月中央经济工作会议提出的“推动投资止跌回稳”，地方政府已加快了债券发行节奏，用于支持一季度基建投资。",
+      "evidence_span": {
+        "start": 2390,
+        "end": 2445
+      },
+      "section_path": "进一步思考",
+      "section_heading": "进一步思考",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6343,
+        "calibrated": 0.6289,
+        "final": 0.6289
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_037_1ffedab3",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "5,000",
+      "numeric_value": 5000.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 对消费和房地产的支持相对温和：与去年类似，两会或将宣布较为温和、定向的消费支持，规模大约为5,000-6,000亿人民币，聚焦于商品以旧换新、生育支持、学前教育以及适度加大社会福利。",
+      "evidence_span": {
+        "start": 2446,
+        "end": 2539
+      },
+      "section_path": "进一步思考",
+      "section_heading": "进一步思考",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6114,
+        "calibrated": 0.6069,
+        "final": 0.6069
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_039_67b0b28f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$0.5",
+      "numeric_value": 0.5,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 若经济动能走弱，决策层或将在年中追加GDP $0.5\\%$ 的补充预算，用于支持部分服务类消费和社会福利开支。",
+      "evidence_span": {
+        "start": 2587,
+        "end": 2644
+      },
+      "section_path": "进一步思考",
+      "section_heading": "进一步思考",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2026-02-24T00:00:00+00:00",
+        "observation_time": 1771891200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "用于支持部分服务类消费和社会福利开支",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6114,
+        "calibrated": 0.6069,
+        "final": 0.6069
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "财政赤字力度预计持平，重点仍在科技和基建，对消费和房地产的支持相对温和。",
+      "evidence_span": {
+        "start": 58,
+        "end": 94
+      },
+      "section_path": "两会：科技为纲，宏观温和",
+      "section_heading": "两会：科技为纲，宏观温和",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "政策仍以供给侧为主，重点仍在科技和基建，对消费和房地产仅适度托底。",
+      "evidence_span": {
+        "start": 206,
+        "end": 239
+      },
+      "section_path": "要点",
+      "section_heading": "要点",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_009",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 十五五规划全文或以科技为主线。",
+      "evidence_span": {
+        "start": 291,
+        "end": 308
+      },
+      "section_path": "要点",
+      "section_heading": "要点",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "若能在消费占GDP比重或社会福利支出上给出明确的目标，将有利于提振市场对经济再平衡的信心。",
+      "evidence_span": {
+        "start": 308,
+        "end": 353
+      },
+      "section_path": "要点",
+      "section_heading": "要点",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们认为这种可能性较低，理由如下：",
+      "evidence_span": {
+        "start": 414,
+        "end": 432
+      },
+      "section_path": "要点",
+      "section_heading": "要点",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 决策层或希望在十五五开局之年实现开门红，以提振市场信心。",
+      "evidence_span": {
+        "start": 498,
+        "end": 528
+      },
+      "section_path": "要点",
+      "section_heading": "要点",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "当前环境尚不构成这一条件。",
+      "evidence_span": {
+        "start": 577,
+        "end": 590
+      },
+      "section_path": "要点",
+      "section_heading": "要点",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "然而政策依旧是托而不举：省级目标下调反映的是一种更加务实、更加注重增长质量的态度转变。",
+      "evidence_span": {
+        "start": 592,
+        "end": 635
+      },
+      "section_path": "要点",
+      "section_heading": "要点",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_022",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "本翻译报告仅供参考之便，基于以英文发表的原版研究报告。",
+      "evidence_span": {
+        "start": 1173,
+        "end": 1200
+      },
+      "section_path": "(下文续)",
+      "section_heading": "(下文续)",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "如果翻译与原版研究报告有任何不一致之处，以原版研究报告中的内容为准。",
+      "evidence_span": {
+        "start": 1200,
+        "end": 1234
+      },
+      "section_path": "(下文续)",
+      "section_heading": "(下文续)",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "资料来源：摩根士丹利研究部预测",
+      "evidence_span": {
+        "start": 2093,
+        "end": 2109
+      },
+      "section_path": "赵皇冠",
+      "section_heading": "赵皇冠",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_032",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/1045821ef0051ea136b6f5a5d5b267ee41392c68f990263cb929e412c07f6491.jpg)",
+      "evidence_span": {
+        "start": 2133,
+        "end": 2213
+      },
+      "section_path": "赵皇冠",
+      "section_heading": "赵皇冠",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_033",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "资料来源：财政部，摩根士丹利研究部预测",
+      "evidence_span": {
+        "start": 2213,
+        "end": 2233
+      },
+      "section_path": "赵皇冠",
+      "section_heading": "赵皇冠",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_034",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/129715bba1ff459b885145d7b4a002a5e8b2ad9f220e918d9cdb4083ca95dd21.jpg)",
+      "evidence_span": {
+        "start": 2235,
+        "end": 2315
+      },
+      "section_path": "赵皇冠",
+      "section_heading": "赵皇冠",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_035",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 政策仍以供给侧为主，基建将靠前发力：鉴于中美长期的科技博弈以及决策层的路径依赖，政策重心仍将在科技自主、产业升级和公共投资。",
+      "evidence_span": {
+        "start": 2326,
+        "end": 2390
+      },
+      "section_path": "进一步思考",
+      "section_heading": "进一步思考",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_038",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "我们预计，两会后或将推出定向、温和的按揭贴息，而针对服务类消费的政策支持可能需等到今年下半年。",
+      "evidence_span": {
+        "start": 2539,
+        "end": 2586
+      },
+      "section_path": "进一步思考",
+      "section_heading": "进一步思考",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "MACRO_POLICY_FACT": 8,
+      "OBSERVED_METRIC_FACT": 10,
+      "EVIDENCE_ONLY_FACT": 1,
+      "EVENT_CATALYST_FACT": 1
+    },
+    "avg_fact_confidence": 0.6045,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 1,
+    "low_confidence_count": 19,
+    "observation_count": 16,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 5,
+    "fact_candidate_count": 193,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 1,
+    "shadow_scored_observation_count": 13,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 2,
+      "POLICY_EXPECTATION_GAP": 2,
+      "CAPEX_ALLOCATION": 1
+    },
+    "section_index_count": 10,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 38,
+      "pattern_counts": {
+        "phone": 13,
+        "analyst_identity": 23,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 3,
+        "disclaimer": 4
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "中国思考 Asia Pacific: 两会：科技为纲，宏观温和",
+    "subtitle": "要点",
+    "source": "MS",
+    "source_full_name": "Morgan Stanley",
+    "publish_date_iso": "2026-02-24T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1771891200,
+    "analyst_names": [
+      "Seoul Branch"
+    ],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [],
+    "score": 1.0
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

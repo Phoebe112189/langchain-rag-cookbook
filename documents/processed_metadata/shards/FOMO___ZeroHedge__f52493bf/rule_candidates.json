@@ -1,0 +1,109 @@
+{
+  "status": "ok",
+  "doc_id": "c42b7ddce695",
+  "content_hash": "c42b7ddce69597e33fef6311b35ae2e2eed099e792139806da8bbdd5341980af",
+  "source_folder": "documents/研报/高盛客户调查发现，人工智能_FOMO_在年底业绩恐慌中表现超乎寻常_ZeroHedge",
+  "source_files": {
+    "md": "documents/研报/高盛客户调查发现，人工智能_FOMO_在年底业绩恐慌中表现超乎寻常_ZeroHedge/高盛客户调查发现，人工智能_FOMO_在年底业绩恐慌中表现超乎寻常_ZeroHedge.md",
+    "content_list": "documents/研报/高盛客户调查发现，人工智能_FOMO_在年底业绩恐慌中表现超乎寻常_ZeroHedge/高盛客户调查发现，人工智能_FOMO_在年底业绩恐慌中表现超乎寻常_ZeroHedge+内容列表.json",
+    "layout": "documents/研报/高盛客户调查发现，人工智能_FOMO_在年底业绩恐慌中表现超乎寻常_ZeroHedge/高盛客户调查发现，人工智能_FOMO_在年底业绩恐慌中表现超乎寻常_ZeroHedge+布局.json",
+    "model": "documents/研报/高盛客户调查发现，人工智能_FOMO_在年底业绩恐慌中表现超乎寻常_ZeroHedge/9d4102f5-5f65-49ca-8be8-58464ab30266_model.json"
+  },
+  "source": "ZEROHEDGE",
+  "source_full_name": "ZeroHedge",
+  "source_account": "ZEROHEDGE",
+  "title": "高盛客户调查发现，人工智能“害怕错过”情绪在年底业绩恐慌中飙升",
+  "subtitle": null,
+  "language": "zh",
+  "publish_date_raw": "2025/10/6",
+  "publish_date_iso": "2025-10-06T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1759708800,
+  "ingest_time": 1771156273,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 4,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "image": 12,
+      "text": 17,
+      "header": 8,
+      "footer": 4,
+      "page_number": 4
+    },
+    "table_count": 0,
+    "image_count": 12,
+    "text_count": 17,
+    "list_count": 0
+  },
+  "tickers": [],
+  "primary_ticker": null,
+  "causal_signals": [
+    "performance",
+    "成本",
+    "优于"
+  ],
+  "quality_flags": [
+    "missing_tickers"
+  ],
+  "quality_score": 0.75,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

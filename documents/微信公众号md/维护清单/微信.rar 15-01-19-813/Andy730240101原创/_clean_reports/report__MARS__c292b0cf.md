@@ -1,0 +1,107 @@
+# 删除报告：_论文_MARS_存储子系统中原始信号基因组分析的存内处理加速.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_论文_MARS_存储子系统中原始信号基因组分析的存内处理加速.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__MARS__c292b0cf.md
+
+## 统计
+- 原始行数: 360
+- 正则后行数: 334
+- 最终行数: 334
+- 正则删除行数(估算): 44
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 44
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeXjLnrx3tKKA9nUiaNnfJ2ylF1YPSzY5KFsrjU4suibibkdkoMkIVe0Nzg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeACnhahOedc6mHURrx3V67iawIEP6KbtTsXYoicaPxv73bE9yPpCKkR5Q/640?wx_fmt=png&from=appmsg)
+- A 索引（离线）：参考基因组通过参考到事件转换和量化转换为事件。这些事件存储在高效数据结构中，如哈希表（Hash Table），以支持快速查找匹配信号模式。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeyWNacm8lJqEDzESDga9FopP79hevWAPTiaHibR8EZjEmDIyCsb7WTDhg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeMvxtPCSYP8aXVG0buTlQ3ic5VSogLO5EgxTKCibTokS0GF3LicEdbzBaw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeBPHzke9cPAaHoT1bictlONiaG4h6B60NIRac97LOIzib4DjAxicNFRia51Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeereicib3A2fyPS1zY0JhnPrTbOJH6iaunV7RiaPGyQGgaics1wlgpiak8dZfw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeehicayekEaNdsg7wUFBPUUiaEDUdZy5xr2RBWKHZGotPmwFG12coMLIicw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeBUDjH6FS4zUIwMvfEspfDuBicKGjJ2ibrCPsGI2n2Azdk7OXUGy2W9icQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeeznw3aNFzSA4sBq8WeIuXmWKibeosbwaRPeGsgDfjSk7KkkoW4oz5qQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeSyUr7UIbjMSlibzKqn0Oleo4ScmJlkPuEwfAvrafaGExgXAGT0LrWaA/640?wx_fmt=png&from=appmsg)
+- 查询单元架构与机制。图9展示了查询单元的架构和逐步控制流。哈希表存储在SSD内部DRAM中，通过依次激活DRAM行并使用定制匹配逻辑和门控感测放大器（SA）\[118\]（橙色高亮）进行查询。定制匹配逻辑位于行缓冲区旁，使用比较器将当前激活的行索引与加载到源行缓冲区的键值比较。匹配线作为定制匹配逻辑的一部分实现，支持门控SA在检测到匹配时选择性将对应值复制到输出缓冲区。单次查询分为四步：  
+- 1\. 键加载：源行缓冲区填充输入键（例如，图9中的随机值K、O、V）。  
+- 2\. 行扫描与匹配：包含候选哈希条目的DRAM行依次激活。对于每行，匹配逻辑将行索引与加载的键比较。如果检测到匹配，则断言相应的匹配线。  
+- 3\. 选择性复制：门控感测放大器感测并仅复制当前激活行中与匹配键对应的值。  
+- 机制。MARS的控制单元管理排序和合并过程，包括SSD内部DRAM与排序和合并单元之间的数据移动。图10展示了排序与合并机制流程。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeegLdahGbjxjwqAKQVWMMPLsH9LngNWJTe3esIDkiaZgjdFJ8cPAXEzVQ/640?wx_fmt=png&from=appmsg)
+- SSD管理任务。纠错、读干扰和数据保留：由于MARS的加速器在SSD控制器和SSD内部DRAM内操作，所有数据由控制单元在纠错码（ECC）解码后访问\[82,84–86\]。MARS有效应对读干扰和数据保留影响\[82,123–127\]，因为：（i）RSGA流程的顺序访问模式最小化对同一页面的重复读取，降低读干扰可能性\[123,126\]；（ii）商用SSD自动应用数据刷新策略，当页面读取计数超过预定义阈值时刷新页面；（iii）后续刷新之间的时间间隔不超过RSGA的持续时间，远低于制造商指定的可靠保留时间（例如一年\[128\]）。  
+- 我们评估以下系统：  
+- （1）BC：基于碱基识别的读段比对基线流程，包含基于GPU的碱基识别器Dorado\[63\]和读段比对工具minimap2\[15\]（版本2.24-r1122）。为模拟实时设置，我们假设碱基识别器以增量方式处理测序仪生成的原始信号块，而非等待每个读段的原始信号完全生成。  
+- （2）RH2：RawHash2\[39\]，基于RSGA的读段比对基线，运行于最新服务器级CPU\[129\]。  
+- （3）MS-CPUFloat：MARS在CPU上执行，使用浮点运算和第5节提出的过滤优化。  
+- （4）MS-CPUFixed：MARS在CPU上执行，使用定点运算和过滤优化。  
+- （5）MARS：我们提出的存储内MARS设计，使用定点运算，如第6节所述实现。  
+- （6）MS-EXT：MARS的变体，将所有计算单元置于SSD外部。排序任务卸载到基于我们定制设计的近CPU ASIC，算术和哈希查询操作在DRAM-based PIM单元\[118,119\]中执行。此配置代表仅PIM系统，避免存储内计算，作为评估存储层内紧密集成计算优势的比较点。  
+- （7）MS-SIMDRAM：MARS的变体，将基于近DRAM处理的算术单元替换为基于SIMDRAM\[130\]的算术单元。  
+- （8）GenPIP \[37\]：基于碱基识别的最新硬件加速读段比对流程，结合非易失性内存（NVM）PIM与算法优化。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeUbc2kA3cO7YaS1Zjz0jPDAic1wjicfF3XMjAXKYKPgAzmYicI1b70hJXg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeCd5X3PWZRASocm0eJCK7ibeAxDxIicj8VWQmP4ARz1HGrJnYFhovHE2w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeerlEgaW05hbtF0r4Fuq7Fd9JdWPlwxOAj6NUGv10gOLSUcpwcSnTttw/640?wx_fmt=png&from=appmsg)
+- 基于表3的准确性结果，我们作出两项观察：  
+- （1）MS-CPUFixed在所有评估数据集的召回率和F1分数上优于RH2，同时对小型基因组保持相当的精确度，仅对大型基因组略有精确度降低。这一改进得益于我们提出的两种过滤技术（§5.1）和早期量化（§5.2）的集成，共同消除了模糊或冗余的候选匹配（即频繁、低质量或非特异性匹配），使流程聚焦于更可能代表正确比对的信号区域。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeRDYkFzt3qt3WJ1x4EMiaW0wODyFASBHshD4AQXmnGWyjz8pfJGDSeuw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeqk48IIn73XpA6K0gWZ1WybOX5A1U33uhU5wjn1xuFhtEARLbL0ej4w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeqibniaOGKkgfRylUpqqVCYBa0o6UwIOuNLZywYvfjQ8dXuXoSdv9WnnA/640?wx_fmt=png&from=appmsg)
+- 图12展示了所有评估系统相较于RawHash2（RH2）的端到端能耗降低倍数。我们作出三项观察：  
+- （1）所有硬件加速系统（MARS、MS-EXT、MS-SIMDRAM、GenPIP）相较于基于CPU的设置（BC和MS-CPUFixed）实现更大的能耗降低。  
+- （2）仅MS-SIMDRAM相较于MARS实现更高的能耗降低（平均3.5倍），因其基于位串行、存内执行的简化算术单元。然而，由于MS-SIMDRAM的显著更高延迟（§8.2），MARS仍提供更优的延迟与能耗权衡。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeEguQSBmFiavo4OOvz8GwZkQ1xavnGmyMbXriaxodFgaMIZfB3M9iaia0sA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqee54dvLibtIibRBj9dYmqlyB37unnIEQfsrslwhia1ILDPo8EXW90MSLGtg/640?wx_fmt=png&from=appmsg)
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeXjLnrx3tKKA9nUiaNnfJ2ylF1YPSzY5KFsrjU4suibibkdkoMkIVe0Nzg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeACnhahOedc6mHURrx3V67iawIEP6KbtTsXYoicaPxv73bE9yPpCKkR5Q/640?wx_fmt=png&from=appmsg)
+- A 索引（离线）：参考基因组通过参考到事件转换和量化转换为事件。这些事件存储在高效数据结构中，如哈希表（Hash Table），以支持快速查找匹配信号模式。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeyWNacm8lJqEDzESDga9FopP79hevWAPTiaHibR8EZjEmDIyCsb7WTDhg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeMvxtPCSYP8aXVG0buTlQ3ic5VSogLO5EgxTKCibTokS0GF3LicEdbzBaw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeBPHzke9cPAaHoT1bictlONiaG4h6B60NIRac97LOIzib4DjAxicNFRia51Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeereicib3A2fyPS1zY0JhnPrTbOJH6iaunV7RiaPGyQGgaics1wlgpiak8dZfw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeehicayekEaNdsg7wUFBPUUiaEDUdZy5xr2RBWKHZGotPmwFG12coMLIicw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeBUDjH6FS4zUIwMvfEspfDuBicKGjJ2ibrCPsGI2n2Azdk7OXUGy2W9icQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeeznw3aNFzSA4sBq8WeIuXmWKibeosbwaRPeGsgDfjSk7KkkoW4oz5qQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeSyUr7UIbjMSlibzKqn0Oleo4ScmJlkPuEwfAvrafaGExgXAGT0LrWaA/640?wx_fmt=png&from=appmsg)
+- 查询单元架构与机制。图9展示了查询单元的架构和逐步控制流。哈希表存储在SSD内部DRAM中，通过依次激活DRAM行并使用定制匹配逻辑和门控感测放大器（SA）\[118\]（橙色高亮）进行查询。定制匹配逻辑位于行缓冲区旁，使用比较器将当前激活的行索引与加载到源行缓冲区的键值比较。匹配线作为定制匹配逻辑的一部分实现，支持门控SA在检测到匹配时选择性将对应值复制到输出缓冲区。单次查询分为四步：  
+- 1\. 键加载：源行缓冲区填充输入键（例如，图9中的随机值K、O、V）。  
+- 2\. 行扫描与匹配：包含候选哈希条目的DRAM行依次激活。对于每行，匹配逻辑将行索引与加载的键比较。如果检测到匹配，则断言相应的匹配线。  
+- 3\. 选择性复制：门控感测放大器感测并仅复制当前激活行中与匹配键对应的值。  
+- 机制。MARS的控制单元管理排序和合并过程，包括SSD内部DRAM与排序和合并单元之间的数据移动。图10展示了排序与合并机制流程。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeegLdahGbjxjwqAKQVWMMPLsH9LngNWJTe3esIDkiaZgjdFJ8cPAXEzVQ/640?wx_fmt=png&from=appmsg)
+- SSD管理任务。纠错、读干扰和数据保留：由于MARS的加速器在SSD控制器和SSD内部DRAM内操作，所有数据由控制单元在纠错码（ECC）解码后访问\[82,84–86\]。MARS有效应对读干扰和数据保留影响\[82,123–127\]，因为：（i）RSGA流程的顺序访问模式最小化对同一页面的重复读取，降低读干扰可能性\[123,126\]；（ii）商用SSD自动应用数据刷新策略，当页面读取计数超过预定义阈值时刷新页面；（iii）后续刷新之间的时间间隔不超过RSGA的持续时间，远低于制造商指定的可靠保留时间（例如一年\[128\]）。  
+- 我们评估以下系统：  
+- （1）BC：基于碱基识别的读段比对基线流程，包含基于GPU的碱基识别器Dorado\[63\]和读段比对工具minimap2\[15\]（版本2.24-r1122）。为模拟实时设置，我们假设碱基识别器以增量方式处理测序仪生成的原始信号块，而非等待每个读段的原始信号完全生成。  
+- （2）RH2：RawHash2\[39\]，基于RSGA的读段比对基线，运行于最新服务器级CPU\[129\]。  
+- （3）MS-CPUFloat：MARS在CPU上执行，使用浮点运算和第5节提出的过滤优化。  
+- （4）MS-CPUFixed：MARS在CPU上执行，使用定点运算和过滤优化。  
+- （5）MARS：我们提出的存储内MARS设计，使用定点运算，如第6节所述实现。  
+- （6）MS-EXT：MARS的变体，将所有计算单元置于SSD外部。排序任务卸载到基于我们定制设计的近CPU ASIC，算术和哈希查询操作在DRAM-based PIM单元\[118,119\]中执行。此配置代表仅PIM系统，避免存储内计算，作为评估存储层内紧密集成计算优势的比较点。  
+- （7）MS-SIMDRAM：MARS的变体，将基于近DRAM处理的算术单元替换为基于SIMDRAM\[130\]的算术单元。  
+- （8）GenPIP \[37\]：基于碱基识别的最新硬件加速读段比对流程，结合非易失性内存（NVM）PIM与算法优化。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeUbc2kA3cO7YaS1Zjz0jPDAic1wjicfF3XMjAXKYKPgAzmYicI1b70hJXg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeCd5X3PWZRASocm0eJCK7ibeAxDxIicj8VWQmP4ARz1HGrJnYFhovHE2w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeerlEgaW05hbtF0r4Fuq7Fd9JdWPlwxOAj6NUGv10gOLSUcpwcSnTttw/640?wx_fmt=png&from=appmsg)
+- 基于表3的准确性结果，我们作出两项观察：  
+- （1）MS-CPUFixed在所有评估数据集的召回率和F1分数上优于RH2，同时对小型基因组保持相当的精确度，仅对大型基因组略有精确度降低。这一改进得益于我们提出的两种过滤技术（§5.1）和早期量化（§5.2）的集成，共同消除了模糊或冗余的候选匹配（即频繁、低质量或非特异性匹配），使流程聚焦于更可能代表正确比对的信号区域。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeRDYkFzt3qt3WJ1x4EMiaW0wODyFASBHshD4AQXmnGWyjz8pfJGDSeuw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeqk48IIn73XpA6K0gWZ1WybOX5A1U33uhU5wjn1xuFhtEARLbL0ej4w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeqibniaOGKkgfRylUpqqVCYBa0o6UwIOuNLZywYvfjQ8dXuXoSdv9WnnA/640?wx_fmt=png&from=appmsg)
+- 图12展示了所有评估系统相较于RawHash2（RH2）的端到端能耗降低倍数。我们作出三项观察：  
+- （1）所有硬件加速系统（MARS、MS-EXT、MS-SIMDRAM、GenPIP）相较于基于CPU的设置（BC和MS-CPUFixed）实现更大的能耗降低。  
+- （2）仅MS-SIMDRAM相较于MARS实现更高的能耗降低（平均3.5倍），因其基于位串行、存内执行的简化算术单元。然而，由于MS-SIMDRAM的显著更高延迟（§8.2），MARS仍提供更优的延迟与能耗权衡。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqeeEguQSBmFiavo4OOvz8GwZkQ1xavnGmyMbXriaxodFgaMIZfB3M9iaia0sA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9jzHJ0xpxQGlWm0fZfPqee54dvLibtIibRBj9dYmqlyB37unnIEQfsrslwhia1ILDPo8EXW90MSLGtg/640?wx_fmt=png&from=appmsg)
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

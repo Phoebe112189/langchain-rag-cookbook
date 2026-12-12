@@ -1,0 +1,223 @@
+# 删除报告：NVIDIA_GTC_2025主题演讲_总结.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/NVIDIA_GTC_2025主题演讲_总结.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__NVIDIA_GTC_2025__7ae6f400.md
+
+## 统计
+- 原始行数: 571
+- 正则后行数: 511
+- 最终行数: 511
+- 正则删除行数(估算): 102
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 102
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGdaldqpsib8euUgiayVpBiciacfZQ8wXCVwptdhjhhx7K7yYIF9QQ61hPeQ/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- *   AI的计算革命：AI从检索式计算转向生成式计算，从预存数据到生成答案，彻底改变了计算的每一层。 
+- *   AI工厂的诞生：未来的数据中心将成为AI工厂，唯一任务是生成令牌，这些令牌将重构为音乐、文字、视频和研究成果。  
+- *   推理需求的爆炸式增长：代理AI和推理所需的计算量比去年预计高出100倍，推理将成为未来十年的核心工作负载。  
+- *   物理AI的未来：理解物理世界的AI将开启机器人时代，这是下一波技术浪潮。  
+- *   加速计算的生态：CUDA和其庞大的安装基础让加速库无处不在，GTC是这一生态的见证。  
+- *   行业全覆盖：AI将从云端走向边缘、企业和机器人，赋能每一行业。  
+- *   技术的节奏：我们以年度节奏推进AI基础设施建设，确保规划的可预测性。  
+- *   能效决定一切：未来的AI工厂受限于能源，性能提升必须以能效为前提。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGdJWRzrwwMoJefvr9mXlJyhrrz3IRILibOMIJQ9s9Q8t9phcVIIqjhAA/640?wx_fmt=jpeg&from=appmsg)
+- 1\. 感知AI阶段（Perception AI）：  
+- *   时间：约十年前起步。  
+- *   应用：计算机视觉、语音识别。  
+- 2\. 生成AI阶段（Generative AI）：  
+- *   时间：近五年快速发展。  
+- *   应用：跨模态生成，如文本转图像、图像转文本、文本转视频、氨基酸序列生成蛋白质结构等。  
+- 3\. 代理AI与物理AI阶段（Agentic AI & Physical AI）：  
+- 代理AI：  
+- *   定义：具备自主能力的AI，能感知环境、理解上下文、进行推理、规划并执行任务。  
+- *   技术特点：支持多模态信息处理（如解析网页、视频内容并从中学习），核心在于推理能力（reasoning）。  
+- *   意义：近两三年的重大突破，开启AI自主化新阶段。  
+- 物理AI：  
+- *   定义：理解物理世界的AI，掌握摩擦、惯性、因果关系及物体恒存性（object permanence）等概念。  
+- *   应用：赋能机器人技术。  
+- AI工厂的兴起：  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGCevp0LOKiaBA8LkvTXgegI8lcVKNTKDTiaWFdibictRnNenzVwicS916WVg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGoOEz5hlJbDjbFl6XgRAek2AlaLiblw4TXN5Pjia8Uvyot9cqw57P7gwg/640?wx_fmt=jpeg&from=appmsg)
+- 1\. 数据生成问题：  
+- *   本质：AI是数据驱动的科学，需要海量数字经验来训练模型。  
+- 2\. 训练效率问题：  
+- *   目标：实现超人类速率的训练，避免人工干预的瓶颈（human-in-the-loop）。  
+- 3\. 规模定律（Scaling Laws）：  
+- *   目标：设计算法，使更多数据或计算资源投入能显著提升AI性能。  
+- 推理需求激增的原因：  
+- *   从单次预测到逐步推理：早期大语言模型（如ChatGPT）依赖单次预测（one-shot），如今AI通过“思维链”（Chain of Thought）、一致性检查（consistency checking）等逐步推理解决问题。  
+- *   令牌生成量增加：例如，一个婚礼座位优化问题，传统模型生成439个令牌（结果错误），而推理模型生成近9000个令牌（结果正确），令牌量增长数十倍。  
+- 训练技术突破：  
+- *   强化学习（Reinforcement Learning）：利用可验证结果（verifiable results）生成合成数据。例如，通过已知答案的数学问题（如二次方程、毕达哥拉斯定理）训练AI，摆脱人工标注限制。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGzOUfKDcrwukVcjqkX20sicIEQUniaHdx8ZIJ68Z5lFZYdOxKvhoSml6A/640?wx_fmt=jpeg&from=appmsg)
+- AI产业拐点：  
+- *   出货量证据：对比Hopper（上一代GPU）与Blackwell（新一代GPU）的出货量，AI基础设施需求显著增长。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGd1r8ZSTLwPHpOD3PUzM8zicrbt5BJibJCyh9MSZb1mecRTictJriaeegwA/640?wx_fmt=jpeg&from=appmsg)
+- 关键加速库： 
+- *   CuNumeric：针对Python最常用的NumPy库提供零代码修改的加速方案。  
+- *   CuLitho：计算光刻库，与台积电（TSMC）、三星、ASML等合作，优化芯片制造流程。 
+- *   Aerial：将GPU转化为5G无线电基站，支持AI增强无线网络（AI RAN）。  
+- *   CuOpt：优化多约束数学规划问题（如供应链、航班调度），已开源并与IBM CPLEX等集成。  
+- *   Warp：GPU加速的物理仿真Python库，适用于实时模拟。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGTK1l1B3R4aGaBsMDkTn9IRtnaN35eoU7LANR64yEtD7ic6kjzs22Rvg/640?wx_fmt=jpeg&from=appmsg)
+- 云服务提供商（CSPs）：  
+- *   需求：尖端技术、全栈解决方案、丰富的开发者生态。  
+- 边缘计算：  
+- *   合作：NVIDIA与T-Mobile、Cisco、Cus ODC推出全栈AI无线网络解决方案。  
+- *   自动驾驶（Autonomous Vehicles）：  
+- *   发展历程：自AlexNet突破以来，NVIDIA十年深耕自动驾驶技术。  
+- *   新合作：与通用汽车（GM）携手，覆盖制造流程优化、企业管理和车载AI开发。  
+- *   安全系统（Halos）：推出Halos安全框架，700万行代码经第三方评估，确保多样性、透明性和可解释性。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGyIuq02yIMwpLFW5tyg92cf7eQibaeowap03yln2wqHL1eI3UsylRbFg/640?wx_fmt=jpeg&from=appmsg)
+- Blackwell架构设计：  
+- *   现状：已量产，采用液冷设计，单机架包含60万组件，功耗120千瓦，算力达1 exaflops（百亿亿次浮点运算）。  
+- *   技术创新：从Hopper的集成式NVLink升级为Blackwell的解耦式NVLink（MVLink 72），连接72个GPU，内存带宽达570TB/s。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsG0NpLbaVGwxCxJ0T4MZFDTU0Rzia5g8icXsQufmlxuM8EcwhbBxvycaFg/640?wx_fmt=jpeg&from=appmsg)
+- 推理计算的挑战：  
+- *   需求：推理是AI工厂的核心任务，需生成大量令牌，同时兼顾低延迟和高吞吐量。  
+- *   权衡：高令牌生成量提升AI智能，但需控制响应时间以满足用户体验。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGwze9rsc3elgVgicQe5iay1n8ibAHA4H33YtAG0jMSVPHTD0hYOAeC7ibRA/640?wx_fmt=jpeg&from=appmsg)
+- Dynamo操作系统：  
+- *   功能：管理复杂AI工作负载，包括张量并行（tensor parallel）、流水线并行（pipeline parallel）、专家并行（expert parallel），并实现预填充（prefill）与解码（decode）分离。  
+- Omniverse数字孪生：  
+- *   应用：为AI工厂设计数字孪生，优化功耗、冷却和网络拓扑。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGJ3BYU2eSz56sPGicicu4iaGA98R2PulekvTtxlyqUIGLDJ7ibWFGpndCHQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsG7zEicwxzVicwJwPiaDoIv7A5lJ3g7sAcVadma7icHwvfL6tIzC2dQbry4A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGmoVnJHlia321tnAYia08bPYFrpGFfqsl4g0xRibAVZb1zvJMMB12lQeLg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsG46ibgdxQIePf25ZT0zbr1tNfMiafyb0qCUUO6zXzRV7bDh3sYjC1KXPw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGKLPnkFoh7T47rO7OyqOXm64lVbd6HhIIcYapdS0PZicqpboNb9wt2hA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGzrAhbdIpAHZU43RsgQOV6HWHibGeFTGYlRicEatW31ibZ4OO9j3lnPSgQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGiaOhVS6X1xZJQpe1aCBfbl0gkX2OWcv8646YUr0CCPEXjdBe909xTcw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsG6Uhmsp99L3m7ZohVH8yibZzcZedZAhsUDwhdZMYpWMAup3pyYoIADqg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGpLuaDUhlLtpmMaRUJef42OX4wAbr5vLp9yiboXuWXiaBLVhtNIbL91yw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGWKwflI96b3KTkrGgiboygPbYuQ2Bo3rsuthHq1CdftZ1acHNT1elU9Q/640?wx_fmt=jpeg&from=appmsg)
+- 网络与光子技术：  
+- *   Spectrum-X：将以太网性能提升至Infiniband水平，与Cisco合作普及企业AI网络。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGJHRZvpcicyxVnxcq8LRHnApDo0WNWKPTEMyAffobvOG8gjYFUQGCmGA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGurwuxGeH2xndgnzyy4p0S019xyVpYoXyKthwOgLJC9eGZUQ1uicVzkA/640?wx_fmt=jpeg&from=appmsg)
+- DGX Spark：20核CPU、128GB GPU内存、1 petaflops，面向软件工程师和数据科学家。  
+- DGX Station：液冷设计、20 petaflops、72核CPU，定位AI时代的工作站。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGLQlryaQJCbl84FjalPPSQeCEwUoFVHnfd4sFmvF4asPzamytt9Cf6w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGRQQQiaQaVoiaH9ozUGFHH9icvLRa9Owf6JpqI6XN0ZIb47jbictbknZTSw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGBcVoIw1ZuRHzIxdyZdaAIu6WYSH0SxUATSoY5OibjRGqEib3hFV2MzPQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsG7suciaxVCkqib0FVuH3cDBlCAbH8FRZs7nLBXMd2HPHjfPe8H0Cn7gsg/640?wx_fmt=jpeg&from=appmsg)
+- 核心挑战：数据生成、模型架构、规模定律。  
+- 解决方案：  
+- *   Omniverse与Cosmos：生成无限物理环境数据，解决数据稀缺问题。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGe68kUGp2Dt1ic8BfutaaQV0aGxOlWIwJtJoFBobBYClwqdKBDGAObTQ/640?wx_fmt=jpeg&from=appmsg)
+- 黄仁勋总结GTC 2025核心内容：  
+- *   1\. Blackwell量产：需求旺盛，标志AI基础设施进入新阶段。  
+- *   2\. 推理性能突破：MVLink 72与Dynamo提升40倍性能，推理成为未来十年关键工作负载。  
+- *   3\. 年度规划：明确的路线图支持AI基础设施长期布局。  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGdaldqpsib8euUgiayVpBiciacfZQ8wXCVwptdhjhhx7K7yYIF9QQ61hPeQ/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- *   AI的计算革命：AI从检索式计算转向生成式计算，从预存数据到生成答案，彻底改变了计算的每一层。 
+- *   AI工厂的诞生：未来的数据中心将成为AI工厂，唯一任务是生成令牌，这些令牌将重构为音乐、文字、视频和研究成果。  
+- *   推理需求的爆炸式增长：代理AI和推理所需的计算量比去年预计高出100倍，推理将成为未来十年的核心工作负载。  
+- *   物理AI的未来：理解物理世界的AI将开启机器人时代，这是下一波技术浪潮。  
+- *   加速计算的生态：CUDA和其庞大的安装基础让加速库无处不在，GTC是这一生态的见证。  
+- *   行业全覆盖：AI将从云端走向边缘、企业和机器人，赋能每一行业。  
+- *   技术的节奏：我们以年度节奏推进AI基础设施建设，确保规划的可预测性。  
+- *   能效决定一切：未来的AI工厂受限于能源，性能提升必须以能效为前提。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGdJWRzrwwMoJefvr9mXlJyhrrz3IRILibOMIJQ9s9Q8t9phcVIIqjhAA/640?wx_fmt=jpeg&from=appmsg)
+- 1\. 感知AI阶段（Perception AI）：  
+- *   时间：约十年前起步。  
+- *   应用：计算机视觉、语音识别。  
+- 2\. 生成AI阶段（Generative AI）：  
+- *   时间：近五年快速发展。  
+- *   应用：跨模态生成，如文本转图像、图像转文本、文本转视频、氨基酸序列生成蛋白质结构等。  
+- 3\. 代理AI与物理AI阶段（Agentic AI & Physical AI）：  
+- 代理AI：  
+- *   定义：具备自主能力的AI，能感知环境、理解上下文、进行推理、规划并执行任务。  
+- *   技术特点：支持多模态信息处理（如解析网页、视频内容并从中学习），核心在于推理能力（reasoning）。  
+- *   意义：近两三年的重大突破，开启AI自主化新阶段。  
+- 物理AI：  
+- *   定义：理解物理世界的AI，掌握摩擦、惯性、因果关系及物体恒存性（object permanence）等概念。  
+- *   应用：赋能机器人技术。  
+- AI工厂的兴起：  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGCevp0LOKiaBA8LkvTXgegI8lcVKNTKDTiaWFdibictRnNenzVwicS916WVg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGoOEz5hlJbDjbFl6XgRAek2AlaLiblw4TXN5Pjia8Uvyot9cqw57P7gwg/640?wx_fmt=jpeg&from=appmsg)
+- 1\. 数据生成问题：  
+- *   本质：AI是数据驱动的科学，需要海量数字经验来训练模型。  
+- 2\. 训练效率问题：  
+- *   目标：实现超人类速率的训练，避免人工干预的瓶颈（human-in-the-loop）。  
+- 3\. 规模定律（Scaling Laws）：  
+- *   目标：设计算法，使更多数据或计算资源投入能显著提升AI性能。  
+- 推理需求激增的原因：  
+- *   从单次预测到逐步推理：早期大语言模型（如ChatGPT）依赖单次预测（one-shot），如今AI通过“思维链”（Chain of Thought）、一致性检查（consistency checking）等逐步推理解决问题。  
+- *   令牌生成量增加：例如，一个婚礼座位优化问题，传统模型生成439个令牌（结果错误），而推理模型生成近9000个令牌（结果正确），令牌量增长数十倍。  
+- 训练技术突破：  
+- *   强化学习（Reinforcement Learning）：利用可验证结果（verifiable results）生成合成数据。例如，通过已知答案的数学问题（如二次方程、毕达哥拉斯定理）训练AI，摆脱人工标注限制。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGzOUfKDcrwukVcjqkX20sicIEQUniaHdx8ZIJ68Z5lFZYdOxKvhoSml6A/640?wx_fmt=jpeg&from=appmsg)
+- AI产业拐点：  
+- *   出货量证据：对比Hopper（上一代GPU）与Blackwell（新一代GPU）的出货量，AI基础设施需求显著增长。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGd1r8ZSTLwPHpOD3PUzM8zicrbt5BJibJCyh9MSZb1mecRTictJriaeegwA/640?wx_fmt=jpeg&from=appmsg)
+- 关键加速库： 
+- *   CuNumeric：针对Python最常用的NumPy库提供零代码修改的加速方案。  
+- *   CuLitho：计算光刻库，与台积电（TSMC）、三星、ASML等合作，优化芯片制造流程。 
+- *   Aerial：将GPU转化为5G无线电基站，支持AI增强无线网络（AI RAN）。  
+- *   CuOpt：优化多约束数学规划问题（如供应链、航班调度），已开源并与IBM CPLEX等集成。  
+- *   Warp：GPU加速的物理仿真Python库，适用于实时模拟。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGTK1l1B3R4aGaBsMDkTn9IRtnaN35eoU7LANR64yEtD7ic6kjzs22Rvg/640?wx_fmt=jpeg&from=appmsg)
+- 云服务提供商（CSPs）：  
+- *   需求：尖端技术、全栈解决方案、丰富的开发者生态。  
+- 边缘计算：  
+- *   合作：NVIDIA与T-Mobile、Cisco、Cus ODC推出全栈AI无线网络解决方案。  
+- *   自动驾驶（Autonomous Vehicles）：  
+- *   发展历程：自AlexNet突破以来，NVIDIA十年深耕自动驾驶技术。  
+- *   新合作：与通用汽车（GM）携手，覆盖制造流程优化、企业管理和车载AI开发。  
+- *   安全系统（Halos）：推出Halos安全框架，700万行代码经第三方评估，确保多样性、透明性和可解释性。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGyIuq02yIMwpLFW5tyg92cf7eQibaeowap03yln2wqHL1eI3UsylRbFg/640?wx_fmt=jpeg&from=appmsg)
+- Blackwell架构设计：  
+- *   现状：已量产，采用液冷设计，单机架包含60万组件，功耗120千瓦，算力达1 exaflops（百亿亿次浮点运算）。  
+- *   技术创新：从Hopper的集成式NVLink升级为Blackwell的解耦式NVLink（MVLink 72），连接72个GPU，内存带宽达570TB/s。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsG0NpLbaVGwxCxJ0T4MZFDTU0Rzia5g8icXsQufmlxuM8EcwhbBxvycaFg/640?wx_fmt=jpeg&from=appmsg)
+- 推理计算的挑战：  
+- *   需求：推理是AI工厂的核心任务，需生成大量令牌，同时兼顾低延迟和高吞吐量。  
+- *   权衡：高令牌生成量提升AI智能，但需控制响应时间以满足用户体验。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGwze9rsc3elgVgicQe5iay1n8ibAHA4H33YtAG0jMSVPHTD0hYOAeC7ibRA/640?wx_fmt=jpeg&from=appmsg)
+- Dynamo操作系统：  
+- *   功能：管理复杂AI工作负载，包括张量并行（tensor parallel）、流水线并行（pipeline parallel）、专家并行（expert parallel），并实现预填充（prefill）与解码（decode）分离。  
+- Omniverse数字孪生：  
+- *   应用：为AI工厂设计数字孪生，优化功耗、冷却和网络拓扑。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGJ3BYU2eSz56sPGicicu4iaGA98R2PulekvTtxlyqUIGLDJ7ibWFGpndCHQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsG7zEicwxzVicwJwPiaDoIv7A5lJ3g7sAcVadma7icHwvfL6tIzC2dQbry4A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGmoVnJHlia321tnAYia08bPYFrpGFfqsl4g0xRibAVZb1zvJMMB12lQeLg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsG46ibgdxQIePf25ZT0zbr1tNfMiafyb0qCUUO6zXzRV7bDh3sYjC1KXPw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGKLPnkFoh7T47rO7OyqOXm64lVbd6HhIIcYapdS0PZicqpboNb9wt2hA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGzrAhbdIpAHZU43RsgQOV6HWHibGeFTGYlRicEatW31ibZ4OO9j3lnPSgQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGiaOhVS6X1xZJQpe1aCBfbl0gkX2OWcv8646YUr0CCPEXjdBe909xTcw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsG6Uhmsp99L3m7ZohVH8yibZzcZedZAhsUDwhdZMYpWMAup3pyYoIADqg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGpLuaDUhlLtpmMaRUJef42OX4wAbr5vLp9yiboXuWXiaBLVhtNIbL91yw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGWKwflI96b3KTkrGgiboygPbYuQ2Bo3rsuthHq1CdftZ1acHNT1elU9Q/640?wx_fmt=jpeg&from=appmsg)
+- 网络与光子技术：  
+- *   Spectrum-X：将以太网性能提升至Infiniband水平，与Cisco合作普及企业AI网络。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGJHRZvpcicyxVnxcq8LRHnApDo0WNWKPTEMyAffobvOG8gjYFUQGCmGA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGurwuxGeH2xndgnzyy4p0S019xyVpYoXyKthwOgLJC9eGZUQ1uicVzkA/640?wx_fmt=jpeg&from=appmsg)
+- DGX Spark：20核CPU、128GB GPU内存、1 petaflops，面向软件工程师和数据科学家。  
+- DGX Station：液冷设计、20 petaflops、72核CPU，定位AI时代的工作站。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGLQlryaQJCbl84FjalPPSQeCEwUoFVHnfd4sFmvF4asPzamytt9Cf6w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGRQQQiaQaVoiaH9ozUGFHH9icvLRa9Owf6JpqI6XN0ZIb47jbictbknZTSw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGBcVoIw1ZuRHzIxdyZdaAIu6WYSH0SxUATSoY5OibjRGqEib3hFV2MzPQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsG7suciaxVCkqib0FVuH3cDBlCAbH8FRZs7nLBXMd2HPHjfPe8H0Cn7gsg/640?wx_fmt=jpeg&from=appmsg)
+- 核心挑战：数据生成、模型架构、规模定律。  
+- 解决方案：  
+- *   Omniverse与Cosmos：生成无限物理环境数据，解决数据稀缺问题。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p92KhbS8xqO5fwT7M7NUPsGe68kUGp2Dt1ic8BfutaaQV0aGxOlWIwJtJoFBobBYClwqdKBDGAObTQ/640?wx_fmt=jpeg&from=appmsg)
+- 黄仁勋总结GTC 2025核心内容：  
+- *   1\. Blackwell量产：需求旺盛，标志AI基础设施进入新阶段。  
+- *   2\. 推理性能突破：MVLink 72与Dynamo提升40倍性能，推理成为未来十年关键工作负载。  
+- *   3\. 年度规划：明确的路线图支持AI基础设施长期布局。  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

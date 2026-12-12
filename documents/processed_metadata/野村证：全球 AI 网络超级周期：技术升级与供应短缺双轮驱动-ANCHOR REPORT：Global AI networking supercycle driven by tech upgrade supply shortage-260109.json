@@ -1,0 +1,167 @@
+{
+    "company_focus": "Nomura",
+    "entities": [
+        {
+            "name": "Nomura",
+            "type": "Company"
+        },
+        {
+            "name": "InnoLight",
+            "type": "Company"
+        },
+        {
+            "name": "YOFC",
+            "type": "Company"
+        },
+        {
+            "name": "TFC",
+            "type": "Company"
+        },
+        {
+            "name": "T&S",
+            "type": "Company"
+        },
+        {
+            "name": "800G Transceiver",
+            "type": "Product"
+        },
+        {
+            "name": "1.6T Transceiver",
+            "type": "Product"
+        },
+        {
+            "name": "Silicon Photonics (SiPh)",
+            "type": "Product"
+        },
+        {
+            "name": "CPO",
+            "type": "Product"
+        },
+        {
+            "name": "Optical Chip Shortage",
+            "type": "Macro"
+        },
+        {
+            "name": "Global Hyperscalers",
+            "type": "Company"
+        },
+        {
+            "name": "AI Networking TAM",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Nomura",
+            "target": "InnoLight",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy (Sector Top Pick)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Dominates high-end market; strong R&D and production capability for 1.6T and SiPh.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Nomura",
+            "target": "YOFC",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Upgrade to Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "AIDC business enjoys buoyant demand; telecom market stabilizes.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "800G Transceiver",
+            "target": "AI Networking TAM",
+            "type": "SHIPMENT_FORECAST",
+            "properties": {
+                "year": "2026-F",
+                "value": "43 million units",
+                "numeric_value": 43000000.0,
+                "unit": "count",
+                "logic": "Growing from 20mn units in 2025F.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "1.6T Transceiver",
+            "target": "AI Networking TAM",
+            "type": "SHIPMENT_FORECAST",
+            "properties": {
+                "year": "2026-F",
+                "value": "20 million units",
+                "numeric_value": 20000000.0,
+                "unit": "count",
+                "logic": "Exponential growth from 2.5mn units in 2025F.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Silicon Photonics (SiPh)",
+            "target": "AI Networking TAM",
+            "type": "MARKET_SHARE_FORECAST",
+            "properties": {
+                "year": "2026-F",
+                "value": "50-70%",
+                "numeric_value": 0.6,
+                "unit": "percentage",
+                "logic": "SiPh transceivers are expected to gain significant market share.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Optical Chip Shortage",
+            "target": "InnoLight",
+            "type": "MARKET_BENEFICIARY",
+            "properties": {
+                "year": "2026",
+                "value": "Price/Margin uptick",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Shortages benefit dominant players with strong supply chains and tech barriers.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "CPO",
+            "target": "TFC",
+            "type": "VALUE_CHAIN_BENEFIT",
+            "properties": {
+                "year": "2026",
+                "value": "Key beneficiary",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "CPO migration to accelerate from 2026; TFC and T&S are key players in the global CPO value chain.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Global Hyperscalers",
+            "target": "AI Networking TAM",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026-2027",
+                "value": "Intensive competition",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Competition for LLM training and inference drives AI infrastructure upcycle.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        }
+    ]
+}

@@ -1,0 +1,128 @@
+# A-stock financial risk taxonomy for risk_factor_coverage scoring.
+# Each top-level key is a risk category; values are keyword lists (Chinese + English).
+# Matching is case-insensitive substring. Items in gold_risks reference these category names.
+
+fx_risk:
+  - 汇率
+  - 汇兑
+  - 美元
+  - 外币
+  - 汇率波动
+  - 汇率风险
+  - FX
+  - currency
+  - exchange rate
+  - forex
+
+customer_concentration:
+  - 客户集中
+  - 大客户
+  - 单一客户
+  - 客户依赖
+  - 前五大客户
+  - 客户风险
+  - customer concentration
+  - key customer
+  - customer dependency
+
+inventory:
+  - 库存
+  - 存货
+  - 去化
+  - 库存积压
+  - 库存风险
+  - 库存周转
+  - inventory
+  - channel inventory
+  - inventory risk
+  - destocking
+
+supply_chain:
+  - 供应链
+  - 上游
+  - 原材料
+  - 零部件
+  - 供应商
+  - 短缺
+  - supply chain
+  - upstream
+  - raw material
+  - component shortage
+
+valuation:
+  - 估值
+  - 高估值
+  - 泡沫
+  - PE
+  - 市盈率
+  - 估值风险
+  - valuation
+  - overvalued
+  - multiple compression
+  - P/E
+
+competition:
+  - 竞争
+  - 竞争对手
+  - 价格竞争
+  - 份额
+  - 竞品
+  - competition
+  - competitor
+  - pricing pressure
+  - market share
+
+macro:
+  - 宏观
+  - 经济下行
+  - 需求不足
+  - 消费疲软
+  - 经济周期
+  - macro
+  - slowdown
+  - recession
+  - demand weakness
+
+policy_regulatory:
+  - 政策
+  - 监管
+  - 合规
+  - 贸易摩擦
+  - 制裁
+  - 关税
+  - policy
+  - regulatory
+  - compliance
+  - trade war
+  - tariff
+  - sanction
+
+technology:
+  - 技术迭代
+  - 技术替代
+  - 研发失败
+  - 技术落后
+  - technology risk
+  - disruption
+  - R&D risk
+
+leverage_liquidity:
+  - 负债
+  - 杠杆
+  - 流动性
+  - 现金流
+  - 偿债
+  - leverage
+  - liquidity
+  - cash flow risk
+  - debt
+
+earnings_miss:
+  - 盈利不及预期
+  - 业绩下修
+  - 利润下滑
+  - 毛利承压
+  - earnings miss
+  - profit warning
+  - margin compression
+  - guidance cut

@@ -1,0 +1,383 @@
+{
+  "status": "ok",
+  "doc_id": "c89c31391ed4",
+  "content_hash": "c89c31391ed4c3d16e2d63b988d50ece98435d29b91ad77ac6e39ecd3a76de6a",
+  "source_folder": "documents/研报/美国互联网行业-2026 年展望：智能体世界成型，产品投资引领方向；2026 年需关注的 10 大关键趋势America Internet_ 2026 Outlook_ The Agentic World is Taking Shape with Product Inv",
+  "source_files": {
+    "md": "documents/研报/美国互联网行业-2026 年展望：智能体世界成型，产品投资引领方向；2026 年需关注的 10 大关键趋势America Internet_ 2026 Outlook_ The Agentic World is Taking Shape with Product Inv/美国互联网行业-2026 年展望：智能体世界成型，产品投资引领方向；2026 年需关注的 10 大关键趋势America Internet_ 2026 Outlook_ The Agentic World is Taking Shape with Product Inv.md",
+    "content_list": "documents/研报/美国互联网行业-2026 年展望：智能体世界成型，产品投资引领方向；2026 年需关注的 10 大关键趋势America Internet_ 2026 Outlook_ The Agentic World is Taking Shape with Product Inv/美国互联网行业-2026 年展望：智能体世界成型，产品投资引领方向；2026 年需关注的 10 大关键趋势America Internet_ 2026 Outlook_ The Agentic World is Taking Shape with Product Inv+内容列表.json",
+    "layout": "documents/研报/美国互联网行业-2026 年展望：智能体世界成型，产品投资引领方向；2026 年需关注的 10 大关键趋势America Internet_ 2026 Outlook_ The Agentic World is Taking Shape with Product Inv/美国互联网行业-2026 年展望：智能体世界成型，产品投资引领方向；2026 年需关注的 10 大关键趋势America Internet_ 2026 Outlook_ The Agentic World is Taking Shape with Product Inv+布局.json",
+    "model": "documents/研报/美国互联网行业-2026 年展望：智能体世界成型，产品投资引领方向；2026 年需关注的 10 大关键趋势America Internet_ 2026 Outlook_ The Agentic World is Taking Shape with Product Inv/258d1611-fc92-4908-a9d0-247b08dfec9d_model.json"
+  },
+  "source": "CITI",
+  "source_full_name": "Citi",
+  "source_account": "CITI",
+  "title": "North America Internet: 2026 Outlook: The Agentic World is Taking Shape with Product Investments Leading the Way 10 Key Trends to Focus On in 2026",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "19 December 2025",
+  "publish_date_iso": "2025-12-19T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1766102400,
+  "ingest_time": 1771156215,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 57,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 203,
+      "header": 81,
+      "footer": 91,
+      "list": 32,
+      "page_number": 44,
+      "table": 42,
+      "image": 52,
+      "aside_text": 1
+    },
+    "table_count": 42,
+    "image_count": 52,
+    "text_count": 203,
+    "list_count": 32
+  },
+  "tickers": [
+    "ABNB",
+    "ADBE",
+    "AMP",
+    "AMZN",
+    "APP",
+    "BKNG",
+    "C",
+    "CRM",
+    "CVNA",
+    "DASH",
+    "EBAY",
+    "EXPE",
+    "GDDY",
+    "GOOGL",
+    "MAR",
+    "MCD",
+    "MELI",
+    "META",
+    "MGM",
+    "MSFT",
+    "MTCH",
+    "NDAQ",
+    "ORCL",
+    "SHOP",
+    "TSLA",
+    "TTD",
+    "UBER",
+    "VRSN",
+    "WMT",
+    "XYZ"
+  ],
+  "primary_ticker": "C",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "tco",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "ABNB",
+      "AMZN",
+      "BKNG",
+      "CVNA",
+      "DASH",
+      "EBAY",
+      "EXPE",
+      "GDDY",
+      "GOOGL",
+      "META",
+      "MTCH",
+      "TTD",
+      "UBER",
+      "VRSN"
+    ],
+    "candidate_count": 18,
+    "relation_type_counts": {
+      "RATING_ACTION": 17,
+      "USES_TECHNOLOGY": 1
+    },
+    "mapped_enum_counts": {
+      "RATING_ACTION": 17,
+      "USES_TECHNOLOGY": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 18,
+        "accepted_candidate_count": 18,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "GOOGL",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Citi Internet - Coverage at a Glance: Online Advertising | 1 Alphabet GOOGL Buy $350 ~27x&#x27;27E GAAP EPS of $13.03 Gemini 3 &amp; AI adoption driving Cloud acceleration and ads (Search &amp; YT) momentum; incremental TPU sales; margins improving despite Cap",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "META",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Citi Internet - Coverage at a Glance: Online Advertising | 2 Meta Platforms META Buy $850 ~25x&#x27;27E GAAP EPS of $33.69 AI R&amp;R models &amp; Reels improving engagement &amp; ads monetization; newer surfaces gaining traction; MSL investments likely weigh ",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "MGM",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Citi Internet - Coverage at a Glance: Online Advertising | 4 IAC IAC Buy $38 SOTP: 2026 5.5x DD Meredith EBITDA, 4x Care.com EBITDA, 1.0x Search EBITDA, 1x Emerging revenue Potential sale of all assets ex People and MGM can unlock value of stub with strong tra",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "TTD",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Citi Internet - Coverage at a Glance: Online Advertising | 10 Trade Desk TTD Neutral $50 DCF, 6.0x 2026 Revenue, 18.0x 2026 EBITDA Scaled AdTech DSP attractive exposure to CTV and Retail Media tailwinds. But slower trends and increasing competition is lowering",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "DASH",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Citi Internet - Coverage at a Glance: Online Advertising | 13 Ibotta IBTA Neutral $28 ~9x&#x27;27E EBITDA of $62 million Digitizing national promotions; LiveLift improving ROAS &amp; rolling out; 3PP redeemer adds ramping; DASH &amp; CART partnerships; low NT ",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AMZN",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": " | 1 Amazon.com AMZN Buy $320 ~33x &#x27;27E GAAP EPS of $9.70 Accelerating AWS growth as infrastructure buildout attracts incremental demand; eCommerce mix-shift to essentials; agentic &amp; LEO opportunities; high-margin ads business; driving retail operatin",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "DASH",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": " | 2 DoorDash DASH Buy $283 ~27.5x &#x27;27E EBITDA of $4.75 billion Market leader in food delivery w/ catalysts in new verticals and Intl.; &#x27;26 is an investment cycle, but DASH has strong track record of execution $95,380",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "UBER",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": " | 3 Uber UBER Buy $120 ~18x &#x27;27E EBITDA of $13.6 billion Cross-platform model with adjacencies in Mobility (sparse markets) and Delivery (grocery); AV a LT TAM expander; strong FCF and capital returns $164,439",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "CRM",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": " | 4 Zillow (Real Estate) ZG Buy $100 ~23x &#x27;27E EBITDA of $1.024 billion Online RE leader with 250M monthly UVs, enhanced markets, ZSL, mortgage, and CRM tools monetize For-Sale as Rentals gains share across MF as margins expand $16,646",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "EBAY",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": " | 7 eBay EBAY Buy $107 DCF, 15.0x 2026 EBITDA, 23.0x PE, Plus Equity Stakes Demand trends remain healthy as GMV growth accelerated in 2025. Attention now turns to durability of this growth in 2026 and payoff of investments. $37,385",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "BKNG",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": " | 1 Booking BKNG Buy $6,500 ~21x &#x27;27E GAAP EPS of $315.21 Connected Trip &amp; Payments strategy catalysts for greater share; increased focus on Alt Accommodations; track record of execution $172,160",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "ABNB",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": " | 2 Airbnb ABNB Buy $155 ~15x &#x27;27E EBITDA of $5.4 billion Differentiated short-term rentals supply with 90% direct traffic; investing beyond the core should lead to upside from ai &amp; new products $81,117",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "EXPE",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": " | 3 Expedia EXPE Neutral $281 ~7.5x &#x27;27E EBITDA of $4.2 billion Domestic focus; Vrbo a top platform in Alt Accommodations and back to growth; strong B2B segment growth; key debate on marketing spend $34,655",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "CVNA",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": " | 1 Carvana CVNA Buy $550 ~34x&#x27;27E EBITDA of $3.79 billion Expanding megasite capacity &amp; inventory to drive used vehicle sales; durable Retail GPU efficiencies; improving operating leverage with scale $63,107",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "GDDY",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": " | 1 GoDaddy GDDY Buy $195 DCF, 5.0x 2026 Revenue, 15.0x 2026 P/FCF All about vibe coding right now, but with proper guardrails around costs; focus on micro SMBs can help here. 2026 needs better A&amp;C bookings and customer growth to support shares. $16,974",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "VRSN",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": " | 2 VeriSign VRSN Buy $337 DCF, 26.5x 2026 EBITDA, 35.0x 2026 PE Utility-esque model w/ stable MSD growth profile and best in class EBITDA margins (70%+). Pricing now locked in after 2024 contract renewals. Debate turns to the durability of stronger domain tr",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "MTCH",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": " | 1 Match Group MTCH Neutral $33 DCF, 3.0x 2026 Revenue, 8.5x 2026 EBITDA Tinder losing market share and paying users; Tinder product innovation and renewed marketing push key for 2026 growth but visibility still very unclear. $7,675",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "DASH",
+        "target_eid_candidate": "AMZN",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "2. Grocery: The Battle in '26 on Basket Sizes and Delivery Speeds—With CART is solidifying its lead across large baskets, smaller baskets are gaining traction at DASH and UBER, an entry point to greater adoption, as AMZN expands perishables & ultra-fast delive",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1766102400,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

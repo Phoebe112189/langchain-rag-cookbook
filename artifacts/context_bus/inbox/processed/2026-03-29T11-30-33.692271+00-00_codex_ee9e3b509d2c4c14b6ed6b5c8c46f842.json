@@ -1,0 +1,25 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "codex-20260329-mainline",
+  "thread_id": null,
+  "task_id": "ucb-mainline-history",
+  "run_id": null,
+  "source_app": "codex",
+  "ts": "2026-03-29T11:30:33.692271+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "session_end",
+    "codex",
+    "transcript",
+    "turn_4"
+  ],
+  "excerpt": "user: 当前 Canary 基建验证通过，接下来让 Canary 桶接入真实语义探针（放量 5%），修改 query_router.py 中 decide() 逻辑，让 Layer 2 语义概率参与 RouterDecision 的 base_weight 计算，control 桶保持现状，并把默认值改为 Canary enabled=true、percent=5。\nassistant: 已实现 Canary 桶按 query+trace 稳定分桶，并在 canary 桶内将 SemanticProbe 概率融合进 base weights，control 桶继续走规则路径；同时把默认 Canary 开关改为启用且 5% 放量，并补了单测，全部通过。",
+  "summary": "user: 当前 Canary 基建验证通过，接下来让 Canary 桶接入真实语义探针（放量 5%），修改 query_router.py 中 decide() 逻辑，让 Layer 2 语义概率参与 RouterDecision 的 base_weight 计算，control 桶保持现状，并把默认值改为 Canary enabled=true、percent=5。\nassistant: 已实现 Canary 桶按 query+trace 稳定分桶，并在 canary 桶内将 SemanticProbe 概率融合进 base weights，control 桶继续走规则路径；同时把默认 Canary 开关改为启用且 5% 放量，并补了单测，全部通过。",
+  "payload": {
+    "user_text_excerpt": "当前 Canary 基建验证通过，接下来让 Canary 桶接入真实语义探针（放量 5%），修改 query_router.py 中 decide() 逻辑，让 Layer 2 语义概率参与 RouterDecision 的 base_weight 计算，control 桶保持现状，并把默认值改为 Canary enabled=true、percent=5。",
+    "assistant_text_excerpt": "已实现 Canary 桶按 query+trace 稳定分桶，并在 canary 桶内将 SemanticProbe 概率融合进 base weights，control 桶继续走规则路径；同时把默认 Canary 开关改为启用且 5% 放量，并补了单测，全部通过。"
+  },
+  "need_raw": false,
+  "importance": 40
+}

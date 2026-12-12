@@ -1,0 +1,109 @@
+# 删除报告：超融合和传统__VMware___FC_SAN__架构对比.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/超融合和传统__VMware___FC_SAN__架构对比.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__VMware___FC_SAN__fff1c004.md
+
+## 统计
+- 原始行数: 174
+- 正则后行数: 105
+- 最终行数: 105
+- 正则删除行数(估算): 45
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 45
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDfeza4237XkWJRvNdJ1yRzJuFW1rq6DBIk5LqNsHvQpYO1RcZAWa15OQOVM1icrf9YaIFwicia6KFAQ/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlWXS7Ih4dvquRiaic1B9eXqqlBsjFdGMrnZuic7RJwDwz484efZhibZQ6Ze2TicdCLAqYvcIZdEKaYEOw/640?wx_fmt=jpeg&wxfrom=13&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuymtJdRibPguqaIPG1W3H9mUWE6NnTCjpwFKcvXA8YkD65hTmOPysx6jw/640?wx_fmt=png&from=appmsg&wxfrom=5&tp=wxpic&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuyB1N1icmfJQKVexOkVfWV1wNKgpBzfSC6TLCw7jib6BkOupRAyfegVFlA/640?wx_fmt=png&from=appmsg&wxfrom=5&tp=wxpic&wx_lazy=1&wx_co=1)
+- **VMware+FC SAN传统架构**  
+- **超融合**  
+- 专有硬件和网络  
+- 商用服务器和以太网  
+- 控制器集中架构  
+- 分布式架构，支持横向扩展  
+- 资源孤岛  
+- 资源集中，统一管理  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuyDxnXllEXgmqfEMrQQxWxjbBohcxeoIRF1wDdibDAHJwFrriaLsSyiaOzw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuyczV1iawhMC9PpmqvBSexK5GUt9n7t9Mcdicib7sFutqNpnECeAISkEN7g/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuyQK0lalKib8TFAqJ4YbI24tV8slYibbFnQlW5g4esOdIHjNcZQjrdwopQ/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuy0ZwB05dnm3jBuBdYlMoD6tCcnqSxw2HDTYcBw0tznRicyUiapNeb17kw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuyH5sWXpROyRp4RteEUGeDYSdORRQD5nR0HWueNna1y1Or2oM21AyUibw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuy8Z2NxaYGWagB6D6PFFDR8enD5pjibMqthKTbmHfMdicKBh8xpc0ibJorQ/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuymnDQsCzoZrwplKuHjHhLL62TmGT25AIS0hUL4d5iczYvnjOEbnM6mjg/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuyHKhN7OsYCf3oMzSOnft2p8iaJbicad42YBI6s12WicXZpfvicKJxy8XyQg/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuycHhB6YlTY6iboasA1gicmC1cCamJu34te5DNsLLcicrvnuVzsxhxZYxhw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- 来源：运维星火燎原
+- **相关阅读：**  
+- *   [超融合HCI基础设施市场报告（2023Q4）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744376&idx=1&sn=7226a58dbf2d11b205decf63c0463be3&chksm=83e8e059b49f694fecbb7d6df9bf9828d4e1d700ee2d3af0658cb79eb57d30460a214843bca3&scene=21#wechat_redirect)
+- *   [市场分析：分布式存储、软件定义存储、超融合存储（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742949&idx=1&sn=efa1a755988b8548e09aea74099d8a46&chksm=83e8e6c4b49f6fd2f649a48c2f867cf10a896bf972e5332f1336efa4ac5140ab747a05b1723c&scene=21#wechat_redirect)
+- *   [数据中心超融合以太技术（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742845&idx=1&sn=6676be13c53e715db723f78ad431860f&chksm=83e8e65cb49f6f4a5e9c3f9a9df83cd084ea0b2fd8944d0930fd449cf50383318cbe3ec475c0&scene=21#wechat_redirect)
+- *   [超融合技术方案建议及实践](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740040&idx=1&sn=7cd86e40a8090c1a647c05bbc2554ccc&chksm=83e8d329b49f5a3f1b817902a957416f18e03609ebf4c9e152671c12460d82f91a4cbd4b0afe&scene=21#wechat_redirect)
+- *   [超融合数据中心网络发展及趋势](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739852&idx=1&sn=633648e451f5c01ccd7e3d487f097b4c&chksm=83e8d2edb49f5bfbfe2a3e7b73e1355989262059614fb26dbb5d3eb2d6ce2526d0f20e9e66f1&scene=21#wechat_redirect)
+- *   [超融合架构与云、传统架构对比](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739693&idx=1&sn=e42ee41db88c18cb9f29fb4b768e76c8&chksm=83e8d58cb49f5c9aec14d8e12d02053feb00c11c194488f6acb3b745f11b7a31fa8da63ddd8e&scene=21#wechat_redirect)
+- *   [超融合数据中心网络解决方案](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736883&idx=1&sn=dd67c7d2321257ad5974bf7fdf6709a6&chksm=83e8ce92b49f478496d13ef801db639c04099921711c827047de948539321c865443d9010f70&scene=21#wechat_redirect)  
+-     [](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744376&idx=1&sn=7226a58dbf2d11b205decf63c0463be3&chksm=83e8e059b49f694fecbb7d6df9bf9828d4e1d700ee2d3af0658cb79eb57d30460a214843bca3&scene=21#wechat_redirect)  
+- 更新提醒：“[**存储系统基础知识全解（终极版）**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”和“[**服务器基础知识全解(终极版)**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740144&idx=1&sn=8ab61c5124467332fed5f808ab18850c&chksm=83e8d3d1b49f5ac70927726b4c2e0f63a16204ec74ba056669b2425e02fea83793ffd10ca6d8&scene=21#wechat_redirect)”已经更新发布，还没有获取的读者，请在点击“原文链接”在微店留言获取（PDF阅读版本）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDfeza4237XkWJRvNdJ1yRzJuFW1rq6DBIk5LqNsHvQpYO1RcZAWa15OQOVM1icrf9YaIFwicia6KFAQ/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlWXS7Ih4dvquRiaic1B9eXqqlBsjFdGMrnZuic7RJwDwz484efZhibZQ6Ze2TicdCLAqYvcIZdEKaYEOw/640?wx_fmt=jpeg&wxfrom=13&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuymtJdRibPguqaIPG1W3H9mUWE6NnTCjpwFKcvXA8YkD65hTmOPysx6jw/640?wx_fmt=png&from=appmsg&wxfrom=5&tp=wxpic&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuyB1N1icmfJQKVexOkVfWV1wNKgpBzfSC6TLCw7jib6BkOupRAyfegVFlA/640?wx_fmt=png&from=appmsg&wxfrom=5&tp=wxpic&wx_lazy=1&wx_co=1)
+- **VMware+FC SAN传统架构**  
+- **超融合**  
+- 专有硬件和网络  
+- 商用服务器和以太网  
+- 控制器集中架构  
+- 分布式架构，支持横向扩展  
+- 资源孤岛  
+- 资源集中，统一管理  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuyDxnXllEXgmqfEMrQQxWxjbBohcxeoIRF1wDdibDAHJwFrriaLsSyiaOzw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuyczV1iawhMC9PpmqvBSexK5GUt9n7t9Mcdicib7sFutqNpnECeAISkEN7g/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuyQK0lalKib8TFAqJ4YbI24tV8slYibbFnQlW5g4esOdIHjNcZQjrdwopQ/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuy0ZwB05dnm3jBuBdYlMoD6tCcnqSxw2HDTYcBw0tznRicyUiapNeb17kw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuyH5sWXpROyRp4RteEUGeDYSdORRQD5nR0HWueNna1y1Or2oM21AyUibw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuy8Z2NxaYGWagB6D6PFFDR8enD5pjibMqthKTbmHfMdicKBh8xpc0ibJorQ/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuymnDQsCzoZrwplKuHjHhLL62TmGT25AIS0hUL4d5iczYvnjOEbnM6mjg/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuyHKhN7OsYCf3oMzSOnft2p8iaJbicad42YBI6s12WicXZpfvicKJxy8XyQg/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/G7WSQyicBkgjIKuiaUFLiakcldQkbnsUOuycHhB6YlTY6iboasA1gicmC1cCamJu34te5DNsLLcicrvnuVzsxhxZYxhw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- 来源：运维星火燎原
+- **相关阅读：**  
+- *   [超融合HCI基础设施市场报告（2023Q4）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744376&idx=1&sn=7226a58dbf2d11b205decf63c0463be3&chksm=83e8e059b49f694fecbb7d6df9bf9828d4e1d700ee2d3af0658cb79eb57d30460a214843bca3&scene=21#wechat_redirect)
+- *   [市场分析：分布式存储、软件定义存储、超融合存储（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742949&idx=1&sn=efa1a755988b8548e09aea74099d8a46&chksm=83e8e6c4b49f6fd2f649a48c2f867cf10a896bf972e5332f1336efa4ac5140ab747a05b1723c&scene=21#wechat_redirect)
+- *   [数据中心超融合以太技术（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742845&idx=1&sn=6676be13c53e715db723f78ad431860f&chksm=83e8e65cb49f6f4a5e9c3f9a9df83cd084ea0b2fd8944d0930fd449cf50383318cbe3ec475c0&scene=21#wechat_redirect)
+- *   [超融合技术方案建议及实践](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740040&idx=1&sn=7cd86e40a8090c1a647c05bbc2554ccc&chksm=83e8d329b49f5a3f1b817902a957416f18e03609ebf4c9e152671c12460d82f91a4cbd4b0afe&scene=21#wechat_redirect)
+- *   [超融合数据中心网络发展及趋势](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739852&idx=1&sn=633648e451f5c01ccd7e3d487f097b4c&chksm=83e8d2edb49f5bfbfe2a3e7b73e1355989262059614fb26dbb5d3eb2d6ce2526d0f20e9e66f1&scene=21#wechat_redirect)
+- *   [超融合架构与云、传统架构对比](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739693&idx=1&sn=e42ee41db88c18cb9f29fb4b768e76c8&chksm=83e8d58cb49f5c9aec14d8e12d02053feb00c11c194488f6acb3b745f11b7a31fa8da63ddd8e&scene=21#wechat_redirect)
+- *   [超融合数据中心网络解决方案](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736883&idx=1&sn=dd67c7d2321257ad5974bf7fdf6709a6&chksm=83e8ce92b49f478496d13ef801db639c04099921711c827047de948539321c865443d9010f70&scene=21#wechat_redirect)  
+-     [](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744376&idx=1&sn=7226a58dbf2d11b205decf63c0463be3&chksm=83e8e059b49f694fecbb7d6df9bf9828d4e1d700ee2d3af0658cb79eb57d30460a214843bca3&scene=21#wechat_redirect)  
+- 更新提醒：“[**存储系统基础知识全解（终极版）**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”和“[**服务器基础知识全解(终极版)**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740144&idx=1&sn=8ab61c5124467332fed5f808ab18850c&chksm=83e8d3d1b49f5ac70927726b4c2e0f63a16204ec74ba056669b2425e02fea83793ffd10ca6d8&scene=21#wechat_redirect)”已经更新发布，还没有获取的读者，请在点击“原文链接”在微店留言获取（PDF阅读版本）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)

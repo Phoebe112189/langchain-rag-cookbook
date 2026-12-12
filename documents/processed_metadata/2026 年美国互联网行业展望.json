@@ -1,0 +1,163 @@
+{
+    "company_focus": "J.P. Morgan Securities LLC",
+    "entities": [
+        {
+            "name": "Alphabet",
+            "type": "Company"
+        },
+        {
+            "name": "Amazon",
+            "type": "Company"
+        },
+        {
+            "name": "DoorDash",
+            "type": "Company"
+        },
+        {
+            "name": "Spotify",
+            "type": "Company"
+        },
+        {
+            "name": "Meta",
+            "type": "Company"
+        },
+        {
+            "name": "Waymo",
+            "type": "Company"
+        },
+        {
+            "name": "Netflix",
+            "type": "Company"
+        },
+        {
+            "name": "Uber",
+            "type": "Company"
+        },
+        {
+            "name": "Google Search Revenue",
+            "type": "Metric"
+        },
+        {
+            "name": "AWS Net Sales",
+            "type": "Metric"
+        },
+        {
+            "name": "S&P 500 Index",
+            "type": "Macro"
+        },
+        {
+            "name": "US Internet Sector",
+            "type": "Sector"
+        },
+        {
+            "name": "AI Supercycle",
+            "type": "Macro"
+        },
+        {
+            "name": "Doug Anmuth",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Alphabet",
+            "target": "Price Target",
+            "type": "Forecast",
+            "properties": {
+                "year": "2026-E",
+                "value": "$385",
+                "logic": "AI领导力、全栈实力及Google Cloud需求加速驱动增长"
+            }
+        },
+        {
+            "source": "Amazon",
+            "target": "Price Target",
+            "type": "Forecast",
+            "properties": {
+                "year": "2026-E",
+                "value": "$305",
+                "logic": "AWS增长加速、AI利润贡献及FCF翻倍预期"
+            }
+        },
+        {
+            "source": "DoorDash",
+            "target": "Price Target",
+            "type": "Forecast",
+            "properties": {
+                "year": "2026-E",
+                "value": "$300",
+                "logic": "核心市场强劲、新垂直领域单位经济效益改善及广告变现空间"
+            }
+        },
+        {
+            "source": "Spotify",
+            "target": "Price Target",
+            "type": "Forecast",
+            "properties": {
+                "year": "2026-E",
+                "value": "$805",
+                "logic": "产品执行力支撑订阅用户增长及价格上涨驱动营收"
+            }
+        },
+        {
+            "source": "Alphabet",
+            "target": "Google Cloud Revenue",
+            "type": "Expectation",
+            "properties": {
+                "year": "2026-E",
+                "value": "+45% FXN Y/Y",
+                "logic": "生成式AI需求驱动云服务需求爆发式增长"
+            }
+        },
+        {
+            "source": "Amazon",
+            "target": "AWS Net Sales",
+            "type": "Expectation",
+            "properties": {
+                "year": "2026-E",
+                "value": "$158B",
+                "logic": "AI工作负载迁移及Project Rainier项目贡献"
+            }
+        },
+        {
+            "source": "Waymo",
+            "target": "Weekly Trips",
+            "type": "Forecast",
+            "properties": {
+                "year": "2026-Q4",
+                "value": "1M trips/week",
+                "logic": "2026年扩展至20个新城市，商业化进程加速"
+            }
+        },
+        {
+            "source": "S&P 500 Index",
+            "target": "Price Target",
+            "type": "Forecast",
+            "properties": {
+                "year": "2026-E",
+                "value": "7,500",
+                "logic": "具韧性的美国经济、AI超级周期及13%-15%的盈利增长"
+            }
+        },
+        {
+            "source": "J.P. Morgan Global Economists",
+            "target": "Recession Risk",
+            "type": "Macro_Forecast",
+            "properties": {
+                "year": "2026-E",
+                "value": "35%",
+                "logic": "劳动力市场压力及通胀持续背景下的宏观风险评估"
+            }
+        },
+        {
+            "source": "Meta",
+            "target": "Capital Expenditure",
+            "type": "Trend",
+            "properties": {
+                "year": "2026-E",
+                "value": "Significant Growth",
+                "logic": "大规模投入AI基础设施及Llama模型开发"
+            }
+        }
+    ]
+}

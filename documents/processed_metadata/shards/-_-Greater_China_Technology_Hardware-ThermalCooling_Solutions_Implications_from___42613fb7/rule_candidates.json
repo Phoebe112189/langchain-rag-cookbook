@@ -1,0 +1,119 @@
+{
+  "status": "ok",
+  "doc_id": "725bbe78022a",
+  "content_hash": "725bbe78022ac35a463808222b75f1982a617c1e20f3ca35208729bb67897e72",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology/0195682d-a7a4-4e53-80dd-b9ddbe333eb3_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Greater China Technology Hardware | Asia Pacific Thermal/Cooling Solutions - Implications from Microfluidics Technology",
+  "subtitle": "Key Takeaways",
+  "language": "en",
+  "publish_date_raw": "September 24, 2025 01:23 AM GMT",
+  "publish_date_iso": "2025-09-24T01:23:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1758676980,
+  "ingest_time": 1771152010,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 11,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 131,
+      "list": 10,
+      "header": 35,
+      "page_number": 10,
+      "footer": 5,
+      "table": 6,
+      "image": 4
+    },
+    "table_count": 6,
+    "image_count": 4,
+    "text_count": 131,
+    "list_count": 10
+  },
+  "tickers": [
+    "LH",
+    "MS",
+    "MSFT",
+    "TEL",
+    "TFC"
+  ],
+  "primary_ticker": "TEL",
+  "causal_signals": [
+    "cost",
+    "tco",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "MSCI"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

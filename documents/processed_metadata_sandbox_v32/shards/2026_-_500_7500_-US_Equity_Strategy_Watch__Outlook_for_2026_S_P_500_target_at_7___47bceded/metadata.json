@@ -1,0 +1,1775 @@
+{
+  "status": "ok",
+  "doc_id": "cb46e2bc93c6",
+  "content_hash": "cb46e2bc93c6f4dbc3e863b7d79c9f28fa8a7aeba4072219f2bcb098022fc035",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国股票策略观察_2026 展望-标普 500 目标位 7500 点-US Equity Strategy Watch_ Outlook for 2026 – S&P 500 target at 7,500",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国股票策略观察_2026 展望-标普 500 目标位 7500 点-US Equity Strategy Watch_ Outlook for 2026 – S&P 500 target at 7,500/美国股票策略观察_2026 展望-标普 500 目标位 7500 点-US Equity Strategy Watch_ Outlook for 2026 – S&P 500 target at 7,500.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国股票策略观察_2026 展望-标普 500 目标位 7500 点-US Equity Strategy Watch_ Outlook for 2026 – S&P 500 target at 7,500/美国股票策略观察_2026 展望-标普 500 目标位 7500 点-US Equity Strategy Watch_ Outlook for 2026 – S&P 500 target at 7,500+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国股票策略观察_2026 展望-标普 500 目标位 7500 点-US Equity Strategy Watch_ Outlook for 2026 – S&P 500 target at 7,500/美国股票策略观察_2026 展望-标普 500 目标位 7500 点-US Equity Strategy Watch_ Outlook for 2026 – S&P 500 target at 7,500+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国股票策略观察_2026 展望-标普 500 目标位 7500 点-US Equity Strategy Watch_ Outlook for 2026 – S&P 500 target at 7,500/e415351c-71eb-4cef-a8ee-2f735fe2e75f_model.json"
+  },
+  "source": "HSBC",
+  "source_full_name": "HSBC",
+  "source_account": "HSBC",
+  "title": "US Equity Strategy Watch",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [
+    "nickole.inui@hsbc.com",
+    "alastair.pinder@us.hsbc.com",
+    "matt.borchetta@us.hsbc.com"
+  ],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "24 November 2025",
+  "publish_date_iso": "2025-11-24T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1763942400,
+  "ingest_time": 1772561497,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 12,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 93,
+      "list": 4,
+      "header": 56,
+      "footer": 7,
+      "image": 20,
+      "page_number": 11,
+      "page_footnote": 2,
+      "table": 4
+    },
+    "table_count": 4,
+    "image_count": 20,
+    "text_count": 93,
+    "list_count": 4
+  },
+  "tickers": [
+    "AMP",
+    "AMZN",
+    "AVGO",
+    "FDS",
+    "LH",
+    "MCD",
+    "META",
+    "MSFT",
+    "WYNN"
+  ],
+  "primary_ticker": "META",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "yield",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_002_cc5c6e88",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TGT",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Outlook for 2026 - S&P 500 target at 7,500",
+      "evidence_span": {
+        "start": 28,
+        "end": 71
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_003_4dbed7c2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TGT",
+      "object": "observed_metric",
+      "value": "-202",
+      "numeric_value": -202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "$\\diamond$  We introduce our end-2026 S&P 500 target of 7,500;",
+      "evidence_span": {
+        "start": 74,
+        "end": 136
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_a0a0d701",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "META",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "implying another year of double-digit gains overall",
+      "evidence_span": {
+        "start": 136,
+        "end": 191
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "implying another year of double-digit gains overall",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_005_ef45d37f",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "META",
+      "object": "forecast",
+      "value": "$12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "$\\diamond$  Our  $12 \\%$ EPS growth forecast is supported by macro stability in some easing of policy uncertainty, and an AI investment boom",
+      "evidence_span": {
+        "start": 191,
+        "end": 334
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.2229,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "an AI investment boom",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8683,
+        "final": 0.8683
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_f502b66a",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "META",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "$\\diamond$  For 2026, we see a two-speed economy, with AI strength on the one hand and a tentative US consumer on the other",
+      "evidence_span": {
+        "start": 334,
+        "end": 458
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1514,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "$\\diamond$  For 2026, we see a two-speed economy, with AI strength on the one hand",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_b86eb86c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "META",
+      "object": "pe",
+      "value": "-202",
+      "numeric_value": -202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We introduce our end-2026 S&P 500 target of 7,500, suggesting another year of double-digit gains mirroring the late 1990s equity boom. Back then, like today, tech is leading, return concentration is high, and a new technology is promising to be transformational. We expect equities to remain supported by the AI-led cape",
+      "evidence_span": {
+        "start": 459,
+        "end": 779
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "tech",
+        "target"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1425,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "a new technology is promising to be transformational. We expect equities to remain supported by the AI-led cape",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8188,
+        "calibrated": 0.806,
+        "final": 0.806
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_79a252ae",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "ARE",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "x boom. Our colleagues have weighed in on the question: Are we in a bubble?",
+      "evidence_span": {
+        "start": 779,
+        "end": 854
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_009_5a53ee4d",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "META",
+      "object": "observed_metric",
+      "value": "10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "(Multi-Asset Bulletin, 10 Nov, Global Equity Strategy, 30 Oct). Bubble or not – history shows that rallies can last for quite some time (3-5 years in the dot com/housing boom), so we see more to come and recommend a broadening of the AI trade.",
+      "evidence_span": {
+        "start": 854,
+        "end": 1099
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.205,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "recommend a broadening of the AI trade.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8583,
+        "final": 0.8583
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_fae74105",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "META",
+      "object": "inflation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "While the AI investment boom should support the economy, we see a more unsteady consumer. Inflation remains sticky, the labor market is wobbly, and policy changes skew more favorably to higher-end consumption. A continued squeeze on the consumer keeps us selective in the space. We expect sectors to continue to feel the",
+      "evidence_span": {
+        "start": 1100,
+        "end": 1420
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1356,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "While the AI investment boom should support the economy, we see a more unsteady consumer. Inflation remains sticky, the labor market is wobbly,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7202,
+        "calibrated": 0.7114,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_011_0efe1030",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "META",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "repercussions of the sharp policy shifts in 2025 related to trade, immigration, and the OBBBA. While trade repercussions should moderate as deals get done and companies cycle through the year's tariff increases, immigration headwinds should persist, impacting consumer demand and labor supply.",
+      "evidence_span": {
+        "start": 1420,
+        "end": 1715
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "the OBBBA. While trade repercussions should moderate as deals get done",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8188,
+        "calibrated": 0.806,
+        "final": 0.806
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_e3dfe293",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "DAY",
+      "object": "policy",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "While 2025 was marked by the policy fallout from Liberation Day tariffs, stricter immigration policy, and overall elevated uncertainty from trade to geopolitics to Fed independence, we expect 2026 to be marked by a two speed economy/market driven by the following themes:",
+      "evidence_span": {
+        "start": 1716,
+        "end": 1988
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "day"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "overall elevated uncertainty from trade to geopolitics to Fed independence, we expect 2026 to be marked by a two speed economy/market driven by the following themes:",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8609,
+        "calibrated": 0.8465,
+        "final": 0.8465
+      },
+      "industry_context": {
+        "ticker": "DAY",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_4ccf0e2c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "META",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "1. AI-led investment boom vs a lagging manufacturing sector: We expect some crowding out of investments in other sectors as AI capex dominates. We recommend a broadening out of the AI trade to adopters and enablers.",
+      "evidence_span": {
+        "start": 1989,
+        "end": 2207
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.12,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "1. AI-led investment boom vs a lagging manufacturing sector: We expect some crowding out of investments in other sectors as AI capex dominates. We recommend a broadening out of the AI trade to adopter",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_a4f304d1",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "META",
+      "object": "policy",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2. Higher income consumer spending vs unsteady low-end consumer: We see this K-shaped consumer theme widening in 2026 as policy shifts skew towards higher-end consumers and the Fed remains on hold. We are selective on consumer stocks focused on high end and share gainers.",
+      "evidence_span": {
+        "start": 2207,
+        "end": 2482
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "low"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "the Fed remains on hold. We are selective on consumer stocks focused on high end",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8379,
+        "calibrated": 0.8244,
+        "final": 0.8244
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_a2410630",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "META",
+      "object": "pe",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "3. Trade policy headwinds moderate vs immigration persist: We expect an earnings and sentiment lift from stocks most hit by trade as deals get done and companies lap higher tariffs;",
+      "evidence_span": {
+        "start": 2482,
+        "end": 2663
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "3. Trade policy headwinds moderate vs immigration persist: We expect an earnings",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_3947f656",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "META",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Nicole Inui*, CFA",
+      "evidence_span": {
+        "start": 2798,
+        "end": 2816
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_018_de39f922",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "META",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Head of Equity Strategy, Americas",
+      "evidence_span": {
+        "start": 2817,
+        "end": 2851
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Head of Equity Strategy, Americas",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_019_1c69c75c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "META",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Bank of ABC'S.A.",
+      "evidence_span": {
+        "start": 2852,
+        "end": 2869
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_020_09173e0e",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "META",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Alastair Pinder, CFA",
+      "evidence_span": {
+        "start": 2872,
+        "end": 2893
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Alastair Pinder, CFA",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_021_d97654a4",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "META",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Head EM and Global Equity Strategist",
+      "evidence_span": {
+        "start": 2894,
+        "end": 2931
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Global Equity Strategist",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_022_736460be",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "META",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "HSBC Securities (USA) Inc.",
+      "evidence_span": {
+        "start": 2932,
+        "end": 2959
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2025-11-24T00:00:00+00:00",
+        "observation_time": 1763942400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "think autos, durables. Headwinds on demand from lower immigration should persist, reinforcing our conservative view on the consumer.",
+      "evidence_span": {
+        "start": 2663,
+        "end": 2797
+      },
+      "section_path": "US Equity Strategy Watch",
+      "section_heading": "US Equity Strategy Watch",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 3,
+      "EVIDENCE_ONLY_FACT": 8,
+      "FORECAST_FACT": 1,
+      "VALUATION_FACT": 5,
+      "MACRO_POLICY_FACT": 3
+    },
+    "avg_fact_confidence": 0.674,
+    "high_confidence_count": 2,
+    "medium_confidence_count": 9,
+    "low_confidence_count": 9,
+    "observation_count": 1,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 9,
+    "fact_candidate_count": 317,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 6,
+    "shadow_scored_observation_count": 1,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 8,
+      "RATE_PATH": 4,
+      "INFLATION_EXPECTATION": 1,
+      "CAPEX_ALLOCATION": 1
+    },
+    "section_index_count": 5,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 35,
+      "pattern_counts": {
+        "analyst_identity": 10,
+        "email": 10,
+        "phone": 13,
+        "disclaimer": 3
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "US Equity Strategy Watch",
+    "subtitle": null,
+    "source": "HSBC",
+    "source_full_name": "HSBC",
+    "publish_date_iso": "2025-11-24T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1763942400,
+    "analyst_names": [],
+    "analyst_emails": [
+      "nickole.inui@hsbc.com",
+      "alastair.pinder@us.hsbc.com",
+      "matt.borchetta@us.hsbc.com"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

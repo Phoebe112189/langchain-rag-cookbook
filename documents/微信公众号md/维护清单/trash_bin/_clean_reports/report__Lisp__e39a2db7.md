@@ -1,0 +1,105 @@
+# 删除报告：为什么Lisp语言如此先进_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/为什么Lisp语言如此先进_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__Lisp__e39a2db7.md
+
+## 统计
+- 原始行数: 229
+- 正则后行数: 224
+- 最终行数: 224
+- 正则删除行数(估算): 43
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 43
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qlogo.cn/mmbiz_jpg/XIF3DGOewhIBjp0mp9XOGXorhNRfeicPw6WVgdnMODrkmnEtz1gCGDbYf2D8kSJQfARZMEKcIGZNaiclNbv3FLUw/0?wx_fmt=jpeg)
+- [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 作者：Paul Graham  
+- > 　　(defun foo (n)  
+- > 　　def foo (n)  
+- > 　　sub foo {  
+- > 　　　　my ($n) = @\_;  
+- > 　　　　sub {$n += shift}  
+- > 　　foo: n  
+- > 　　　　|s|  
+- > 　　　　s := n.  
+- > 　　function foo (n) {  
+- > 　　　　return function (i) {  
+- > 　　def foo (n):  
+- > 　　　　s = \[n\]  
+- > 　　　　def bar (i):  
+- > 　　　　　　s\[0\] += i  
+- > 　　　　　　return s\[0\]  
+- > 　　def foo (n):  
+- > 　　def foo (n):  
+- > 　　def foo (n):  
+- > 　　　　class acc:  
+- > 　　　　　　def \_ \_init\_ \_ (self, s):  
+- > 　　　　　　　　self.s = s  
+- > 　　　　　　def inc (self, i):  
+- > 　　　　　　　　self.s += i  
+- > 　　　　　　　　return self.s  
+- > 　　class foo:  
+- > 　　　　def \_ \_init\_ \_ (self, n):  
+- > 　　　　　　self.n = n  
+- > 　　　　def \_ \_call\_ \_ (self, i):  
+- > 　　　　　　self.n += i  
+- > 　　public interface Inttoint {  
+- > 　　　　public int call (int i);  
+- > 
+- > 　　public static Inttoint foo (final int n) {  
+- > 　　　　return new Inttoint () {  
+- > 　　　　int s = n;  
+- > 　　　　public int call (int i) {  
+- > 　　　　s = s + i;  
+- > 　　　　return s;  
+- > 　　　　}};  
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qlogo.cn/mmbiz_jpg/XIF3DGOewhIBjp0mp9XOGXorhNRfeicPw6WVgdnMODrkmnEtz1gCGDbYf2D8kSJQfARZMEKcIGZNaiclNbv3FLUw/0?wx_fmt=jpeg)
+- [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 作者：Paul Graham  
+- > 　　(defun foo (n)  
+- > 　　def foo (n)  
+- > 　　sub foo {  
+- > 　　　　my ($n) = @\_;  
+- > 　　　　sub {$n += shift}  
+- > 　　foo: n  
+- > 　　　　|s|  
+- > 　　　　s := n.  
+- > 　　function foo (n) {  
+- > 　　　　return function (i) {  
+- > 　　def foo (n):  
+- > 　　　　s = \[n\]  
+- > 　　　　def bar (i):  
+- > 　　　　　　s\[0\] += i  
+- > 　　　　　　return s\[0\]  
+- > 　　def foo (n):  
+- > 　　def foo (n):  
+- > 　　def foo (n):  
+- > 　　　　class acc:  
+- > 　　　　　　def \_ \_init\_ \_ (self, s):  
+- > 　　　　　　　　self.s = s  
+- > 　　　　　　def inc (self, i):  
+- > 　　　　　　　　self.s += i  
+- > 　　　　　　　　return self.s  
+- > 　　class foo:  
+- > 　　　　def \_ \_init\_ \_ (self, n):  
+- > 　　　　　　self.n = n  
+- > 　　　　def \_ \_call\_ \_ (self, i):  
+- > 　　　　　　self.n += i  
+- > 　　public interface Inttoint {  
+- > 　　　　public int call (int i);  
+- > 
+- > 　　public static Inttoint foo (final int n) {  
+- > 　　　　return new Inttoint () {  
+- > 　　　　int s = n;  
+- > 　　　　public int call (int i) {  
+- > 　　　　s = s + i;  
+- > 　　　　return s;  
+- > 　　　　}};  

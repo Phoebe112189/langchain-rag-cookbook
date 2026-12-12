@@ -1,0 +1,1591 @@
+{
+  "status": "ok",
+  "doc_id": "43df13eb134e",
+  "doc_id_v2": "fc0564c74ccf6a9e8191",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "43df13eb134e9ea62ca89e890904fd6f2ea5839c7eb98753c4d6460037fdd04d",
+  "source_path_canonical": "documents/研报/ah股/阳光电源_电话会议核心要点/阳光电源_电话会议核心要点.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/阳光电源_电话会议核心要点",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/阳光电源_电话会议核心要点/阳光电源_电话会议核心要点.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/阳光电源_电话会议核心要点/阳光电源_电话会议核心要点+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/阳光电源_电话会议核心要点/阳光电源_电话会议核心要点+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/阳光电源_电话会议核心要点/a44b07ee-8120-4d10-a2d3-95e3e035ba5a_model.json"
+  },
+  "source": "UBS",
+  "source_full_name": "UBS",
+  "source_account": "UBS",
+  "title": "First Read: Sungrow Power Supply",
+  "subtitle": "Key takeaways from call with Sungrow",
+  "analyst_names": [
+    "LSEG Eikon"
+  ],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "05 Nov 2025",
+  "publish_date_iso": "2025-11-05T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1762300800,
+  "ingest_time": 1776854887,
+  "doc_type": "Conference Notes",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 13,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 119,
+      "table": 9,
+      "header": 18,
+      "footer": 25,
+      "image": 4
+    },
+    "table_count": 9,
+    "image_count": 4,
+    "text_count": 119,
+    "list_count": 0
+  },
+  "tickers": [
+    "AVGO",
+    "ESS",
+    "PFE"
+  ],
+  "primary_ticker": "PFE",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "tco",
+    "yield",
+    "capacity",
+    "performance",
+    "better",
+    "worse",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_005_8fbf5924",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "PFE",
+      "object": "pe",
+      "value": "50",
+      "numeric_value": 50.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We hosted a post-result investor call with Sungrow management. Mgmt expect resilient US BESS demand at around 50GWh in 2026. For 2026-27, mgmt expect US BESS demand could be well supported by the substantial amount of projects that started construction by end-25 to avoid PFE (prohibited foreign entity) constraint. The",
+      "evidence_span": {
+        "start": 136,
+        "end": 456
+      },
+      "section_path": "Strong US BESS demand expected to persist into 2026-27",
+      "section_heading": "Strong US BESS demand expected to persist into 2026-27",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "pfe",
+        "well"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "We hosted a post-result investor call with Sungrow management. Mgmt expect resilient US BESS demand at around 50GWh in 2026. For 2026-27, mgmt expect US BESS demand could be well supported by the subs",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8112,
+        "calibrated": 0.7988,
+        "final": 0.7988
+      },
+      "industry_context": {
+        "ticker": "PFE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_276b5fbe",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "PFE",
+      "object": "supply_chain",
+      "value": "0.5b",
+      "numeric_value": 0.5,
+      "unit": "b",
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "company is actively partnering with global battery suppliers, to prepare for the non-PFE requirement. On tariff, the tariff for existing orders will be shared between the company and customers, which could incur around Rmb0.5bn earnings impact for 2025. For new orders, the company will try to pass-through the tariff im",
+      "evidence_span": {
+        "start": 456,
+        "end": 776
+      },
+      "section_path": "Strong US BESS demand expected to persist into 2026-27",
+      "section_heading": "Strong US BESS demand expected to persist into 2026-27",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "pfe"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.0435,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "customers, which could incur around Rmb0.5bn earnings impact for 2025. For new orders, the company will try to pass-through the tariff im",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7958,
+        "calibrated": 0.784,
+        "final": 0.784
+      },
+      "industry_context": {
+        "ticker": "PFE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_757db30b",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": "ARE",
+      "object": "causal_claim",
+      "value": "200",
+      "numeric_value": 200.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Mgmt foresees  $>200\\mathrm{GWh}$  BESS incremental demand driven by AIDC in 2025-30E. There are mainly two functions for BESS attached with AIDC: 1) Providing backup power, addressing load volatilities, and improving power quality within data center. This is normally with  $50\\%$  attachment rate with 2 hours duration",
+      "evidence_span": {
+        "start": 1003,
+        "end": 1323
+      },
+      "section_path": "AIDC become critical growth driver for BESS",
+      "section_heading": "AIDC become critical growth driver for BESS",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1467,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "improving power quality within data center. This is normally with  $50\\%$  attachment rate with 2 hours duration",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7958,
+        "calibrated": 0.784,
+        "final": 0.784
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_dcad0bab",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "FAST",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ". 2) For grid power supply to fill the power supply gap, which is normally attached with solar. This usually requires longer duration at  $>4$  hours. Mgmt noted that AIDC-driven BESS growth could benefit from permit approval fast-track while traditional BESS will require around 5-year waiting period.",
+      "evidence_span": {
+        "start": 1323,
+        "end": 1626
+      },
+      "section_path": "AIDC become critical growth driver for BESS",
+      "section_heading": "AIDC become critical growth driver for BESS",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "fast"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": ". 2) For grid power supply to fill the power supply gap, which is normally attached with solar. This usually requires longer duration at  $>4$  hours. Mgmt noted that AIDC-driven BESS growth could ben",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7922,
+        "calibrated": 0.7805,
+        "final": 0.7805
+      },
+      "industry_context": {
+        "ticker": "FAST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_990d2009",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "PFE",
+      "object": "pe",
+      "value": "$50",
+      "numeric_value": 50.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "In addition, mgmt expect strong growth in ex-US BESS demand. Notably, mgmt expect  $50\\%$  growth from Europe,  $50 - 100\\%$  growth from APAC, and  $>60\\%$  growth from Middle East and Africa market. Despite relatively flattish demand for residential BESS, mgmt expect global C&I (commercial&Industrial) storage demand",
+      "evidence_span": {
+        "start": 1660,
+        "end": 1980
+      },
+      "section_path": "Robust growth in ex-US market",
+      "section_heading": "Robust growth in ex-US market",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7922,
+        "calibrated": 0.7805,
+        "final": 0.7805
+      },
+      "industry_context": {
+        "ticker": "PFE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_de8a4e33",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "PFE",
+      "object": "pe",
+      "value": "20",
+      "numeric_value": 20.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "could triple from 20GWh in 2025 to 60GWh in 2060, mainly driven by dynamic electricity price. The company could generate over  $40\\%$  GPM for high-end markets (such as Europe and Australia) while  $< 10\\%$  GPM for China shipment. Despite of the promising demand outlook for China market, the company remains cautious o",
+      "evidence_span": {
+        "start": 1980,
+        "end": 2300
+      },
+      "section_path": "Robust growth in ex-US market",
+      "section_heading": "Robust growth in ex-US market",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "could triple from 20GWh in 2025 to 60GWh in 2060, mainly driven by dynamic electricity price. The company could generate over  $40\\%$  GPM for high-end markets (such as Europe",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8112,
+        "calibrated": 0.7988,
+        "final": 0.7988
+      },
+      "industry_context": {
+        "ticker": "PFE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_f37ba8b0",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": "LOW",
+      "object": "causal_claim",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as causal claim based on explicit driver/causality wording.",
+      "evidence_text": "n scaling up its shipment in China due to the low margin.",
+      "evidence_span": {
+        "start": 2300,
+        "end": 2358
+      },
+      "section_path": "Robust growth in ex-US market",
+      "section_heading": "Robust growth in ex-US market",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "low"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7157,
+        "calibrated": 0.707,
+        "final": 0.707
+      },
+      "industry_context": {
+        "ticker": "LOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_4ba5c240",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "WELL",
+      "object": "valuation",
+      "value": "20x",
+      "numeric_value": 20.0,
+      "unit": "x",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Despite the rally, we think Sungrow's current valuation of 20x 26E PE remains undemanding. Considering the strong US BESS demand and its strategic layout by partnering with global battery suppliers, we believe Sungrow remains well positioned to capture the strong BESS demand.",
+      "evidence_span": {
+        "start": 2397,
+        "end": 2674
+      },
+      "section_path": "Valuation: Maintain Buy on Sungrow",
+      "section_heading": "Valuation: Maintain Buy on Sungrow",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "well"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Despite the rally, we think Sungrow's current valuation of 20x 26E PE remains undemanding. Considering the strong US BESS demand",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8393,
+        "calibrated": 0.8257,
+        "final": 0.8257
+      },
+      "industry_context": {
+        "ticker": "WELL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_5c98d8b9",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "PFE",
+      "object": "observed_metric",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "12-month rating",
+      "evidence_span": {
+        "start": 2695,
+        "end": 2711
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7503,
+        "calibrated": 0.7402,
+        "final": 0.7402
+      },
+      "industry_context": {
+        "ticker": "PFE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_389ac66c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TGT",
+      "object": "valuation",
+      "value": "12m",
+      "numeric_value": 12.0,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "12m price target",
+      "evidence_span": {
+        "start": 2717,
+        "end": 2734
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7503,
+        "calibrated": 0.7402,
+        "final": 0.7402
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_87b41e49",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "PFE",
+      "object": "observed_metric",
+      "value": "05",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Price (05 Nov 2025)",
+      "evidence_span": {
+        "start": 2746,
+        "end": 2766
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7503,
+        "calibrated": 0.7402,
+        "final": 0.7402
+      },
+      "industry_context": {
+        "ticker": "PFE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_7ed9d80b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "PFE",
+      "object": "observed_metric",
+      "value": "300",
+      "numeric_value": 300.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "RIC:300274.SZBBG:300274CS",
+      "evidence_span": {
+        "start": 2778,
+        "end": 2804
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7503,
+        "calibrated": 0.7402,
+        "final": 0.7402
+      },
+      "industry_context": {
+        "ticker": "PFE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_eeed515d",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "KEY",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Trading data and key metrics",
+      "evidence_span": {
+        "start": 2805,
+        "end": 2834
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "key"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4576,
+        "calibrated": 0.4593,
+        "final": 0.4593
+      },
+      "industry_context": {
+        "ticker": "KEY",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_023_81131d46",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "PFE",
+      "object": "observed_metric",
+      "value": "52",
+      "numeric_value": 52.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>52-wk range</td><td>Rmb200.50-55.70</td></tr><tr><td>Market cap.</td><td>Rmb416b/US$58.3b</td></tr><tr><td>Shares o/s</td><td>2,073m (ORDA)</td></tr><tr><td>Free float</td><td>100%</td></tr><tr><td>Avg. daily volume (&#x27;",
+      "evidence_span": {
+        "start": 2835,
+        "end": 3073
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "<table><tr><td>52-wk range</td><td>Rmb200.50-55.70</td></tr><tr><td>Market cap.</td><td>Rmb416b/US$58.3b</td></tr><tr><td>Shares o/s</td><td>2,073m (ORDA)</td></tr><tr><td>Free float</td><td>100%</td>",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7922,
+        "calibrated": 0.7805,
+        "final": 0.7805
+      },
+      "industry_context": {
+        "ticker": "PFE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_fef25571",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "PFE",
+      "object": "observed_metric",
+      "value": "000",
+      "numeric_value": 0.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "000)</td><td>96,618</td></tr><tr><td>Avg. daily value (m)</td><td>Rmb13,077.4</td></tr><tr><td>Common s/h equity (12/25E)</td><td>Rmb50.6b</td></tr><tr><td>P/BV (12/25E)</td><td>8.2x</td></tr><tr><td>Net debt to EBITDA (12/25E)</td><td>NM</td></tr></table>",
+      "evidence_span": {
+        "start": 3073,
+        "end": 3330
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "000)</td><td>96,618</td></tr><tr><td>Avg. daily value (m)</td><td>Rmb13,077.4</td></tr><tr><td>Common s/h equity (12/25E)</td><td>Rmb50.6b</td></tr><tr><td>P/BV (12/25E)</td><td>8.2x</td></tr><tr><td>",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7922,
+        "calibrated": 0.7805,
+        "final": 0.7805
+      },
+      "industry_context": {
+        "ticker": "PFE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_e4b26d15",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "PFE",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "EPS (UBS, diluted) (Rmb)",
+      "evidence_span": {
+        "start": 3331,
+        "end": 3356
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4576,
+        "calibrated": 0.4593,
+        "final": 0.4593
+      },
+      "industry_context": {
+        "ticker": "PFE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_026_c4d2e2fe",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "PFE",
+      "object": "observed_metric",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td></td><td>UBS</td><td>Cons.</td></tr><tr><td>12/25E</td><td>7.66</td><td>6.95</td></tr><tr><td>12/26E</td><td>9.84</td><td>7.96</td></tr><tr><td>12/27E</td><td>10.98</td><td>8.91</td></tr></table>",
+      "evidence_span": {
+        "start": 3357,
+        "end": 3568
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7922,
+        "calibrated": 0.7805,
+        "final": 0.7805
+      },
+      "industry_context": {
+        "ticker": "PFE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_74bd7e46",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "PFE",
+      "object": "observed_metric",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Highlights (Rmbm)</td><td>12/22</td><td>12/23</td><td>12/24</td><td>12/25E</td><td>12/26E</td><td>12/27E</td><td>12/28E</td><td>12/29E</td></tr><tr><td>Revenues</td><td>40,257</td><td>72,251</td><td>77,857</td><td>98,551</td><td>125,280</td><td>151,861</td><td>176,780</td><td>200,739</td></tr><tr><td>EBI",
+      "evidence_span": {
+        "start": 3590,
+        "end": 3910
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7922,
+        "calibrated": 0.7805,
+        "final": 0.7805
+      },
+      "industry_context": {
+        "ticker": "PFE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_28a27ed1",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "PFE",
+      "object": "observed_metric",
+      "value": "3,404",
+      "numeric_value": 3404.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "T (UBS)</td><td>3,404</td><td>11,129</td><td>13,069</td><td>18,858</td><td>24,168</td><td>26,776</td><td>30,321</td><td>33,320</td></tr><tr><td>Net earnings (UBS)</td><td>3,593</td><td>9,440</td><td>11,036</td><td>15,878</td><td>20,400</td><td>22,769</td><td>25,894</td><td>28,602</td></tr><tr><td>EPS (UBS, diluted) (Rm",
+      "evidence_span": {
+        "start": 3910,
+        "end": 4230
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.0238,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "T (UBS)</td><td>3,404</td><td>11,129</td><td>13,069</td><td>18,858</td><td>24,168</td><td>26,776</td><td>30,321</td><td>33,320</td></tr><tr><td>Net earnings (UBS)</td><td>3,593</td><td>9,440</td><td>1",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7922,
+        "calibrated": 0.7805,
+        "final": 0.7805
+      },
+      "industry_context": {
+        "ticker": "PFE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_10db8e9e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "PFE",
+      "object": "observed_metric",
+      "value": "1.73",
+      "numeric_value": 1.73,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "b)</td><td>1.73</td><td>4.54</td><td>5.32</td><td>7.66</td><td>9.84</td><td>10.98</td><td>12.49</td><td>13.80</td></tr><tr><td>DPS (net) (Rmb)</td><td>0.16</td><td>0.68</td><td>1.07</td><td>1.53</td><td>1.97</td><td>2.20</td><td>2.50</td><td>2.76</td></tr><tr><td>Net (debt) / cash</td><td>3,408</td><td>7,952</td><td>6,",
+      "evidence_span": {
+        "start": 4230,
+        "end": 4550
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2025-11-05T00:00:00+00:00",
+        "observation_time": 1762300800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7922,
+        "calibrated": 0.7805,
+        "final": 0.7805
+      },
+      "industry_context": {
+        "ticker": "PFE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "pacts. Company believe its competitive edge lies in outstanding quality and technology, customized product and service, as well as competitive price compared with US competitors.",
+      "evidence_span": {
+        "start": 776,
+        "end": 955
+      },
+      "section_path": "Strong US BESS demand expected to persist into 2026-27",
+      "section_heading": "Strong US BESS demand expected to persist into 2026-27",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 6,
+      "SUPPLY_CHAIN_FACT": 1,
+      "CAUSAL_CLAIM_FACT": 2,
+      "OBSERVED_METRIC_FACT": 9,
+      "EVIDENCE_ONLY_FACT": 2
+    },
+    "avg_fact_confidence": 0.7411,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 18,
+    "low_confidence_count": 2,
+    "observation_count": 1,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 2,
+    "fact_candidate_count": 266,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 1,
+    "shadow_scored_observation_count": 1,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 6,
+      "EARNINGS_EXPECTATION": 2,
+      "RATE_PATH": 1
+    },
+    "section_index_count": 11,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 19,
+      "pattern_counts": {
+        "analyst_identity": 10,
+        "phone": 6,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 2,
+        "email": 2,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 1,
+        "disclaimer": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "First Read: Sungrow Power Supply",
+    "subtitle": "Key takeaways from call with Sungrow",
+    "source": "UBS",
+    "source_full_name": "UBS",
+    "publish_date_iso": "2025-11-05T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1762300800,
+    "analyst_names": [
+      "LSEG Eikon"
+    ],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [],
+    "score": 1.0
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

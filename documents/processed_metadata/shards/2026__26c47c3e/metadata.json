@@ -1,0 +1,1732 @@
+{
+  "status": "ok",
+  "doc_id": "5a2721cd7e66",
+  "doc_id_v2": "4d6d13669cd29f8ce32b",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "5a2721cd7e66a42f5411ebb3dcc9de31d24df7cafeec95bfeb0a2fc15200e4e9",
+  "source_path_canonical": "documents/研报/甲骨文:2026 年第三季度初步解读/甲骨文:2026 年第三季度初步解读.md",
+  "source_folder": "documents/研报/甲骨文：2026 年第三季度初步解读",
+  "source_files": {
+    "md": "documents/研报/甲骨文：2026 年第三季度初步解读/甲骨文：2026 年第三季度初步解读.md",
+    "content_list": "documents/研报/甲骨文：2026 年第三季度初步解读/甲骨文：2026 年第三季度初步解读+内容列表.json",
+    "layout": "documents/研报/甲骨文：2026 年第三季度初步解读/甲骨文：2026 年第三季度初步解读+布局.json",
+    "model": "documents/研报/甲骨文：2026 年第三季度初步解读/feab6c74-bb6e-4c3b-ad9e-c33ee5991477_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Oracle Corp. (ORCL): 3Q26 First Take: Key Quarterly Results:",
+  "subtitle": null,
+  "analyst_names": [
+    "Financial Returns"
+  ],
+  "analyst_emails": [
+    "gabriela.borges@gs.com",
+    "maura.hager@gs.com",
+    "noah.x.naparst@gs.com"
+  ],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "9 Mar 2026",
+  "publish_date_iso": "2026-03-09T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1773014400,
+  "ingest_time": 1774436468,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 8,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 83,
+      "list": 2,
+      "header": 25,
+      "footer": 8,
+      "table": 4,
+      "page_number": 7,
+      "image": 1
+    },
+    "table_count": 4,
+    "image_count": 1,
+    "text_count": 83,
+    "list_count": 2
+  },
+  "tickers": [
+    "ADBE",
+    "AKAM",
+    "AMP",
+    "CRM",
+    "CRWD",
+    "DDOG",
+    "FDS",
+    "FTNT",
+    "GS",
+    "INTU",
+    "MAR",
+    "MMM",
+    "MSFT",
+    "ORCL",
+    "PANW",
+    "PLTR",
+    "REG",
+    "SHOP",
+    "WDAY",
+    "ZS"
+  ],
+  "primary_ticker": "ORCL",
+  "causal_signals": [
+    "cost",
+    "yield",
+    "capacity",
+    "performance",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_002_5f6a55cf",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "ORCL",
+      "object": "guidance",
+      "value": "8%",
+      "numeric_value": 8.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Oracle is indicated +8% AH after reporting 3Q26 results, with revenue 2% above the Street, IaaS revenue +84% yoy and SaaS +13% (FactSet). Oracle expects continued acceleration in cloud services growth to 44-48% cc (vs. 41% cc this quarter) and maintained capex guidance of $50bn for FY26;",
+      "evidence_span": {
+        "start": 40,
+        "end": 328
+      },
+      "section_path": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_heading": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "factset",
+        "oracle"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8498,
+        "calibrated": 0.8358,
+        "final": 0.8358
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_003_58c220b3",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "DAY",
+      "object": "pe",
+      "value": "27",
+      "numeric_value": 27.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "it also increased FY27 guidance to$ 90bn (from $89bn prior and $85bn at the time of the Analyst Day in October 2025, and 4% above the Street). We believe the stock reaction is a function of the solid results in cloud services, capex guidance maintained, and upward FY27 revenue revisions;",
+      "evidence_span": {
+        "start": 328,
+        "end": 617
+      },
+      "section_path": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_heading": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "day"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "DAY",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_765dc414",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "ORCL",
+      "object": "forecast",
+      "value": "80%",
+      "numeric_value": 80.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "more broadly, we view >80% yoy growth in IaaS as indicative of momentum in Oracle's capacity buildout ramping more meaningfully. Focus areas into the call:",
+      "evidence_span": {
+        "start": 617,
+        "end": 774
+      },
+      "section_path": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_heading": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "oracle"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_5a66509c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ORCL",
+      "object": "pe",
+      "value": "$25b",
+      "numeric_value": 25.0,
+      "unit": "b",
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Updated comments on longer-term funding plans that Oracle has completed its $25bn multi-tranche bond sale, and $5bn of mandatory convertible preferred stock (and has not yet initiated the ATM equity portion of financing) and the pace of capex beyond FY26.",
+      "evidence_span": {
+        "start": 904,
+        "end": 1163
+      },
+      "section_path": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_heading": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "has",
+        "oracle"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_f1226cd1",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": "ORCL",
+      "object": "causal_claim",
+      "value": "$30b",
+      "numeric_value": 30.0,
+      "unit": "b",
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Further detail around the $30bn of incremental RPO, which Oracle has stated relates to large scale AI contracts where it does not anticipate any incremental funds raised because of upfront customer payments or customers bringing their own chips (BYOC);",
+      "evidence_span": {
+        "start": 1163,
+        "end": 1415
+      },
+      "section_path": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_heading": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "has",
+        "oracle"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7336,
+        "calibrated": 0.7243,
+        "final": 0.7743
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "llm_review": {
+        "verdict": "supported",
+        "confidence_delta": 0.05,
+        "note": "文档明确提及$30bn增量RPO与AI合约相关，因客户预付款或BYOC模式无需额外融资，逻辑因果关系成立",
+        "model": "MiniMax-M2.5",
+        "provider": "scnet"
+      }
+    },
+    {
+      "fact_id": "fact_010_29ba4a40",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ORCL",
+      "object": "observed_metric",
+      "value": "8.9b",
+      "numeric_value": 8.9,
+      "unit": "b",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Cloud services revenue of \\(8.9bn, +1% above the Street, with IaaS and SaaS in line with the Street",
+      "evidence_span": {
+        "start": 1500,
+        "end": 1603
+      },
+      "section_path": "Key Quarterly Results:",
+      "section_heading": "Key Quarterly Results:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_e9b45456",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ORCL",
+      "object": "observed_metric",
+      "value": "$17.2b",
+      "numeric_value": 17.2,
+      "unit": "b",
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Total revenue of $17.2bn, +2% above the Street",
+      "evidence_span": {
+        "start": 1603,
+        "end": 1653
+      },
+      "section_path": "Key Quarterly Results:",
+      "section_heading": "Key Quarterly Results:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_cd40710d",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ORCL",
+      "object": "pe",
+      "value": "$18.6b",
+      "numeric_value": 18.6,
+      "unit": "b",
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Capex of $18.6bn, +33% above the Street, though FY26 guidance remains unchanged",
+      "evidence_span": {
+        "start": 1653,
+        "end": 1733
+      },
+      "section_path": "Key Quarterly Results:",
+      "section_heading": "Key Quarterly Results:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_8b55d8c4",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 1: Results vs. expectations",
+      "evidence_span": {
+        "start": 1870,
+        "end": 1909
+      },
+      "section_path": "Key Quarterly Results:",
+      "section_heading": "Key Quarterly Results:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.01
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "llm_review": {
+        "verdict": "unsupported",
+        "confidence_delta": -0.3,
+        "note": "证据文本仅为表格标题'Exhibit 1: Results vs. expectations'，未包含任何P/E数值；实际P/E值在文档其他部分（26.0/21.5/25.8/15.0），提取完全错误",
+        "model": "MiniMax-M2.5",
+        "provider": "scnet"
+      }
+    },
+    {
+      "fact_id": "fact_019_2c1ec463",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ORCL",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td rowspan=\"2\">$ millions, unless specified</td><td colspan=\"5\">3Q26A</td></tr><tr><td>Actuals</td><td>GSe</td><td>Street</td><td>Actual vs GSe</td><td>Actual vs Street</td></tr><tr><td>SaaS (Back Office Cloud + Other Cloud)</td><td>$4,026</td><td>$3,997</td><td>$4,009</td><td>0.7%</td><td>0.4%</td></tr><tr",
+      "evidence_span": {
+        "start": 1910,
+        "end": 2230
+      },
+      "section_path": "Key Quarterly Results:",
+      "section_heading": "Key Quarterly Results:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_e0165cd1",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "ORCL",
+      "object": "forecast",
+      "value": "13%",
+      "numeric_value": 13.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "><td>%yoy</td><td>13%</td><td>12%</td><td>13%</td><td></td><td></td></tr><tr><td>Infrastructure Cloud (IaaS)</td><td>$4,888</td><td>$4,906</td><td>$4,931</td><td>-0.4%</td><td>-0.9%</td></tr><tr><td>%yoy</td><td>84%</td><td>85%</td><td>86%</td><td></td><td></td></tr><tr><td>Cloud Services</td><td>$8,914</td><td>$8,903<",
+      "evidence_span": {
+        "start": 2230,
+        "end": 2550
+      },
+      "section_path": "Key Quarterly Results:",
+      "section_heading": "Key Quarterly Results:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_773f2ed5",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ORCL",
+      "object": "pe",
+      "value": "$8,867",
+      "numeric_value": 8867.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "/td><td>$8,867</td><td>0.1%</td><td>0.5%</td></tr><tr><td>%yoy</td><td>44%</td><td>43%</td><td>43%</td><td></td><td></td></tr><tr><td>Total Revenue</td><td>$17,190</td><td>$16,985</td><td>$16,922</td><td>1.2%</td><td>1.6%</td></tr><tr><td>% yoy</td><td>22%</td><td>20%</td><td>20%</td><td></td><td></td></tr><tr><td>Oper",
+      "evidence_span": {
+        "start": 2550,
+        "end": 2870
+      },
+      "section_path": "Key Quarterly Results:",
+      "section_heading": "Key Quarterly Results:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_a425b933",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ORCL",
+      "object": "pe",
+      "value": "$7,378",
+      "numeric_value": 7378.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ating Income</td><td>$7,378</td><td>$6,819</td><td>$7,166</td><td>8.2%</td><td>3.0%</td></tr><tr><td>% margin</td><td>43%</td><td>40%</td><td>42%</td><td></td><td></td></tr><tr><td>%yoy</td><td>19%</td><td>10%</td><td>16%</td><td></td><td></td></tr><tr><td>Earnings Per Share</td><td>$1.79</td><td>$1.59</td><td>$1.72</t",
+      "evidence_span": {
+        "start": 2870,
+        "end": 3190
+      },
+      "section_path": "Key Quarterly Results:",
+      "section_heading": "Key Quarterly Results:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_1fc5ba69",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ORCL",
+      "object": "pe",
+      "value": "12.8%",
+      "numeric_value": 12.8,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d><td>12.8%</td><td>4.1%</td></tr><tr><td>%yoy</td><td>22%</td><td>8%</td><td>17%</td><td></td><td></td></tr><tr><td>Capital Expenditures</td><td>$18,635</td><td>$14,655</td><td>$14,030</td><td>27.2%</td><td>32.8%</td></tr><tr><td>% margin</td><td>108%</td><td>86%</td><td>83%</td><td></td><td></td></tr><tr><td>%yoy</td",
+      "evidence_span": {
+        "start": 3190,
+        "end": 3510
+      },
+      "section_path": "Key Quarterly Results:",
+      "section_heading": "Key Quarterly Results:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_4b546576",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "ORCL",
+      "object": "flow",
+      "value": "418%",
+      "numeric_value": 418.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "><td>418%</td><td>350%</td><td>339%</td><td></td><td></td></tr><tr><td>Free Cash Flow</td><td>($11,484)</td><td>($7,010)</td><td>($7,171)</td><td>-63.8%</td><td>-60.1%</td></tr><tr><td>% margin</td><td>-67%</td><td>-41%</td><td>-42%</td><td></td><td></td></tr></table>",
+      "evidence_span": {
+        "start": 3510,
+        "end": 3779
+      },
+      "section_path": "Key Quarterly Results:",
+      "section_heading": "Key Quarterly Results:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_c5594b00",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ORCL",
+      "object": "valuation",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We maintain our Buy rating and 12-month pricet target of $240. Our valuation methodology is based on non-GAAP P/E. We apply a 20x P/E multiple to Oracle's 2030E adjusted net income, discounted back to SNTM (Q5-Q8) to be consistent with our broader coverage framework.",
+      "evidence_span": {
+        "start": 3880,
+        "end": 4148
+      },
+      "section_path": "Valuation and key risks",
+      "section_heading": "Valuation and key risks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "oracle",
+        "target"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8143,
+        "calibrated": 0.8017,
+        "final": 0.8017
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_8ca5c9ab",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "ORCL",
+      "object": "rating_recommendation",
+      "value": "Buy",
+      "numeric_value": 12.0,
+      "unit": "m",
+      "currency": "$",
+      "period": "12m",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>ORCL</td><td>12m Price Target: $240.00</td><td>Price: $151.56</td><td colspan=\"3\">Upside: 58.4%</td></tr><tr><td>Buy</td><td colspan=\"5\">GS Forecast</td></tr><tr><td></td><td></td><td>5/25</td><td>5/26E</td><td>5/27E</td><td>5/28E</td></tr><tr><td>Market cap: $457.7bn</td><td>Revenue ($ mn)</td><td>57,39",
+      "evidence_span": {
+        "start": 4368,
+        "end": 4688
+      },
+      "section_path": "Valuation and key risks",
+      "section_heading": "Valuation and key risks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "orcl",
+        "target"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7336,
+        "calibrated": 0.7243,
+        "final": 0.7243
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "llm_review": {
+        "verdict": "supported",
+        "confidence_delta": 0.0,
+        "note": "文档明确显示Buy评级和12个月目标价$240，证据充分；目标价$240与图谱上下文软证据一致",
+        "model": "MiniMax-M2.5",
+        "provider": "scnet"
+      }
+    },
+    {
+      "fact_id": "fact_030_56a51ca3",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MMM",
+      "object": "observed_metric",
+      "value": "9.0",
+      "numeric_value": 9.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "9.0</td><td>67,162.7</td><td>87,947.1</td><td>123,911.7</td></tr><tr><td>Enterprise value: $565.9bn</td><td>EBITDA ($ mn)</td><td>28,901.0</td><td>34,479.9</td><td>44,188.3</td><td>71,872.8</td></tr><tr><td>3m ADTV: $5.1bn</td><td>EBIT ($ mn)</td><td>25,034.0</td><td>27,083.4</td><td>27,478.4</td><td>44,612.2</td></tr>",
+      "evidence_span": {
+        "start": 4688,
+        "end": 5008
+      },
+      "section_path": "Valuation and key risks",
+      "section_heading": "Valuation and key risks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "3m"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MMM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_2de95157",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "valuation",
+      "value": "6.03",
+      "numeric_value": 6.03,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<tr><td>United States</td><td>EPS ($)</td><td>6.03</td><td>7.06</td><td>5.87</td><td>10.08</td></tr><tr><td>Americas Software</td><td>P/E (X)</td><td>26.0</td><td>21.5</td><td>25.8</td><td>15.0</td></tr><tr><td>M&amp;",
+      "evidence_span": {
+        "start": 5008,
+        "end": 5225
+      },
+      "section_path": "Valuation and key risks",
+      "section_heading": "Valuation and key risks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amp"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_70360d26",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ORCL",
+      "object": "valuation",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "A Rank: 3</td><td>EV/EBITDA (X)</td><td>18.0</td><td>15.7</td><td>12.9</td><td>8.4</td></tr><tr><td></td><td>FCF yield (%)</td><td>(0.1)</td><td>(6.2)</td><td>(4.1)</td><td>(4.5)</td></tr><tr><td></td><td>Dividend yield (%)</td><td>1.1</td><td>1.3</td><td>1.4</td><td>1.7</td></tr><tr><td></td><td>Net debt/EBITDA (X)</t",
+      "evidence_span": {
+        "start": 5225,
+        "end": 5545
+      },
+      "section_path": "Valuation and key risks",
+      "section_heading": "Valuation and key risks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_reflow_2e059925cd",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "ORCL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Recovered from observation by LLM subject restoration. 关于ORCL Stargate设施建设和合同影响的待讨论事项。",
+      "evidence_text": "- Updates on Stargate facility builds-outs and any implications for committed contracts given recent headlines around delays;",
+      "evidence_span": {
+        "start": 775,
+        "end": 900
+      },
+      "section_path": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_heading": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "reflow_from_observation_id": "obs_005",
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "reflow_bonus": 0.02
+        },
+        "raw": 0.4497,
+        "calibrated": 0.4517,
+        "final": 0.3517
+      },
+      "llm_reflow": {
+        "entity_scope": "ticker",
+        "subject": "ORCL",
+        "sector": "None",
+        "macro_subject": "None",
+        "note": "关于ORCL Stargate设施建设和合同影响的待讨论事项。",
+        "model": "deepseek-chat",
+        "provider": "deepseek"
+      },
+      "llm_review": {
+        "verdict": "weak",
+        "confidence_delta": -0.1,
+        "note": "证据文本'- Updates on Stargate facility builds-outs...'是待讨论事项的列举，属于未来关注点而非已确认事实，逻辑事实强度较弱",
+        "model": "deepseek-chat",
+        "provider": "deepseek"
+      }
+    },
+    {
+      "fact_id": "fact_reflow_929c683d29",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "ORCL",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Recovered from observation by LLM subject restoration. 关于ORCL积压订单多样性的待讨论事项。",
+      "evidence_text": "Any commentary around diversification of backlog.",
+      "evidence_span": {
+        "start": 1423,
+        "end": 1473
+      },
+      "section_path": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_heading": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-09T00:00:00+00:00",
+        "observation_time": 1773014400
+      },
+      "reflow_from_observation_id": "obs_008",
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "reflow_bonus": 0.02
+        },
+        "raw": 0.4423,
+        "calibrated": 0.4446,
+        "final": 0.1446
+      },
+      "llm_reflow": {
+        "entity_scope": "ticker",
+        "subject": "ORCL",
+        "sector": "None",
+        "macro_subject": "None",
+        "note": "关于ORCL积压订单多样性的待讨论事项。",
+        "model": "deepseek-chat",
+        "provider": "deepseek"
+      },
+      "llm_review": {
+        "verdict": "weak",
+        "confidence_delta": -0.1,
+        "note": "证据文本'Any commentary around diversification of backlog.'是待讨论事项的列举，属于未来关注点而非已确认事实，逻辑事实强度较弱",
+        "model": "MiniMax-M2.5",
+        "provider": "scnet"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "- Updates on Stargate facility builds-outs and any implications for committed contracts given recent headlines around delays;",
+      "evidence_span": {
+        "start": 775,
+        "end": 900
+      },
+      "reflow_candidate": true,
+      "subject_hint": "ORCL",
+      "section_path": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_heading": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_level": 1,
+      "restored_to_fact_id": "fact_reflow_2e059925cd",
+      "reflow_status": "restored"
+    },
+    {
+      "observation_id": "obs_008",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Any commentary around diversification of backlog.",
+      "evidence_span": {
+        "start": 1423,
+        "end": 1473
+      },
+      "reflow_candidate": true,
+      "subject_hint": "ORCL",
+      "section_path": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_heading": "Oracle Corp. (ORCL): 3Q26 First Take",
+      "section_level": 1,
+      "restored_to_fact_id": "fact_reflow_929c683d29",
+      "reflow_status": "restored"
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Gabriela Borges, CFA",
+      "evidence_span": {
+        "start": 1734,
+        "end": 1755
+      },
+      "reflow_candidate": true,
+      "subject_hint": "ORCL",
+      "section_path": "Key Quarterly Results:",
+      "section_heading": "Key Quarterly Results:",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Goldman Sachs & Co. LLC",
+      "evidence_span": {
+        "start": 1758,
+        "end": 1782
+      },
+      "reflow_candidate": true,
+      "subject_hint": "ORCL",
+      "section_path": "Key Quarterly Results:",
+      "section_heading": "Key Quarterly Results:",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Goldman Sachs & Co. LLC",
+      "evidence_span": {
+        "start": 1785,
+        "end": 1809
+      },
+      "reflow_candidate": true,
+      "subject_hint": "ORCL",
+      "section_path": "Key Quarterly Results:",
+      "section_heading": "Key Quarterly Results:",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Goldman Sachs & Co. LLC",
+      "evidence_span": {
+        "start": 1813,
+        "end": 1837
+      },
+      "reflow_candidate": true,
+      "subject_hint": "ORCL",
+      "section_path": "Key Quarterly Results:",
+      "section_heading": "Key Quarterly Results:",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "$ in mn except per-share items",
+      "evidence_span": {
+        "start": 1838,
+        "end": 1869
+      },
+      "section_path": "Key Quarterly Results:",
+      "section_heading": "Key Quarterly Results:",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Key risks include customer concentration risk tied to the OpenAI contract, timing and execution of the data center build-outs, intense capex investment cycle, and accelerating share losses in the database/SaaS market.",
+      "evidence_span": {
+        "start": 4149,
+        "end": 4367
+      },
+      "section_path": "Valuation and key risks",
+      "section_heading": "Valuation and key risks",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 22,
+    "fact_type_distribution": {
+      "FORECAST_FACT": 3,
+      "VALUATION_FACT": 11,
+      "CAUSAL_CLAIM_FACT": 1,
+      "OBSERVED_METRIC_FACT": 3,
+      "POSITIONING_FLOW_FACT": 1,
+      "RATING_RECOMMENDATION_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 2
+    },
+    "avg_fact_confidence": 0.6788,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 19,
+    "low_confidence_count": 3,
+    "observation_count": 8,
+    "sentinel_block_count": 6,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 259,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 33,
+      "pattern_counts": {
+        "phone": 6,
+        "email": 9,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 9,
+        "analyst_identity": 16,
+        "disclaimer": 3
+      }
+    },
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "high_value_observation_count": 0
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Oracle Corp. (ORCL): 3Q26 First Take: Key Quarterly Results:",
+    "subtitle": null,
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-03-09T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1773014400,
+    "analyst_names": [
+      "Financial Returns"
+    ],
+    "analyst_emails": [
+      "gabriela.borges@gs.com",
+      "maura.hager@gs.com",
+      "noah.x.naparst@gs.com"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [
+      "missing_source"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "llm_fact_review": {
+    "status": "ok",
+    "applied_reviews": 2,
+    "reviewed_candidates": 3,
+    "feedback_cases": [
+      {
+        "fact_id": "fact_018_8b55d8c4",
+        "canonical_fact_type": "VALUATION_FACT",
+        "doc_type": "Equity Research",
+        "calibrated_score": 0.6012,
+        "llm_review_score": 0.15,
+        "score_gap": 0.4512,
+        "verdict": "unsupported",
+        "note": "证据文本仅为表格标题'Exhibit 1: Results vs. expectations'，未包含任何P/E数值；实际P/E值在文档其他部分（26.0/21.5/25.8/15.0），提取完全错误",
+        "prompt_fix_instruction": "Avoid similar mismatch: if evidence is mostly metadata/header noise, down-rank extraction and grounding. Require stronger numeric/period/entity signals before labeling as logic fact.",
+        "negative_fewshot": {
+          "evidence_text": "Exhibit 1: Results vs. expectations",
+          "reasoning": "None",
+          "expected_behavior": "Treat as observation or lower confidence unless structured fact signals are present."
+        },
+        "run_id": "20260327_094803",
+        "source_folder": "documents/研报/甲骨文：2026 年第三季度初步解读",
+        "source": null
+      }
+    ],
+    "reflow_result": {
+      "status": "ok",
+      "reflow_candidates": 3,
+      "restored_count": 0,
+      "high_value_observation_count": 0
+    },
+    "sampled": true
+  },
+  "feedback_case_count": 1
+}

@@ -1,0 +1,139 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "TSMC (台积电)",
+            "type": "Company"
+        },
+        {
+            "name": "Winbond (华邦电)",
+            "type": "Company"
+        },
+        {
+            "name": "MediaTek (联发科)",
+            "type": "Company"
+        },
+        {
+            "name": "SMIC (中芯国际)",
+            "type": "Company"
+        },
+        {
+            "name": "DeepSeek",
+            "type": "Product"
+        },
+        {
+            "name": "AI Semiconductors",
+            "type": "Sector"
+        },
+        {
+            "name": "Memory",
+            "type": "Sector"
+        },
+        {
+            "name": "Tech Inflation",
+            "type": "Macro"
+        },
+        {
+            "name": "AI Cannibalization",
+            "type": "Macro"
+        },
+        {
+            "name": "Price Target",
+            "type": "Metric"
+        },
+        {
+            "name": "Charlie Chan",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Morgan Stanley",
+            "target": "TSMC (台积电)",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Overweight (Top Pick)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Preferred AI idea; beneficiary of AI semi demand reacceleration.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Winbond (华邦电)",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Overweight (Top Pick)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Top pick in memory sector due to AI rippling effects.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Price Target",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "NT$ 1,888.0 (TSMC)",
+                "numeric_value": 1888.0,
+                "unit": "TWD",
+                "logic": "Reflects 13% upside from current price.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "DeepSeek",
+            "target": "AI Semiconductors",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Inferencing AI demand",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "DeepSeek has triggered inferencing AI demand by demonstrating cheaper inferencing.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Tech Inflation",
+            "target": "AI Semiconductors",
+            "type": "NEGATIVE_IMPACT",
+            "properties": {
+                "year": "2026",
+                "value": "Margin headwinds",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Rising wafer, OSAT, and memory costs create margin headwinds for chip designers.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Cannibalization",
+            "target": "Non-AI Semis",
+            "type": "SUPPLY_DRAG",
+            "properties": {
+                "year": "2026",
+                "value": "Supply prioritization",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Semi supply chain is prioritizing AI over non-AI, leading to shortages in segments like T-Glass and memory.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        }
+    ]
+}

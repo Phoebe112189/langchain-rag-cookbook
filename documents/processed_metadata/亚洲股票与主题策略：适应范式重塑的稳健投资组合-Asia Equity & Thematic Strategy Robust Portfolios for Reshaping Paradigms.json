@@ -1,0 +1,181 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "Japan",
+            "type": "Macro"
+        },
+        {
+            "name": "MSCI EM",
+            "type": "Metric"
+        },
+        {
+            "name": "MSCI APxJ",
+            "type": "Metric"
+        },
+        {
+            "name": "Hang Seng",
+            "type": "Metric"
+        },
+        {
+            "name": "TOPIX",
+            "type": "Metric"
+        },
+        {
+            "name": "Saudi Arabia",
+            "type": "Macro"
+        },
+        {
+            "name": "Indonesia",
+            "type": "Macro"
+        },
+        {
+            "name": "Taiwan",
+            "type": "Macro"
+        },
+        {
+            "name": "India",
+            "type": "Macro"
+        },
+        {
+            "name": "Brazil",
+            "type": "Macro"
+        },
+        {
+            "name": "UAE",
+            "type": "Macro"
+        },
+        {
+            "name": "Singapore",
+            "type": "Macro"
+        },
+        {
+            "name": "China",
+            "type": "Macro"
+        },
+        {
+            "name": "China's AI Path",
+            "type": "Macro"
+        },
+        {
+            "name": "Diabesity Ecosystem",
+            "type": "Macro"
+        },
+        {
+            "name": "AI & Healthcare",
+            "type": "Macro"
+        },
+        {
+            "name": "Daniel K Blake",
+            "type": "Person"
+        },
+        {
+            "name": "Jonathan F Garner",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Morgan Stanley",
+            "target": "Japan",
+            "type": "INVESTMENT_PREFERENCE",
+            "properties": {
+                "year": "2026",
+                "value": "Preference vs EM",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "We recommend tight market-risk positions versus benchmarks with a slight preference for Japan vs. EM in 2026.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "TOPIX",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-12/E",
+                "value": "3,600",
+                "numeric_value": 3600.0,
+                "unit": "index_points",
+                "logic": "Target price for Dec 2026 based on top-down EPS forecasts.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "MSCI EM",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-12/E",
+                "value": "1,400",
+                "numeric_value": 1400.0,
+                "unit": "index_points",
+                "logic": "Target price for Dec 2026, implying a potential decline from current levels.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Saudi Arabia",
+            "type": "REGIONAL_PREFERENCE",
+            "properties": {
+                "year": "2026",
+                "value": "Overweight (OW)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Maintain OW status for Saudi Arabia in 2026 strategy.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "China",
+            "type": "REGIONAL_PREFERENCE",
+            "properties": {
+                "year": "2026",
+                "value": "Equal-weight (EW)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Moderately constructive on China but do not expect reflation to become evident until 2027.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "China's AI Path",
+            "type": "THEMATIC_RANKING",
+            "properties": {
+                "year": "2026",
+                "value": "Top Rank",
+                "numeric_value": 1.0,
+                "unit": "rank",
+                "logic": "China's AI Path ranks as the top thematic investment focus.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "India",
+            "type": "REGIONAL_PREFERENCE",
+            "properties": {
+                "year": "2026",
+                "value": "Small Overweight (OW)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Strategic small overweight position in the Indian market.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        }
+    ]
+}

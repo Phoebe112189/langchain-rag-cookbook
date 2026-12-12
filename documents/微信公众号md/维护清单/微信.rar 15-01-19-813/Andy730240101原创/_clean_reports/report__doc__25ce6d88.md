@@ -1,0 +1,255 @@
+# 删除报告：深入探讨新型存储器及问答.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/深入探讨新型存储器及问答.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__doc__25ce6d88.md
+
+## 统计
+- 原始行数: 553
+- 正则后行数: 517
+- 最终行数: 517
+- 正则删除行数(估算): 118
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 118
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUSRlFibR0zAyiaeRuSDLT1hEmndCDdk9rOKyRqE2mEh03Z8tUKM2YYpBQ/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUg9auqcicKCprokiaLPovCrpG4tmYLZj5zj5Mcl48b02TD5S6XWbLo5fA/640?wx_fmt=png&from=appmsg)
+- NOR闪存  
+- *   作用：一种嵌入式存储器，主要用于存储设备启动所需的关键数据（如系统启动程序）。  
+- *   特性：作为闪存的一种，NOR闪存因反复写入易磨损，在需频繁更新的应用中存在潜在问题。  
+- 静态RAM（SRAM）  
+- *   作用：广泛用作微处理器缓存，存储即将处理的数据。  
+- *   特性：属易失性存储器，需5-6个晶体管支持运行，单元面积较大，在芯片中占据显著空间。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGU72MEPZmhXC1vTUYHI7rDLibVfQdicjlboYwyAAVyMXbTJTOjE3jBheibw/640?wx_fmt=png&from=appmsg)
+- NOR闪存的扩展瓶颈  
+- *   在28纳米工艺节点时，NOR闪存扩展受阻。  
+- *   在更先进的FinFET工艺（如14纳米及以下），嵌入式设备已不再采用NOR闪存。  
+- *   应对方案：  
+- *   仅缩小其他部分：将10纳米计算芯片与45纳米NOR闪存结合，但占用更多空间。  
+- *   外部搭配：使用外部NOR闪存与其他功能芯片组合。  
+- SRAM的扩展困境  
+- *   SRAM单元面积较大，缩减幅度有限，扩展速度慢于计算芯片工艺进步。  
+- *   影响：  
+- *   在工艺节点缩小（如计算芯片单元面积持续减少）时，SRAM相同存储容量下占用更多芯片空间。  
+- *   处理器缓存占据CPU芯片面积（Die Area）比例增加，空间成本高昂。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUPEZQI7h5fgLMp3SiaaPybaLKwicDSgz8AVf9sSWwPW9UEzcnQEruJn6w/640?wx_fmt=png&from=appmsg)
+- *   技术需求：NOR闪存和SRAM面临工艺扩展瓶颈，无法满足嵌入式应用对高性能、低功耗和频繁更新的需求。  
+- NAND闪存  
+- *   挑战：15纳米时遭遇技术壁垒，平面扩展受限。  
+- DRAM  
+- *   极限：10纳米似为扩展极限，出货技术包括1X、1Y、1Z、1A、1B（尺寸在10-20纳米区间）。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUzWC6eg8YBWqTCA7qTUIz5EBBqAE7kugrCqZSu6Q3YdwudaYTdYe5XQ/640?wx_fmt=png&from=appmsg)
+- 新型存储器的潜力：  
+- *   突破DRAM和NAND的扩展限制，具备优异扩展性能和转型吸引力。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGURPgic5zwsBWQW9q2gStlwmC9bV5mvPUpyg4Z7TxkhEtZ5EnlvY5SMEA/640?wx_fmt=png&from=appmsg)
+- 持久性：  
+- *   DRAM无持久性，NAND/NOR闪存写入慢且管理复杂。  
+- *   新型存储器支持位重写（Bit-rewritable），操作简便，写入速度快。  
+- 行业基础：  
+- *   SNIA为持久性存储奠定基础，Optane开发前后成果显著。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUcKmsNzJOmrmqlN9JEzKAuySXCXdp1MIkIo3UooQNdDtgLS7fHE8LbA/640?wx_fmt=png&from=appmsg)
+- MRAM（磁阻RAM）  
+- *   结构：巨磁阻三明治（GMR Sandwich），上下磁体夹层，导电性由磁体方向决定。  
+- *   写入：仅改变顶部磁体，底部固定层制造时设定。  
+- *   变体：横向磁场、STT-MRAM（旋转移矩）、旋轨矩（未商用）。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUvT6rPLMI4Hsh8VHg4U4AyyAtXjTB6g9TBKgCicW1sParRRE6YLGCWdQ/640?wx_fmt=png&from=appmsg)
+- ReRAM（电阻式RAM）  
+- *   原理：基于导电/非导电路径切换，电子驱动原子移动。  
+- *   方法：  
+- *   移动氧空位（如二氧化硅变导体）。  
+- *   形成导电细丝（常用银）。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUicSPujNSH5IyASUlnibWn9Uh5hEUqcWOmia0nAGBEa4hfN0C6CkQdGUQw/640?wx_fmt=png&from=appmsg)
+- PCM（相变存储器）  
+- *   原理：基于硫系玻璃，通过熔融后快慢冷却形成晶态（导电）或非晶态（非导电）。  
+- *   应用：Intel Optane采用，意法半导体替代NOR闪存，三星、美光在探索。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGU1OyjMFHWvmA9kJct3mhib0Ad1e4PFBe1IqLNKlKVCHFYGIt7o456uzw/640?wx_fmt=png&from=appmsg)
+- FeRAM（铁电RAM）  
+- *   原理：利用晶体原子位置变化调节FeFET阈值电压，或通过破坏性读取检测状态。  
+- *   进展：早期材料（如PZT、SBT）扩展受限，2011年发现掺锆氧化铪具铁电性，易与计算芯片工艺兼容。  
+- *   优势：可采用3D NAND结构，成本接近NAND，写入快、能耗低。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUAcz65gibXRibFLuM1G0RbxFqkY0eVFEfPEwRDftE2g0cvdicUacNMsribQ/640?wx_fmt=png&from=appmsg)
+- 关键特性：  
+- *   耐辐射（适于航天）。  
+- *   非易失性，写入速度远超闪存。  
+- *   支持字节写入，无需页面擦除。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUQCKlWTRswAFNquCMAgPNSgC7J9miczXicyPWX1R5J0OiaasibJLgVXTMww/640?wx_fmt=png&from=appmsg)
+- *   收入预测：  
+- *   新型存储器收入增长将远超DRAM和NAND闪存。  
+- *   竞争态势：  
+- *   若增长持续且性能接近DRAM水平，可能威胁DRAM和NAND闪存。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUl24U03eGBTay8LSTyxLXgTLUz7icDSicrMxLJKibDuiblzWrgy5ibLFf3Kw/640?wx_fmt=png&from=appmsg)
+- 汽车领域（MRAM）  
+- *   背景：2024年12月IEDM会议，台积电展示汽车领域研究。  
+- *   需求：软件定义车辆支持空中更新，NOR闪存写入次数有限，MRAM更具吸引力。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUcKQwca4xK1moty2cQEmVylYicRuRSRjyOeBA4rbDSG2ymRoKvrPQFxA/640?wx_fmt=png&from=appmsg)
+- 消费可穿戴设备（MRAM）  
+- *   案例：Ambiq芯片（台积电制造）结合MRAM和少量SRAM，用于低功耗设备存储AI权重函数。  
+- *   应用：智能手表、健身追踪器、增强现实AI眼镜（如Think公司产品）。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUXiaRavA2SKLsx6E5SoRK1P70IiaV3ia7ABfW4TLhU14E3HvWkec5EPNvQ/640?wx_fmt=png&from=appmsg)
+- 其他领域：  
+- *   航空航天：卫星存储器、耐辐射FPGA、太空神经网络。  
+- *   企业应用：IBM FlashCore模块用MRAM作为SSD系统缓存。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUIm2Pk7SajrK1zHmXtqXe3lfj3SN2QkIQ6O7s0O2kMda5AdKZBXZUwg/640?wx_fmt=png&from=appmsg)
+- *   选择标准：存储器基于特性和成本评估。  
+- 挑战：  
+- *   消费和工业应用中，即使具备耐辐射、低能耗、快速持久写入优势，高成本仍难以接受。  
+- 量产关键：  
+- *   小芯片尺寸可提升效率，但需充足产量降低成本。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUMia2sXkqTx9X61yoibMnHIkyPljZqE9lfzlcaq0g3SzeJPb20fkQBUtw/640?wx_fmt=png&from=appmsg)
+- *   范围：预测至2034年乃至2044年。  
+- *   当前进展：  
+- *   趋势预测：  
+- *   转型将持续推进，但进展缓慢。  
+- *   特点：  
+- *   转型起步较缓，但进程将更快。  
+- *   挑战：  
+- *   现状：  
+- *   2034年前市场规模有限。  
+- *   潜力：  
+- *   3D Memory（3D存储器）：垂直堆叠提升密度，NAND成熟，FRAM探索类似结构，DRAM因电容限制难3D化。  
+- *   BEOL（后端工艺）：芯片制造后期添加存储单元，可堆叠于逻辑之上降低成本，MRAM/ReRAM多采用此工艺。  
+- *   Byte-writable（字节可写）：按字节直接写入数据无需块擦除，新存储器（如MRAM/PCM）提升速度和管理效率。  
+- *   Chiplet Technology（芯片组技术）：处理器和存储器拆分为模块化芯片组，新存储器可作固件/缓存芯片，HBM外缓存普及或2034年后加速。  
+- *   CXL（计算快速链接）：高性能互连标准，支持快慢及易失/非易失存储，新存储器可通过CXL集成，市场潜力待验证。  
+- *   Discrete Memory（独立存储器）：独立封装存储芯片，新存储器需达DRAM产量（数亿晶圆）才能竞争，预计2030年代过渡。  
+- *   Embedded Memory（嵌入式存储器）：芯片内部集成存储器（如NOR/SRAM），MRAM/ReRAM正取代受限的NOR和面积大的SRAM，驱动汽车/IoT。  
+- *   FEOL（前端工艺）：芯片制造前期完成逻辑电路，新存储器若转FEOL需全新工艺，当前以BEOL为主。  
+- *   Flash（闪存）：非易失性存储器，NOR用于嵌入式代码存储（扩展停滞28纳米），NAND通过3D堆叠发展但写入慢，适合大容量存储。  
+- *   FRAM（铁电RAM）：非易失性存储器，利用铁电材料极化存储数据，TI/Fujitsu主推RFID应用，新材料（如掺锆HfO₂）提升扩展潜力。  
+- *   HBM（高带宽存储器）：堆叠DRAM提供高带宽用于AI/GPU，若用MRAM等替换可非易失化，但性能差距限制应用。  
+- *   MRAM（磁阻RAM）：非易失性存储器，利用磁性（如STT-MRAM）存储数据，Everspin/TSMC/三星推动，耐辐射且写入快，汽车和穿戴设备应用预计2026-2027年普及。  
+- *   PCM（相变存储器）：非易失性存储器，利用硫系玻璃相态切换存储数据，英特尔Optane退出后ST Micro仍生产MCU，写入快但成本高。  
+- *   Radiation Tolerance（辐射耐受性）：对辐射不敏感避免位翻转，MRAM等因电阻/磁性机制在航天和网络设备中具优势。  
+- *   ReRAM（电阻式RAM）：非易失性存储器，通过电阻变化存储数据，Fujitsu/Weebit Nano量产MCU产品，GlobalFoundries推进，目标低功耗嵌入式应用。  
+- *   Row Hammer（行锤效应）：DRAM因相邻行访问干扰导致位翻转，MRAM因磁性存储基本免疫此效应。  
+- *   Scalability（可扩展性）：随工艺缩小（如低于10纳米）保持性能和成本效益的能力，新存储器优于DRAM（限10纳米）和NOR（限28纳米）。  
+- *   Software-defined Vehicles（软件定义车辆）：汽车通过OTA频繁更新软件，需非易失存储，MRAM在NXP/TSMC 5纳米芯片中应用渐增。  
+- *   Spin Torque Transfer (STT)（自旋扭矩转移）：MRAM写入机制，通过自旋转移扭矩翻转磁层，STT-MRAM兼顾速度和低功耗成主流。  
+- *   SRAM（静态RAM）：高速易失性存储器，用5-6个晶体管组成单元，广泛用于处理器缓存，但扩展滞后于逻辑，面积占比随工艺缩小增加。  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUSRlFibR0zAyiaeRuSDLT1hEmndCDdk9rOKyRqE2mEh03Z8tUKM2YYpBQ/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUg9auqcicKCprokiaLPovCrpG4tmYLZj5zj5Mcl48b02TD5S6XWbLo5fA/640?wx_fmt=png&from=appmsg)
+- NOR闪存  
+- *   作用：一种嵌入式存储器，主要用于存储设备启动所需的关键数据（如系统启动程序）。  
+- *   特性：作为闪存的一种，NOR闪存因反复写入易磨损，在需频繁更新的应用中存在潜在问题。  
+- 静态RAM（SRAM）  
+- *   作用：广泛用作微处理器缓存，存储即将处理的数据。  
+- *   特性：属易失性存储器，需5-6个晶体管支持运行，单元面积较大，在芯片中占据显著空间。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGU72MEPZmhXC1vTUYHI7rDLibVfQdicjlboYwyAAVyMXbTJTOjE3jBheibw/640?wx_fmt=png&from=appmsg)
+- NOR闪存的扩展瓶颈  
+- *   在28纳米工艺节点时，NOR闪存扩展受阻。  
+- *   在更先进的FinFET工艺（如14纳米及以下），嵌入式设备已不再采用NOR闪存。  
+- *   应对方案：  
+- *   仅缩小其他部分：将10纳米计算芯片与45纳米NOR闪存结合，但占用更多空间。  
+- *   外部搭配：使用外部NOR闪存与其他功能芯片组合。  
+- SRAM的扩展困境  
+- *   SRAM单元面积较大，缩减幅度有限，扩展速度慢于计算芯片工艺进步。  
+- *   影响：  
+- *   在工艺节点缩小（如计算芯片单元面积持续减少）时，SRAM相同存储容量下占用更多芯片空间。  
+- *   处理器缓存占据CPU芯片面积（Die Area）比例增加，空间成本高昂。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUPEZQI7h5fgLMp3SiaaPybaLKwicDSgz8AVf9sSWwPW9UEzcnQEruJn6w/640?wx_fmt=png&from=appmsg)
+- *   技术需求：NOR闪存和SRAM面临工艺扩展瓶颈，无法满足嵌入式应用对高性能、低功耗和频繁更新的需求。  
+- NAND闪存  
+- *   挑战：15纳米时遭遇技术壁垒，平面扩展受限。  
+- DRAM  
+- *   极限：10纳米似为扩展极限，出货技术包括1X、1Y、1Z、1A、1B（尺寸在10-20纳米区间）。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUzWC6eg8YBWqTCA7qTUIz5EBBqAE7kugrCqZSu6Q3YdwudaYTdYe5XQ/640?wx_fmt=png&from=appmsg)
+- 新型存储器的潜力：  
+- *   突破DRAM和NAND的扩展限制，具备优异扩展性能和转型吸引力。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGURPgic5zwsBWQW9q2gStlwmC9bV5mvPUpyg4Z7TxkhEtZ5EnlvY5SMEA/640?wx_fmt=png&from=appmsg)
+- 持久性：  
+- *   DRAM无持久性，NAND/NOR闪存写入慢且管理复杂。  
+- *   新型存储器支持位重写（Bit-rewritable），操作简便，写入速度快。  
+- 行业基础：  
+- *   SNIA为持久性存储奠定基础，Optane开发前后成果显著。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUcKmsNzJOmrmqlN9JEzKAuySXCXdp1MIkIo3UooQNdDtgLS7fHE8LbA/640?wx_fmt=png&from=appmsg)
+- MRAM（磁阻RAM）  
+- *   结构：巨磁阻三明治（GMR Sandwich），上下磁体夹层，导电性由磁体方向决定。  
+- *   写入：仅改变顶部磁体，底部固定层制造时设定。  
+- *   变体：横向磁场、STT-MRAM（旋转移矩）、旋轨矩（未商用）。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUvT6rPLMI4Hsh8VHg4U4AyyAtXjTB6g9TBKgCicW1sParRRE6YLGCWdQ/640?wx_fmt=png&from=appmsg)
+- ReRAM（电阻式RAM）  
+- *   原理：基于导电/非导电路径切换，电子驱动原子移动。  
+- *   方法：  
+- *   移动氧空位（如二氧化硅变导体）。  
+- *   形成导电细丝（常用银）。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUicSPujNSH5IyASUlnibWn9Uh5hEUqcWOmia0nAGBEa4hfN0C6CkQdGUQw/640?wx_fmt=png&from=appmsg)
+- PCM（相变存储器）  
+- *   原理：基于硫系玻璃，通过熔融后快慢冷却形成晶态（导电）或非晶态（非导电）。  
+- *   应用：Intel Optane采用，意法半导体替代NOR闪存，三星、美光在探索。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGU1OyjMFHWvmA9kJct3mhib0Ad1e4PFBe1IqLNKlKVCHFYGIt7o456uzw/640?wx_fmt=png&from=appmsg)
+- FeRAM（铁电RAM）  
+- *   原理：利用晶体原子位置变化调节FeFET阈值电压，或通过破坏性读取检测状态。  
+- *   进展：早期材料（如PZT、SBT）扩展受限，2011年发现掺锆氧化铪具铁电性，易与计算芯片工艺兼容。  
+- *   优势：可采用3D NAND结构，成本接近NAND，写入快、能耗低。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUAcz65gibXRibFLuM1G0RbxFqkY0eVFEfPEwRDftE2g0cvdicUacNMsribQ/640?wx_fmt=png&from=appmsg)
+- 关键特性：  
+- *   耐辐射（适于航天）。  
+- *   非易失性，写入速度远超闪存。  
+- *   支持字节写入，无需页面擦除。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUQCKlWTRswAFNquCMAgPNSgC7J9miczXicyPWX1R5J0OiaasibJLgVXTMww/640?wx_fmt=png&from=appmsg)
+- *   收入预测：  
+- *   新型存储器收入增长将远超DRAM和NAND闪存。  
+- *   竞争态势：  
+- *   若增长持续且性能接近DRAM水平，可能威胁DRAM和NAND闪存。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUl24U03eGBTay8LSTyxLXgTLUz7icDSicrMxLJKibDuiblzWrgy5ibLFf3Kw/640?wx_fmt=png&from=appmsg)
+- 汽车领域（MRAM）  
+- *   背景：2024年12月IEDM会议，台积电展示汽车领域研究。  
+- *   需求：软件定义车辆支持空中更新，NOR闪存写入次数有限，MRAM更具吸引力。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUcKQwca4xK1moty2cQEmVylYicRuRSRjyOeBA4rbDSG2ymRoKvrPQFxA/640?wx_fmt=png&from=appmsg)
+- 消费可穿戴设备（MRAM）  
+- *   案例：Ambiq芯片（台积电制造）结合MRAM和少量SRAM，用于低功耗设备存储AI权重函数。  
+- *   应用：智能手表、健身追踪器、增强现实AI眼镜（如Think公司产品）。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUXiaRavA2SKLsx6E5SoRK1P70IiaV3ia7ABfW4TLhU14E3HvWkec5EPNvQ/640?wx_fmt=png&from=appmsg)
+- 其他领域：  
+- *   航空航天：卫星存储器、耐辐射FPGA、太空神经网络。  
+- *   企业应用：IBM FlashCore模块用MRAM作为SSD系统缓存。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUIm2Pk7SajrK1zHmXtqXe3lfj3SN2QkIQ6O7s0O2kMda5AdKZBXZUwg/640?wx_fmt=png&from=appmsg)
+- *   选择标准：存储器基于特性和成本评估。  
+- 挑战：  
+- *   消费和工业应用中，即使具备耐辐射、低能耗、快速持久写入优势，高成本仍难以接受。  
+- 量产关键：  
+- *   小芯片尺寸可提升效率，但需充足产量降低成本。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8ibmQsDzV0oVg0ManhlWBGUMia2sXkqTx9X61yoibMnHIkyPljZqE9lfzlcaq0g3SzeJPb20fkQBUtw/640?wx_fmt=png&from=appmsg)
+- *   范围：预测至2034年乃至2044年。  
+- *   当前进展：  
+- *   趋势预测：  
+- *   转型将持续推进，但进展缓慢。  
+- *   特点：  
+- *   转型起步较缓，但进程将更快。  
+- *   挑战：  
+- *   现状：  
+- *   2034年前市场规模有限。  
+- *   潜力：  
+- *   3D Memory（3D存储器）：垂直堆叠提升密度，NAND成熟，FRAM探索类似结构，DRAM因电容限制难3D化。  
+- *   BEOL（后端工艺）：芯片制造后期添加存储单元，可堆叠于逻辑之上降低成本，MRAM/ReRAM多采用此工艺。  
+- *   Byte-writable（字节可写）：按字节直接写入数据无需块擦除，新存储器（如MRAM/PCM）提升速度和管理效率。  
+- *   Chiplet Technology（芯片组技术）：处理器和存储器拆分为模块化芯片组，新存储器可作固件/缓存芯片，HBM外缓存普及或2034年后加速。  
+- *   CXL（计算快速链接）：高性能互连标准，支持快慢及易失/非易失存储，新存储器可通过CXL集成，市场潜力待验证。  
+- *   Discrete Memory（独立存储器）：独立封装存储芯片，新存储器需达DRAM产量（数亿晶圆）才能竞争，预计2030年代过渡。  
+- *   Embedded Memory（嵌入式存储器）：芯片内部集成存储器（如NOR/SRAM），MRAM/ReRAM正取代受限的NOR和面积大的SRAM，驱动汽车/IoT。  
+- *   FEOL（前端工艺）：芯片制造前期完成逻辑电路，新存储器若转FEOL需全新工艺，当前以BEOL为主。  
+- *   Flash（闪存）：非易失性存储器，NOR用于嵌入式代码存储（扩展停滞28纳米），NAND通过3D堆叠发展但写入慢，适合大容量存储。  
+- *   FRAM（铁电RAM）：非易失性存储器，利用铁电材料极化存储数据，TI/Fujitsu主推RFID应用，新材料（如掺锆HfO₂）提升扩展潜力。  
+- *   HBM（高带宽存储器）：堆叠DRAM提供高带宽用于AI/GPU，若用MRAM等替换可非易失化，但性能差距限制应用。  
+- *   MRAM（磁阻RAM）：非易失性存储器，利用磁性（如STT-MRAM）存储数据，Everspin/TSMC/三星推动，耐辐射且写入快，汽车和穿戴设备应用预计2026-2027年普及。  
+- *   PCM（相变存储器）：非易失性存储器，利用硫系玻璃相态切换存储数据，英特尔Optane退出后ST Micro仍生产MCU，写入快但成本高。  
+- *   Radiation Tolerance（辐射耐受性）：对辐射不敏感避免位翻转，MRAM等因电阻/磁性机制在航天和网络设备中具优势。  
+- *   ReRAM（电阻式RAM）：非易失性存储器，通过电阻变化存储数据，Fujitsu/Weebit Nano量产MCU产品，GlobalFoundries推进，目标低功耗嵌入式应用。  
+- *   Row Hammer（行锤效应）：DRAM因相邻行访问干扰导致位翻转，MRAM因磁性存储基本免疫此效应。  
+- *   Scalability（可扩展性）：随工艺缩小（如低于10纳米）保持性能和成本效益的能力，新存储器优于DRAM（限10纳米）和NOR（限28纳米）。  
+- *   Software-defined Vehicles（软件定义车辆）：汽车通过OTA频繁更新软件，需非易失存储，MRAM在NXP/TSMC 5纳米芯片中应用渐增。  
+- *   Spin Torque Transfer (STT)（自旋扭矩转移）：MRAM写入机制，通过自旋转移扭矩翻转磁层，STT-MRAM兼顾速度和低功耗成主流。  
+- *   SRAM（静态RAM）：高速易失性存储器，用5-6个晶体管组成单元，广泛用于处理器缓存，但扩展滞后于逻辑，面积占比随工艺缩小增加。  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

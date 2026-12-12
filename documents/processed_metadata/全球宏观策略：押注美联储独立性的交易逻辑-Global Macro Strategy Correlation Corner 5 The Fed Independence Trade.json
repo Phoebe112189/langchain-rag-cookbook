@@ -1,0 +1,159 @@
+{
+    "company_focus": "Citi",
+    "entities": [
+        {
+            "name": "Citi",
+            "type": "Company"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "Jerome Powell",
+            "type": "Person"
+        },
+        {
+            "name": "Gold",
+            "type": "Metric"
+        },
+        {
+            "name": "USD 30y SOFR",
+            "type": "Metric"
+        },
+        {
+            "name": "Term Premium",
+            "type": "Metric"
+        },
+        {
+            "name": "Inflation",
+            "type": "Macro"
+        },
+        {
+            "name": "Labor Market",
+            "type": "Macro"
+        },
+        {
+            "name": "Financial Conditions",
+            "type": "Metric"
+        },
+        {
+            "name": "UST Curve",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Citi",
+            "target": "Gold",
+            "type": "INVESTMENT_RECOMMENDATION",
+            "properties": {
+                "year": "2026-Q2",
+                "value": "> 5037.98",
+                "numeric_value": 5037.98,
+                "unit": "USD/oz",
+                "logic": "Macro setup involving sticky inflation and high term premium is bullish for gold; recommending dual digital options.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citi",
+            "target": "USD 30y SOFR",
+            "type": "INVESTMENT_RECOMMENDATION",
+            "properties": {
+                "year": "2026-Q2",
+                "value": "> 4.151%",
+                "numeric_value": 0.04151,
+                "unit": "percentage",
+                "logic": "Expected cap on hike pricing further out on the curve leads to higher term premium and elevated long-end yields.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Jerome Powell",
+            "target": "Federal Reserve",
+            "type": "LEADERSHIP_RISK",
+            "properties": {
+                "year": "2026",
+                "value": "Federal Investigation",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Latest headlines surrounding a Federal Probe into a testimony given by Jerome Powell regarding renovations to Federal Reserve buildings.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Federal Reserve",
+            "target": "Financial Conditions",
+            "type": "POLICY_IMPACT",
+            "properties": {
+                "year": "2026-H1",
+                "value": "Loose",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Scenarios where rate hikes further out on the curve become capped would lead to loose financial conditions.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Inflation",
+            "target": "Term Premium",
+            "type": "MACRO_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "High",
+                "numeric_value": null,
+                "unit": "basis_points",
+                "logic": "Sticky inflation and growth rebounds combined with loose financial conditions price in higher term premium.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Term Premium",
+            "target": "UST Curve",
+            "type": "YIELD_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Elevated long-end",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Higher term premium keeps the long-end of the United States Treasury curve elevated.",
+                "weight": 0.7,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Labor Market",
+            "target": "Gold",
+            "type": "RISK_FACTOR",
+            "properties": {
+                "year": "2026",
+                "value": "Faster slowdown",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "A faster slowdown in the labor market is a risk to the bullish gold/higher yield trade setup.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Inflation",
+            "target": "Gold",
+            "type": "CORRELATION_SHIFT",
+            "properties": {
+                "year": "2026",
+                "value": "Less negative/More positive",
+                "numeric_value": null,
+                "unit": "correlation_coefficient",
+                "logic": "Gold/UST yield correlations become less negative/more positive when inflation is sticky.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        }
+    ]
+}

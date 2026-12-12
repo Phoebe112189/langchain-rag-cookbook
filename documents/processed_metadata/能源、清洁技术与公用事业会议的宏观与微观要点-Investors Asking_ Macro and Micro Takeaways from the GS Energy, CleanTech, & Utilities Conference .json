@@ -1,0 +1,333 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Diamondback Energy",
+            "type": "Company"
+        },
+        {
+            "name": "Suncor Energy",
+            "type": "Company"
+        },
+        {
+            "name": "Valero",
+            "type": "Company"
+        },
+        {
+            "name": "Kodiak Gas Services",
+            "type": "Company"
+        },
+        {
+            "name": "Sempra",
+            "type": "Company"
+        },
+        {
+            "name": "TechnipFMC",
+            "type": "Company"
+        },
+        {
+            "name": "Cameco",
+            "type": "Company"
+        },
+        {
+            "name": "Devon Energy",
+            "type": "Company"
+        },
+        {
+            "name": "EQT",
+            "type": "Company"
+        },
+        {
+            "name": "Chevron",
+            "type": "Company"
+        },
+        {
+            "name": "ExxonMobil",
+            "type": "Company"
+        },
+        {
+            "name": "Liberty Energy",
+            "type": "Company"
+        },
+        {
+            "name": "Quanta Services",
+            "type": "Company"
+        },
+        {
+            "name": "Energy Transfer",
+            "type": "Company"
+        },
+        {
+            "name": "Williams Companies",
+            "type": "Company"
+        },
+        {
+            "name": "Oklo Inc.",
+            "type": "Company"
+        },
+        {
+            "name": "Meta",
+            "type": "Company"
+        },
+        {
+            "name": "WTI Oil Price",
+            "type": "Metric"
+        },
+        {
+            "name": "Brent Oil Price",
+            "type": "Metric"
+        },
+        {
+            "name": "Henry Hub Natural Gas Price",
+            "type": "Metric"
+        },
+        {
+            "name": "Uranium Price",
+            "type": "Metric"
+        },
+        {
+            "name": "EPS Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "EBITDA",
+            "type": "Metric"
+        },
+        {
+            "name": "Target Price",
+            "type": "Metric"
+        },
+        {
+            "name": "AI Data Centers",
+            "type": "Product"
+        },
+        {
+            "name": "Behind the Meter Power",
+            "type": "Product"
+        },
+        {
+            "name": "LNG Oversupply",
+            "type": "Macro"
+        },
+        {
+            "name": "US Mid-term Elections",
+            "type": "Macro"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "Diamondback Energy",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy (Top Pick)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Low dividend breakeven, commitment to return +50% FCF, and capital efficiencies.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Diamondback Energy",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$179",
+                "numeric_value": 179.0,
+                "unit": "USD",
+                "logic": "12-month price target representing 22% upside.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "WTI Oil Price",
+            "type": "PRICE_FORECAST",
+            "properties": {
+                "year": "2026-1H",
+                "value": "$50/bbl",
+                "numeric_value": 50.0,
+                "unit": "USD/bbl",
+                "logic": "Expected production responses if prices fall to this level amid oversupplied setup.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Brent Oil Price",
+            "type": "PRICE_FORECAST",
+            "properties": {
+                "year": "Long-term",
+                "value": "$70-$75/bbl",
+                "numeric_value": 72.5,
+                "unit": "USD/bbl",
+                "logic": "Long-term structural outlook remains strong relative to previous estimates.",
+                "weight": 0.7,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Suncor Energy",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Constructive (Buy)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Insulated from WTI-WCS differentials due to integrated model; recent 7% pullback is overstated.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Sempra",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Confidence in Oncor rate case and potential upside to EPS growth guidance.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Sempra",
+            "target": "EPS Growth",
+            "type": "GROWTH_FORECAST",
+            "properties": {
+                "year": "2025-2029",
+                "value": "10% average",
+                "numeric_value": 0.1,
+                "unit": "percentage",
+                "logic": "GS sees upside to company's 7-9% guidance based on capital plan execution.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "TechnipFMC",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Constructive (Buy)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Strong subsea orders ($10B for 2026) and expanding margins provide high visibility.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Cameco",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Best risk/reward (Buy)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Current uranium contracts signaling $115/lb pricing; strong nuclear support in US/Europe.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Cameco",
+            "target": "Uranium Price",
+            "type": "PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$115/lb",
+                "numeric_value": 115.0,
+                "unit": "USD/lb",
+                "logic": "Based on current market-related contracts with ceilings up to $150/lb.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Williams Companies",
+            "target": "EBITDA",
+            "type": "GROWTH_FORECAST",
+            "properties": {
+                "year": "2025-2030",
+                "value": "14% CAGR",
+                "numeric_value": 0.14,
+                "unit": "percentage",
+                "logic": "Potential to reach this CAGR if including 1 GW/yr of behind-the-meter power opportunities.",
+                "weight": 0.7,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Energy Transfer",
+            "target": "EBITDA",
+            "type": "GROWTH_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$17.3-17.7 billion",
+                "numeric_value": 17500000000.0,
+                "unit": "USD",
+                "logic": "Initial 2026 guidance provided, supported by downstream business and pipeline builds.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Oklo Inc.",
+            "target": "Meta",
+            "type": "SUPPLY_CHAIN",
+            "properties": {
+                "year": "2026",
+                "value": "Power Purchase Agreement",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Strategic deal to provide nuclear power for Meta's data centers.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AI Data Centers",
+            "target": "Behind the Meter Power",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "High momentum",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Growing power needs from AI data centers drive demand for BTM solutions and nuclear/solar.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "US Mid-term Elections",
+            "target": "WTI Oil Price",
+            "type": "PRICE_DRIVER",
+            "properties": {
+                "year": "2026-11",
+                "value": "Downside Pressure",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "President Trump's drive for low oil prices ahead of November 2026 elections.",
+                "weight": 0.7,
+                "is_forecast": true
+            }
+        }
+    ]
+}

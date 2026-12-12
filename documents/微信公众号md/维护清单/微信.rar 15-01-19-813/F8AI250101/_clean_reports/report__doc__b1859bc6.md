@@ -1,0 +1,215 @@
+# 删除报告：美国正在错过新的劳动力经济_机器人技术_中国主导地位_机器人技术是圣杯_供应链困难_西方落后且视而不见_中国全面自动化的明确道路.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/美国正在错过新的劳动力经济_机器人技术_中国主导地位_机器人技术是圣杯_供应链困难_西方落后且视而不见_中国全面自动化的明确道路.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/_clean_reports/report__doc__b1859bc6.md
+
+## 统计
+- 原始行数: 571
+- 正则后行数: 359
+- 最终行数: 359
+- 正则删除行数(估算): 98
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 98
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmicXoybvbI4sibAdaKHaPxwPVuNeQDq2raWD1Tibkoyo1toauLGm2MlFfQ/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmjqR4zmuS0GKMpJ4hKoaic9XskQibuut4r3npzIpqgA0qRodAtInC2M0Q/640?wx_fmt=jpeg&from=appmsg)
+- 这是中国多年来一直占据主导地位的制造业领域。该国是世界上最具竞争力的经济体之一，他们自然会实现规模经济，并已证明自己是最擅长大批量制造的国家之一，同时他们的工程质量已在几个关键行业中发展成为最高水平的竞争力。这已经在电池、太阳能领域实现，电动汽车领域也正在顺利推进。凭借这些规模经济，他们能够为东南亚、拉丁美洲等大型发展中市场提供服务，从而扩大其优势和影响力。 
+- 相比上一次的战略性行业占领，此次事件对机器人的影响将是指数级的。这些机器人系统将制造更多的机器人系统，随着每个单元的生产，成本将不断下降，质量将提高，只会加强它们的生产飞轮。这将无限重复，随着质量不可避免地提高，其他国家将很难与之竞争。由于机器人是一种通用技术，这将对所有制造业以及所有其他目前具有优势的行业产生横向影响——纺织、电子、消费品等。目前，西方措手不及：韩国和日本的出生率危机正在扼杀它们的制造能力，欧洲工业部门正被中国蚕食，无法发电，美国则专注于其他市场并采购廉价的海外产品，与此同时，中国的制造能力不断增强，机器人技术正在火爆起来。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmntuMICkibobQAvurzzfAmIuLthLFfCfibJib6mZyQt4DcNFE6Q67wuJUw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、IFR.org
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmKhXHicL4oK9g2miaaHaUYG1gHAiagrd7dkXkN6LgvMyPLibT0ISKhHBoXg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、IFR.org
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmWR47IA2ib5ibLG10FDdV2IuChjW4zH2vib6HexczicPFAJH95z6R2qg6yw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmkwpx3hmy9cwgrLXicpy00mFibh2TdnUgic5kZCzUQX77bRZqDM49iaOcqg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis，行业估计
+- 让我们来解释一下。要正确开发出一款功能齐全、性能强大的硬件，必须反复快速地迭代创造 + 再造（即制造），以解决问题并在竞争对手之前完善产品。然而，对西方竞争对手来说，最具挑战性的是，中国市场旨在奖励能够最快扩张的公司，因此，在中国竞争对手进入西方市场之前，它已经在成本上超越了他们，剩下的就是在接下来的迭代中完善质量。 
+- 结果，2016 年，GoPro 的 Karma Drone + Hero5 被大疆的无人机超越。大疆的售价为 999 美元，而 GoPro 的售价为 1,099 美元，前者略便宜，电池寿命长 50%，已实现避障功能，而 Karma 的推出受到硬件问题的困扰，并且由于其有缺陷的产品（有时会在操作过程中断电）而实施召回/退款计划。GoPro 可能可以通过足够的努力来解决这些问题，但该公司根本没有时间，因为大疆已经在各方面超越了 GoPro。 
+- 进入西方市场后不久，大疆凭借其惊人的成本优势和强大的生产能力迅速导致市场供大于求，并占据了大量的市场份额。大疆的激进定价策略迅速削弱了其他所有大型无人机公司。GoPro 以“利润挑战”为由解散了 Karma 项目，许多其他公司也随之倒闭。只有大疆明白这是一场规模竞争，在进入西方市场之前就做好了准备。 
+- ![该图像的 alt 属性为空；其文件名为 300-mnfg-as-percent.png](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmNcr0aEWJYh6DmNjSyI1aq9kS5V4kVsPIsDGtcQFRicKofot8Vx6MnEw/640?wx_fmt=png&from=appmsg)
+- *   软件/人工智能功能从未实现功能的多样性和实时理解 
+- *   系统维护的运营成本增加 
+- 甚至连谷歌都无法克服数据稀缺的问题，它曾建造了一个由 14 个机器人组成的“机械臂农场”，这些机器人连续运行 3,000 小时，只是为了实现可靠的抓取。这从未离开过实验室。数据稀缺是一个严峻的挑战。由于缺乏硬件标准化，研究人员被迫建造临时拼凑的机器人，然后手动收集训练数据，这个过程耗费了大量的时间和资源。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmk0F8xU2l4DhBLHFDTHRcXwUXfnA1bzE8apCWDbQicRdvcK2yjNnpJ7w/640?wx_fmt=png&from=appmsg)
+- 来源：谷歌——利用一系列机器人进行大规模数据收集
+- 然而，我们正处于这种非线性转型的早期边缘，但美国所依赖的基石并不稳固。整个机器人技术领域的大量研究和资金投入已经取得了一系列突破。逼真模拟数据的进步、在多个机器人上扩大现实世界训练的能力以及基础模型的兴起为更智能的系统打开了大门。同时，电动执行器等硬件的进步大大降低了成本，使机器人能够以更高的效率在所需的精度水平上运行，从而解锁了以前不可能实现的新动作。**通用机器人终于被解锁为潜在的现实世界解决方案。** 
+- 通用机器人技术的第一个发展方向将是进入“部分非结构化”领域——最初是在它们通常的环境中。在工厂中，这意味着它们可以在孤立的预定义环境之外运行，并处理多项任务。随着机器人逐渐向通用方向发展，它们将在工厂环境中取代越来越多困难和多样化的任务，直到它们能够实现每一步自动化。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgm8lFbib7LtcEicicaqgEBXkdTkXWRicibglwy8fCK4enZ05v8Tzn7Bd8292Q/640?wx_fmt=png&from=appmsg)
+- 来源：小米
+- 让我们回顾一下，首先了解一下该行业的现状。过去几年，机器人的类型和外形已经变得更加多样化和可行。然而，过去几十年来，最引人注目的大规模自动化实现方式是工业机器人。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmPOgibfgxKYWFAw8ia8oqns4ribUF300GQEyicS8iaNjo9Vjulae0h2De5OA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 传统工业机器人（如铰接式机器人手臂）优先考虑速度、精度和有效载荷能力。它们配备高扭矩执行器和精细调整的高频控制系统以实现精度，通常用于需要重复和高吞吐量的重工业环境，例如汽车工厂或电子制造业。 
+- ![](https://mmbiz.qpic.cn/mmbiz/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmzFJibC4icwbzOoHcFgX2CPF1pJ6cr1Eg88ryo1ricyRQqrLMNgjOVK7lw/640?wx_fmt=other&from=appmsg)
+- 来源：KUKA 的自动化点焊
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmbhBvpwRnZZ4icPXML6KiaqnvlSic3j4fWEud1DAuu6UPQggplLsqVubHQ/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Futura Automation
+- ![](https://mmbiz.qpic.cn/mmbiz/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmplN3SbGp0Jib2AfHgEYZ3bxoVY9YcRSdcAVUf55EeZv5YrJfhtguVHA/640?wx_fmt=other&from=appmsg)
+- 来源：Productive Robotics
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgm7ZKFMEMwsYE7NgzM4MaPhH6AEf5AEw85iaicLbkolINc4fUBPQLREbXQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、IFR
+- 虽然自动化的规模令人印象深刻，但这些机器人几乎总是出现在工厂环境中，这是有原因的。并非所有制造对于这些机器人来说都很容易，高混合小批量生产中频繁的变化使任务难以完全自动化，大多数需要精细运动技能和灵活性的任务需要尚未开发的操作水平。协作机器人也被认为是解决这一问题的方案，但在实践中，自动化需要比任何当前机器人所能提供的更大的灵活性和能力。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmR5z8Yg7KlZJiaoibyMVwnBk4yOTvwSwne4jxjyvqiahp5IgwNd7iaVu0oA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmnic6nhwdqibHyKnibIRWlyxdiaTbfwHOkTOV52a1nHib30eiadJ05Y7iaFy4g/640?wx_fmt=jpeg&from=appmsg)
+- 来源：亚马逊
+- 移动机械手通常是工厂中的轮式机械手，法律要求工厂的地面必须是平整的，移动机械手用于在非常严格和短的导航范围内抓取和移动物体。四足机器人是四条腿的移动机器人，更常见于更开放的世界环境中，通常用于检查建筑工地或类似场所的各个区域，但它们也仍处于原型设计阶段。最后，类人机器人能够与其他机器人处于相同的环境中，但准备在人类居住的领域发挥作用。这些机器人目前正在生产中，目的是成为一种进化的、更强大的移动形式，具有更多的自由度、任务范围和领域，但尚未集成到任何正式环境中。 
+- **硬件：机器人里面有什么？** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmYogbptb1caRibhtnfiaaAYQzqxiaXdmEqNGWmx7LJWibaia3VgqicicTzt5WA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgm6ygxUMkUII74JKcaJ3fEIOm3B65icLxJZT2kfcwHsMrgfasoHLalrsg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmHux4F8KrticSAY5WB6zumKoG74sM2KyxaSdqz4nG8Ha2s7iaMjzUMn1w/640?wx_fmt=png&from=appmsg)
+- 来源：SolisPLC
+- 控制电路称为“驱动器”。这是一个电力电子盒，旨在通过交流-直流-交流转换（或直流电机的交流-直流）调节发送到电机的电压。其主要组件是电力电子开关，例如 MOSFET 或 IGBT，它与整流器和电容器结合使用，可以电子方式修改电信号。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmcNpFIfvweOlmGHnO61yeeFZ3gLAMg4lJibUxWxz0EoCWKEPJ7ULQGyw/640?wx_fmt=jpeg&from=appmsg)
+- 来源：理工学院中心
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmGesGZxpEbvnI5MNeTicEYOuoZjLJIa5E6FSuCjdEm6IibtRibNhGBkm7w/640?wx_fmt=png&from=appmsg)
+- 来源：Santram Engineers
+- 摄像头和传感器对机器人来说也至关重要，因为这是机器人了解自身定位和完成任务所需步骤的主要媒介。大多数工业机器人使用标准机器视觉 2D 摄像头、3D 深度摄像头或两者结合来全面了解其环境的空间。不过，它们正趋向于使用安装式、重量更轻、价格更便宜且软件更强大的摄像头来填补空白。某些外形尺寸的机器人（通常是在人流较多的环境中）可能会使用 LiDAR 来更详细地了解周围环境，尽管成本通常较高。大多数 LiDAR（特别是汽车用 LiDAR）来自 Hesai（中国），中国在 LiDAR 创新方面已经足够先进，Unitree 已经开发出专有的LiDAR系统，价格略高于英特尔 RealSense 深度摄像头。 
+- 工业和精密机器人配备有关节编码器，使机器人能够了解其关节的角度、位置或旋转速度。可以包括多种传感器，例如触摸和触觉传感器，用于了解压力、纹理等，本体感受传感器用于了解平衡等物理内部状态，力矩传感器用于了解关节施加了多少力矩等。这个市场有点小/脱节，因为产品是较新的开发产品；然而，大多数能够设计和组装这些传感器的西方公司通常仍会从中国购买基础材料。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmwwXPGXbf3fseN6NNxsI80Klg5mwM4HdOnPkww1AkI8iagJnnVH6KASQ/640?wx_fmt=jpeg&from=appmsg)
+- 来源：英特尔
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgm4MosJniaQ7oxXOt05UWsYQXQ4PibHaGe6lZo8yfibmCl6dtibm3crpicpYQ/640?wx_fmt=png&from=appmsg)
+- 来源：IPR Worldwide
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmCpG0U9kOgBLz92tR92X7qjmAAGC93thziao1bjEOiazt9PKEPrYMMUpw/640?wx_fmt=png&from=appmsg)
+- 来源：Igus
+- 为什么美国没有效仿？COVID 是多年来对供应链依赖性的最大警示，但该国却拒绝睁开眼睛。如下所述，美国在**任何**相关的机器人制造节点中都没有显著的市场份额，而且在大多数节点中，它基本上不存在。 
+- 在硬件方面，我们将重点介绍机器人产生运动的实际过程：执行器/电机及其各自的组件。**有许多类型的电机可用于产生运动，开环系统中具有精确角度控制的步进电机通常用于 3D 打印机或 CNC 机器，具有高功率重量比的无刷直流电机用于推动无人机和电动汽车，但机器人技术中最重要的往往是伺服电机。**大多数机器人公司，尤其是四大公司，都在内部生产自己的伺服电机并单独销售。这些电机并不难制造，但大规模生产确实会因为上述原因而形成一些壁垒：执行器必须具有令人难以置信的可靠性和性能，因此扩大规模需要先进的制造技术才能几乎完美地复制。因此，拥有必要专业知识的长期机器人组件制造商占据最大市场份额的是安川（日本）、松下（日本）、博世（德国）、库卡（现为中国）和西门子（德国）。这里也必须提到罗克韦尔（美国），因为它占有伺服电机市场约7%的份额，但这也是供应链中唯一一个不受任何一家公司主导的部分。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmVG0CicaicSico1UFL3oj2j03ovRw8aia5XGiayfMtYAOOhd60gZkAQQoWibA/640?wx_fmt=jpeg&from=appmsg)
+- 全球近 60% 的中大型工业机器人变速箱由日本的 Nabtesco 供应。它们制造起来很困难，因为几乎每个订单都可能是高度定制的，并根据客户的硬件规格量身定制，但仍必须满足 99.99% 的准确度阈值才能取代人类。 变速箱对于确保这种精度绝对是关键，因此占工业机器人 COGS 的最大百分比，为14%。这些变速箱的制造必须达到令人难以置信的精确度，因此，通常只有拥有多年制造经验的长期和成熟的参与者才能改进他们的工艺和工艺技术，以达到这种质量，因此 Nabtesco 占据主导地位。他们在 1980 年制造了第一个摆线齿轮。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmibMC6mCWicKErrCM9THU5L8oZ3gWBaTo8QISbwDRPtACrc2FGMs87S8Q/640?wx_fmt=jpeg&from=appmsg)
+- 来源：CuratedIndustry
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmhFd8yRR8V3ib056YjYkQlTtNdLmYGgegvIYKpqpXqqKx97YEqgfuUWA/640?wx_fmt=png&from=appmsg)
+- 电机和变速箱并不短缺，而且价格相当便宜；然而，如今的电机已经取得了突破。现在大多数高质量的高速电机都是用永磁体（PM 电机）开发的，以实现更高的功率效率和功率重量比——非常适合机器人。不必过多赘述，永磁体可以有效地为电机的电磁场增加更多的磁性，这意味着磁化所需的电力更少，而可以用于产生运动。不过，还有一个问题，制造典型的钕永磁体 (NdFeB) 的工艺和元素几乎完全由中国主导，占据了 90% 的市场份额。在这 90% 中，大约有三家中国生产商几乎垄断了这一市场：晶磁、JL MAG 和宁波永盛。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgm8g5dKdrmDs10oRjy22n9Jr7vYkHxKHiaV6f0Z5Uia3NhzicylPEd2UtvQ/640?wx_fmt=png&from=appmsg)
+- 来源：ERMA
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmeaIu53RXpC7OSqygX1y9AoiaVPA2TsOeqkRIicpH1qiak6mPpDib92e2zA/640?wx_fmt=png&from=appmsg)
+- 来源：GAO
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmcvtZdJe9VgrGHARKjib2KIn26nZjvJhXL3q296iaeYonLXhJKefqhBMQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis，行业估计
+- *   铜主要产自智利和秘鲁，其中秘鲁约76%和智利约68%的铜出口到中国，合计占全球原铜出口的56% 。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmGTIHovicZcUqAs6icL7NcD6A2vhKLEG3pSxXYhm8GNMuDetq3fyIRx3w/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Visual Capitalist
+- 电池，特别是锂离子电池，对于移动机器人至关重要，例如无人机、服务机器人、仓库中的自动导引车、移动机械手、人形机器人，尤其是电动汽车。如果你想实现将机器人与连接电源分离的未来，你很可能会为其配备中国的电池单元，因为中国公司供应全球约80%的电池单元。中国电池组的成本约为 127 美元/千瓦时，保持优势，而北美和欧洲的价格分别高出 24% 和 33% 。最大的生产商 CATL 在 2023 年占据全球电动汽车电池市场的37%，而比亚迪则占据约 16%。
+- 中国以外最大的生产商 LGES（韩国）仅占全球市场份额的 13% 左右。进入这个市场并不容易，瑞典政府支持的试图打破依赖关系的公司 Northvolt 刚刚申请破产。当美国通过《通胀削减法案》向电池供应链投资至少约 730 亿美元时，中国自 2009 年以来已向电动汽车公司提供超过 2300 亿美元的补贴。目前电池市场的布局有点吓人，因为中国公司可以而且将比西方公司更快地进行迭代，这得益于中国庞大的工业基础和持续的政府投资，这只会进一步降低成本以击败竞争对手。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmiaZ9bicAibnux152Vz0tzklud6uFaPJ5q7asIJNqaichkw37heiav6tjmPQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、IFR.org
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmKavPuCHqxGJDibtwOPfkvR6szXStyxT3VzBrlrW0ltIBQYE06qXGiafA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、IFR.org
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmK3CIzdfQfnnznUdIVNLX9xVUIicYYPhVdz4OJnvAUvDC3VribLrPDEzg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、IFR.org
+- 库卡 (KUKA) 是机器人领域被称为“四大”的少数几家公司之一，这些公司几十年来一直主宰着该行业：发那科 (FANUC)（日本）、ABB（瑞士/瑞典）、安川 (Yaskawa)（日本）和库卡 (KUKA)（原德国，现中国）。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmTgqqeFt3V6F80ic1AypGRqTW8sovjOJWzFJ9KYVWRolVNdtxIunS75w/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmntuMICkibobQAvurzzfAmIuLthLFfCfibJib6mZyQt4DcNFE6Q67wuJUw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、IFR.org
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmqu6hCkwqpBYTriaQqC4PKI4QptT6lHYzTvaD3FUodov8yb6YVeRMwZw/640?wx_fmt=png&from=appmsg)
+- 来源：日经亚洲
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmKhXHicL4oK9g2miaaHaUYG1gHAiagrd7dkXkN6LgvMyPLibT0ISKhHBoXg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、IFR.org
+- 甚至人形机器人现在在中国也蓬勃发展，这仍然被认为是最难解锁的形式因素，许多较早的估计都误解了即将到来的革命，例如高盛不得不将其 2035 年的 TAM修改了6 倍！在北京举行的 2024 年世界机器人大会上，超过27 种不同的人形机器人首次亮相并活跃起来，而特斯拉擎天柱则一动不动地待在一个透明的盒子里。这与 2025 年 2 月与 H1 和附近的人类进行同步舞蹈的 Unitree H1 形成了鲜明的对比。虽然看到中国人形机器人的表现令人印象深刻，但更令人印象深刻的是他们能够以比其他任何国家更快、更大的规模生产这些机器人。UBTech已计划在 2025 年底前量产近 1000 台。Agibot 于 2023 年创建，并已开始量产，截至 12 月 15 日已完全生产962 台。最重要的是，Unitree G1 已经在美国上市，并且这款人形机器人的标价令人震惊，仅为 1.6 万美元。世界上没有其他人形机器人可供消费者购买，大多数人形机器人的标价都在 10 万美元左右，而相当一部分人形机器人的标价高达 20 万美元左右。 
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmicXoybvbI4sibAdaKHaPxwPVuNeQDq2raWD1Tibkoyo1toauLGm2MlFfQ/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmjqR4zmuS0GKMpJ4hKoaic9XskQibuut4r3npzIpqgA0qRodAtInC2M0Q/640?wx_fmt=jpeg&from=appmsg)
+- 这是中国多年来一直占据主导地位的制造业领域。该国是世界上最具竞争力的经济体之一，他们自然会实现规模经济，并已证明自己是最擅长大批量制造的国家之一，同时他们的工程质量已在几个关键行业中发展成为最高水平的竞争力。这已经在电池、太阳能领域实现，电动汽车领域也正在顺利推进。凭借这些规模经济，他们能够为东南亚、拉丁美洲等大型发展中市场提供服务，从而扩大其优势和影响力。 
+- 相比上一次的战略性行业占领，此次事件对机器人的影响将是指数级的。这些机器人系统将制造更多的机器人系统，随着每个单元的生产，成本将不断下降，质量将提高，只会加强它们的生产飞轮。这将无限重复，随着质量不可避免地提高，其他国家将很难与之竞争。由于机器人是一种通用技术，这将对所有制造业以及所有其他目前具有优势的行业产生横向影响——纺织、电子、消费品等。目前，西方措手不及：韩国和日本的出生率危机正在扼杀它们的制造能力，欧洲工业部门正被中国蚕食，无法发电，美国则专注于其他市场并采购廉价的海外产品，与此同时，中国的制造能力不断增强，机器人技术正在火爆起来。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmntuMICkibobQAvurzzfAmIuLthLFfCfibJib6mZyQt4DcNFE6Q67wuJUw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、IFR.org
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmKhXHicL4oK9g2miaaHaUYG1gHAiagrd7dkXkN6LgvMyPLibT0ISKhHBoXg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、IFR.org
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmWR47IA2ib5ibLG10FDdV2IuChjW4zH2vib6HexczicPFAJH95z6R2qg6yw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmkwpx3hmy9cwgrLXicpy00mFibh2TdnUgic5kZCzUQX77bRZqDM49iaOcqg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis，行业估计
+- 让我们来解释一下。要正确开发出一款功能齐全、性能强大的硬件，必须反复快速地迭代创造 + 再造（即制造），以解决问题并在竞争对手之前完善产品。然而，对西方竞争对手来说，最具挑战性的是，中国市场旨在奖励能够最快扩张的公司，因此，在中国竞争对手进入西方市场之前，它已经在成本上超越了他们，剩下的就是在接下来的迭代中完善质量。 
+- 结果，2016 年，GoPro 的 Karma Drone + Hero5 被大疆的无人机超越。大疆的售价为 999 美元，而 GoPro 的售价为 1,099 美元，前者略便宜，电池寿命长 50%，已实现避障功能，而 Karma 的推出受到硬件问题的困扰，并且由于其有缺陷的产品（有时会在操作过程中断电）而实施召回/退款计划。GoPro 可能可以通过足够的努力来解决这些问题，但该公司根本没有时间，因为大疆已经在各方面超越了 GoPro。 
+- 进入西方市场后不久，大疆凭借其惊人的成本优势和强大的生产能力迅速导致市场供大于求，并占据了大量的市场份额。大疆的激进定价策略迅速削弱了其他所有大型无人机公司。GoPro 以“利润挑战”为由解散了 Karma 项目，许多其他公司也随之倒闭。只有大疆明白这是一场规模竞争，在进入西方市场之前就做好了准备。 
+- ![该图像的 alt 属性为空；其文件名为 300-mnfg-as-percent.png](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmNcr0aEWJYh6DmNjSyI1aq9kS5V4kVsPIsDGtcQFRicKofot8Vx6MnEw/640?wx_fmt=png&from=appmsg)
+- *   软件/人工智能功能从未实现功能的多样性和实时理解 
+- *   系统维护的运营成本增加 
+- 甚至连谷歌都无法克服数据稀缺的问题，它曾建造了一个由 14 个机器人组成的“机械臂农场”，这些机器人连续运行 3,000 小时，只是为了实现可靠的抓取。这从未离开过实验室。数据稀缺是一个严峻的挑战。由于缺乏硬件标准化，研究人员被迫建造临时拼凑的机器人，然后手动收集训练数据，这个过程耗费了大量的时间和资源。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmk0F8xU2l4DhBLHFDTHRcXwUXfnA1bzE8apCWDbQicRdvcK2yjNnpJ7w/640?wx_fmt=png&from=appmsg)
+- 来源：谷歌——利用一系列机器人进行大规模数据收集
+- 然而，我们正处于这种非线性转型的早期边缘，但美国所依赖的基石并不稳固。整个机器人技术领域的大量研究和资金投入已经取得了一系列突破。逼真模拟数据的进步、在多个机器人上扩大现实世界训练的能力以及基础模型的兴起为更智能的系统打开了大门。同时，电动执行器等硬件的进步大大降低了成本，使机器人能够以更高的效率在所需的精度水平上运行，从而解锁了以前不可能实现的新动作。**通用机器人终于被解锁为潜在的现实世界解决方案。** 
+- 通用机器人技术的第一个发展方向将是进入“部分非结构化”领域——最初是在它们通常的环境中。在工厂中，这意味着它们可以在孤立的预定义环境之外运行，并处理多项任务。随着机器人逐渐向通用方向发展，它们将在工厂环境中取代越来越多困难和多样化的任务，直到它们能够实现每一步自动化。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgm8lFbib7LtcEicicaqgEBXkdTkXWRicibglwy8fCK4enZ05v8Tzn7Bd8292Q/640?wx_fmt=png&from=appmsg)
+- 来源：小米
+- 让我们回顾一下，首先了解一下该行业的现状。过去几年，机器人的类型和外形已经变得更加多样化和可行。然而，过去几十年来，最引人注目的大规模自动化实现方式是工业机器人。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmPOgibfgxKYWFAw8ia8oqns4ribUF300GQEyicS8iaNjo9Vjulae0h2De5OA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- 传统工业机器人（如铰接式机器人手臂）优先考虑速度、精度和有效载荷能力。它们配备高扭矩执行器和精细调整的高频控制系统以实现精度，通常用于需要重复和高吞吐量的重工业环境，例如汽车工厂或电子制造业。 
+- ![](https://mmbiz.qpic.cn/mmbiz/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmzFJibC4icwbzOoHcFgX2CPF1pJ6cr1Eg88ryo1ricyRQqrLMNgjOVK7lw/640?wx_fmt=other&from=appmsg)
+- 来源：KUKA 的自动化点焊
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmbhBvpwRnZZ4icPXML6KiaqnvlSic3j4fWEud1DAuu6UPQggplLsqVubHQ/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Futura Automation
+- ![](https://mmbiz.qpic.cn/mmbiz/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmplN3SbGp0Jib2AfHgEYZ3bxoVY9YcRSdcAVUf55EeZv5YrJfhtguVHA/640?wx_fmt=other&from=appmsg)
+- 来源：Productive Robotics
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgm7ZKFMEMwsYE7NgzM4MaPhH6AEf5AEw85iaicLbkolINc4fUBPQLREbXQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、IFR
+- 虽然自动化的规模令人印象深刻，但这些机器人几乎总是出现在工厂环境中，这是有原因的。并非所有制造对于这些机器人来说都很容易，高混合小批量生产中频繁的变化使任务难以完全自动化，大多数需要精细运动技能和灵活性的任务需要尚未开发的操作水平。协作机器人也被认为是解决这一问题的方案，但在实践中，自动化需要比任何当前机器人所能提供的更大的灵活性和能力。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmR5z8Yg7KlZJiaoibyMVwnBk4yOTvwSwne4jxjyvqiahp5IgwNd7iaVu0oA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmnic6nhwdqibHyKnibIRWlyxdiaTbfwHOkTOV52a1nHib30eiadJ05Y7iaFy4g/640?wx_fmt=jpeg&from=appmsg)
+- 来源：亚马逊
+- 移动机械手通常是工厂中的轮式机械手，法律要求工厂的地面必须是平整的，移动机械手用于在非常严格和短的导航范围内抓取和移动物体。四足机器人是四条腿的移动机器人，更常见于更开放的世界环境中，通常用于检查建筑工地或类似场所的各个区域，但它们也仍处于原型设计阶段。最后，类人机器人能够与其他机器人处于相同的环境中，但准备在人类居住的领域发挥作用。这些机器人目前正在生产中，目的是成为一种进化的、更强大的移动形式，具有更多的自由度、任务范围和领域，但尚未集成到任何正式环境中。 
+- **硬件：机器人里面有什么？** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmYogbptb1caRibhtnfiaaAYQzqxiaXdmEqNGWmx7LJWibaia3VgqicicTzt5WA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgm6ygxUMkUII74JKcaJ3fEIOm3B65icLxJZT2kfcwHsMrgfasoHLalrsg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmHux4F8KrticSAY5WB6zumKoG74sM2KyxaSdqz4nG8Ha2s7iaMjzUMn1w/640?wx_fmt=png&from=appmsg)
+- 来源：SolisPLC
+- 控制电路称为“驱动器”。这是一个电力电子盒，旨在通过交流-直流-交流转换（或直流电机的交流-直流）调节发送到电机的电压。其主要组件是电力电子开关，例如 MOSFET 或 IGBT，它与整流器和电容器结合使用，可以电子方式修改电信号。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmcNpFIfvweOlmGHnO61yeeFZ3gLAMg4lJibUxWxz0EoCWKEPJ7ULQGyw/640?wx_fmt=jpeg&from=appmsg)
+- 来源：理工学院中心
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmGesGZxpEbvnI5MNeTicEYOuoZjLJIa5E6FSuCjdEm6IibtRibNhGBkm7w/640?wx_fmt=png&from=appmsg)
+- 来源：Santram Engineers
+- 摄像头和传感器对机器人来说也至关重要，因为这是机器人了解自身定位和完成任务所需步骤的主要媒介。大多数工业机器人使用标准机器视觉 2D 摄像头、3D 深度摄像头或两者结合来全面了解其环境的空间。不过，它们正趋向于使用安装式、重量更轻、价格更便宜且软件更强大的摄像头来填补空白。某些外形尺寸的机器人（通常是在人流较多的环境中）可能会使用 LiDAR 来更详细地了解周围环境，尽管成本通常较高。大多数 LiDAR（特别是汽车用 LiDAR）来自 Hesai（中国），中国在 LiDAR 创新方面已经足够先进，Unitree 已经开发出专有的LiDAR系统，价格略高于英特尔 RealSense 深度摄像头。 
+- 工业和精密机器人配备有关节编码器，使机器人能够了解其关节的角度、位置或旋转速度。可以包括多种传感器，例如触摸和触觉传感器，用于了解压力、纹理等，本体感受传感器用于了解平衡等物理内部状态，力矩传感器用于了解关节施加了多少力矩等。这个市场有点小/脱节，因为产品是较新的开发产品；然而，大多数能够设计和组装这些传感器的西方公司通常仍会从中国购买基础材料。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmwwXPGXbf3fseN6NNxsI80Klg5mwM4HdOnPkww1AkI8iagJnnVH6KASQ/640?wx_fmt=jpeg&from=appmsg)
+- 来源：英特尔
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgm4MosJniaQ7oxXOt05UWsYQXQ4PibHaGe6lZo8yfibmCl6dtibm3crpicpYQ/640?wx_fmt=png&from=appmsg)
+- 来源：IPR Worldwide
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmCpG0U9kOgBLz92tR92X7qjmAAGC93thziao1bjEOiazt9PKEPrYMMUpw/640?wx_fmt=png&from=appmsg)
+- 来源：Igus
+- 为什么美国没有效仿？COVID 是多年来对供应链依赖性的最大警示，但该国却拒绝睁开眼睛。如下所述，美国在**任何**相关的机器人制造节点中都没有显著的市场份额，而且在大多数节点中，它基本上不存在。 
+- 在硬件方面，我们将重点介绍机器人产生运动的实际过程：执行器/电机及其各自的组件。**有许多类型的电机可用于产生运动，开环系统中具有精确角度控制的步进电机通常用于 3D 打印机或 CNC 机器，具有高功率重量比的无刷直流电机用于推动无人机和电动汽车，但机器人技术中最重要的往往是伺服电机。**大多数机器人公司，尤其是四大公司，都在内部生产自己的伺服电机并单独销售。这些电机并不难制造，但大规模生产确实会因为上述原因而形成一些壁垒：执行器必须具有令人难以置信的可靠性和性能，因此扩大规模需要先进的制造技术才能几乎完美地复制。因此，拥有必要专业知识的长期机器人组件制造商占据最大市场份额的是安川（日本）、松下（日本）、博世（德国）、库卡（现为中国）和西门子（德国）。这里也必须提到罗克韦尔（美国），因为它占有伺服电机市场约7%的份额，但这也是供应链中唯一一个不受任何一家公司主导的部分。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmVG0CicaicSico1UFL3oj2j03ovRw8aia5XGiayfMtYAOOhd60gZkAQQoWibA/640?wx_fmt=jpeg&from=appmsg)
+- 全球近 60% 的中大型工业机器人变速箱由日本的 Nabtesco 供应。它们制造起来很困难，因为几乎每个订单都可能是高度定制的，并根据客户的硬件规格量身定制，但仍必须满足 99.99% 的准确度阈值才能取代人类。 变速箱对于确保这种精度绝对是关键，因此占工业机器人 COGS 的最大百分比，为14%。这些变速箱的制造必须达到令人难以置信的精确度，因此，通常只有拥有多年制造经验的长期和成熟的参与者才能改进他们的工艺和工艺技术，以达到这种质量，因此 Nabtesco 占据主导地位。他们在 1980 年制造了第一个摆线齿轮。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmibMC6mCWicKErrCM9THU5L8oZ3gWBaTo8QISbwDRPtACrc2FGMs87S8Q/640?wx_fmt=jpeg&from=appmsg)
+- 来源：CuratedIndustry
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmhFd8yRR8V3ib056YjYkQlTtNdLmYGgegvIYKpqpXqqKx97YEqgfuUWA/640?wx_fmt=png&from=appmsg)
+- 电机和变速箱并不短缺，而且价格相当便宜；然而，如今的电机已经取得了突破。现在大多数高质量的高速电机都是用永磁体（PM 电机）开发的，以实现更高的功率效率和功率重量比——非常适合机器人。不必过多赘述，永磁体可以有效地为电机的电磁场增加更多的磁性，这意味着磁化所需的电力更少，而可以用于产生运动。不过，还有一个问题，制造典型的钕永磁体 (NdFeB) 的工艺和元素几乎完全由中国主导，占据了 90% 的市场份额。在这 90% 中，大约有三家中国生产商几乎垄断了这一市场：晶磁、JL MAG 和宁波永盛。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgm8g5dKdrmDs10oRjy22n9Jr7vYkHxKHiaV6f0Z5Uia3NhzicylPEd2UtvQ/640?wx_fmt=png&from=appmsg)
+- 来源：ERMA
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmeaIu53RXpC7OSqygX1y9AoiaVPA2TsOeqkRIicpH1qiak6mPpDib92e2zA/640?wx_fmt=png&from=appmsg)
+- 来源：GAO
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmcvtZdJe9VgrGHARKjib2KIn26nZjvJhXL3q296iaeYonLXhJKefqhBMQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis，行业估计
+- *   铜主要产自智利和秘鲁，其中秘鲁约76%和智利约68%的铜出口到中国，合计占全球原铜出口的56% 。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmGTIHovicZcUqAs6icL7NcD6A2vhKLEG3pSxXYhm8GNMuDetq3fyIRx3w/640?wx_fmt=jpeg&from=appmsg)
+- 来源：Visual Capitalist
+- 电池，特别是锂离子电池，对于移动机器人至关重要，例如无人机、服务机器人、仓库中的自动导引车、移动机械手、人形机器人，尤其是电动汽车。如果你想实现将机器人与连接电源分离的未来，你很可能会为其配备中国的电池单元，因为中国公司供应全球约80%的电池单元。中国电池组的成本约为 127 美元/千瓦时，保持优势，而北美和欧洲的价格分别高出 24% 和 33% 。最大的生产商 CATL 在 2023 年占据全球电动汽车电池市场的37%，而比亚迪则占据约 16%。
+- 中国以外最大的生产商 LGES（韩国）仅占全球市场份额的 13% 左右。进入这个市场并不容易，瑞典政府支持的试图打破依赖关系的公司 Northvolt 刚刚申请破产。当美国通过《通胀削减法案》向电池供应链投资至少约 730 亿美元时，中国自 2009 年以来已向电动汽车公司提供超过 2300 亿美元的补贴。目前电池市场的布局有点吓人，因为中国公司可以而且将比西方公司更快地进行迭代，这得益于中国庞大的工业基础和持续的政府投资，这只会进一步降低成本以击败竞争对手。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmiaZ9bicAibnux152Vz0tzklud6uFaPJ5q7asIJNqaichkw37heiav6tjmPQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、IFR.org
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmKavPuCHqxGJDibtwOPfkvR6szXStyxT3VzBrlrW0ltIBQYE06qXGiafA/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、IFR.org
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmK3CIzdfQfnnznUdIVNLX9xVUIicYYPhVdz4OJnvAUvDC3VribLrPDEzg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、IFR.org
+- 库卡 (KUKA) 是机器人领域被称为“四大”的少数几家公司之一，这些公司几十年来一直主宰着该行业：发那科 (FANUC)（日本）、ABB（瑞士/瑞典）、安川 (Yaskawa)（日本）和库卡 (KUKA)（原德国，现中国）。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmTgqqeFt3V6F80ic1AypGRqTW8sovjOJWzFJ9KYVWRolVNdtxIunS75w/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmntuMICkibobQAvurzzfAmIuLthLFfCfibJib6mZyQt4DcNFE6Q67wuJUw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、IFR.org
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmqu6hCkwqpBYTriaQqC4PKI4QptT6lHYzTvaD3FUodov8yb6YVeRMwZw/640?wx_fmt=png&from=appmsg)
+- 来源：日经亚洲
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIuC9WFxDQT4urQX5jwuAgmKhXHicL4oK9g2miaaHaUYG1gHAiagrd7dkXkN6LgvMyPLibT0ISKhHBoXg/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis、IFR.org
+- 甚至人形机器人现在在中国也蓬勃发展，这仍然被认为是最难解锁的形式因素，许多较早的估计都误解了即将到来的革命，例如高盛不得不将其 2035 年的 TAM修改了6 倍！在北京举行的 2024 年世界机器人大会上，超过27 种不同的人形机器人首次亮相并活跃起来，而特斯拉擎天柱则一动不动地待在一个透明的盒子里。这与 2025 年 2 月与 H1 和附近的人类进行同步舞蹈的 Unitree H1 形成了鲜明的对比。虽然看到中国人形机器人的表现令人印象深刻，但更令人印象深刻的是他们能够以比其他任何国家更快、更大的规模生产这些机器人。UBTech已计划在 2025 年底前量产近 1000 台。Agibot 于 2023 年创建，并已开始量产，截至 12 月 15 日已完全生产962 台。最重要的是，Unitree G1 已经在美国上市，并且这款人形机器人的标价令人震惊，仅为 1.6 万美元。世界上没有其他人形机器人可供消费者购买，大多数人形机器人的标价都在 10 万美元左右，而相当一部分人形机器人的标价高达 20 万美元左右。 

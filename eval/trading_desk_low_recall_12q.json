@@ -1,0 +1,169 @@
+[
+  {
+    "id": 1,
+    "question": "TMTB早盘综述中，2026年3月27日美股期货跌了多少？亚洲隔夜表现中哪些市场走强？",
+    "question_en": "In the TMTB Morning Wrap, how much did US futures drop on March 27, 2026, and which Asian markets outperformed overnight?",
+    "semantic_intent": "event",
+    "doc_type": "tmtb_wrap",
+    "source_doc": "TMTB 早盘综述 - TMT Breakout 260327",
+    "context": "Futures down 55 basis points. Trump's Iran deadline pushed from 3/27 to 4/6; reports indicate 10K additional troops to Middle East. Oil up 2%, 10-year yields up 5 basis points. Bitcoin down 3%. Asia overnight: TPX +0.19%, NKY -0.43%, Hang Seng +0.38%, HSCEI +0.76%, SHCOMP +0.63%, Shenzhen +1.29%, Taiwan TAIEX -0.68%, Korea KOSPI -0.4%. S&P 500 futures: -0.38%, Nasdaq: -0.59%, Russell: -0.57%.",
+    "ticker": null,
+    "tests_phase_a": [
+      "A-1_event_prompt",
+      "A-2_macro_scope"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "TMTB Wrap 里盘前涨幅最大的5只股票是什么？跌幅最大的呢？",
+    "question_en": "What are the top 5 pre-market winners and losers in the TMTB Wrap?",
+    "semantic_intent": "doc_parse",
+    "doc_type": "tmtb_wrap",
+    "source_doc": "TMTB 早盘综述 - TMT Breakout 260327",
+    "context": "TMT Pre-market Movers/Shakers: Winners: U +13.3%, NTES +1.9%, TER +1.4%, AMC +1.2%, LITE +1.0%. Losers: CRWD -6.5%, PANW -5.0%, ZS -4.1%, OKTA -4.0%, NET -3.6%.",
+    "ticker": null,
+    "tests_phase_a": [
+      "A-1_fallback_hard_template"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Unity (U) 在TMTB早盘综述中的业绩表现如何？Vector增长和EBITDA利润率分别是多少？",
+    "question_en": "What were Unity's key performance metrics in the TMTB Morning Wrap? What were Vector growth and EBITDA margin?",
+    "semantic_intent": "single_stock",
+    "doc_type": "tmtb_wrap",
+    "source_doc": "TMTB 早盘综述 - TMT Breakout 260327",
+    "context": "Unity (U): Vector growth +41% q/q; divesting ironSource and Supersonic; revenue $506.5M +16.4% YoY; EBITDA $123.25M +57.9% YoY at 26.2% margin. Stock up +13.3% pre-market.",
+    "ticker": "U",
+    "tests_phase_a": [
+      "A-1_single_stock_prompt",
+      "A-2_scope_boost"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "TMT交易台3月25日对半导体板块的情绪如何？MU的相对表现有什么异常？",
+    "question_en": "What was the TMT Trading Desk sentiment on semiconductors on March 25, and what was unusual about MU's relative performance?",
+    "semantic_intent": "single_stock",
+    "doc_type": "trading_desk",
+    "source_doc": "TMT 交易台 260325",
+    "context": "NDX +70 bps today; up ~1% on week. Market volumes: -17bn shares traded, -10% below YTD average. Dispersion elevated, especially in Semis + Hardware. Micron (MU) 5-day underperformance vs SOX: ~20 points (largest 5-day relative weakness since 2011). Memory weakness notable across SNDK, MU.",
+    "ticker": "MU",
+    "tests_phase_a": [
+      "A-1_single_stock_prompt",
+      "A-2_scope_boost"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "TMT交易台提到了哪些'令人沮丧'的股票？GOOG近期走势如何？",
+    "question_en": "Which stocks did the TMT Trading Desk describe as 'frustrating', and how has GOOG been performing?",
+    "semantic_intent": "single_stock",
+    "doc_type": "trading_desk",
+    "source_doc": "TMT 交易台 260325",
+    "context": "DASH/SPOT described as 'really frustrating stocks'. GOOG 'continues to leak lower'. Strength in MRVL. Questions on HPE/HPO/DELL runs. Software pockets weak: MDB, INTU, NOW, WDAY.",
+    "ticker": "GOOG",
+    "tests_phase_a": [
+      "A-1_single_stock_prompt",
+      "A-2_scope_boost"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "高盛对AI agent（如OpenClaw）在PC出货量中的影响怎么看？2026年PC市场预期是什么？",
+    "question_en": "What is Goldman Sachs' view on AI agents like OpenClaw for PC shipments, and what is the 2026 PC market outlook?",
+    "semantic_intent": "macro",
+    "doc_type": "trading_desk",
+    "source_doc": "TMT 交易台 260325",
+    "context": "GS note: AI agents like OpenClaw not strong enough to move needle on 2026 PC unit shipments (expecting double-digit % declines). View of emerging AI use cases supporting industry mix toward higher ASP, AI-capable devices.",
+    "ticker": null,
+    "tests_phase_a": [
+      "A-1_macro_prompt",
+      "A-2_no_scope_penalty"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "TMTB早盘综述中关于Anthropic有哪些重要新闻？包括估值、IPO计划和法律事件。",
+    "question_en": "What major Anthropic news was covered in the TMTB Morning Wrap, including valuation, IPO plans, and legal events?",
+    "semantic_intent": "single_stock",
+    "doc_type": "tmtb_wrap",
+    "source_doc": "TMTB 早盘综述 - TMT Breakout 260327",
+    "context": "Anthropic new model 'Claude Mythos' with 'step change' in capabilities; 3,000 unpublished assets exposed. Anthropic IPO consideration as soon as October; valued at $380B; could raise >$60B. Court order blocking Pentagon's national security threat designation of Anthropic.",
+    "ticker": null,
+    "tests_phase_a": [
+      "A-1_single_stock_prompt",
+      "A-2_scope_boost"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "OpenAI的ChatGPT广告业务在TMTB报告中表现如何？SoftBank对OpenAI的总投资额是多少？",
+    "question_en": "How did OpenAI's ChatGPT advertising business perform per TMTB, and what is SoftBank's total OpenAI investment?",
+    "semantic_intent": "single_stock",
+    "doc_type": "tmtb_wrap",
+    "source_doc": "TMTB 早盘综述 - TMT Breakout 260327",
+    "context": "OpenAI: ChatGPT advertising pilot exceeded $100M annualized revenue in 6 weeks (showing to <20% of US free users); 600+ advertisers secured; self-serve ad platform planned for April. SoftBank: $40B bridge loan for OpenAI stake ($30B follow-on investment); total OpenAI investment now >$60B.",
+    "ticker": null,
+    "tests_phase_a": [
+      "A-1_single_stock_prompt",
+      "A-2_scope_boost"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "CRWD盘前为什么大跌？交易台和TMTB Wrap分别提供了什么信息？",
+    "question_en": "Why did CRWD drop heavily pre-market? What context did the trading desk and TMTB Wrap each provide?",
+    "semantic_intent": "compound",
+    "doc_type": "tmtb_wrap",
+    "source_doc": "TMTB 早盘综述 260327 + TMT 交易台 260325",
+    "context": "TMTB Morning Wrap: CRWD -6.5% pre-market (largest loser among TMT). TMT Trading Desk (March 25): RSA Security Software Conference upcoming with CRWD keynote. Software pockets weak: MDB, INTU, NOW, WDAY. Security sector broadly under pressure alongside PANW -5.0%, ZS -4.1%, OKTA -4.0%, NET -3.6%.",
+    "ticker": "CRWD",
+    "tests_phase_a": [
+      "A-1_fallback_hard_template",
+      "A-2_scope_boost"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "最近市场发生了什么大事？交易台情绪怎么样？",
+    "question_en": "What's been happening in the market lately? How's trading desk sentiment?",
+    "semantic_intent": "vague",
+    "doc_type": "mixed",
+    "source_doc": "multiple sources",
+    "context": "NDX +70 bps (March 25), then futures down 55 bps (March 27). Market volumes -10% below YTD average. Dispersion elevated in Semis + Hardware. BofA Bull & Bear dropped from 8.4 to 7.4. Cash outflows $35bn, US equities outflow $23.6bn. 67% of S&P 500 stocks down >10% since late October. Trump Iran deadline pushed. Oil up sharply. Security software sector under broad pressure.",
+    "ticker": null,
+    "tests_phase_a": [
+      "A-1_fallback_hard_template",
+      "A-2_no_scope_penalty"
+    ]
+  },
+  {
+    "id": 17,
+    "question": "外资交易台对2026年GDP增速和消费者前景的共识是什么？哪些领域存在分歧？",
+    "question_en": "What is the foreign trading desk consensus on 2026 GDP growth and consumer outlook? Where is there disagreement?",
+    "semantic_intent": "macro",
+    "doc_type": "trading_desk",
+    "source_doc": "外资交易台：市场宏观 - 2026年的重大课题",
+    "context": "Trading desk Q&A format with contributors from macro, consumer, housing, policy, bonds teams. Collaborative intelligence covering: GDP growth trajectory, US consumer outlook, housing market, policy changes, federal deficit, bond market, valuations, AI earnings acceleration, investor positioning. Focus on volatility metrics. Mix of fundamental macro views and tactical insights.",
+    "ticker": null,
+    "tests_phase_a": [
+      "A-1_macro_prompt",
+      "A-2_no_scope_penalty"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "GS Cyclicals/Defensives配对交易最近的连胜记录是什么？交易台对此的解读和市场成交量情况如何？",
+    "question_en": "What is the recent winning streak of the GS Cyclicals/Defensives pair trade, and how does the desk interpret this alongside market volumes?",
+    "semantic_intent": "event",
+    "doc_type": "trading_desk",
+    "source_doc": "TMT 交易台 260325",
+    "context": "GS Cyclicals/Defensives pair: 7-day winning streak (longest since early December). Market volumes: 17bn shares traded, -10% below YTD average. Dispersion elevated especially in Semis + Hardware. NDX +70 bps on the day, up ~1% on the week.",
+    "ticker": null,
+    "tests_phase_a": [
+      "A-1_event_prompt",
+      "A-2_no_scope_penalty"
+    ]
+  }
+]

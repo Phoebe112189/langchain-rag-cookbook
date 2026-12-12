@@ -1,0 +1,127 @@
+# 删除报告：代理式AI峰会（第一场）_代理式AI构建基础设施.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/代理式AI峰会（第一场）_代理式AI构建基础设施.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__AI___AI__3a69a222.md
+
+## 统计
+- 原始行数: 256
+- 正则后行数: 246
+- 最终行数: 246
+- 正则删除行数(估算): 54
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 54
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picPibUt01BXD2PUxPZ7kC05pX5U9KcLjP7hia53rp64gjvUtiaVGTlU1uSHRA61E8E7ibLHUuXfjZGUIA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picPibUt01BXD2PUxPZ7kC05pr4icWeCpC4pq22P5TMjM4JXeyVwkJHHGUwxwQuq0ny9bVMTd2ibEiczwg/640?wx_fmt=png&from=appmsg)
+- 开场主旨演讲  
+- Bill Dally，NVIDIA首席科学家  
+- AI代理的硬件支持  
+- Ramine Roane，AMD AI产品管理副总裁  
+- 构建代理式AI的未来架构  
+- Chuan Li，Lambda首席科学官  
+- 以人类视角构建AI基础设施  
+- Jared Quincy Davis，Foundry创始人兼首席执行官  
+- Ember：推理时扩展架构框架  
+- 为代理式AI构建基础设施  
+- 讨论嘉宾：Bill Dally（NVIDIA首席科学家）、Ramine Roane（AMD AI产品管理副总裁）、Chuan Li（Lambda Labs首席科学官）、Jared Quincy Davis（Foundry创始人兼首席执行官）、Igor Arsovski（Groq首席架构师/硬件负责人）  
+- 主持人：Jared Quincy Davis  
+- Jared Quincy Davis：  
+- 问题一：有效扩展代理式AI系统所需的最关键基础设施是什么？为何是瓶颈？  
+- Bill Dally：  
+- Ramine Roane：  
+- Chuan Li：  
+- Igor Arsovski：  
+- Jared Quincy Davis：  
+- Jared Quincy Davis：  
+- 下一个问题：如何平衡代理式AI基础设施在性能、成本和灵活性之间的权衡？  
+- Bill Dally：  
+- Ramine Roane：  
+- Chuan Li：  
+- Igor Arsovski：  
+- Jared Quincy Davis：  
+- Jared Quincy Davis：  
+- 最后一个问题，在开放观众提问前：未来一年内，哪项新兴技术或趋势可能变革代理式AI基础设施？  
+- Bill Dally：  
+- Ramine Roane：  
+- Chuan Li：  
+- Igor Arsovski：  
+- Jared Quincy Davis：  
+- Jared Quincy Davis：  
+- 观众问题1：  
+- 开源软件在解决代理式AI基础设施挑战中的作用是什么？  
+- Ramine Roane：  
+- Chuan Li：  
+- Jared Quincy Davis：  
+- Igor Arsovski：  
+- Bill Dally：  
+- 观众问题2：  
+- 代理式AI基础设施的最大安全和保障问题是什么？  
+- Chuan Li：  
+- Igor Arsovski：  
+- Bill Dally：  
+- Ramine Roane：  
+- Jared Quincy Davis：  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picPibUt01BXD2PUxPZ7kC05pX5U9KcLjP7hia53rp64gjvUtiaVGTlU1uSHRA61E8E7ibLHUuXfjZGUIA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picPibUt01BXD2PUxPZ7kC05pr4icWeCpC4pq22P5TMjM4JXeyVwkJHHGUwxwQuq0ny9bVMTd2ibEiczwg/640?wx_fmt=png&from=appmsg)
+- 开场主旨演讲  
+- Bill Dally，NVIDIA首席科学家  
+- AI代理的硬件支持  
+- Ramine Roane，AMD AI产品管理副总裁  
+- 构建代理式AI的未来架构  
+- Chuan Li，Lambda首席科学官  
+- 以人类视角构建AI基础设施  
+- Jared Quincy Davis，Foundry创始人兼首席执行官  
+- Ember：推理时扩展架构框架  
+- 为代理式AI构建基础设施  
+- 讨论嘉宾：Bill Dally（NVIDIA首席科学家）、Ramine Roane（AMD AI产品管理副总裁）、Chuan Li（Lambda Labs首席科学官）、Jared Quincy Davis（Foundry创始人兼首席执行官）、Igor Arsovski（Groq首席架构师/硬件负责人）  
+- 主持人：Jared Quincy Davis  
+- Jared Quincy Davis：  
+- 问题一：有效扩展代理式AI系统所需的最关键基础设施是什么？为何是瓶颈？  
+- Bill Dally：  
+- Ramine Roane：  
+- Chuan Li：  
+- Igor Arsovski：  
+- Jared Quincy Davis：  
+- Jared Quincy Davis：  
+- 下一个问题：如何平衡代理式AI基础设施在性能、成本和灵活性之间的权衡？  
+- Bill Dally：  
+- Ramine Roane：  
+- Chuan Li：  
+- Igor Arsovski：  
+- Jared Quincy Davis：  
+- Jared Quincy Davis：  
+- 最后一个问题，在开放观众提问前：未来一年内，哪项新兴技术或趋势可能变革代理式AI基础设施？  
+- Bill Dally：  
+- Ramine Roane：  
+- Chuan Li：  
+- Igor Arsovski：  
+- Jared Quincy Davis：  
+- Jared Quincy Davis：  
+- 观众问题1：  
+- 开源软件在解决代理式AI基础设施挑战中的作用是什么？  
+- Ramine Roane：  
+- Chuan Li：  
+- Jared Quincy Davis：  
+- Igor Arsovski：  
+- Bill Dally：  
+- 观众问题2：  
+- 代理式AI基础设施的最大安全和保障问题是什么？  
+- Chuan Li：  
+- Igor Arsovski：  
+- Bill Dally：  
+- Ramine Roane：  
+- Jared Quincy Davis：  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

@@ -1,0 +1,135 @@
+# 删除报告：RAG_的魔力并非来自_AI_为什么是检索而不是生成让_RAG_系统如此神奇.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/RAG_的魔力并非来自_AI_为什么是检索而不是生成让_RAG_系统如此神奇.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__RAG___AI___RAG__08d542a8.md
+
+## 统计
+- 原始行数: 237
+- 正则后行数: 230
+- 最终行数: 230
+- 正则删除行数(估算): 58
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 58
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJCNZ4HFKv5olJ2nJOZuD0jN6wiaVGOJxia0DGicoIfgMe2J7SzFOlgbssQ7UPqUuMugRQQn08IOzqwg/0?wx_fmt=jpeg)
+- 原创 弗兰克·维特坎普 弗兰克·维特坎普 [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCNZ4HFKv5olJ2nJOZuD0jyfI0XWu5O5W2PFfOCWicwQyzntH8BazE8oVtRDxpoZxpGp2VNXzAo7w/640?wx_fmt=png&from=appmsg)
+- *   近似重复— 文档大部分包含相同的数据，但有细微的更改。近似重复有两种类型：  
+-     — 有意义的 — 例如小的更正，或小的添加，例如更新日期字段  
+- > 我们把安妮带到房间里，给她一张纸。纸上写着：\*病人乔：复杂的足部骨折。\*现在我们问安妮，病人的足部骨折了吗？她的回答是“是的，他有”。  
+- >   
+- > 现在我们给安妮一百页乔的病史。她的回答变成了“嗯，取决于你指的时间，他有……”  
+- >   
+- \# 指纹识别用于重复数据删除  
+- def  finger ( doc\_content ):   
+-     return hashlib.md5(doc\_content.encode()).hexdigest()   
+- \# 存储指纹并过滤重复项，同时合并元数据  
+- finger = {}   
+- unique\_docs = \[\]   
+- for doc in docs:   
+-     fp = finger(doc\[ 'content' \])   
+-     if fp not  in finger:   
+-         finger\[fp\] = \[doc\]   
+-         unique\_docs.append(doc)   
+-     else :   
+- from sklearn.metrics.pairwise import cosine\_similarity  
+- from sklearn.cluster import DBSCAN  
+- import numpy as np  
+- \# 使用 DBSCAN 对嵌入进行聚类以查找近似重复项  
+- clustering = DBSCAN(eps= 0.1 , min\_samples= 2 , metric= "cosine" ).fit(doc\_embeddings)   
+- \# 按聚类标签组织文档  
+- clustered\_docs = {}   
+- for idx, label in  enumerate (clustering.labels\_):   
+-  if label == - 1 :   
+-  continue   
+-  if label not  in clustered\_docs:   
+- clustered\_docs\[label\] = \[\]   
+- clustered\_docs\[label\].append(docs\[idx\])   
+- \# 过滤聚类以仅保留每个聚类中最新鲜的文档  
+- filtered\_docs = \[\]   
+- for cluster\_docs in clustered\_docs.values():   
+-  \# 选择具有最近时间戳或最高相关性的文档  
+- freshest\_doc = max(cluster\_docs, key=lambda d: d\['timestamp'\])  
+- \# 通过对每个来源进行分组和选择热门片段来确保多样性  
+- from itertools import groupby   
+- k = 3   \# 每个来源的热门片段数量  
+- docs = sorted (docs, key= lambda d: d\[ 'source' \])   
+- grouped\_docs = {key: list (group)\[:k\] for key, group in groupby(docs, key= lambda d: d\[ 'source' \])}   
+- tools = \[{   
+-   "name" : "search\_our\_database" ,   
+-   "description" : "在我们公司内部数据库中搜索相关文档" ,   
+-   "parameters" : {   
+-    "type" : "object" ,   
+-    "properties" : {   
+-     "query" : {   
+-      "type" : "string" ,   
+-      "description" : "搜索查询，就像您在谷歌搜索中一样，采用句子形式。注意为问题提供任何重要的细微差别。"   
+-      }   
+-    },   
+-    "required" : \[ "query" \]   
+-   }   
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJCNZ4HFKv5olJ2nJOZuD0jN6wiaVGOJxia0DGicoIfgMe2J7SzFOlgbssQ7UPqUuMugRQQn08IOzqwg/0?wx_fmt=jpeg)
+- 原创 弗兰克·维特坎普 弗兰克·维特坎普 [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJCNZ4HFKv5olJ2nJOZuD0jyfI0XWu5O5W2PFfOCWicwQyzntH8BazE8oVtRDxpoZxpGp2VNXzAo7w/640?wx_fmt=png&from=appmsg)
+- *   近似重复— 文档大部分包含相同的数据，但有细微的更改。近似重复有两种类型：  
+-     — 有意义的 — 例如小的更正，或小的添加，例如更新日期字段  
+- > 我们把安妮带到房间里，给她一张纸。纸上写着：\*病人乔：复杂的足部骨折。\*现在我们问安妮，病人的足部骨折了吗？她的回答是“是的，他有”。  
+- >   
+- > 现在我们给安妮一百页乔的病史。她的回答变成了“嗯，取决于你指的时间，他有……”  
+- >   
+- \# 指纹识别用于重复数据删除  
+- def  finger ( doc\_content ):   
+-     return hashlib.md5(doc\_content.encode()).hexdigest()   
+- \# 存储指纹并过滤重复项，同时合并元数据  
+- finger = {}   
+- unique\_docs = \[\]   
+- for doc in docs:   
+-     fp = finger(doc\[ 'content' \])   
+-     if fp not  in finger:   
+-         finger\[fp\] = \[doc\]   
+-         unique\_docs.append(doc)   
+-     else :   
+- from sklearn.metrics.pairwise import cosine\_similarity  
+- from sklearn.cluster import DBSCAN  
+- import numpy as np  
+- \# 使用 DBSCAN 对嵌入进行聚类以查找近似重复项  
+- clustering = DBSCAN(eps= 0.1 , min\_samples= 2 , metric= "cosine" ).fit(doc\_embeddings)   
+- \# 按聚类标签组织文档  
+- clustered\_docs = {}   
+- for idx, label in  enumerate (clustering.labels\_):   
+-  if label == - 1 :   
+-  continue   
+-  if label not  in clustered\_docs:   
+- clustered\_docs\[label\] = \[\]   
+- clustered\_docs\[label\].append(docs\[idx\])   
+- \# 过滤聚类以仅保留每个聚类中最新鲜的文档  
+- filtered\_docs = \[\]   
+- for cluster\_docs in clustered\_docs.values():   
+-  \# 选择具有最近时间戳或最高相关性的文档  
+- freshest\_doc = max(cluster\_docs, key=lambda d: d\['timestamp'\])  
+- \# 通过对每个来源进行分组和选择热门片段来确保多样性  
+- from itertools import groupby   
+- k = 3   \# 每个来源的热门片段数量  
+- docs = sorted (docs, key= lambda d: d\[ 'source' \])   
+- grouped\_docs = {key: list (group)\[:k\] for key, group in groupby(docs, key= lambda d: d\[ 'source' \])}   
+- tools = \[{   
+-   "name" : "search\_our\_database" ,   
+-   "description" : "在我们公司内部数据库中搜索相关文档" ,   
+-   "parameters" : {   
+-    "type" : "object" ,   
+-    "properties" : {   
+-     "query" : {   
+-      "type" : "string" ,   
+-      "description" : "搜索查询，就像您在谷歌搜索中一样，采用句子形式。注意为问题提供任何重要的细微差别。"   
+-      }   
+-    },   
+-    "required" : \[ "query" \]   
+-   }   

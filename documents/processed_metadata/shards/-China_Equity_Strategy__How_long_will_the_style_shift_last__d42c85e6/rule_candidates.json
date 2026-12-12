@@ -1,0 +1,115 @@
+{
+  "status": "ok",
+  "doc_id": "e96af47567f2",
+  "content_hash": "e96af47567f2d4f658f269ba9b4a224fbcbafa609d749d4d3b053468ce8fee25",
+  "source_folder": "documents/研报/中国股票策略_风格切换将持续多久-China Equity Strategy_ How long will the style shift last_",
+  "source_files": {
+    "md": "documents/研报/中国股票策略_风格切换将持续多久-China Equity Strategy_ How long will the style shift last_/中国股票策略_风格切换将持续多久-China Equity Strategy_ How long will the style shift last_.md",
+    "content_list": "documents/研报/中国股票策略_风格切换将持续多久-China Equity Strategy_ How long will the style shift last_/中国股票策略_风格切换将持续多久-China Equity Strategy_ How long will the style shift last_+内容列表.json",
+    "layout": "documents/研报/中国股票策略_风格切换将持续多久-China Equity Strategy_ How long will the style shift last_/中国股票策略_风格切换将持续多久-China Equity Strategy_ How long will the style shift last_+布局.json",
+    "model": "documents/研报/中国股票策略_风格切换将持续多久-China Equity Strategy_ How long will the style shift last_/522733c7-a400-4fab-9525-bb07fe05f5f2_model.json"
+  },
+  "source": "UBS",
+  "source_full_name": "UBS",
+  "source_account": "UBS",
+  "title": "China Equity Strategy: How long will the style shift last?",
+  "subtitle": "What is behind the recent A-share style shift?",
+  "language": "en",
+  "publish_date_raw": "20 October 2025",
+  "publish_date_iso": "2025-10-20T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1760918400,
+  "ingest_time": 1771155788,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 18,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 113,
+      "table": 11,
+      "header": 24,
+      "footer": 20,
+      "image": 24,
+      "page_number": 16,
+      "aside_text": 1
+    },
+    "table_count": 11,
+    "image_count": 24,
+    "text_count": 113,
+    "list_count": 0
+  },
+  "tickers": [
+    "MTD"
+  ],
+  "primary_ticker": "MTD",
+  "causal_signals": [
+    "benefit",
+    "yield",
+    "capacity",
+    "performance",
+    "better"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "MTD"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "status": "ok",
+  "doc_id": "cce59ccdf5a8",
+  "content_hash": "cce59ccdf5a8223aeff48e0503f29f3b910356a21eff5462fc6ee430e4fc5f47",
+  "source_folder": "documents/研报/人工智能价值链_一吉瓦的数据中心容量实际成本是多少，包含哪些组成部分-AI Value Chain_ How much does a GW of data center capacity actually cost, and what goes into it_",
+  "source_files": {
+    "md": "documents/研报/人工智能价值链_一吉瓦的数据中心容量实际成本是多少，包含哪些组成部分-AI Value Chain_ How much does a GW of data center capacity actually cost, and what goes into it_/人工智能价值链_一吉瓦的数据中心容量实际成本是多少，包含哪些组成部分-AI Value Chain_ How much does a GW of data center capacity actually cost, and what goes into it_.md",
+    "content_list": "documents/研报/人工智能价值链_一吉瓦的数据中心容量实际成本是多少，包含哪些组成部分-AI Value Chain_ How much does a GW of data center capacity actually cost, and what goes into it_/人工智能价值链_一吉瓦的数据中心容量实际成本是多少，包含哪些组成部分-AI Value Chain_ How much does a GW of data center capacity actually cost, and what goes into it_+内容列表.json",
+    "layout": "documents/研报/人工智能价值链_一吉瓦的数据中心容量实际成本是多少，包含哪些组成部分-AI Value Chain_ How much does a GW of data center capacity actually cost, and what goes into it_/人工智能价值链_一吉瓦的数据中心容量实际成本是多少，包含哪些组成部分-AI Value Chain_ How much does a GW of data center capacity actually cost, and what goes into it_+布局.json",
+    "model": "documents/研报/人工智能价值链_一吉瓦的数据中心容量实际成本是多少，包含哪些组成部分-AI Value Chain_ How much does a GW of data center capacity actually cost, and what goes into it_/52fd1986-c6cc-4c57-88c2-ee1f461f4110_model.json"
+  },
+  "source": "BERNSTEIN",
+  "source_full_name": "Bernstein",
+  "source_account": "BERNSTEIN",
+  "title": "Global Technology: AI Value Chain: How much does a GW of data center capacity actually cost, and what goes into it?",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "24 Oct 2025",
+  "publish_date_iso": "2025-10-24T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1761264000,
+  "ingest_time": 1771155879,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 25,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 186,
+      "image": 17,
+      "header": 77,
+      "footer": 51,
+      "table": 10,
+      "page_number": 24,
+      "list": 18,
+      "page_footnote": 1
+    },
+    "table_count": 10,
+    "image_count": 17,
+    "text_count": 186,
+    "list_count": 18
+  },
+  "tickers": [
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AMP",
+    "AMZN",
+    "APH",
+    "ASML",
+    "AVGO",
+    "DELL",
+    "ETN",
+    "GOOGL",
+    "HPE",
+    "HUBB",
+    "INTC",
+    "LRCX",
+    "MAR",
+    "META",
+    "MMM",
+    "MSFT",
+    "NVDA",
+    "NXPI",
+    "ORCL",
+    "PWR",
+    "QCOM",
+    "SMCI",
+    "STX",
+    "TFC",
+    "TXN",
+    "UPS",
+    "WDC"
+  ],
+  "primary_ticker": "LRCX",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "capacity",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AAPL",
+      "ADI",
+      "AMAT",
+      "AMD",
+      "ASML",
+      "AVGO",
+      "DELL",
+      "ETN",
+      "HPE",
+      "HUBB",
+      "INTC",
+      "LRCX",
+      "NVDA",
+      "NXPI",
+      "PWR",
+      "QCOM",
+      "SMCI",
+      "STX",
+      "TXN",
+      "WDC"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

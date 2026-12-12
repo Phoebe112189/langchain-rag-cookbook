@@ -1,0 +1,50 @@
+
+## 2026-02-10
+- LLM_calls: 0
+
+### AI产业链研究250101原创V1
+- CoWoS市场格局生变_瑞银上调英伟达与博通需求预期_2026年月产能将达13万片 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=ai_supplychain
+- 英伟达下一代中国特供卡参数出炉_却陷两难_B30A_审批没谱_H20_出货也悬 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=ai_supplychain
+- 美国焦虑中国AI开源模型领先_英伟达看中的_Reflection_AI是啥由头_ | ts=- | T3 | priority=7 | stale=False | alert=False | tags=ai_supplychain
+- 大摩最新NV机架出货量预测_2025年出货量下调至2_73万台 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=ai_supplychain
+- 英伟达为何斥巨资授权Groq技术_ | ts=- | T2 | priority=5 | stale=False | alert=False | tags=ai_supplychain
+- Anthropic_vs_OpenAI_ToB企业级服务与个人订阅_谁将主导AI未来_ | ts=- | T3 | priority=7 | stale=False | alert=False | tags=us_macro
+- 谷歌TPU对外销售_Meta成大客户_AI芯片市场格局生变_ | ts=- | T3 | priority=7 | stale=False | alert=False | tags=us_macro,strategy,ai_supplychain
+- 摩根士丹利_中国企业IT支出回升_阿里云有望成为最大受益者 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=-
+- 人形机器人的大脑进化_分层决策与端到端技术路线深度解析 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=-
+- AI投资回报率大比拼_字节12__阿里19_2__腾讯7_1__VS_微软23__谷歌26_3__亚马逊6_4_ | ts=- | T2 | priority=5 | stale=False | alert=False | tags=-
+- 美国四大CSP资本开支展望_摩根大通预计2026年同比增长超50__谷歌居首 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=-
+- 高盛_中国运营商资本开支转向AI_2025年电信网络支出将减少 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=-
+- 下周四海力士财报看点_HBM4认证_定价及长期协议讨论 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=strategy,ai_supplychain
+- 高盛报告_美国企业AI渗透率不足20__不过已有不少年轻人因为AI失业 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=us_macro
+- DeepSeek提出的Engram对国内AI芯片行业意味着什么_ | ts=- | T2 | priority=5 | stale=False | alert=False | tags=strategy
+- 从组织架构看腾讯的AI发展策略 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=strategy
+- OpenAI_完成资本架构重组_意味着什么_ | ts=- | T3 | priority=7 | stale=False | alert=False | tags=-
+- 摩根士丹利报告_中国IT预算寒冬已过_2026年增长预期12_6__但AI投资重要性下降 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=us_macro
+- 大摩人形机器人调查_62_中国企业愿引入人形机器人_聚焦提升工作效率 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=us_macro,ai_supplychain
+- 存储大幅涨价_TSMC产能继续紧张___ | ts=- | T2 | priority=5 | stale=False | alert=False | tags=us_macro,ai_supplychain
+- 阿里巴巴财报季来临_Jefferies看好其AI云业务_维持_买入_评级 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=-
+- 摩根大通分析_英伟达Q3财报超预期_供应链扩产能力成关键 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=us_macro,ai_supplychain
+- 台积电CoWos产能扩张计划_2026年月产目标12_5万片_客户排产情况更新 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=ai_supplychain
+- CPU_即将迎来爆发_谁将受益_ | ts=- | T3 | priority=7 | stale=False | alert=False | tags=ai_supplychain
+- 美国AI产业年度盘点_全栈技术企业竞相布局_AI芯片与人形机器人成新焦点 | ts=- | T3 | priority=7 | stale=False | alert=False | tags=ai_supplychain
+- 英伟达_看上_的Enfabrica啥来头_国内谁能接招_ | ts=- | T1 | priority=3 | stale=False | alert=False | tags=ai_supplychain
+- 高盛_美国AI渗透率不足10_ | ts=- | T2 | priority=5 | stale=False | alert=False | tags=-
+- Jefferies_深度解读_中美AI较量全方位_模型_资本开支_tokens调用等多角度对比 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=-
+- DRAM与NAND闪存价格飙升_大摩分析AI推理对存储性能的新要求 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=-
+- 英伟达_拿下_Groq的深层逻辑_能耗_内存和封装技术瓶颈的破解之道 | ts=- | T3 | priority=7 | stale=False | alert=False | tags=us_macro,strategy,ai_supplychain
+- 增长15__腾讯Q3表现大超预期_但AI模型发展需加把劲了 | ts=- | T3 | priority=7 | stale=False | alert=False | tags=strategy
+- 2026年AI芯片市场展望_瑞银全面剖析NV_AMD_谷歌等厂商出货预期与HBM需求趋势 | ts=- | T3 | priority=7 | stale=False | alert=False | tags=ai_supplychain
+- OpenAI_预计2025年营收130亿美元_近八成由ChatGPT订阅用户贡献 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=us_macro,ai_supplychain
+- 高盛视角_先进逻辑芯片_DRAM和NAND领域的最新行业动态 | ts=- | T3 | priority=7 | stale=False | alert=False | tags=us_macro,strategy,ai_supplychain
+- 存储_超级周期_来袭_硬件厂商利润受挤压_哪些企业能扛过周期_ | ts=- | T2 | priority=5 | stale=False | alert=False | tags=us_macro
+- 三星Q4财报前瞻_存储器上行周期继续走强_小摩上调目标价至20万韩元 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=strategy,ai_supplychain
+- 汤道生复盘_元宝加盟CSIG_腾讯AI扩张的关键一步 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=strategy
+- 英伟达CEO黄仁勋_谈Blackwel销售情况及中国市场(附访谈全文) | ts=- | T2 | priority=5 | stale=False | alert=False | tags=ai_supplychain
+- 2030年中国AI资本开支将占全球27__美银深度解析中国数据中心市场 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=-
+- 大摩_年资本开支从_1000_亿跃至_3000_亿(2026_年起)_阿里云海外发力扛起中国科技出海希望 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=strategy
+- OpenAI的宏伟蓝图_致力于构建生态系统 | ts=- | T2 | priority=5 | stale=False | alert=False | tags=strategy
+- OpenAI_学_DeepSeek_搭数据中心_但芯片不买_靠租 | ts=- | T3 | priority=7 | stale=False | alert=False | tags=ai_supplychain
+- 今日焦点报告_2026年的主线仍将是AI___ | ts=- | T2 | priority=5 | stale=False | alert=False | tags=ai_supplychain
+- 小摩2025年AI芯片市场预测_英伟达550万张_AMD_55万_ASIC_417万_国产芯片呢_ | ts=- | T3 | priority=7 | stale=False | alert=False | tags=ai_supplychain
+- ASIC需求激增_摩根大通上调CoWoS产能_2026_年将达12_7_万片_月(附带2026_27各家加速卡出货情况) | ts=- | T2 | priority=5 | stale=False | alert=False | tags=ai_supplychain

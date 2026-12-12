@@ -1,0 +1,133 @@
+# 删除报告：英伟达的下跌_AI信仰的破裂_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/贝叶斯之美240101/英伟达的下跌_AI信仰的破裂_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/贝叶斯之美240101/_clean_reports/report__AI__ea0e6edc.md
+
+## 统计
+- 原始行数: 330
+- 正则后行数: 298
+- 最终行数: 298
+- 正则删除行数(估算): 57
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 57
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1dia22SR5lwlYIK8NLibp8D3v8tFMQnW9WBzoPK86s9wmK0DXwoplOXyw/0?wx_fmt=jpeg)
+- 原创 BayesCrest BayesCrest [贝叶斯之美](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 欲戴皇冠，必承其重，最近对于当红炸子鸡英伟达来说，处于聚光灯下的日子似乎不太好过。  
+- 本季度英伟达交出了堪称完美的业绩答卷，但依然没有挡住股价的高位回落，与买方一再上调的revenue 预期miss只是牵强的理由，核心其实还是市场已经price in了太乐观的预期，**这种预期落地的兑现交易是必然的，当市场上已经找不到更多行业爆点，承压也是必然。**  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/OJrJzwqfcLzCocXypWKB8W8icsdoezq8TycDfDEucjicS7UC1Dv50KMNcnnEia2icWqo6Q2DnX1ibAXD2bftlFf8Mbg/640?wx_fmt=png&from=appmsg&wxfrom=13&tp=wxpic)
+- 首先，我并不承认当前的AI周期是一轮泡沫，这是一轮长周期的生产力革命，未来对于各行各业的改造才刚刚开启；  
+- **有周期，那就必然有起落，必然有周期低谷，也伴随而生周期的顶点。**  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1D8ZaxsOia9eIbBT4ICtIoQqaUfPD5Cz3HsfbibyvUSxfUvJsewUFUhNQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1gB6PrL4ic4Cz8O6MZXe3hcaZ2f7oYPOTnH88FISpnsQQ9Wys8H0FiaAg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1M8su5XeQwq7bHgB3y9blxkPoaFgGVHibEo21bneDwBbu5htSX9muvcQ/640?wx_fmt=png&from=appmsg)
+- >     
+- > 
+- >     
+- >     
+- >     
+- > 
+- >     
+- > 
+- >     
+- >     
+- > 
+- >     
+- > 
+- >     
+- >     
+- >     
+- > 
+- >     
+- > 
+- >     
+- >     
+- >     
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1vXNsmju6ibbggWIibk88BPZ8mV941cKRibYib0wDJwUtBhqWVBRN8zsnNA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY11kZ6OIabItXuVQ9ibictLHItMZ7p6QA1tBJ53zjNEsMzoA9HCbDyCeiaQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1iaZwkzIWlGyiazYydo4RjibgdaEhQ85hP6ELvNXALePNkZHldIohM1pQg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY19Gd7NCk8hLn2jDUDwa711Emb5hS1eU2UkTyFSYgt9Ug1HvrSrKYcsw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1Et3JoOYo9Hvmgia7n9pzibAHe7B6dvjQScakSw78P9ZbdB1TI4icDC8JA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1awaTd5wQT2c77hpjAsyZnBZfxuog5Ry6ojYfE8SQ6lhHms38GDKBnw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1I50zpb8WBTxD6Fv1eZibKcWsoFQpjNrmIhwT2NT7L6CA2mvyEDibatBQ/640?wx_fmt=png&from=appmsg)
+- > 
+- > 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1jqqH8TDR6cQDKlFpF2pMDTvbTfAvyXDf6ke9Ye6AYCP7YzEdYia0VeA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1uv4otd4w2VNSvHd8xeHQLfy8CFRkcblNT0prY0MXDnPe4rfrHeiaYTw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1YmX3x77qIgePLc0js5UShicbBsY2ZzLPJT8MbcGOVt4rW79aWkktjIg/640?wx_fmt=png&from=appmsg)
+- **IT咨询服务之王埃森哲：**AI带来的项目负责度更高，客户预算更高，20亿美金的genAI在手订单预示产业端的应用正在逐步推进，虽然20亿订单里面，很多还是客户的usecase demo摸索为主，但就是在场景验证的阶段已经有20亿美金的订单，接下来更值得期待；  
+- **评级王者穆迪：**也在大规模上线基于大模型的DSS系统。  
+- **零售之王沃尔玛：**沃尔玛在其2025财年第二季度的财务会议纪要中深入讨论了使用生成式AI（GenAI）优化产品目录的应用场景和取得的成效。沃尔玛使用的生成式AI技术能够快速高效地处理并优化数亿个产品的属性和特征信息。这包括生成产品描述、分类和属性标注等，这些工作如果由人工完成，将耗费极大的时间和人力资源。_**生成式AI的应用使得处理产品目录的效率提高了约100倍。这不仅加快了产品上架和更新的速度，也减少了人工处理的错误率，提升了整体运营效率。**_ 
+- **数据库之王甲骨文：**Oracle通过其AI技术，特别是与Cerner的整合，正在帮助医疗机构解决这些长期存在的挑战。Oracle的AI解决方案可以有效减少手工操作，提升医疗效率，并通过自动化来减轻医务人员的负担。Oracle的AI技术可以帮助医生自动生成患者健康摘要，分析电子健康记录（EHR）中的数据，并提供诊断支持。 Oracle通过语音识别技术实现了简化操作流程的用户界面，医生可以通过语音命令访问病人记录、影像数据等。AI可以在医生与患者的咨询过程中，自动监听对话并记录医生的医嘱。AI系统会检查处方的准确性，更新电子健康记录（EHR），并在会诊结束后生成总结草案，供医生快速审查。**这种自动化大大减少了人为错误，并提升了医疗流程的整体效率。** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1dXwObrHf8dR393DLtyNMMpkVGa5OWeztxSWPlTaSvEmrNYHfiarDNKw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY19yrID3vTyoMQ5oicIhEUlUFo92t5PxJibR58xrszQQ11SClglJBg3E7w/640?wx_fmt=png&from=appmsg)
+- [AI的分歧时刻是什么？](https://mp.weixin.qq.com/s?__biz=MzU4NDEwNTAyNQ==&mid=2247484510&idx=1&sn=2da043ed25fe6df2500c50eaba24a63e&chksm=fd9fa970cae82066e1e55d918e83eadecca947603f715b4bbd0f7e3380c0c3ca2a304b854f12&scene=21#wechat_redirect)  
+- [大规模裁员？不，AI正推动企业招聘！](https://mp.weixin.qq.com/s?__biz=MzU4NDEwNTAyNQ==&mid=2247484490&idx=1&sn=bd02e3149ba1eb786c91cb2d755410ea&chksm=fd9fa964cae82072657834e9c63a75f8002df33bb2f4c3a6e460e8f5ad3af25be6132df2f131&scene=21#wechat_redirect)**[](https://mp.weixin.qq.com/s?__biz=MzU4NDEwNTAyNQ==&mid=2247484490&idx=1&sn=bd02e3149ba1eb786c91cb2d755410ea&chksm=fd9fa964cae82072657834e9c63a75f8002df33bb2f4c3a6e460e8f5ad3af25be6132df2f131&scene=21#wechat_redirect)  
+- [英伟达史上最重要财报Miss，确认顶部？](https://mp.weixin.qq.com/s?__biz=MzU4NDEwNTAyNQ==&mid=2247484442&idx=1&sn=1956134e482a07cd2cff15db3f677eb3&chksm=fd9fa934cae82022b9f376437b103b8f29ce8f4c70c120418b18c71d968d75479fe63651c097&scene=21#wechat_redirect)  
+- [10万亿美金薪酬支出将因"AI+咖啡"而迎来巨变？](https://mp.weixin.qq.com/s?__biz=MzU4NDEwNTAyNQ==&mid=2247484431&idx=1&sn=7f6921f787d4fb658230845faa7c7eea&chksm=fd9fa921cae820371ff6aba66dfbc95061bd8fe8df3de26b37baecbec454a47755137139b684&scene=21#wechat_redirect)  
+- [从杰文斯悖论看生成式AI最大的机会](https://mp.weixin.qq.com/s?__biz=MzU4NDEwNTAyNQ==&mid=2247484417&idx=1&sn=0bc3e340b5799281b301d9aea3a24944&chksm=fd9fa92fcae820396418f99cc2ee13eed6dc0c946e33711a936194333590ecf2d9c62a2ce15d&scene=21#wechat_redirect)  
+-  **BayesCrest** 
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1dia22SR5lwlYIK8NLibp8D3v8tFMQnW9WBzoPK86s9wmK0DXwoplOXyw/0?wx_fmt=jpeg)
+- 原创 BayesCrest BayesCrest [贝叶斯之美](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 欲戴皇冠，必承其重，最近对于当红炸子鸡英伟达来说，处于聚光灯下的日子似乎不太好过。  
+- 本季度英伟达交出了堪称完美的业绩答卷，但依然没有挡住股价的高位回落，与买方一再上调的revenue 预期miss只是牵强的理由，核心其实还是市场已经price in了太乐观的预期，**这种预期落地的兑现交易是必然的，当市场上已经找不到更多行业爆点，承压也是必然。**  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/OJrJzwqfcLzCocXypWKB8W8icsdoezq8TycDfDEucjicS7UC1Dv50KMNcnnEia2icWqo6Q2DnX1ibAXD2bftlFf8Mbg/640?wx_fmt=png&from=appmsg&wxfrom=13&tp=wxpic)
+- 首先，我并不承认当前的AI周期是一轮泡沫，这是一轮长周期的生产力革命，未来对于各行各业的改造才刚刚开启；  
+- **有周期，那就必然有起落，必然有周期低谷，也伴随而生周期的顶点。**  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1D8ZaxsOia9eIbBT4ICtIoQqaUfPD5Cz3HsfbibyvUSxfUvJsewUFUhNQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1gB6PrL4ic4Cz8O6MZXe3hcaZ2f7oYPOTnH88FISpnsQQ9Wys8H0FiaAg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1M8su5XeQwq7bHgB3y9blxkPoaFgGVHibEo21bneDwBbu5htSX9muvcQ/640?wx_fmt=png&from=appmsg)
+- >     
+- > 
+- >     
+- >     
+- >     
+- > 
+- >     
+- > 
+- >     
+- >     
+- > 
+- >     
+- > 
+- >     
+- >     
+- >     
+- > 
+- >     
+- > 
+- >     
+- >     
+- >     
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1vXNsmju6ibbggWIibk88BPZ8mV941cKRibYib0wDJwUtBhqWVBRN8zsnNA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY11kZ6OIabItXuVQ9ibictLHItMZ7p6QA1tBJ53zjNEsMzoA9HCbDyCeiaQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1iaZwkzIWlGyiazYydo4RjibgdaEhQ85hP6ELvNXALePNkZHldIohM1pQg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY19Gd7NCk8hLn2jDUDwa711Emb5hS1eU2UkTyFSYgt9Ug1HvrSrKYcsw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1Et3JoOYo9Hvmgia7n9pzibAHe7B6dvjQScakSw78P9ZbdB1TI4icDC8JA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1awaTd5wQT2c77hpjAsyZnBZfxuog5Ry6ojYfE8SQ6lhHms38GDKBnw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1I50zpb8WBTxD6Fv1eZibKcWsoFQpjNrmIhwT2NT7L6CA2mvyEDibatBQ/640?wx_fmt=png&from=appmsg)
+- > 
+- > 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1jqqH8TDR6cQDKlFpF2pMDTvbTfAvyXDf6ke9Ye6AYCP7YzEdYia0VeA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1uv4otd4w2VNSvHd8xeHQLfy8CFRkcblNT0prY0MXDnPe4rfrHeiaYTw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1YmX3x77qIgePLc0js5UShicbBsY2ZzLPJT8MbcGOVt4rW79aWkktjIg/640?wx_fmt=png&from=appmsg)
+- **IT咨询服务之王埃森哲：**AI带来的项目负责度更高，客户预算更高，20亿美金的genAI在手订单预示产业端的应用正在逐步推进，虽然20亿订单里面，很多还是客户的usecase demo摸索为主，但就是在场景验证的阶段已经有20亿美金的订单，接下来更值得期待；  
+- **评级王者穆迪：**也在大规模上线基于大模型的DSS系统。  
+- **零售之王沃尔玛：**沃尔玛在其2025财年第二季度的财务会议纪要中深入讨论了使用生成式AI（GenAI）优化产品目录的应用场景和取得的成效。沃尔玛使用的生成式AI技术能够快速高效地处理并优化数亿个产品的属性和特征信息。这包括生成产品描述、分类和属性标注等，这些工作如果由人工完成，将耗费极大的时间和人力资源。_**生成式AI的应用使得处理产品目录的效率提高了约100倍。这不仅加快了产品上架和更新的速度，也减少了人工处理的错误率，提升了整体运营效率。**_ 
+- **数据库之王甲骨文：**Oracle通过其AI技术，特别是与Cerner的整合，正在帮助医疗机构解决这些长期存在的挑战。Oracle的AI解决方案可以有效减少手工操作，提升医疗效率，并通过自动化来减轻医务人员的负担。Oracle的AI技术可以帮助医生自动生成患者健康摘要，分析电子健康记录（EHR）中的数据，并提供诊断支持。 Oracle通过语音识别技术实现了简化操作流程的用户界面，医生可以通过语音命令访问病人记录、影像数据等。AI可以在医生与患者的咨询过程中，自动监听对话并记录医生的医嘱。AI系统会检查处方的准确性，更新电子健康记录（EHR），并在会诊结束后生成总结草案，供医生快速审查。**这种自动化大大减少了人为错误，并提升了医疗流程的整体效率。** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY1dXwObrHf8dR393DLtyNMMpkVGa5OWeztxSWPlTaSvEmrNYHfiarDNKw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpSnGaNPeiaeKxorN6qAxswY19yrID3vTyoMQ5oicIhEUlUFo92t5PxJibR58xrszQQ11SClglJBg3E7w/640?wx_fmt=png&from=appmsg)
+- [AI的分歧时刻是什么？](https://mp.weixin.qq.com/s?__biz=MzU4NDEwNTAyNQ==&mid=2247484510&idx=1&sn=2da043ed25fe6df2500c50eaba24a63e&chksm=fd9fa970cae82066e1e55d918e83eadecca947603f715b4bbd0f7e3380c0c3ca2a304b854f12&scene=21#wechat_redirect)  
+- [大规模裁员？不，AI正推动企业招聘！](https://mp.weixin.qq.com/s?__biz=MzU4NDEwNTAyNQ==&mid=2247484490&idx=1&sn=bd02e3149ba1eb786c91cb2d755410ea&chksm=fd9fa964cae82072657834e9c63a75f8002df33bb2f4c3a6e460e8f5ad3af25be6132df2f131&scene=21#wechat_redirect)**[](https://mp.weixin.qq.com/s?__biz=MzU4NDEwNTAyNQ==&mid=2247484490&idx=1&sn=bd02e3149ba1eb786c91cb2d755410ea&chksm=fd9fa964cae82072657834e9c63a75f8002df33bb2f4c3a6e460e8f5ad3af25be6132df2f131&scene=21#wechat_redirect)  
+- [英伟达史上最重要财报Miss，确认顶部？](https://mp.weixin.qq.com/s?__biz=MzU4NDEwNTAyNQ==&mid=2247484442&idx=1&sn=1956134e482a07cd2cff15db3f677eb3&chksm=fd9fa934cae82022b9f376437b103b8f29ce8f4c70c120418b18c71d968d75479fe63651c097&scene=21#wechat_redirect)  
+- [10万亿美金薪酬支出将因"AI+咖啡"而迎来巨变？](https://mp.weixin.qq.com/s?__biz=MzU4NDEwNTAyNQ==&mid=2247484431&idx=1&sn=7f6921f787d4fb658230845faa7c7eea&chksm=fd9fa921cae820371ff6aba66dfbc95061bd8fe8df3de26b37baecbec454a47755137139b684&scene=21#wechat_redirect)  
+- [从杰文斯悖论看生成式AI最大的机会](https://mp.weixin.qq.com/s?__biz=MzU4NDEwNTAyNQ==&mid=2247484417&idx=1&sn=0bc3e340b5799281b301d9aea3a24944&chksm=fd9fa92fcae820396418f99cc2ee13eed6dc0c946e33711a936194333590ecf2d9c62a2ce15d&scene=21#wechat_redirect)  
+-  **BayesCrest** 

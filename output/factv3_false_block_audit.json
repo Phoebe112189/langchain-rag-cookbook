@@ -1,0 +1,1372 @@
+{
+  "input": {
+    "v3": "output/factv3_valid40.json",
+    "v2like": "output/factv2like_valid40.json"
+  },
+  "population": {
+    "blocked_total": 413,
+    "doc_type_distribution": {
+      "Earnings Preview": 7,
+      "Macro Research": 129,
+      "Equity Research": 153,
+      "Strategy Outlook": 102,
+      "Market Data": 14,
+      "Conference Notes": 8
+    },
+    "reason_distribution": {
+      "sentinel_block:evidence_only_no_structure": 398,
+      "sentinel_block:entity_grounding_fail": 15
+    },
+    "candidate_type_distribution": {
+      "EVIDENCE_ONLY_FACT": 398,
+      "RATING_RECOMMENDATION_FACT": 10,
+      "MACRO_POLICY_FACT": 2,
+      "RISK_SCENARIO_FACT": 3
+    }
+  },
+  "sample": {
+    "n": 80,
+    "doc_type_distribution": {
+      "Equity Research": 18,
+      "Macro Research": 20,
+      "Strategy Outlook": 17,
+      "Market Data": 10,
+      "Conference Notes": 8,
+      "Earnings Preview": 7
+    },
+    "reason_distribution": {
+      "sentinel_block:evidence_only_no_structure": 78,
+      "sentinel_block:entity_grounding_fail": 2
+    },
+    "proxy_v2_kept_count": 56,
+    "proxy_v2_kept_rate": 0.7,
+    "proxy_definition": "evidence_text exact-normalized match existed in v2-like facts_v2",
+    "proxy_v2_kept_non_noise_count": 28,
+    "proxy_v2_kept_non_noise_rate": 0.35,
+    "noise_rule": "heuristic_email_ric_header_short_text_filter"
+  },
+  "sample_rows": [
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/伯恩斯坦半导体周期简表：何必复杂化？-Bernstein Semi Cycle Tearsheet Why overcomplicate it",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Analog in recovery, some already into mid-cycle?",
+      "evidence_span": {
+        "start": 2442,
+        "end": 2490
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/NAND-SSD",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Erik W Woodring",
+      "evidence_span": {
+        "start": 1705,
+        "end": 1721
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Anthropic 推出新功能引发网络安全股闪崩- Bloomberg --- Anthropic Unveils 'Claude Code Security,' Sending Cyber Stocks Lower.pdf-698fddd9-4954-4429-8644-149ea8b02ae7",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "The sector has tumbled in recent months",
+      "evidence_span": {
+        "start": 4608,
+        "end": 4648
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/人工智能技术扩散 - 助力人工智能 + 关键材料：潜在新兴趋势与催化剂-AITech Diffusion -Powering AI + Critical Materials Potential Emerging Trends and Catalysts",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "MORGAN STANLEY & CO. LLC",
+      "evidence_span": {
+        "start": 2455,
+        "end": 2480
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司（AVGO.O）-宣布第四家人工智能客户，我们认为可能是 OpenAI，2026 年下半年有 100 亿美元订单。上调预期，重申买入",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:entity_grounding_fail",
+      "candidate_type": "RATING_RECOMMENDATION_FACT",
+      "evidence_text": "Announces 4th AI Customer, Which We believe May Be OpenAI with $10 Billion Order in 2H26. Raise Estimates, Reiterate Buy.",
+      "evidence_span": {
+        "start": 61,
+        "end": 183
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/伯恩斯坦半导体周期简表：何必复杂化？-Bernstein Semi Cycle Tearsheet Why overcomplicate it",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "alrick.shaw@bernsteinsg.com",
+      "evidence_span": {
+        "start": 373,
+        "end": 401
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/人工智能技术扩散 - 助力人工智能 + 关键材料：潜在新兴趋势与催化剂-AITech Diffusion -Powering AI + Critical Materials Potential Emerging Trends and Catalysts",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Michelle.M.Weaver@morganstanley.com",
+      "evidence_span": {
+        "start": 2687,
+        "end": 2723
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/人工智能技术扩散 - 助力人工智能 + 关键材料：潜在新兴趋势与催化剂-AITech Diffusion -Powering AI + Critical Materials Potential Emerging Trends and Catalysts",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Anna Feldman",
+      "evidence_span": {
+        "start": 2739,
+        "end": 2752
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "evidence_span": {
+        "start": 2109,
+        "end": 2236
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/GS TMT .. 十大要点 .. --- GS US TMT .. 10 things",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "decide to catch its breath (e.g. Software?",
+      "evidence_span": {
+        "start": 1595,
+        "end": 1637
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "more complicated vendor financing arrangements;",
+      "evidence_span": {
+        "start": 1650,
+        "end": 1698
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年全球经济展望_十字路口抉择",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+      "evidence_span": {
+        "start": 517,
+        "end": 837
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年核心争议-来年或将驱动股市的投资者关键辩论-Big Debates 2026-Key Investor Debates Likely to Drive Stocks in the Coming Year",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "■ Al's widening influence, and its effects across the economy and capital markets, continues to dominate the investment debate.",
+      "evidence_span": {
+        "start": 417,
+        "end": 547
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AWS 网络指标数据 - 2026 年 1 月中旬更新-AWS Web Metrics Data Hint into the Print - Mid-Jan'26 Update",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Wenhuan Chang",
+      "evidence_span": {
+        "start": 743,
+        "end": 757
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国消费行业策略：是否已至抛售尾声？是否需准备行业轮动？-U.S. Consumer Strategy; have we reached capitulation yet & should we prepare for a sector rotation_ Webinar Transcript",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": ") and held a corresponding webinar to discuss the primary takeaways (replay available here and slides available here).",
+      "evidence_span": {
+        "start": 1302,
+        "end": 1421
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -季度业绩稳健，但焦点将在客户",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Impact to our thesis",
+      "evidence_span": {
+        "start": 324,
+        "end": 345
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年核心争议-来年或将驱动股市的投资者关键辩论-Big Debates 2026-Key Investor Debates Likely to Drive Stocks in the Coming Year",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Consumer Staples Retail Food",
+      "evidence_span": {
+        "start": 2317,
+        "end": 2346
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年核心争议-来年或将驱动股市的投资者关键辩论-Big Debates 2026-Key Investor Debates Likely to Drive Stocks in the Coming Year",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Banks Gaming & Lodging",
+      "evidence_span": {
+        "start": 2229,
+        "end": 2252
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年核心争议-来年或将驱动股市的投资者关键辩论-Big Debates 2026-Key Investor Debates Likely to Drive Stocks in the Coming Year",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "making their investment decision.",
+      "evidence_span": {
+        "start": 2787,
+        "end": 2821
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/人工智能 - OpenAI：为万物构建抽象层-Artificial Intelligence OpenAI Architecting the Abstraction Layer for Everything",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Citi Research is a division of Citigroup Global Markets Inc. (the \"Firm\"), which does and seeks to do business with companies covered in its research reports. As a result, investors should be aware that the Firm may have a conflict of interest that could affect the objectivity of this report. Investors should consider",
+      "evidence_span": {
+        "start": 3608,
+        "end": 3928
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bofa hartnett AI 泡沫 “警惕信号” 已触发",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Note: \"AI big tech firms\" include the following: AMZN, GOOGL, META, MSFT, ORCL.",
+      "evidence_span": {
+        "start": 1041,
+        "end": 1123
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年亚洲新兴市场股票展望 - 不确定世界中的稳健策略-Investor Presentation-2026 Asia EM Equity Outlook –A Robust Approach for an Uncertain World",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "MORGAN STANLEY ASIA (SINGAPORE) PTE.+",
+      "evidence_span": {
+        "start": 338,
+        "end": 376
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 全球股票展望：涨势延续-Global Equity 2026 Outlook_ The rally rolls on(3)",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "The rally rolls on",
+      "evidence_span": {
+        "start": 30,
+        "end": 49
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年亚洲新兴市场股票展望 - 不确定世界中的稳健策略-Investor Presentation-2026 Asia EM Equity Outlook –A Robust Approach for an Uncertain World",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+      "evidence_span": {
+        "start": 949,
+        "end": 1269
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/亚洲科技-人工智能需求激增、价格上涨将推动 2026 年上半年每股收益上调；半导体设备（SPE）成下一个受益者，2026 Asia Tech Strategy_ Supercharged AI demand, price hikes to",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "billy.feng@jpmorgan.com",
+      "evidence_span": {
+        "start": 3778,
+        "end": 3802
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Gen - AI尚无过剩迹象；2027 年之前人工智能资本支出增长动力充足；价格上涨将成为每股收益（EPS）上调的下一个驱动因素",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Asia Tech Strategy (Gokul Hariharan)",
+      "evidence_span": {
+        "start": 97,
+        "end": 134
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年展望_重申 2025 年向安全、韧性与国防领域转型-2026 Outlook_ Reiterating 2025 Pivot into Security, Resilience and Defense",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "gina.smartt@citi.com",
+      "evidence_span": {
+        "start": 367,
+        "end": 388
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年亚洲新兴市场股票展望 - 不确定世界中的稳健策略-Investor Presentation-2026 Asia EM Equity Outlook –A Robust Approach for an Uncertain World",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Chris Nicol",
+      "evidence_span": {
+        "start": 2436,
+        "end": 2448
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bernstein-上调闪迪 580",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "rm value creation (or productivity benefits) will continue to grow and the need for training to continue.",
+      "evidence_span": {
+        "start": 887,
+        "end": 993
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 全球宏观策略展望-两半故事，多条路径-2026 Global Macro Strategy Outlook -A Tale of Two Halves with More Than Two Paths",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "MORGAN STANLEY & CO. LLC",
+      "evidence_span": {
+        "start": 2598,
+        "end": 2623
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元",
+      "doc_type": "Market Data",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "vivek.arya@bofa.com",
+      "evidence_span": {
+        "start": 4755,
+        "end": 4775
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元",
+      "doc_type": "Market Data",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "duksan.jang@bofa.com",
+      "evidence_span": {
+        "start": 4814,
+        "end": 4835
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元",
+      "doc_type": "Market Data",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "olution between Nvidia and AVGO over time.",
+      "evidence_span": {
+        "start": 2141,
+        "end": 2184
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元",
+      "doc_type": "Market Data",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Stock Data",
+      "evidence_span": {
+        "start": 4956,
+        "end": 4969
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元",
+      "doc_type": "Market Data",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "michael.mani@bofa.com",
+      "evidence_span": {
+        "start": 4875,
+        "end": 4897
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元",
+      "doc_type": "Market Data",
+      "reason": "sentinel_block:entity_grounding_fail",
+      "candidate_type": "RATING_RECOMMENDATION_FACT",
+      "evidence_text": "Reiterate Rating: BUY | PO: 400.00 USD | Price: 306.10 USD",
+      "evidence_span": {
+        "start": 86,
+        "end": 145
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元",
+      "doc_type": "Market Data",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "BofA Securities does and seeks to do business with issuers covered in its research reports. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of this report. Investors should consider this report as only a single factor in making their investment deci",
+      "evidence_span": {
+        "start": 3727,
+        "end": 4047
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元",
+      "doc_type": "Market Data",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Duksan Jang",
+      "evidence_span": {
+        "start": 4776,
+        "end": 4788
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元",
+      "doc_type": "Market Data",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Key Changes",
+      "evidence_span": {
+        "start": 4216,
+        "end": 4230
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元",
+      "doc_type": "Market Data",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "liam.pharr@bofa.com",
+      "evidence_span": {
+        "start": 4935,
+        "end": 4955
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Global-AI-Tracker_20250812193447",
+      "doc_type": "Conference Notes",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "onments, and as a result, the standalone platforms listed below represent a sample of engagement using the available tools. Sectors that are potentially disrupted by Code Completion tools its early stages include: SaaS DevOps & Continuous Integration, Web & App builders, Freelance Platforms",
+      "evidence_span": {
+        "start": 4940,
+        "end": 5232
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Global-AI-Tracker_20250812193447",
+      "doc_type": "Conference Notes",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "t are potentially disrupted by General AI tools in its early stages include: Search, Discussion Forums, Social Media, EdTech.",
+      "evidence_span": {
+        "start": 2193,
+        "end": 2319
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Global-AI-Tracker_20250812193447",
+      "doc_type": "Conference Notes",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Growth rates are based on total visits at the domain level and do not capture API usage or integrations.",
+      "evidence_span": {
+        "start": 2320,
+        "end": 2425
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Global-AI-Tracker_20250812193447",
+      "doc_type": "Conference Notes",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "General AI Tools Traffic",
+      "evidence_span": {
+        "start": 4426,
+        "end": 4451
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Global-AI-Tracker_20250812193447",
+      "doc_type": "Conference Notes",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "General AI Traffic Share",
+      "evidence_span": {
+        "start": 4535,
+        "end": 4560
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Global-AI-Tracker_20250812193447",
+      "doc_type": "Conference Notes",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Global AI Tools Traffic",
+      "evidence_span": {
+        "start": 1637,
+        "end": 1661
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Global-AI-Tracker_20250812193447",
+      "doc_type": "Conference Notes",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Global AI Traffic Share",
+      "evidence_span": {
+        "start": 1745,
+        "end": 1769
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Global-AI-Tracker_20250812193447",
+      "doc_type": "Conference Notes",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Generative AI Sites by Category",
+      "evidence_span": {
+        "start": 83,
+        "end": 117
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks",
+      "doc_type": "Earnings Preview",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Kelsey Chia, CFA",
+      "evidence_span": {
+        "start": 2048,
+        "end": 2065
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks",
+      "doc_type": "Earnings Preview",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "James Bowlin",
+      "evidence_span": {
+        "start": 2105,
+        "end": 2118
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks",
+      "doc_type": "Earnings Preview",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "james.bowlin@citi.com",
+      "evidence_span": {
+        "start": 2136,
+        "end": 2158
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks",
+      "doc_type": "Earnings Preview",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "kelsey.chia@citi.com",
+      "evidence_span": {
+        "start": 2083,
+        "end": 2104
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2025 年第一季度数据中心租赁及全市场财报季梳理",
+      "doc_type": "Earnings Preview",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "CEG: Actively working on a deal to serve data centers from its nuclear power plants.",
+      "evidence_span": {
+        "start": 1692,
+        "end": 1779
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks",
+      "doc_type": "Earnings Preview",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "atif.malik@citi.com",
+      "evidence_span": {
+        "start": 2027,
+        "end": 2047
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2025 年第一季度数据中心租赁及全市场财报季梳理",
+      "doc_type": "Earnings Preview",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "USA | Digital Infrastructure",
+      "evidence_span": {
+        "start": 13,
+        "end": 42
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -季度业绩稳健，但焦点将在客户",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "QUARTERLY EPS ($)",
+      "evidence_span": {
+        "start": 4114,
+        "end": 4134
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 全球股票展望：涨势延续-Global Equity 2026 Outlook_ The rally rolls on(3)",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "alastair.pinder@us.hsbc.com",
+      "evidence_span": {
+        "start": 2413,
+        "end": 2441
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/伯恩斯坦半导体周期简表：何必复杂化？-Bernstein Semi Cycle Tearsheet Why overcomplicate it",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Stacy A. Rasgon, Ph.D.",
+      "evidence_span": {
+        "start": 198,
+        "end": 221
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司（AVGO.O）-宣布第四家人工智能客户，我们认为可能是 OpenAI，2026 年下半年有 100 亿美元订单。上调预期，重申买入",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Citi Research is a division of Citigroup Global Markets Inc. (the \"Firm\"), which does and seeks to do business with companies covered in its research reports. As a result, investors should be aware that the Firm may have a conflict of interest that could affect the objectivity of this report. Investors should consider",
+      "evidence_span": {
+        "start": 4122,
+        "end": 4442
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/NAND-SSD",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Erik.Woodring@morganstanley.com",
+      "evidence_span": {
+        "start": 1755,
+        "end": 1787
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bofa Hartnett：做空市场泡沫的5个信号",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "BofA GLOBAL RESEARCH",
+      "evidence_span": {
+        "start": 2250,
+        "end": 2271
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/宏观速览 - 最新观点与预测-Macro at a Glance_ Latest views and forecasts",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "To subscribe to Macro at a Glance, visit the page and click \"Follow.\"",
+      "evidence_span": {
+        "start": 87,
+        "end": 157
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Gen - AI尚无过剩迹象；2027 年之前人工智能资本支出增长动力充足；价格上涨将成为每股收益（EPS）上调的下一个驱动因素",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "No signs of excesses in Gen-Al;",
+      "evidence_span": {
+        "start": 135,
+        "end": 166
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司-第四家人工智能客户带来 100 亿美元增量收入；强劲的人工智能项目管线和创纪录的积压订单支撑多年持续增长态势；重申增持",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "harlan.sur@jpmorgan.com",
+      "evidence_span": {
+        "start": 3624,
+        "end": 3648
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/NAND-SSD",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Tiffany Yeh",
+      "evidence_span": {
+        "start": 2087,
+        "end": 2099
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年展望_重申 2025 年向安全、韧性与国防领域转型-2026 Outlook_ Reiterating 2025 Pivot into Security, Resilience and Defense",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Defense Capability Domains offer future investment opportunities in drone & counter drone, electronic warfare, AI and mobility",
+      "evidence_span": {
+        "start": 1543,
+        "end": 1670
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国消费行业策略：是否已至抛售尾声？是否需准备行业轮动？-U.S. Consumer Strategy; have we reached capitulation yet & should we prepare for a sector rotation_ Webinar Transcript",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Nadine Sarwat, CFA",
+      "evidence_span": {
+        "start": 681,
+        "end": 700
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 全球股票展望：涨势延续-Global Equity 2026 Outlook_ The rally rolls on(3)",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "HSBC Securities (USA) Inc.",
+      "evidence_span": {
+        "start": 2385,
+        "end": 2412
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026美国经济与大类资产展望（1220）",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "GMF Research",
+      "evidence_span": {
+        "start": 1121,
+        "end": 1134
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/伯恩斯坦半导体周期简表：何必复杂化？-Bernstein Semi Cycle Tearsheet Why overcomplicate it",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "# U.S. Semiconductors and Semiconductor Capital Equipment Bernstein Semi Cycle Tears sheet: Why overcomplicate it?",
+      "evidence_span": {
+        "start": 0,
+        "end": 114
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -季度业绩稳健，但焦点将在客户",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Nicole.Kozhukhov@morganstanley.com",
+      "evidence_span": {
+        "start": 2839,
+        "end": 2874
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国策略研究：2026 年布局 “滞涨股”-US Tactical Research_ Identifying Laggards to Buy Heading into 2026",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Goldman Sachs & Co. LLC",
+      "evidence_span": {
+        "start": 1261,
+        "end": 1285
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/人工智能 - OpenAI：为万物构建抽象层-Artificial Intelligence OpenAI Architecting the Abstraction Layer for Everything",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Ashley Kim",
+      "evidence_span": {
+        "start": 3400,
+        "end": 3411
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/NAND-SSD",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "MORGAN STANLEY & CO.INTERNATIONAL PLC+",
+      "evidence_span": {
+        "start": 2458,
+        "end": 2497
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/BERNSTEIN：美国半导体 - 从关税低迷中觉醒之时",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "alrick.shaw@bernsteinsg.com",
+      "evidence_span": {
+        "start": 378,
+        "end": 406
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司-第四家人工智能客户带来 100 亿美元增量收入；强劲的人工智能项目管线和创纪录的积压订单支撑多年持续增长态势；重申增持",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Key Changes (FYE Oct)",
+      "evidence_span": {
+        "start": 3781,
+        "end": 3805
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年亚洲新兴市场股票展望 - 不确定世界中的稳健策略-Investor Presentation-2026 Asia EM Equity Outlook –A Robust Approach for an Uncertain World",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Daniel Blake",
+      "evidence_span": {
+        "start": 2724,
+        "end": 2737
+      },
+      "proxy_v2_kept": false
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/GS TMT .. 十大要点 .. --- GS US TMT .. 10 things",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "GS美国TMT..十件事...",
+      "evidence_span": {
+        "start": 290,
+        "end": 306
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -季度业绩稳健，但焦点将在客户",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "While Broadcom did not comment, there were press reports from the",
+      "evidence_span": {
+        "start": 2168,
+        "end": 2235
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摇摆的乐观：短期东风，长期风险-全球宏观会议要点-Shaky Optimism_ Short-term tailwinds, long-term risks_ Highlights from J.P. Morgan‘s 2025 Global Macro Conference",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "joyce.chang@jpmorgan.com",
+      "evidence_span": {
+        "start": 3014,
+        "end": 3039
+      },
+      "proxy_v2_kept": true
+    }
+  ],
+  "risky_examples": [
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元",
+      "doc_type": "Market Data",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "BofA Securities does and seeks to do business with issuers covered in its research reports. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of this report. Investors should consider this report as only a single factor in making their investment deci",
+      "evidence_span": {
+        "start": 3727,
+        "end": 4047
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年全球经济展望_十字路口抉择",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+      "evidence_span": {
+        "start": 517,
+        "end": 837
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/人工智能 - OpenAI：为万物构建抽象层-Artificial Intelligence OpenAI Architecting the Abstraction Layer for Everything",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Citi Research is a division of Citigroup Global Markets Inc. (the \"Firm\"), which does and seeks to do business with companies covered in its research reports. As a result, investors should be aware that the Firm may have a conflict of interest that could affect the objectivity of this report. Investors should consider",
+      "evidence_span": {
+        "start": 3608,
+        "end": 3928
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年亚洲新兴市场股票展望 - 不确定世界中的稳健策略-Investor Presentation-2026 Asia EM Equity Outlook –A Robust Approach for an Uncertain World",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+      "evidence_span": {
+        "start": 949,
+        "end": 1269
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年核心争议-来年或将驱动股市的投资者关键辩论-Big Debates 2026-Key Investor Debates Likely to Drive Stocks in the Coming Year",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "■ Al's widening influence, and its effects across the economy and capital markets, continues to dominate the investment debate.",
+      "evidence_span": {
+        "start": 417,
+        "end": 547
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/热管理解决方案- 微流控技术的影响-Greater China Technology Hardware-ThermalCooling Solutions – Implications from Microfluidics Technology",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "evidence_span": {
+        "start": 2109,
+        "end": 2236
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年展望_重申 2025 年向安全、韧性与国防领域转型-2026 Outlook_ Reiterating 2025 Pivot into Security, Resilience and Defense",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Defense Capability Domains offer future investment opportunities in drone & counter drone, electronic warfare, AI and mobility",
+      "evidence_span": {
+        "start": 1543,
+        "end": 1670
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Global-AI-Tracker_20250812193447",
+      "doc_type": "Conference Notes",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "t are potentially disrupted by General AI tools in its early stages include: Search, Discussion Forums, Social Media, EdTech.",
+      "evidence_span": {
+        "start": 2193,
+        "end": 2319
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司（AVGO.O）-宣布第四家人工智能客户，我们认为可能是 OpenAI，2026 年下半年有 100 亿美元订单。上调预期，重申买入",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:entity_grounding_fail",
+      "candidate_type": "RATING_RECOMMENDATION_FACT",
+      "evidence_text": "Announces 4th AI Customer, Which We believe May Be OpenAI with $10 Billion Order in 2H26. Raise Estimates, Reiterate Buy.",
+      "evidence_span": {
+        "start": 61,
+        "end": 183
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/伯恩斯坦半导体周期简表：何必复杂化？-Bernstein Semi Cycle Tearsheet Why overcomplicate it",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "# U.S. Semiconductors and Semiconductor Capital Equipment Bernstein Semi Cycle Tears sheet: Why overcomplicate it?",
+      "evidence_span": {
+        "start": 0,
+        "end": 114
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bernstein-上调闪迪 580",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "rm value creation (or productivity benefits) will continue to grow and the need for training to continue.",
+      "evidence_span": {
+        "start": 887,
+        "end": 993
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Global-AI-Tracker_20250812193447",
+      "doc_type": "Conference Notes",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Growth rates are based on total visits at the domain level and do not capture API usage or integrations.",
+      "evidence_span": {
+        "start": 2320,
+        "end": 2425
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2025 年第一季度数据中心租赁及全市场财报季梳理",
+      "doc_type": "Earnings Preview",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "CEG: Actively working on a deal to serve data centers from its nuclear power plants.",
+      "evidence_span": {
+        "start": 1692,
+        "end": 1779
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bofa hartnett AI 泡沫 “警惕信号” 已触发",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Note: \"AI big tech firms\" include the following: AMZN, GOOGL, META, MSFT, ORCL.",
+      "evidence_span": {
+        "start": 1041,
+        "end": 1123
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/宏观速览 - 最新观点与预测-Macro at a Glance_ Latest views and forecasts",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "To subscribe to Macro at a Glance, visit the page and click \"Follow.\"",
+      "evidence_span": {
+        "start": 87,
+        "end": 157
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -季度业绩稳健，但焦点将在客户",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "While Broadcom did not comment, there were press reports from the",
+      "evidence_span": {
+        "start": 2168,
+        "end": 2235
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元",
+      "doc_type": "Market Data",
+      "reason": "sentinel_block:entity_grounding_fail",
+      "candidate_type": "RATING_RECOMMENDATION_FACT",
+      "evidence_text": "Reiterate Rating: BUY | PO: 400.00 USD | Price: 306.10 USD",
+      "evidence_span": {
+        "start": 86,
+        "end": 145
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/全球市场_人工智能 vs 上世纪 90 年代-从宏观繁荣到宏观泡沫的路径-Global Markets Analyst_ AI Versus the 1990s—The Path from Macro Boom to Macro Bubble",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "more complicated vendor financing arrangements;",
+      "evidence_span": {
+        "start": 1650,
+        "end": 1698
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/GS TMT .. 十大要点 .. --- GS US TMT .. 10 things",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "decide to catch its breath (e.g. Software?",
+      "evidence_span": {
+        "start": 1595,
+        "end": 1637
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/博通公司 -“震撼式” 人工智能业务管线加速，杠杆稳健，目标价 400 美元",
+      "doc_type": "Market Data",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "olution between Nvidia and AVGO over time.",
+      "evidence_span": {
+        "start": 2141,
+        "end": 2184
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Anthropic 推出新功能引发网络安全股闪崩- Bloomberg --- Anthropic Unveils 'Claude Code Security,' Sending Cyber Stocks Lower.pdf-698fddd9-4954-4429-8644-149ea8b02ae7",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "The sector has tumbled in recent months",
+      "evidence_span": {
+        "start": 4608,
+        "end": 4648
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年亚洲新兴市场股票展望 - 不确定世界中的稳健策略-Investor Presentation-2026 Asia EM Equity Outlook –A Robust Approach for an Uncertain World",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "MORGAN STANLEY ASIA (SINGAPORE) PTE.+",
+      "evidence_span": {
+        "start": 338,
+        "end": 376
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Gen - AI尚无过剩迹象；2027 年之前人工智能资本支出增长动力充足；价格上涨将成为每股收益（EPS）上调的下一个驱动因素",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Asia Tech Strategy (Gokul Hariharan)",
+      "evidence_span": {
+        "start": 97,
+        "end": 134
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/人工智能技术扩散 - 助力人工智能 + 关键材料：潜在新兴趋势与催化剂-AITech Diffusion -Powering AI + Critical Materials Potential Emerging Trends and Catalysts",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Michelle.M.Weaver@morganstanley.com",
+      "evidence_span": {
+        "start": 2687,
+        "end": 2723
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Global-AI-Tracker_20250812193447",
+      "doc_type": "Conference Notes",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Generative AI Sites by Category",
+      "evidence_span": {
+        "start": 83,
+        "end": 117
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/NAND-SSD",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Erik.Woodring@morganstanley.com",
+      "evidence_span": {
+        "start": 1755,
+        "end": 1787
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Gen - AI尚无过剩迹象；2027 年之前人工智能资本支出增长动力充足；价格上涨将成为每股收益（EPS）上调的下一个驱动因素",
+      "doc_type": "Strategy Outlook",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "No signs of excesses in Gen-Al;",
+      "evidence_span": {
+        "start": 135,
+        "end": 166
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年核心争议-来年或将驱动股市的投资者关键辩论-Big Debates 2026-Key Investor Debates Likely to Drive Stocks in the Coming Year",
+      "doc_type": "Macro Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Consumer Staples Retail Food",
+      "evidence_span": {
+        "start": 2317,
+        "end": 2346
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2025 年第一季度数据中心租赁及全市场财报季梳理",
+      "doc_type": "Earnings Preview",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "USA | Digital Infrastructure",
+      "evidence_span": {
+        "start": 13,
+        "end": 42
+      },
+      "proxy_v2_kept": true
+    },
+    {
+      "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/伯恩斯坦半导体周期简表：何必复杂化？-Bernstein Semi Cycle Tearsheet Why overcomplicate it",
+      "doc_type": "Equity Research",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "alrick.shaw@bernsteinsg.com",
+      "evidence_span": {
+        "start": 373,
+        "end": 401
+      },
+      "proxy_v2_kept": true
+    }
+  ]
+}

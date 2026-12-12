@@ -1,0 +1,193 @@
+{
+    "company_focus": "Goldman Sachs (Global Cross-Asset Strategy)",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "European Central Bank",
+            "type": "Company"
+        },
+        {
+            "name": "10-Year US Treasury Note",
+            "type": "Product"
+        },
+        {
+            "name": "Gold",
+            "type": "Product"
+        },
+        {
+            "name": "MSCI ACWI",
+            "type": "Macro"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Macro"
+        },
+        {
+            "name": "USA",
+            "type": "Macro"
+        },
+        {
+            "name": "China",
+            "type": "Macro"
+        },
+        {
+            "name": "Europe",
+            "type": "Macro"
+        },
+        {
+            "name": "Emerging Markets",
+            "type": "Sector"
+        },
+        {
+            "name": "AI Bonds",
+            "type": "Product"
+        },
+        {
+            "name": "GDP Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "10-Year Yield",
+            "type": "Metric"
+        },
+        {
+            "name": "Default Rate",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "Equity Market",
+            "type": "ASSET_ALLOCATION",
+            "properties": {
+                "year": "2026",
+                "value": "Overweight",
+                "numeric_value": 1.0,
+                "unit": "recommendation",
+                "logic": "在高配股票以应对当前周期环境的同时，低配信用债。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "10-Year US Treasury Note",
+            "type": "YIELD_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "4.2%",
+                "numeric_value": 0.042,
+                "unit": "percentage",
+                "logic": "预计全年美国收益率呈横盘走势，2026年末10年期国债收益率约为4.2%。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Gold",
+            "type": "ASSET_ALLOCATION",
+            "properties": {
+                "year": "2026",
+                "value": "Bullish / Diversification",
+                "numeric_value": 1.0,
+                "unit": "recommendation",
+                "logic": "在经济周期后期应注重多元化配置，看好黄金作为风格多样化投资。",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "China",
+            "type": "MARKET_OUTLOOK",
+            "properties": {
+                "year": "2026",
+                "value": "Positive / Bright spot",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "超配股票Alpha机会增加，中国市场表现亮眼。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Bonds",
+            "target": "USD Credit Market",
+            "type": "SUPPLY_IMPACT",
+            "properties": {
+                "year": "2026-E",
+                "value": "Increased supply",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "预计2026年美元市场中AI相关债券供给将进一步增加，对美元利差构成轻微技术性阻力。",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "European Central Bank",
+            "target": "Policy Rate",
+            "type": "POLICY_EXPECTATION",
+            "properties": {
+                "year": "2026",
+                "value": "No rate hikes",
+                "numeric_value": 0.0,
+                "unit": "count",
+                "logic": "尽管固定收益空头压力持续，但认为欧洲央行不会加息。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Emerging Markets",
+            "type": "RETURN_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "Optimistic",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "受益于低廉估值和盈利增长潜力，亚洲及新兴市场回报预测乐观。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Europe High Yield Market",
+            "target": "Default Rate",
+            "type": "RISK_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "Increasing",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "由于欧洲高收益市场存在大量特殊风险事件，违约率可能上升。",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "China",
+            "target": "Global Inflation",
+            "type": "MACRO_INFLUENCE",
+            "properties": {
+                "year": "2027-E",
+                "value": "Inflation slowing",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "“中国冲击”将对全球宏观市场产生影响，包括人民币升值和通胀放缓。",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        }
+    ]
+}

@@ -1,0 +1,1614 @@
+{
+  "status": "ok",
+  "doc_id": "6b00d2c9c087",
+  "doc_id_v2": "fe038f9eb34e5988ed42",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "6b00d2c9c0871161f16ba9bf0ac1a8fad88ea6d6115956b45dd74742ebb9bb52",
+  "source_path_canonical": "documents/研报/ah股/高盛中国经济展望-2026 年 3 月-gs china economic outlook_ march 2026 [presentation]/高盛中国经济展望-2026 年 3 月-gs china economic outlook_ march 2026 [presentation].md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/高盛中国经济展望-2026 年 3 月-GS China Economic Outlook_ March 2026 [Presentation]",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/高盛中国经济展望-2026 年 3 月-GS China Economic Outlook_ March 2026 [Presentation]/高盛中国经济展望-2026 年 3 月-GS China Economic Outlook_ March 2026 [Presentation].md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/高盛中国经济展望-2026 年 3 月-GS China Economic Outlook_ March 2026 [Presentation]/高盛中国经济展望-2026 年 3 月-GS China Economic Outlook_ March 2026 [Presentation]+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/高盛中国经济展望-2026 年 3 月-GS China Economic Outlook_ March 2026 [Presentation]/高盛中国经济展望-2026 年 3 月-GS China Economic Outlook_ March 2026 [Presentation]+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Goldman Research Sachs: GS China Economic Outlook",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "March 25, 2026",
+  "publish_date_iso": "2026-03-25T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1774396800,
+  "ingest_time": 1776856002,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 40,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 103,
+      "header": 40,
+      "footer": 68,
+      "table": 7,
+      "page_number": 39,
+      "list": 3,
+      "image": 49,
+      "page_footnote": 2
+    },
+    "table_count": 7,
+    "image_count": 49,
+    "text_count": 103,
+    "list_count": 3
+  },
+  "tickers": [
+    "GS"
+  ],
+  "primary_ticker": "GS",
+  "causal_signals": [
+    "cost",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_5c6ea5ea",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "GS",
+      "object": "risk",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Near-Term Risks and Medium-Term Opportunities",
+      "evidence_span": {
+        "start": 55,
+        "end": 101
+      },
+      "section_path": "GS China Economic Outlook",
+      "section_heading": "GS China Economic Outlook",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6733,
+        "calibrated": 0.6663,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_context_resolved"
+      }
+    },
+    {
+      "fact_id": "fact_004_df8fe7a8",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "GS",
+      "object": "observed_metric",
+      "value": "25",
+      "numeric_value": 25.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "March 25, 2026",
+      "evidence_span": {
+        "start": 102,
+        "end": 117
+      },
+      "section_path": "GS China Economic Outlook",
+      "section_heading": "GS China Economic Outlook",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5915,
+        "calibrated": 0.5878,
+        "final": 0.5878
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_ee924eab",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "GS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Hui Shan Chief China Economist",
+      "evidence_span": {
+        "start": 118,
+        "end": 149
+      },
+      "section_path": "GS China Economic Outlook",
+      "section_heading": "GS China Economic Outlook",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_006_24d812f2",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "GS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Lisheng Wang China Economist",
+      "evidence_span": {
+        "start": 150,
+        "end": 179
+      },
+      "section_path": "GS China Economic Outlook",
+      "section_heading": "GS China Economic Outlook",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_007_bd469c12",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "GS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Xinquan Chen China Economist",
+      "evidence_span": {
+        "start": 180,
+        "end": 209
+      },
+      "section_path": "GS China Economic Outlook",
+      "section_heading": "GS China Economic Outlook",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_009_9a69794e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "GS",
+      "object": "actual",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td rowspan=\"2\">Real GDP Growth:</td><td colspan=\"5\">Annual Average</td><td colspan=\"2\">Q4/Q4</td></tr><tr><td>2025Actual*</td><td>GS</td><td>2026Consensus</td><td>GS</td><td>2027Consensus</td><td>GS</td><td>2026Consensus</td></tr><tr><td colspan=\"8\">DMs</td></tr><tr><td>US</td><td>2.1</td><td>2.4</td><td>2.",
+      "evidence_span": {
+        "start": 252,
+        "end": 572
+      },
+      "section_path": "Global GDP Forecasts: GS vs Consensus",
+      "section_heading": "Global GDP Forecasts: GS vs Consensus",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.0417,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "<table><tr><td rowspan=\"2\">Real GDP Growth:</td><td colspan=\"5\">Annual Average</td><td colspan=\"2\">Q4/Q4</td></tr><tr><td>2025Actual*</td><td>GS</td><td>2026Consensus</td><td>GS</td><td>2027Consensus<",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_67d50571",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "GS",
+      "object": "observed_metric",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "4</td><td>2.0</td><td>2.0</td><td>2.1</td><td>2.1</td></tr><tr><td>Euro Area</td><td>1.5</td><td>0.8</td><td>1.1</td><td>1.0</td><td>1.4</td><td>0.7</td><td>1.2</td></tr><tr><td>Germany</td><td>0.4</td><td>0.6</td><td>1.0</td><td>1.1</td><td>1.5</td><td>0.7</td><td>1.2</td></tr><tr><td>France</td><td>0.9</td><td>0.9</t",
+      "evidence_span": {
+        "start": 572,
+        "end": 892
+      },
+      "section_path": "Global GDP Forecasts: GS vs Consensus",
+      "section_heading": "Global GDP Forecasts: GS vs Consensus",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_c2f98e6f",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "GS",
+      "object": "comparative",
+      "value": "1.0",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d><td>1.0</td><td>0.7</td><td>1.1</td><td>0.5</td><td>0.9</td></tr><tr><td>Italy</td><td>0.7</td><td>0.5</td><td>0.8</td><td>0.6</td><td>0.8</td><td>0.2</td><td>0.8V: s</td></tr><tr><td>Spain</td><td>2.8</td><td>2.0</td><td>2.3</td><td>1.5</td><td>2.0</td><td>1.3</td><td>2.0</td></tr><tr><td>Japan and海外投行研报数据加vshui-mu2",
+      "evidence_span": {
+        "start": 892,
+        "end": 1212
+      },
+      "section_path": "Global GDP Forecasts: GS vs Consensus",
+      "section_heading": "Global GDP Forecasts: GS vs Consensus",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "d><td>1.0</td><td>0.7</td><td>1.1</td><td>0.5</td><td>0.9</td></tr><tr><td>Italy</td><td>0.7</td><td>0.5</td><td>0.8</td><td>0.6</td><td>0.8</td><td>0.2</td><td>0.8V: s</td></tr><tr><td>Spain</td><td>",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.736,
+        "calibrated": 0.7266,
+        "final": 0.7266
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_00c8475d",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "GS",
+      "object": "observed_metric",
+      "value": "026",
+      "numeric_value": 26.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "026</td><td>1.2</td><td>0.4</td><td>0.8</td><td>1.0</td><td>0.9</td><td>0.6</td><td>1.1</td></tr><tr><td>UK</td><td>1.3</td><td>0.5</td><td>1.0</td><td>1.3</td><td>1.4</td><td>0.6</td><td>1.2</td></tr><tr><td>Canada</td><td>1.7</td><td>1.5</td><td>1.2</td><td>2.0</td><td>1.8</td><td>2.0</td><td>1.7</td></tr><tr><td>Aus",
+      "evidence_span": {
+        "start": 1212,
+        "end": 1532
+      },
+      "section_path": "Global GDP Forecasts: GS vs Consensus",
+      "section_heading": "Global GDP Forecasts: GS vs Consensus",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_9104786d",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "GS",
+      "object": "observed_metric",
+      "value": "2.0",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "tralia</td><td>2.0</td><td>1.8</td><td>2.2</td><td>2.2</td><td>2.2</td><td>1.3</td><td>2.2</td></tr><tr><td colspan=\"8\">EMs</td></tr><tr><td>China</td><td>5.0</td><td>4.7</td><td>4.6</td><td>4.7</td><td>4.4</td><td>4.6</td><td>4.6</td></tr><tr><td>India</td><td>7.5</td><td>5.9</td><td>6.5</td><td>6.6</td><td>6.4</td><t",
+      "evidence_span": {
+        "start": 1532,
+        "end": 1852
+      },
+      "section_path": "Global GDP Forecasts: GS vs Consensus",
+      "section_heading": "Global GDP Forecasts: GS vs Consensus",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_fd99e6ce",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "GS",
+      "object": "observed_metric",
+      "value": "5.0",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d>5.0</td><td>6.9</td></tr><tr><td>Brazil</td><td>2.3</td><td>2.0</td><td>1.8</td><td>1.8</td><td>1.8</td><td>3.1</td><td>2.1</td></tr><tr><td>South Korea</td><td>1.0</td><td>1.9</td><td>2.0</td><td>1.9</td><td>1.9</td><td>1.8</td><td>2.0</td></tr><tr><td>Mexico</td><td>0.6</td><td>1.6</td><td>1.5</td><td>1.9</td><td>2",
+      "evidence_span": {
+        "start": 1852,
+        "end": 2172
+      },
+      "section_path": "Global GDP Forecasts: GS vs Consensus",
+      "section_heading": "Global GDP Forecasts: GS vs Consensus",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_bb75cc83",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "GS",
+      "object": "observed_metric",
+      "value": "0",
+      "numeric_value": 0.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ".0</td><td>1.3</td><td>1.6</td></tr><tr><td>World</td><td>2.8</td><td>2.4</td><td>2.7</td><td>2.6</td><td>2.6</td><td>2.2</td><td>2.6</td></tr></table>",
+      "evidence_span": {
+        "start": 2172,
+        "end": 2324
+      },
+      "section_path": "Global GDP Forecasts: GS vs Consensus",
+      "section_heading": "Global GDP Forecasts: GS vs Consensus",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_c58ae192",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "GS",
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2027",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Note: Global GDP growth rates aggregated using market exchange rates. IMF forecast used for India 2027 consensus value.",
+      "evidence_span": {
+        "start": 2388,
+        "end": 2508
+      },
+      "section_path": "Global GDP Forecasts: GS vs Consensus",
+      "section_heading": "Global GDP Forecasts: GS vs Consensus",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Note: Global GDP growth rates aggregated using market exchange rates. IMF forecast used for India 2027 consensus value.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_8229fd20",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TGT",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We expect 2026 real GDP to grow $4.7\\%$ , in line with the government's “ $4.5 - 5\\%$ ” target, despite the energy-supply shock due to the Middle East conflict.",
+      "evidence_span": {
+        "start": 2545,
+        "end": 2706
+      },
+      "section_path": "Growth:",
+      "section_heading": "Growth:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "NODE_TRANSITION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "We expect 2026 real GDP to grow $4.7\\%$ , in line with the government's “ $4.5",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_0f4e7135",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "GS",
+      "object": "forecast",
+      "value": "$5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2026",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "We project Chinese export volumes will grow by $5 - 6\\%$ annually. Our forecast for the 2026 current account surplus is above consensus (3.9% of GDP vs. $2.9\\%$ ).",
+      "evidence_span": {
+        "start": 2706,
+        "end": 2870
+      },
+      "section_path": "Growth:",
+      "section_heading": "Growth:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.0625,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "6\\%$ annually. Our forecast for the 2026 current account surplus is above consensus (3.9% of GDP vs. $2.9\\%$ ).",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_7c2b05f9",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "GS",
+      "object": "rating_recommendation",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Although household consumption may stay weak in 2026, we expect government consumption growth to increase to offset such weakness.",
+      "evidence_span": {
+        "start": 2950,
+        "end": 3081
+      },
+      "section_path": "Growth:",
+      "section_heading": "Growth:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "NODE_TRANSITION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Although household consumption may stay weak in 2026, we expect government consumption growth to increase to offset such weakness.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.736,
+        "calibrated": 0.7266,
+        "final": 0.7266
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_a46bd1ad",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "o We anticipate investment to rebound from 2025 to 2026",
+      "evidence_span": {
+        "start": 3081,
+        "end": 3137
+      },
+      "section_path": "Growth:",
+      "section_heading": "Growth:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.597,
+        "calibrated": 0.5931,
+        "final": 0.5931
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_3d40cb78",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "COST",
+      "object": "inflation",
+      "value": "$-2.6",
+      "numeric_value": -2.6,
+      "unit": null,
+      "currency": "$",
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "China's reflation process will be driven by cost-push inflation (higher energy prices) and the government's \"anti-involution\" efforts to curb excessive price-cutting, which should help lift PPI inflation from $-2.6\\%$ in 2025 to $+1.0\\%$ in 2026.",
+      "evidence_span": {
+        "start": 3152,
+        "end": 3399
+      },
+      "section_path": "Inflation:",
+      "section_heading": "Inflation:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.2156,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "the government's \"anti-involution\" efforts to curb excessive price-cutting, which should help lift PPI inflation from $-2.6\\%$ in 2025 to $+1.0\\%$ in 2026.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_7231006f",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "GS",
+      "object": "inflation",
+      "value": "$0",
+      "numeric_value": 0.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We expect headline CPI inflation to increase from $0\\%$ in 2025 to $1.0\\%$ in 2026.",
+      "evidence_span": {
+        "start": 3399,
+        "end": 3483
+      },
+      "section_path": "Inflation:",
+      "section_heading": "Inflation:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.26,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "We expect headline CPI inflation to increase from $0\\%$ in 2025 to $1.0\\%$ in 2026.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7962,
+        "calibrated": 0.7844,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_027_593bdd8e",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "GS",
+      "object": "rate",
+      "value": "10bp",
+      "numeric_value": 10.0,
+      "unit": "bp",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We expect 10bp policy rate cuts, the augmented fiscal deficit to widen by 1.0pp of GDP, and USDCNY to be 6.70 by yearend.",
+      "evidence_span": {
+        "start": 3495,
+        "end": 3617
+      },
+      "section_path": "Policy:",
+      "section_heading": "Policy:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-25T00:00:00+00:00",
+        "observation_time": 1774396800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1467,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "We expect 10bp policy rate cuts, the augmented fiscal deficit to widen by 1.0pp of GDP,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7962,
+        "calibrated": 0.7844,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "GS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "FORECAST_FACT",
+      "evidence_text": "*GS estimate where actual full-year data is not yet available.",
+      "evidence_span": {
+        "start": 2325,
+        "end": 2388
+      },
+      "section_path": "Global GDP Forecasts: GS vs Consensus",
+      "section_heading": "Global GDP Forecasts: GS vs Consensus",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "*GS estimate where actual full-year data is not yet available.",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "The property market has not bottomed, but the drag to GDP growth should lessen.",
+      "evidence_span": {
+        "start": 2870,
+        "end": 2950
+      },
+      "section_path": "Growth:",
+      "section_heading": "Growth:",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "RISK_SCENARIO_FACT": 1,
+      "OBSERVED_METRIC_FACT": 8,
+      "EVIDENCE_ONLY_FACT": 3,
+      "COMPARATIVE_FACT": 1,
+      "FORECAST_FACT": 2,
+      "VALUATION_FACT": 1,
+      "RATING_RECOMMENDATION_FACT": 1,
+      "MACRO_POLICY_FACT": 3
+    },
+    "avg_fact_confidence": 0.6528,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 12,
+    "low_confidence_count": 8,
+    "observation_count": 2,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 6,
+    "fact_candidate_count": 149,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 3,
+    "shadow_scored_observation_count": 2,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "EARNINGS_EXPECTATION": 2,
+      "AI_ROI": 2,
+      "RATE_PATH": 2,
+      "NODE_TRANSITION": 2,
+      "INFLATION_EXPECTATION": 2
+    },
+    "section_index_count": 10,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 28,
+      "pattern_counts": {
+        "phone": 6,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 5,
+        "email": 5,
+        "analyst_identity": 17
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Goldman Research Sachs: GS China Economic Outlook",
+    "subtitle": null,
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-03-25T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1774396800,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

@@ -1,0 +1,80 @@
+name: structured-sql
+
+# 只跑结构化 SQL 通道的 7 个测试模块 + 目录自检。
+# 依赖刻意不复用 requirements.txt（214 行、含 onnxruntime 等重型包），
+# 这里钉的是本地验证过、能跑通这 7 个模块的最小集合。
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - feature/structured-rag-upgrade
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: structured-sql-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: tests + catalog check
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      # documents/ 下有超过 Linux 单文件名 255 字节上限的研报，全量 checkout 会直接
+      # 报 "File name too long"。这 7 个测试只依赖下面这些目录，用稀疏检出绕开。
+      - name: Checkout (sparse)
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /rag/
+            /tests/
+            /eval/
+            /config/
+            /artifacts/quant/
+          sparse-checkout-cone-mode: false
+
+      # 不开 setup-python 的 pip 缓存：稀疏检出没有 requirements.txt，
+      # 缓存键会直接报 "No file ... matched"。
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install minimal test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install \
+            "sqlglot==30.39.0" \
+            "PyYAML==6.0.2" \
+            "langchain-core==1.2.7" \
+            "langgraph==1.0.5" \
+            "zstandard==0.23.0"
+
+      - name: Verify database fingerprint
+        run: |
+          echo "93744e6893183ec6cc28280f2da6bc96df84b1203ef176f28058f9097f8689ea  artifacts/quant/quant_structured.db" | sha256sum -c -
+
+      - name: Structured catalog check
+        run: python -m rag.structured_catalog --check
+
+      # 路由判定题集：先校验指纹，再逐条跑；预期 26/26。
+      - name: Structured route probe
+        run: python eval/run_structured_route_probe.py
+
+      - name: Structured SQL test suite
+        run: |
+          python -m unittest \
+            tests.test_sql_executor \
+            tests.test_structured_query \
+            tests.test_structured_catalog \
+            tests.test_quant_agent_structured_regression \
+            tests.test_structured_sql_goldenset \
+            tests.test_nlq_planner \
+            tests.test_entity_linker \
+            -v

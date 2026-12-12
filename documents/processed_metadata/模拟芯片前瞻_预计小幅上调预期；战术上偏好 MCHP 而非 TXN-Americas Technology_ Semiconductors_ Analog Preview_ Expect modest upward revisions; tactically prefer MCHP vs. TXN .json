@@ -1,0 +1,211 @@
+{
+    "company_focus": "Goldman Sachs & Co. LLC",
+    "entities": [
+        {
+            "name": "Goldman Sachs & Co. LLC",
+            "type": "Company"
+        },
+        {
+            "name": "Microchip Technology Inc.",
+            "type": "Company"
+        },
+        {
+            "name": "Texas Instruments Inc.",
+            "type": "Company"
+        },
+        {
+            "name": "Analog Devices, Inc.",
+            "type": "Company"
+        },
+        {
+            "name": "NXP Semiconductors N.V.",
+            "type": "Company"
+        },
+        {
+            "name": "ON Semiconductor Corp.",
+            "type": "Company"
+        },
+        {
+            "name": "Skyworks Solutions, Inc.",
+            "type": "Company"
+        },
+        {
+            "name": "Qorvo, Inc.",
+            "type": "Company"
+        },
+        {
+            "name": "Automotive",
+            "type": "Sector"
+        },
+        {
+            "name": "Industrial",
+            "type": "Sector"
+        },
+        {
+            "name": "Smartphones",
+            "type": "Sector"
+        },
+        {
+            "name": "WFE",
+            "type": "Metric"
+        },
+        {
+            "name": "Revenue",
+            "type": "Metric"
+        },
+        {
+            "name": "EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Inventory Levels",
+            "type": "Metric"
+        },
+        {
+            "name": "Utilization Rates",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "Microchip Technology Inc.",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026-E",
+                "value": "Buy (Top Pick)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Tactically preferred over TXN due to lower relative valuation and earlier inventory normalization.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "Texas Instruments Inc.",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026-E",
+                "value": "Neutral",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "High capital intensity and persistent internal capacity expansion pressure margins in the near term.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "Microchip Technology Inc.",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$105",
+                "numeric_value": 105.0,
+                "unit": "USD",
+                "logic": "Based on a 16x forward P/E multiple on FY26 earnings.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "Analog Devices, Inc.",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026-E",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Diversified industrial exposure and leading market share in high-performance analog.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Industrial",
+            "target": "Revenue",
+            "type": "SECTOR_OUTLOOK",
+            "properties": {
+                "year": "2026-E",
+                "value": "Modest recovery (+5-8%)",
+                "numeric_value": 0.065,
+                "unit": "percentage",
+                "logic": "Channel inventories are stabilizing, but broader macro growth remains slow.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Automotive",
+            "target": "Revenue",
+            "type": "SECTOR_OUTLOOK",
+            "properties": {
+                "year": "2026-E",
+                "value": "Flat to low-single digit",
+                "numeric_value": 0.02,
+                "unit": "percentage",
+                "logic": "Weakness in EV adoption offset by rising electronic content per vehicle.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "ON Semiconductor Corp.",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026-E",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Leadership in SiC (Silicon Carbide) positions it for long-term power semi growth.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Inventory Levels",
+            "target": "Utilization Rates",
+            "type": "MARKET_DYNAMICS",
+            "properties": {
+                "year": "2026",
+                "value": "Improving",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Inventory digestions are 75% complete; fab utilization expected to rise throughout 2026.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Skyworks Solutions, Inc.",
+            "target": "Smartphones",
+            "type": "REVENUE_DEPENDENCY",
+            "properties": {
+                "year": "2026-E",
+                "value": "High",
+                "numeric_value": 0.65,
+                "unit": "ratio",
+                "logic": "Dependent on the iPhone replacement cycle and premium handset content gains.",
+                "weight": 0.6,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "Qorvo, Inc.",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026-E",
+                "value": "Neutral",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Balanced risk/reward; facing competitive pricing in the mid-tier smartphone segment.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

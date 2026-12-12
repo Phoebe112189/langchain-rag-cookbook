@@ -1,0 +1,137 @@
+# 删除报告：NVIDIA_如何构建世界级的AI_Factory.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101转载/NVIDIA_如何构建世界级的AI_Factory.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101转载/_clean_reports/report__NVIDIA__AI_Factory__77ca6ab2.md
+
+## 统计
+- 原始行数: 505
+- 正则后行数: 437
+- 最终行数: 437
+- 正则删除行数(估算): 59
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 59
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIdWoL23XhJePdAsDKFAMUK7A6Bau7LiaF34iaQNKI2PW4Jg7N0khwlcfQ/0?wx_fmt=jpeg)
+- 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIribtAVt3EovxnTP7bzjHtTMEsEQaNV8pWOfuaib9hsXvYzMib7aXSpicDA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBISwhUk7ZjbHgTumthiaZOiaoic9eQbQOpyQPQHdQpPvibD8B317bBPW1xLQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIRHSurtLfrKkO2PjTWib7Sh6zgg8kqPDhR1uJXsEnA6IcQZE98NlicMbA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI0NicagsScYvjpvDjNpGBnbkfldicMlhFJQ4lpxBJ2JOOTt9QHTQl66WQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIcMMYcCFicLavkJMh37SsN81L8TwFDVIramwPawHAfViaMLSicibY8lOhDg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI8JSXgX0tdamicG2006bcD3ZrtgiafA7cuEXI93hpicvYR9ByCicGwqI9Mg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIFVTqw6WDvobwBtmYIQFk2CwW7Ol3YNzfDvhVEoOoWSZvjAqC25rYtg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI2SB99m3uJGkq7BMCiad56P3d0IzxE7XKuavN4JrbJKFFRUsGPetjThA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIBHeWS3Iyqgf851R1D8icEJ286xndCocicRZIoMvE2RhU7FLoPuMvNk4g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIW2VkWGbAmiaj0w5N5SoDgQkzMNw7wUVvTRMx5PNuK5Iic5zW2bBgMxSg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBILGUhFcoP9cElZJia9ibl473sq0K9YLx5bVNjn3ViaeqWBUibUYqyVhiaS4A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIhc0uibbDNDs2dyBWicIDrqibW9icUb0sJbiaibWyddgBxVRLI54frKgicPzTQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIuviagE5Mxth7LicTmhrGHuW26KttrnyNUgkI23jGPvlhSeXWsfAtzSCw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIu3ybz2JcvHZcohGCMuz0uHiaEvIvawF5LDlsXwzbmEfAf9L1gq58JtQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIhgWbicible3Wm0eHyhztKKicm2ibCYSPoZJMV5Xiaia6mU94KjiaslgxfR86A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIaFgG1vXW9Y2XpnHYBPMh77IpIKfHE0iaHV0xOv4BNNXLxpyPPDP1tVw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI14icM7XSah29A0EiacBYu2cb6PnWicfQrcvk8letc9K6nMFs9EhQia0mibA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBICh98ssxsHfeb5bAwq8d8iaIVCtdTBKCLz9MD6XxujicSTNVnia71Ed4Ew/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIvjf5Zkrllj0ZqIuNxZvGJyZmp5nbchsyVH2wUNoDNOxAXB7YnXriatQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIw8M4D2zR9PmErMoxiadF0OMrUvZrSr7Xc9J0E9um0WoZRv3fGKQ25fQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIufozTLFrmO3KvlZwXWB860zVDUZAxqp96A6Y4pRiaCRTtQibc7y6pQLg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIgPjdy2K3F7v5eDDMSk8uibuH1A0afgBFxeXvA0XUHSWGEwfcBQ8XZKA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI0d5dORsMHedPs6VbtrUXuaiaEocemQXm0Kx6jrb9CM8RRMjmE7FKOvQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIAhKicg3C7rYXZhTvYGlmVxOQ1xoicHXr0zn3hbNcF3NzKm9mWiaeIqVlQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIhpYuT8I7r5NXicQp6P7IKuia0cmbRJIywmiaDuBtpHxlrGoK9ianeB6nSg/640?wx_fmt=jpeg&from=appmsg)
+- 除了查看状态外，你还可以从这个视图执行一些操作。例如，在右上角有一个下拉菜单让你选择“健康检查”。点击它后，你将看到在该系统上运行的所有健康检查列表。系统上大约进行了19项健康检查。在右侧，你可以看到特定问题的详细信息以及故障原因，从而快速处理这些问题。我们称之为健康检查的功能不仅限于简单的通过或失败判断。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIAaLR8PGZArqNLBfnUQQEKicj42RxgfeiaG1cg7DAaAb2h20WYk7qL2yQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIt1kXyLduspIjLfEKo7QSyfkoYPYTVg5AGnely0ZiavG4Nfnj55jYBoA/640?wx_fmt=jpeg&from=appmsg)
+- 这里有一些我们提供的图表和图形的示例，使用起来非常简单。你只需要进入我们的图表工具界面，在左侧将需要的指标拖放到图表上即可。你可以同时展示多个指标，比如查看内存和I/O之间的相关性，或者比较节点一和节点二的数据。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIfUBbBRbb7u2kHwxTLqxJ9wdV0KAxL61YTHibokaXL8V1fbRn1nGZicoA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIrSJhsDiaKRZkAtOPHuZou4U4V5t8YQ5UVsbFNgxvMfQYPt41WwzVwXw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIEe7Tice0qRnjY8DoxOmWHBK63zMYfI3T7r00Dj5jpxg26RmtzkqicM7g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIsBwLh2m88rqkib0ICv3njZt35wuvaJhQCgqEPvtib0HQ3OsPlmCkVaBQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI14gzlicKGjtPqVgWh8boleiaTUI67cFRma2Zgrkt3m59I7Ft32HicYYjg/640?wx_fmt=jpeg&from=appmsg)
+- 在内部，我们使用一种称为PromQL的查询语言，即Prometheus查询语言。虽然我们不直接在工具内部运行Prometheus，但我们有一个连接器可以与它对接。因此，如果你使用Prometheus，可以轻松地将它与我们的系统连接。我们可以按用户、项目等维度提供这些报告，让你清楚地看到项目中谁在上周、上个月等时间段内使用了系统。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIH0RJ50icRzXcKMEVQDBmVDu8TJDKX2sW9CkibY5W0iaTpCD09uS6noElA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI9XyyNyMlBplRB6FXLwAT9DY6Jic1paSJS3Kiaiag6ULQteibJhp2eAqlTA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIvkanfrSPwKmcB01kux76NWNibnoLrmnf7OoOibRecVJGzyGfticBgxSicQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI241XWyLUN9GlmbFgyG76a6vyeOPkSL3f7xPLLDRe3yjuv3B3K4fzaw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIWXyynrtcGfLsSPJds2TyDMYicoQNIZ28k2ZicLny21W64DUNdX09gkIw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIVt4yQXOtU0y0jO166HI7hE4ic3OnDrQPia7TTKib4UiafeKcRUJKIWcsLg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIrYfJDzOMAsEV61TVyZmm1youOYDiao0MjPLqnkqPkLQW70MAGI638zg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIqK7uQJtgo3AX0IicGOvkNksiaf8POG7y9mWJicf9YPId6EoouTeH20Asw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI7ibUcMR8fRB9MatyA6EDfonNXUC5cjx9PKII2342s2JnVXQCdK4LHNw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIbXGia2IiableIaB73uzBOqfqsY1r21icaJa50vnRqX52sGOwbUuAvp4nQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIooHTiaY67iaFa3IWpicxmxY4CDQ9mg1XCUZNrzuibV20vB2uXRW4HWcAiaA/640?wx_fmt=jpeg&from=appmsg)、
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIvg9kJjVNuaJe1apRWhwbxCLRH1RpSpoT2qBoFiaSJRY4ZkbtbtlBiagQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIMkYqltVmP5TXialic3XIYxYiaYiaF4Um3nsfHbvC8IYbHbW27hZkPaTR5g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIphibYNDmbic5O33OOvEOLhxOUndKqY8BYttPn4pyuZXZWkNZsRsFsYTA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBISxkLZk3AB16icRFE5xcgzN4AZ9TSw9Sm7EB2yQmGebeHdNPpD1JDAOw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIu0tACEYBWiaDLtGN1XFOgiayLnnnox7DISibwOzt6T3bMqAkmpem4FvFQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIkV8yJKxkgaXojXkqSicmnYNfE5eSss4ictTpgod038tcoTYdV9LsRsYg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIhlRdyeIxZxRI2kNSNDenGsyrVqsxnoatbBp5c0iacjU36mSv5HoCU7g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIx1vIWa8mXTFibfMOicZNW6mZlWD2tJQMTjJrP6bAf8rOJE1SicogxyQpA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIdWoL23XhJePdAsDKFAMUK7A6Bau7LiaF34iaQNKI2PW4Jg7N0khwlcfQ/0?wx_fmt=jpeg)
+- 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIribtAVt3EovxnTP7bzjHtTMEsEQaNV8pWOfuaib9hsXvYzMib7aXSpicDA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBISwhUk7ZjbHgTumthiaZOiaoic9eQbQOpyQPQHdQpPvibD8B317bBPW1xLQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIRHSurtLfrKkO2PjTWib7Sh6zgg8kqPDhR1uJXsEnA6IcQZE98NlicMbA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI0NicagsScYvjpvDjNpGBnbkfldicMlhFJQ4lpxBJ2JOOTt9QHTQl66WQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIcMMYcCFicLavkJMh37SsN81L8TwFDVIramwPawHAfViaMLSicibY8lOhDg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI8JSXgX0tdamicG2006bcD3ZrtgiafA7cuEXI93hpicvYR9ByCicGwqI9Mg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIFVTqw6WDvobwBtmYIQFk2CwW7Ol3YNzfDvhVEoOoWSZvjAqC25rYtg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI2SB99m3uJGkq7BMCiad56P3d0IzxE7XKuavN4JrbJKFFRUsGPetjThA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIBHeWS3Iyqgf851R1D8icEJ286xndCocicRZIoMvE2RhU7FLoPuMvNk4g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIW2VkWGbAmiaj0w5N5SoDgQkzMNw7wUVvTRMx5PNuK5Iic5zW2bBgMxSg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBILGUhFcoP9cElZJia9ibl473sq0K9YLx5bVNjn3ViaeqWBUibUYqyVhiaS4A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIhc0uibbDNDs2dyBWicIDrqibW9icUb0sJbiaibWyddgBxVRLI54frKgicPzTQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIuviagE5Mxth7LicTmhrGHuW26KttrnyNUgkI23jGPvlhSeXWsfAtzSCw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIu3ybz2JcvHZcohGCMuz0uHiaEvIvawF5LDlsXwzbmEfAf9L1gq58JtQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIhgWbicible3Wm0eHyhztKKicm2ibCYSPoZJMV5Xiaia6mU94KjiaslgxfR86A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIaFgG1vXW9Y2XpnHYBPMh77IpIKfHE0iaHV0xOv4BNNXLxpyPPDP1tVw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI14icM7XSah29A0EiacBYu2cb6PnWicfQrcvk8letc9K6nMFs9EhQia0mibA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBICh98ssxsHfeb5bAwq8d8iaIVCtdTBKCLz9MD6XxujicSTNVnia71Ed4Ew/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIvjf5Zkrllj0ZqIuNxZvGJyZmp5nbchsyVH2wUNoDNOxAXB7YnXriatQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIw8M4D2zR9PmErMoxiadF0OMrUvZrSr7Xc9J0E9um0WoZRv3fGKQ25fQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIufozTLFrmO3KvlZwXWB860zVDUZAxqp96A6Y4pRiaCRTtQibc7y6pQLg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIgPjdy2K3F7v5eDDMSk8uibuH1A0afgBFxeXvA0XUHSWGEwfcBQ8XZKA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI0d5dORsMHedPs6VbtrUXuaiaEocemQXm0Kx6jrb9CM8RRMjmE7FKOvQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIAhKicg3C7rYXZhTvYGlmVxOQ1xoicHXr0zn3hbNcF3NzKm9mWiaeIqVlQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIhpYuT8I7r5NXicQp6P7IKuia0cmbRJIywmiaDuBtpHxlrGoK9ianeB6nSg/640?wx_fmt=jpeg&from=appmsg)
+- 除了查看状态外，你还可以从这个视图执行一些操作。例如，在右上角有一个下拉菜单让你选择“健康检查”。点击它后，你将看到在该系统上运行的所有健康检查列表。系统上大约进行了19项健康检查。在右侧，你可以看到特定问题的详细信息以及故障原因，从而快速处理这些问题。我们称之为健康检查的功能不仅限于简单的通过或失败判断。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIAaLR8PGZArqNLBfnUQQEKicj42RxgfeiaG1cg7DAaAb2h20WYk7qL2yQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIt1kXyLduspIjLfEKo7QSyfkoYPYTVg5AGnely0ZiavG4Nfnj55jYBoA/640?wx_fmt=jpeg&from=appmsg)
+- 这里有一些我们提供的图表和图形的示例，使用起来非常简单。你只需要进入我们的图表工具界面，在左侧将需要的指标拖放到图表上即可。你可以同时展示多个指标，比如查看内存和I/O之间的相关性，或者比较节点一和节点二的数据。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIfUBbBRbb7u2kHwxTLqxJ9wdV0KAxL61YTHibokaXL8V1fbRn1nGZicoA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIrSJhsDiaKRZkAtOPHuZou4U4V5t8YQ5UVsbFNgxvMfQYPt41WwzVwXw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIEe7Tice0qRnjY8DoxOmWHBK63zMYfI3T7r00Dj5jpxg26RmtzkqicM7g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIsBwLh2m88rqkib0ICv3njZt35wuvaJhQCgqEPvtib0HQ3OsPlmCkVaBQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI14gzlicKGjtPqVgWh8boleiaTUI67cFRma2Zgrkt3m59I7Ft32HicYYjg/640?wx_fmt=jpeg&from=appmsg)
+- 在内部，我们使用一种称为PromQL的查询语言，即Prometheus查询语言。虽然我们不直接在工具内部运行Prometheus，但我们有一个连接器可以与它对接。因此，如果你使用Prometheus，可以轻松地将它与我们的系统连接。我们可以按用户、项目等维度提供这些报告，让你清楚地看到项目中谁在上周、上个月等时间段内使用了系统。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIH0RJ50icRzXcKMEVQDBmVDu8TJDKX2sW9CkibY5W0iaTpCD09uS6noElA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI9XyyNyMlBplRB6FXLwAT9DY6Jic1paSJS3Kiaiag6ULQteibJhp2eAqlTA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIvkanfrSPwKmcB01kux76NWNibnoLrmnf7OoOibRecVJGzyGfticBgxSicQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI241XWyLUN9GlmbFgyG76a6vyeOPkSL3f7xPLLDRe3yjuv3B3K4fzaw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIWXyynrtcGfLsSPJds2TyDMYicoQNIZ28k2ZicLny21W64DUNdX09gkIw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIVt4yQXOtU0y0jO166HI7hE4ic3OnDrQPia7TTKib4UiafeKcRUJKIWcsLg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIrYfJDzOMAsEV61TVyZmm1youOYDiao0MjPLqnkqPkLQW70MAGI638zg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIqK7uQJtgo3AX0IicGOvkNksiaf8POG7y9mWJicf9YPId6EoouTeH20Asw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBI7ibUcMR8fRB9MatyA6EDfonNXUC5cjx9PKII2342s2JnVXQCdK4LHNw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIbXGia2IiableIaB73uzBOqfqsY1r21icaJa50vnRqX52sGOwbUuAvp4nQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIooHTiaY67iaFa3IWpicxmxY4CDQ9mg1XCUZNrzuibV20vB2uXRW4HWcAiaA/640?wx_fmt=jpeg&from=appmsg)、
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIvg9kJjVNuaJe1apRWhwbxCLRH1RpSpoT2qBoFiaSJRY4ZkbtbtlBiagQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIMkYqltVmP5TXialic3XIYxYiaYiaF4Um3nsfHbvC8IYbHbW27hZkPaTR5g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIphibYNDmbic5O33OOvEOLhxOUndKqY8BYttPn4pyuZXZWkNZsRsFsYTA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBISxkLZk3AB16icRFE5xcgzN4AZ9TSw9Sm7EB2yQmGebeHdNPpD1JDAOw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIu0tACEYBWiaDLtGN1XFOgiayLnnnox7DISibwOzt6T3bMqAkmpem4FvFQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIkV8yJKxkgaXojXkqSicmnYNfE5eSss4ictTpgod038tcoTYdV9LsRsYg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIhlRdyeIxZxRI2kNSNDenGsyrVqsxnoatbBp5c0iacjU36mSv5HoCU7g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8I2QJ6pfx2DmGD5CrgehBIx1vIWa8mXTFibfMOicZNW6mZlWD2tJQMTjJrP6bAf8rOJE1SicogxyQpA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

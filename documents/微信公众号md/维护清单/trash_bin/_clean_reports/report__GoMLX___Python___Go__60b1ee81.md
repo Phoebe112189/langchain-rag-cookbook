@@ -1,0 +1,241 @@
+# 删除报告：GoMLX_不使用_Python_的_Go_机器学习.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/GoMLX_不使用_Python_的_Go_机器学习.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__GoMLX___Python___Go__60b1ee81.md
+
+## 统计
+- 原始行数: 227
+- 正则后行数: 221
+- 最终行数: 221
+- 正则删除行数(估算): 111
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 111
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIWC8rFG3OdoZ2IeGY0k6iaC36J3IozMbPH9Z07CSIuvfiaXiaCnAIupJEO5FW2L2icOytePsjN6Vvz5g/0?wx_fmt=jpeg)
+- 原创 a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIWC8rFG3OdoZ2IeGY0k6iaCC03dic4203lG8zvMCoIBtMFEPtG3sDK5zlBZh4TZbF90ukD6uEMNhcg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIWC8rFG3OdoZ2IeGY0k6iaC83JS79Mm3l39e7j24GL0ZXLibI5XSIN95bmSK6HrXPg7Sgm8jXqWEAQ/640?wx_fmt=png&from=appmsg)
+- func C10ConvModel(mlxctx \*mlxcontext.Context, spec any, inputs \[\]\*graph.Node) \[\]\*graph.Node {  
+-   batchedImages := inputs\[0\]  
+-   g := batchedImages.Graph()  
+-   dtype := batchedImages.DType()  
+-   batchSize := batchedImages.Shape().Dimensions\[0\]  
+-   logits := batchedImages  
+-   layerIdx := 0  
+-   nextCtx := func(name string) \*mlxcontext.Context {  
+-     newCtx := mlxctx.Inf("%03d\_%s", layerIdx, name)  
+-     layerIdx++  
+-     return newCtx  
+-   }  
+-   // Convolution / activation layers  
+-   logits = layers.Convolution(nextCtx("conv"), logits).Filters(32).KernelSize(3).PadSame().Done()  
+-   logits.AssertDims(batchSize, 32, 32, 32)  
+-   logits = activations.Relu(logits)  
+-   logits = layers.Convolution(nextCtx("conv"), logits).Filters(32).KernelSize(3).PadSame().Done()  
+-   logits = activations.Relu(logits)  
+-   logits = graph.MaxPool(logits).Window(2).Done()  
+-   logits = layers.DropoutNormalize(nextCtx("dropout"), logits, graph.Scalar(g, dtype, 0.3), true)  
+-   logits.AssertDims(batchSize, 16, 16, 32)  
+-   logits = layers.Convolution(nextCtx("conv"), logits).Filters(64).KernelSize(3).PadSame().Done()  
+-   logits.AssertDims(batchSize, 16, 16, 64)  
+-   logits = activations.Relu(logits)  
+-   logits = layers.Convolution(nextCtx("conv"), logits).Filters(64).KernelSize(3).PadSame().Done()  
+-   logits.AssertDims(batchSize, 16, 16, 64)  
+-   logits = activations.Relu(logits)  
+-   logits = graph.MaxPool(logits).Window(2).Done()  
+-   logits = layers.DropoutNormalize(nextCtx("dropout"), logits, graph.Scalar(g, dtype, 0.5), true)  
+-   logits.AssertDims(batchSize, 8, 8, 64)  
+-   logits = layers.Convolution(nextCtx("conv"), logits).Filters(128).KernelSize(3).PadSame().Done()  
+-   logits.AssertDims(batchSize, 8, 8, 128)  
+-   logits = activations.Relu(logits)  
+-   logits = layers.Convolution(nextCtx("conv"), logits).Filters(128).KernelSize(3).PadSame().Done()  
+-   logits.AssertDims(batchSize, 8, 8, 128)  
+-   logits = activations.Relu(logits)  
+-   logits = graph.MaxPool(logits).Window(2).Done()  
+-   logits = layers.DropoutNormalize(nextCtx("dropout"), logits, graph.Scalar(g, dtype, 0.5), true)  
+-   logits.AssertDims(batchSize, 4, 4, 128)  
+-   // Flatten logits, and apply dense layer  
+-   logits = graph.Reshape(logits, batchSize, -1)  
+-   logits = layers.Dense(nextCtx("dense"), logits, true, 128)  
+-   logits = activations.Relu(logits)  
+-   logits = layers.DropoutNormalize(nextCtx("dropout"), logits, graph.Scalar(g, dtype, 0.5), true)  
+-   numClasses := 10  
+-   logits = layers.Dense(nextCtx("dense"), logits, true, numClasses)  
+-   return \[\]\*graph.Node{logits}  
+- func main() {  
+-   flagCheckpoint := flag.String("checkpoint", "", "Directory to load checkpoint from")  
+-   flag.Parse()  
+-   mlxctx := mlxcontext.New()  
+-   backend := backends.New()  
+-   \_, err := checkpoints.Load(mlxctx).Dir(\*flagCheckpoint).Done()  
+-   if err != nil {  
+-     panic(err)  
+-   }  
+-   mlxctx = mlxctx.Reuse() // helps sanity check the loaded context  
+-   exec := mlxcontext.NewExec(backend, mlxctx.In("model"), func(mlxctx \*mlxcontext.Context, image \*graph.Node) \*graph.Node {  
+-     // Convert our image to a tensor with batch dimension of size 1, and pass  
+-     // it to the C10ConvModel graph.  
+-     image = graph.ExpandAxes(image, 0) // Create a batch dimension of size 1.  
+-     logits := cnnmodel.C10ConvModel(mlxctx, nil, \[\]\*graph.Node{image})\[0\]  
+-     // Take the class with highest logit value, then remove the batch dimension.  
+-     choice := graph.ArgMax(logits, -1, dtypes.Int32)  
+-     return graph.Reshape(choice)  
+-   })  
+-   // classify takes a 32x32 image and returns a Cifar-10 classification according  
+-   // to the models. Use C10Labels to convert the returned class to a string  
+-   // name. The returned class is from 0 to 9.  
+-   classify := func(img image.Image) int32 {  
+-     input := images.ToTensor(dtypes.Float32).Single(img)  
+-     outputs := exec.Call(input)  
+-     classID := tensors.ToScalar\[int32\](outputs\[0\])  
+-     return classID  
+-   }  
+- var (  
+-   flagDataDir   = flag.String("data", "", "dir with converted weights")  
+-   flagVocabFile = flag.String("vocab", "", "tokenizer vocabulary file")  
+- )  
+- func main() {  
+-   flag.Parse()  
+-   ctx := context.New()  
+-   // Load model weights from the checkpoint downloaded from Kaggle.  
+-   err := kaggle.ReadConvertedWeights(ctx, \*flagDataDir)  
+-   if err != nil {  
+-     log.Fatal(err)  
+-   }  
+-   // Load tokenizer vocabulary.  
+-   vocab, err := sentencepiece.NewFromPath(\*flagVocabFile)  
+-   if err != nil {  
+-     log.Fatal(err)  
+-   }  
+-   // Create a Gemma sampler and start sampling tokens.  
+-   sampler, err := samplers.New(backends.New(), ctx, vocab, 256)  
+-   if err != nil {  
+-     log.Fatalf("%+v", err)  
+-   }  
+-   start := time.Now()  
+-   output, err := sampler.Sample(\[\]string{  
+-     "Are bees and wasps similar?",  
+-   })  
+-   if err != nil {  
+-     log.Fatalf("%+v", err)  
+-   }  
+-   fmt.Printf("\\tElapsed time: %s\\n", time.Since(start))  
+-   fmt.Printf("Generated text:\\n%s\\n", strings.Join(output, "\\n\\n"))  
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIWC8rFG3OdoZ2IeGY0k6iaC36J3IozMbPH9Z07CSIuvfiaXiaCnAIupJEO5FW2L2icOytePsjN6Vvz5g/0?wx_fmt=jpeg)
+- 原创 a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIWC8rFG3OdoZ2IeGY0k6iaCC03dic4203lG8zvMCoIBtMFEPtG3sDK5zlBZh4TZbF90ukD6uEMNhcg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIWC8rFG3OdoZ2IeGY0k6iaC83JS79Mm3l39e7j24GL0ZXLibI5XSIN95bmSK6HrXPg7Sgm8jXqWEAQ/640?wx_fmt=png&from=appmsg)
+- func C10ConvModel(mlxctx \*mlxcontext.Context, spec any, inputs \[\]\*graph.Node) \[\]\*graph.Node {  
+-   batchedImages := inputs\[0\]  
+-   g := batchedImages.Graph()  
+-   dtype := batchedImages.DType()  
+-   batchSize := batchedImages.Shape().Dimensions\[0\]  
+-   logits := batchedImages  
+-   layerIdx := 0  
+-   nextCtx := func(name string) \*mlxcontext.Context {  
+-     newCtx := mlxctx.Inf("%03d\_%s", layerIdx, name)  
+-     layerIdx++  
+-     return newCtx  
+-   }  
+-   // Convolution / activation layers  
+-   logits = layers.Convolution(nextCtx("conv"), logits).Filters(32).KernelSize(3).PadSame().Done()  
+-   logits.AssertDims(batchSize, 32, 32, 32)  
+-   logits = activations.Relu(logits)  
+-   logits = layers.Convolution(nextCtx("conv"), logits).Filters(32).KernelSize(3).PadSame().Done()  
+-   logits = activations.Relu(logits)  
+-   logits = graph.MaxPool(logits).Window(2).Done()  
+-   logits = layers.DropoutNormalize(nextCtx("dropout"), logits, graph.Scalar(g, dtype, 0.3), true)  
+-   logits.AssertDims(batchSize, 16, 16, 32)  
+-   logits = layers.Convolution(nextCtx("conv"), logits).Filters(64).KernelSize(3).PadSame().Done()  
+-   logits.AssertDims(batchSize, 16, 16, 64)  
+-   logits = activations.Relu(logits)  
+-   logits = layers.Convolution(nextCtx("conv"), logits).Filters(64).KernelSize(3).PadSame().Done()  
+-   logits.AssertDims(batchSize, 16, 16, 64)  
+-   logits = activations.Relu(logits)  
+-   logits = graph.MaxPool(logits).Window(2).Done()  
+-   logits = layers.DropoutNormalize(nextCtx("dropout"), logits, graph.Scalar(g, dtype, 0.5), true)  
+-   logits.AssertDims(batchSize, 8, 8, 64)  
+-   logits = layers.Convolution(nextCtx("conv"), logits).Filters(128).KernelSize(3).PadSame().Done()  
+-   logits.AssertDims(batchSize, 8, 8, 128)  
+-   logits = activations.Relu(logits)  
+-   logits = layers.Convolution(nextCtx("conv"), logits).Filters(128).KernelSize(3).PadSame().Done()  
+-   logits.AssertDims(batchSize, 8, 8, 128)  
+-   logits = activations.Relu(logits)  
+-   logits = graph.MaxPool(logits).Window(2).Done()  
+-   logits = layers.DropoutNormalize(nextCtx("dropout"), logits, graph.Scalar(g, dtype, 0.5), true)  
+-   logits.AssertDims(batchSize, 4, 4, 128)  
+-   // Flatten logits, and apply dense layer  
+-   logits = graph.Reshape(logits, batchSize, -1)  
+-   logits = layers.Dense(nextCtx("dense"), logits, true, 128)  
+-   logits = activations.Relu(logits)  
+-   logits = layers.DropoutNormalize(nextCtx("dropout"), logits, graph.Scalar(g, dtype, 0.5), true)  
+-   numClasses := 10  
+-   logits = layers.Dense(nextCtx("dense"), logits, true, numClasses)  
+-   return \[\]\*graph.Node{logits}  
+- func main() {  
+-   flagCheckpoint := flag.String("checkpoint", "", "Directory to load checkpoint from")  
+-   flag.Parse()  
+-   mlxctx := mlxcontext.New()  
+-   backend := backends.New()  
+-   \_, err := checkpoints.Load(mlxctx).Dir(\*flagCheckpoint).Done()  
+-   if err != nil {  
+-     panic(err)  
+-   }  
+-   mlxctx = mlxctx.Reuse() // helps sanity check the loaded context  
+-   exec := mlxcontext.NewExec(backend, mlxctx.In("model"), func(mlxctx \*mlxcontext.Context, image \*graph.Node) \*graph.Node {  
+-     // Convert our image to a tensor with batch dimension of size 1, and pass  
+-     // it to the C10ConvModel graph.  
+-     image = graph.ExpandAxes(image, 0) // Create a batch dimension of size 1.  
+-     logits := cnnmodel.C10ConvModel(mlxctx, nil, \[\]\*graph.Node{image})\[0\]  
+-     // Take the class with highest logit value, then remove the batch dimension.  
+-     choice := graph.ArgMax(logits, -1, dtypes.Int32)  
+-     return graph.Reshape(choice)  
+-   })  
+-   // classify takes a 32x32 image and returns a Cifar-10 classification according  
+-   // to the models. Use C10Labels to convert the returned class to a string  
+-   // name. The returned class is from 0 to 9.  
+-   classify := func(img image.Image) int32 {  
+-     input := images.ToTensor(dtypes.Float32).Single(img)  
+-     outputs := exec.Call(input)  
+-     classID := tensors.ToScalar\[int32\](outputs\[0\])  
+-     return classID  
+-   }  
+- var (  
+-   flagDataDir   = flag.String("data", "", "dir with converted weights")  
+-   flagVocabFile = flag.String("vocab", "", "tokenizer vocabulary file")  
+- )  
+- func main() {  
+-   flag.Parse()  
+-   ctx := context.New()  
+-   // Load model weights from the checkpoint downloaded from Kaggle.  
+-   err := kaggle.ReadConvertedWeights(ctx, \*flagDataDir)  
+-   if err != nil {  
+-     log.Fatal(err)  
+-   }  
+-   // Load tokenizer vocabulary.  
+-   vocab, err := sentencepiece.NewFromPath(\*flagVocabFile)  
+-   if err != nil {  
+-     log.Fatal(err)  
+-   }  
+-   // Create a Gemma sampler and start sampling tokens.  
+-   sampler, err := samplers.New(backends.New(), ctx, vocab, 256)  
+-   if err != nil {  
+-     log.Fatalf("%+v", err)  
+-   }  
+-   start := time.Now()  
+-   output, err := sampler.Sample(\[\]string{  
+-     "Are bees and wasps similar?",  
+-   })  
+-   if err != nil {  
+-     log.Fatalf("%+v", err)  
+-   }  
+-   fmt.Printf("\\tElapsed time: %s\\n", time.Since(start))  
+-   fmt.Printf("Generated text:\\n%s\\n", strings.Join(output, "\\n\\n"))  

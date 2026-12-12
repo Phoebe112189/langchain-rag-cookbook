@@ -1,0 +1,199 @@
+{
+    "company_focus": "Citigroup",
+    "entities": [
+        {
+            "name": "Citigroup",
+            "type": "Company"
+        },
+        {
+            "name": "Oil",
+            "type": "Sector"
+        },
+        {
+            "name": "Gold",
+            "type": "Metric"
+        },
+        {
+            "name": "Silver",
+            "type": "Metric"
+        },
+        {
+            "name": "Aluminium",
+            "type": "Metric"
+        },
+        {
+            "name": "Copper",
+            "type": "Metric"
+        },
+        {
+            "name": "Lithium",
+            "type": "Sector"
+        },
+        {
+            "name": "LNG/TTF gas",
+            "type": "Sector"
+        },
+        {
+            "name": "Agricultural commodities",
+            "type": "Sector"
+        },
+        {
+            "name": "EUAs",
+            "type": "Sector"
+        },
+        {
+            "name": "Maximilian J Layton",
+            "type": "Person"
+        },
+        {
+            "name": "Geopolitical Risk",
+            "type": "Macro"
+        },
+        {
+            "name": "US mid-term elections",
+            "type": "Macro"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Citigroup",
+            "target": "Oil",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-Q1/E",
+                "value": "$70/bbl",
+                "numeric_value": 70.0,
+                "unit": "USD/bbl",
+                "logic": "Driven by rising geopolitical risk premium (Iran, Russia/Ukraine) and export disruptions.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citigroup",
+            "target": "Gold",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$5,000/oz",
+                "numeric_value": 5000.0,
+                "unit": "USD/oz",
+                "logic": "Tactically bullish from current levels as a safe haven asset.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citigroup",
+            "target": "Silver",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$100/oz",
+                "numeric_value": 100.0,
+                "unit": "USD/oz",
+                "logic": "Expected to outperform gold near term.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citigroup",
+            "target": "Aluminium",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-H1/E",
+                "value": "$3.4k/t",
+                "numeric_value": 3400.0,
+                "unit": "USD/t",
+                "logic": "Structurally bullish due to biggest deficits in 20 years and improved growth sentiment in 2H'26.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citigroup",
+            "target": "Copper",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-H1/E",
+                "value": "$14k/t",
+                "numeric_value": 14000.0,
+                "unit": "USD/t",
+                "logic": "Sustained bull market supported by expectations for improvement in actual activity.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citigroup",
+            "target": "Lithium",
+            "type": "MARKET_SENTIMENT",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Bullish",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Now near-term bullish on the lithium complex.",
+                "weight": 0.7,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citigroup",
+            "target": "Agricultural commodities",
+            "type": "MARKET_SENTIMENT",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Bullish",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Near-term bullish outlook for most agricultural products.",
+                "weight": 0.6,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citigroup",
+            "target": "LNG/TTF gas",
+            "type": "MARKET_SENTIMENT",
+            "properties": {
+                "year": "2026-E",
+                "value": "Bearish",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Bearish long-term view on the gas complex.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "US mid-term elections",
+            "target": "Oil",
+            "type": "PRICE_DRIVER",
+            "properties": {
+                "year": "2026-11",
+                "value": "Downside Pressure",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "President Trump's drive for low oil prices ahead of the November 2026 elections.",
+                "weight": 0.7,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Geopolitical Risk",
+            "target": "Oil",
+            "type": "PRICE_DRIVER",
+            "properties": {
+                "year": "2026-H1",
+                "value": "Upside Risk",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Developments in Iran and Russia/Ukraine alongside export disruptions.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        }
+    ]
+}

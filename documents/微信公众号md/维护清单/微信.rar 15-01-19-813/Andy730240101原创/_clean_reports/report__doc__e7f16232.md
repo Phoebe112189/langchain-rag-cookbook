@@ -1,0 +1,147 @@
+# 删除报告：从第一性原理出发理解深度学习（演讲）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/从第一性原理出发理解深度学习（演讲）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__doc__e7f16232.md
+
+## 统计
+- 原始行数: 362
+- 正则后行数: 315
+- 最终行数: 315
+- 正则删除行数(估算): 64
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 64
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjI0kwLvAGt9I1QKclibau1IKEvV2jXkuf2FFbdRHIXe0ib5bERw3KZsSRw/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIuxz5Jibj2OBF3H63utQyRmqiaia7B5o1EGONZ44SUkMfDmCUDBSgH2ibyw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIOZB7e22vJIF2VX5ichFsmWXHvyrPCHAJd4IgknG5z1ZhEOAuBRoSIzg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIpcGWvicQOdIY5JSA4T1H34n5QJ8oxtMefcjBECRpXsVBtPdK2E5VDSA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIv4stUXVp4rQxJicibGugvWdPVXcZTY2yLQrlJmQOl9SjqUsvphhIF7CA/640?wx_fmt=png&from=appmsg)
+- 核心内容： 
+- *   大宽度极限与高斯过程（GP）：演讲阐述了深度神经网络在宽度趋于无穷大时，可通过中心极限定理简化为高斯过程（GP）。网络初始化的随机权重和偏置导致输出分布趋向高斯分布，其特征由均值（通常为零）和协方差函数（核函数）刻画。  
+- *   核函数的组合性与非局域性：由神经网络导出的GP核函数具有递归结构，反映网络的层次化计算。与传统GP核（如径向基函数）不同，这些核函数具有组合性，能够捕捉复杂层次特征，且为非局域性，支持输入空间中远距离特征的相关性建模。  
+- *   贝叶斯推断能力：在大宽度极限下，神经网络可通过GP方法实现精确的贝叶斯预测，基于数据集可解析地计算预测均值与方差，支持不确定性量化和边际似然估计，为模型设计提供理论依据。  
+- *   架构普适性：这一GP对应关系适用于多种神经网络架构，包括全连接网络、卷积神经网络（CNN）、残差网络、注意力机制模型（如Transformer）以及图神经网络。每种架构生成独特的核函数，其性能依赖于架构的归纳偏置与数据特性。  
+- 观点与意义： 
+- *   理论洞察：GP对应为理解神经网络初始化和优化动力学提供了理论框架，推动了机器学习中关于网络参数化的研究，探索如何在有限与无限宽度之间权衡。  
+- *   低数据场景优势：在数据稀缺的科学应用中（如物理模拟、生物信息学），这些GP核因其组合性和非局域性，提供了比传统GP更强大的替代方案。  
+- *   有限与无限模型对比：有限宽度神经网络在数据充足且架构归纳偏置强（如CNN在视觉任务中）时，通常优于GP核；但在数据受限或归纳偏置较弱（如全连接网络）时，GP核表现可媲美甚至超越有限网络。  
+- 核心内容： 
+- *   经验规律：模型性能（以测试损失衡量）随训练数据量（D）、模型规模（N，如宽度或参数量）及计算资源（FLOPs）增加而单调提升，通常呈现幂律行为，部分场景下（如大语言模型的上下文学习）可能出现S形或突变式提升。  
+- *   缩放机制：理论研究将缩放分为不同机制： 
+- *    分辨率受限机制（N ≫ D 或 D ≫ N）：当数据量或模型规模为瓶颈时，性能随瓶颈变量增长呈现幂律，指数（α\_D或α\_W）取决于数据复杂度和模型架构。  
+- *   饱和机制（N ≈ D）：数据量与模型规模平衡时，额外增加任一变量的收益趋于固定（指数α ≈ 1），反映收益递减。  
+- *   数据流形与核谱：分辨率受限机制的幂律指数与数据流形的特征相关，特别是训练数据上核矩阵的特征值谱。实数据常呈现幂律衰减的特征值分布，指数随任务复杂度（如图像分辨率）变化。  
+- *   资源分配优化：在固定计算预算下，存在数据量与模型规模的最优平衡。过小的模型无法充分利用数据，过少的数据则限制模型潜能。  
+- 观点与意义： 
+- *   评价视角：模型选择不应仅关注当前性能，而应重视性能随数据或模型规模增长的改进速率（缩放指数），这在可获取更多数据的科学场景中尤为重要。  
+- *   数据效率对比：有限宽度神经网络因能根据数据调整基函数，在高数据机制下缩放效率高于固定核；但在低数据机制下，GP核因其稳定性更具竞争力。  
+- *   科学应用潜力：规模定律为资源受限的科学问题提供了指导，强调通过优化数据选择和模型设计提升效率。  
+- 核心内容： 
+- *   统计物理框架：演讲借鉴统计物理方法（如平均场理论、精确可解模型）解析深度学习，大宽度极限分析类似平均场近似，随宽度增加趋于精确。  
+- *   历史渊源：神经网络与凝聚态物理存在历史交集，2024年诺贝尔物理学奖表彰了相关工作，凸显无序系统与神经网络的相似性。  
+- *   科学应用案例：深度学习在科学领域的成功案例包括AlphaFold（蛋白质结构预测）、神经网络优化的密度泛函理论（DFT）泛函，以及大语言模型在科学推理中的应用。  
+- 观点与意义： 
+- *   学科融合：物理学方法为揭示神经网络内部机制提供了第一性原理视角，打破其“黑箱”形象，与依赖经验的“炼金术”式机器学习形成对比。  
+- *   科学启发：这些理论洞察可指导科学家在数据驱动研究中优化实验设计和模型选择，尤其在数据稀缺的领域（如材料科学）。  
+- 核心内容： 
+- *   理论滞后：尽管深度学习在应用上取得成功，但对其学习内容及大模型优越性的理论解释仍不完备。  
+- *   过拟合悖论：传统统计学认为参数过多会导致过拟合，但神经网络随规模增大性能提升，规模定律通过数据-模型交互提供了部分解释。  
+- 观点与意义： 
+- *   原理驱动设计：通过GP对应和规模定律等洞察，未来模型设计应更依赖理论指导，减少试错成本。  
+- *   跨学科机遇：物理学与机器学习的深度融合为解决科学问题提供了新路径，尤其在数据受限场景下，领域知识的融入将显著提升模型效率。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIs92sicDNIpXoGlicbsgiaQYwZZt2raYYCDNy3iblhRbnUZgkHBBxiafID3g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIn5W1ynU7hXdClK9pMyvj1MOictSVuTG4vRpuuibosl0knnbfG7Twq3Ag/640?wx_fmt=png&from=appmsg)
+- 神经网络作为模型的意外成功，促使我们提出新的问题，并重新审视过去几十年机器学习中的一些老问题。本次演讲希望探讨以下问题： 
+- 1\. 我们能否明确神经网络实际学到了什么，如果它们确实学到了某些内容？这在某些特定条件下是可以解决的，且结果可能很有用。  
+- 2\. 为什么参数越来越多的神经网络表现更好？行业中存在一个趋势，即模型越来越大，无论是宽度（wider）还是深度（deeper）。这与传统统计学的直觉相悖。作为科学家，当你考虑拟合数据时，参数越多，你通常会担心过拟合（overfitting）。然而，这一趋势完全违背了这种直觉。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjITOod3ouCugVwfg5icWlYkxnQ5ZweDcwt0HorWXoUAyfibaS3ghONqo1g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIhPDgMcpiborGqLpztKslPJKEghicPfMp6UMx4Sn2GjouxXltaEAalOUQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIGGx9meCS9EP3WdlVzVMXap3psfevSHvT1RmyKYG6p3k5J7wzWYHk0A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjI5KO0IwJ7S9RXmCFDCmAwC7fToukyajXTNiaiaJq1qrxzulvnEkESKmJg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIZYwjpftqBpUteMBdglmOQFCM6PnXd49npdHh7kdEXdJywc86Gwm8Jg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIWIDpZcibXdVa3oHFbuxuVsTfKnaNRdyx5wtibnJbcBSJQplV00cWTfJw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIfFbQfmVbf0tiaCRAhXy3ibyTRNIrk07HWc0kyQ3ibWichHwZPP5Z7MnStg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjITuicHmPnHcvzPWdj3g91q7g0I7dXXpNONogxQCdTKAz3Iv4P9wjE1xw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIANnbmgaGTicO8ib0FroONKLpxjs51wic4iatPK5viaph7B7TDIGHCSw66Tg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIt53FJKiaDHNRjXAnOZgr1Yp0Hs8lQ3yIZkDShTmemP7KTMVibtjG0Ribw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjI1gbmU9DtNWdCF49DGYS9AdS3tY9MMZ649VG9Wc4UK29NV0Nzfd3pGg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIDqR3DHiaVvamZIP6SWpIInMAElQ3HhrocdHJ1TicgehjJyrrVICyemfg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIRTUx7otyIicucxTbaJQq3ZyRSsM7WzCOsGGP8wgwIYG2icWGTUowMKCg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIuCz3sUOGDibMPDdQAK3FeCvEnQMm9LGKW3b0bzJjXl3sAqAwAeQP7BQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIq64XBh6ueOukgicKTGV7sQ2QCml5zOAicNvnic5uWPzfXCicxuRic4sKduA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIMoibQftpS6nRfcfj9bYHp5SKJxvSvE5Yr6P4ZUkr4lVH3lkluFvNdew/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIMy5LnySbICXZpKVEFic3NiafgXkK5asyD6ZRyZdurA7CdJa2mGVxlajg/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjI0kwLvAGt9I1QKclibau1IKEvV2jXkuf2FFbdRHIXe0ib5bERw3KZsSRw/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIuxz5Jibj2OBF3H63utQyRmqiaia7B5o1EGONZ44SUkMfDmCUDBSgH2ibyw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIOZB7e22vJIF2VX5ichFsmWXHvyrPCHAJd4IgknG5z1ZhEOAuBRoSIzg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIpcGWvicQOdIY5JSA4T1H34n5QJ8oxtMefcjBECRpXsVBtPdK2E5VDSA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIv4stUXVp4rQxJicibGugvWdPVXcZTY2yLQrlJmQOl9SjqUsvphhIF7CA/640?wx_fmt=png&from=appmsg)
+- 核心内容： 
+- *   大宽度极限与高斯过程（GP）：演讲阐述了深度神经网络在宽度趋于无穷大时，可通过中心极限定理简化为高斯过程（GP）。网络初始化的随机权重和偏置导致输出分布趋向高斯分布，其特征由均值（通常为零）和协方差函数（核函数）刻画。  
+- *   核函数的组合性与非局域性：由神经网络导出的GP核函数具有递归结构，反映网络的层次化计算。与传统GP核（如径向基函数）不同，这些核函数具有组合性，能够捕捉复杂层次特征，且为非局域性，支持输入空间中远距离特征的相关性建模。  
+- *   贝叶斯推断能力：在大宽度极限下，神经网络可通过GP方法实现精确的贝叶斯预测，基于数据集可解析地计算预测均值与方差，支持不确定性量化和边际似然估计，为模型设计提供理论依据。  
+- *   架构普适性：这一GP对应关系适用于多种神经网络架构，包括全连接网络、卷积神经网络（CNN）、残差网络、注意力机制模型（如Transformer）以及图神经网络。每种架构生成独特的核函数，其性能依赖于架构的归纳偏置与数据特性。  
+- 观点与意义： 
+- *   理论洞察：GP对应为理解神经网络初始化和优化动力学提供了理论框架，推动了机器学习中关于网络参数化的研究，探索如何在有限与无限宽度之间权衡。  
+- *   低数据场景优势：在数据稀缺的科学应用中（如物理模拟、生物信息学），这些GP核因其组合性和非局域性，提供了比传统GP更强大的替代方案。  
+- *   有限与无限模型对比：有限宽度神经网络在数据充足且架构归纳偏置强（如CNN在视觉任务中）时，通常优于GP核；但在数据受限或归纳偏置较弱（如全连接网络）时，GP核表现可媲美甚至超越有限网络。  
+- 核心内容： 
+- *   经验规律：模型性能（以测试损失衡量）随训练数据量（D）、模型规模（N，如宽度或参数量）及计算资源（FLOPs）增加而单调提升，通常呈现幂律行为，部分场景下（如大语言模型的上下文学习）可能出现S形或突变式提升。  
+- *   缩放机制：理论研究将缩放分为不同机制： 
+- *    分辨率受限机制（N ≫ D 或 D ≫ N）：当数据量或模型规模为瓶颈时，性能随瓶颈变量增长呈现幂律，指数（α\_D或α\_W）取决于数据复杂度和模型架构。  
+- *   饱和机制（N ≈ D）：数据量与模型规模平衡时，额外增加任一变量的收益趋于固定（指数α ≈ 1），反映收益递减。  
+- *   数据流形与核谱：分辨率受限机制的幂律指数与数据流形的特征相关，特别是训练数据上核矩阵的特征值谱。实数据常呈现幂律衰减的特征值分布，指数随任务复杂度（如图像分辨率）变化。  
+- *   资源分配优化：在固定计算预算下，存在数据量与模型规模的最优平衡。过小的模型无法充分利用数据，过少的数据则限制模型潜能。  
+- 观点与意义： 
+- *   评价视角：模型选择不应仅关注当前性能，而应重视性能随数据或模型规模增长的改进速率（缩放指数），这在可获取更多数据的科学场景中尤为重要。  
+- *   数据效率对比：有限宽度神经网络因能根据数据调整基函数，在高数据机制下缩放效率高于固定核；但在低数据机制下，GP核因其稳定性更具竞争力。  
+- *   科学应用潜力：规模定律为资源受限的科学问题提供了指导，强调通过优化数据选择和模型设计提升效率。  
+- 核心内容： 
+- *   统计物理框架：演讲借鉴统计物理方法（如平均场理论、精确可解模型）解析深度学习，大宽度极限分析类似平均场近似，随宽度增加趋于精确。  
+- *   历史渊源：神经网络与凝聚态物理存在历史交集，2024年诺贝尔物理学奖表彰了相关工作，凸显无序系统与神经网络的相似性。  
+- *   科学应用案例：深度学习在科学领域的成功案例包括AlphaFold（蛋白质结构预测）、神经网络优化的密度泛函理论（DFT）泛函，以及大语言模型在科学推理中的应用。  
+- 观点与意义： 
+- *   学科融合：物理学方法为揭示神经网络内部机制提供了第一性原理视角，打破其“黑箱”形象，与依赖经验的“炼金术”式机器学习形成对比。  
+- *   科学启发：这些理论洞察可指导科学家在数据驱动研究中优化实验设计和模型选择，尤其在数据稀缺的领域（如材料科学）。  
+- 核心内容： 
+- *   理论滞后：尽管深度学习在应用上取得成功，但对其学习内容及大模型优越性的理论解释仍不完备。  
+- *   过拟合悖论：传统统计学认为参数过多会导致过拟合，但神经网络随规模增大性能提升，规模定律通过数据-模型交互提供了部分解释。  
+- 观点与意义： 
+- *   原理驱动设计：通过GP对应和规模定律等洞察，未来模型设计应更依赖理论指导，减少试错成本。  
+- *   跨学科机遇：物理学与机器学习的深度融合为解决科学问题提供了新路径，尤其在数据受限场景下，领域知识的融入将显著提升模型效率。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIs92sicDNIpXoGlicbsgiaQYwZZt2raYYCDNy3iblhRbnUZgkHBBxiafID3g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIn5W1ynU7hXdClK9pMyvj1MOictSVuTG4vRpuuibosl0knnbfG7Twq3Ag/640?wx_fmt=png&from=appmsg)
+- 神经网络作为模型的意外成功，促使我们提出新的问题，并重新审视过去几十年机器学习中的一些老问题。本次演讲希望探讨以下问题： 
+- 1\. 我们能否明确神经网络实际学到了什么，如果它们确实学到了某些内容？这在某些特定条件下是可以解决的，且结果可能很有用。  
+- 2\. 为什么参数越来越多的神经网络表现更好？行业中存在一个趋势，即模型越来越大，无论是宽度（wider）还是深度（deeper）。这与传统统计学的直觉相悖。作为科学家，当你考虑拟合数据时，参数越多，你通常会担心过拟合（overfitting）。然而，这一趋势完全违背了这种直觉。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjITOod3ouCugVwfg5icWlYkxnQ5ZweDcwt0HorWXoUAyfibaS3ghONqo1g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIhPDgMcpiborGqLpztKslPJKEghicPfMp6UMx4Sn2GjouxXltaEAalOUQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIGGx9meCS9EP3WdlVzVMXap3psfevSHvT1RmyKYG6p3k5J7wzWYHk0A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjI5KO0IwJ7S9RXmCFDCmAwC7fToukyajXTNiaiaJq1qrxzulvnEkESKmJg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIZYwjpftqBpUteMBdglmOQFCM6PnXd49npdHh7kdEXdJywc86Gwm8Jg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIWIDpZcibXdVa3oHFbuxuVsTfKnaNRdyx5wtibnJbcBSJQplV00cWTfJw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIfFbQfmVbf0tiaCRAhXy3ibyTRNIrk07HWc0kyQ3ibWichHwZPP5Z7MnStg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjITuicHmPnHcvzPWdj3g91q7g0I7dXXpNONogxQCdTKAz3Iv4P9wjE1xw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIANnbmgaGTicO8ib0FroONKLpxjs51wic4iatPK5viaph7B7TDIGHCSw66Tg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIt53FJKiaDHNRjXAnOZgr1Yp0Hs8lQ3yIZkDShTmemP7KTMVibtjG0Ribw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjI1gbmU9DtNWdCF49DGYS9AdS3tY9MMZ649VG9Wc4UK29NV0Nzfd3pGg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIDqR3DHiaVvamZIP6SWpIInMAElQ3HhrocdHJ1TicgehjJyrrVICyemfg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIRTUx7otyIicucxTbaJQq3ZyRSsM7WzCOsGGP8wgwIYG2icWGTUowMKCg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIuCz3sUOGDibMPDdQAK3FeCvEnQMm9LGKW3b0bzJjXl3sAqAwAeQP7BQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIq64XBh6ueOukgicKTGV7sQ2QCml5zOAicNvnic5uWPzfXCicxuRic4sKduA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIMoibQftpS6nRfcfj9bYHp5SKJxvSvE5Yr6P4ZUkr4lVH3lkluFvNdew/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picdVHuiaDheLPlPO2iafIEUjIMy5LnySbICXZpKVEFic3NiafgXkK5asyD6ZRyZdurA7CdJa2mGVxlajg/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

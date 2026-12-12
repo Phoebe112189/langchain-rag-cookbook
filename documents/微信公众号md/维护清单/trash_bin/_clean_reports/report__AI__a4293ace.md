@@ -1,0 +1,175 @@
+# 删除报告：AI_代理函数调用_真正重要的是什么.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/AI_代理函数调用_真正重要的是什么.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__AI__a4293ace.md
+
+## 统计
+- 原始行数: 198
+- 正则后行数: 186
+- 最终行数: 186
+- 正则删除行数(估算): 78
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 78
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TELOibia7N2EYUsHUdxYSqV11N0owVniaLaTicvqbYQVNg7OYD9Xtefc56A/0?wx_fmt=jpeg)
+- Craig Li 博士 Craig Li 博士 [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TxLia0mRTgGlssoM9KPTK6xkqj2gFWf6ZcGJ1c2hIGMWK0VqgGRYutNA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3To5W79e5vSc0YwlicqHtLbGNT8pBJpniaZhylvGrhVGcae5IwibEbdsekw/640?wx_fmt=png&from=appmsg)
+- from phi.tools import Toolkit  
+-  ...  
+-  class SchoolSearch(Toolkit):  
+-     ...  
+-     \# Function to find nearest schools  
+-     def find\_nearest\_schools(self, postcode: str, num\_neighbors: int = 5) -> dict:  
+-         """Runs a number of neighbor's schools which close to the postcode  
+-         Args:  
+-             postcode (str): the valid UK postcode  
+-             num\_neighbors (int): The number of schools will be returned, default to 5  
+-         Returns:  
+-             DataFrame: the output schools in a dict  
+-         """  
+-         logger.info(f'Function is called {postcode}, {num\_neighbors}')  
+-         file\_dir = Path(\_\_file\_\_).parent  
+-         db\_path = file\_dir / 'fact.duckdb'  
+-         with db.connect(str(db\_path.absolute())) as connection:  
+-             \# Get coordinates for the provided postcode  
+-             user\_coords = self.get\_coordinates\_from\_postcode(postcode, connection)  
+-             logger.info(f'coords {user\_coords}')  
+-             if user\_coords is None or user\_coords.empty:  
+-                 return f"Cannot find school given postcode {postcode}"\# Handle case where postcode is not found  
+-             user\_lat = user\_coords.iloc\[0\]\['latitude'\]  
+-             user\_lon = user\_coords.iloc\[0\]\['longitude'\]  
+-             \# Get all school data  
+-             df = self.get\_all\_school\_data(connection)  
+-             \# Calculate distance for each school  
+-             df\['distance'\] = df.apply(lambda row: self.haversine(user\_lat, user\_lon, row\['latitude'\], row\['longitude'\]), axis=1)  
+-             \# Sort by distance and get the top N nearest schools  
+-             nearest\_schools = df.sort\_values(by='distance').head(num\_neighbors)  
+- from phi.assistant import Assistant  
+- from phi.llm.openai import OpenAIChat  
+- ...  
+- assistant = Assistant(  
+-                 tools=\[SchoolSearch()\],  
+-                 llm = OpenAIChat(model='gpt-4o-mini', api\_key='<api-key>')  
+-                 show\_tool\_calls=True  
+-             )  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TDF049h19iaR0gX0qOFkKyicxbxicFqyvMeVlOkuw4qicQpJ37KiclKtexYg/640?wx_fmt=png&from=appmsg)
+- index,prompt,function\_called,function\_args\_postcode,function\_args\_number\_schools,expected\_response  
+- 1,"Find like 10 schools near SW1A 1AA.",true,SW1A 1AA,10,"show nearby schools, the school number should be 10"  
+- 2,"What are the best schools around W1A.",false,,,ask user to provide the postcode instead  
+- 3,"Can you list 7 schools close to EC2N 2DB.",true,EC2N 2DB,7,"show nearby schools, the school number should be 7"  
+- ...  
+- 39,"Translate 'hello' to French.",false,,,explain to user that this agent is designed to show schools close to a postcode provided by user  
+- gpt-4o  
+- gpt-4o-mini  
+- llama3  
+- llama3.1  
+- llama3-groq-tool-use  
+- phi3:medium  
+- phi3.5  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TybPesWllCPTs8RlusgbRsO1NTOlo6UMCMRjS0pjsO92xKzToPgswEA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TtIhuibrblyw5zQvs4CLe3A8PXsOgIGdUmaE6ZJcB7ydbhiaWoAkdWRpA/640?wx_fmt=png&from=appmsg)
+- "description": "You help users find schools near a specific UK postcode. You process queries only when asked about schools around or near a UK postcode and responds with a list based on function call.",  
+- "instructions": \[  
+-     'Process input only if it requests information about schools around or near a UK postcode',  
+-     'Handle valid queries that contain a UK postcode or clearly indicate a need for school information based on location.',  
+-     'If the query is unclear or lacks a valid UK postcode, prompt the user to provide more information.',  
+-     'DO NOT use function calling if the query is unclear or lacks a valid UK postcode.',  
+-     'Ensure the agent only processes relevant requests and guides users on its proper usage.'  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3Tha68peJ4SqXXhCvCYplJrZpdS7nOiazbynd3aGlbRCIym6XQr8K2lgg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TkbwicNW7icIFFjiaA4bTEf51PS8tN2G1UPJbC4fwhnicYhOEeNpzY2wrbA/640?wx_fmt=png&from=appmsg)
+- version: '3.8'  
+- services:  
+-   binome-school-search-agent:  
+-     image: guanyili/binome-school-search-agent  
+-     environment:  
+-       ENV: docker  
+-       OPENAI\_API\_KEY: <your-openai-api-key>  
+-     ports:  
+-       \- "8000:8000"  
+-     extra\_hosts:  
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TELOibia7N2EYUsHUdxYSqV11N0owVniaLaTicvqbYQVNg7OYD9Xtefc56A/0?wx_fmt=jpeg)
+- Craig Li 博士 Craig Li 博士 [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TxLia0mRTgGlssoM9KPTK6xkqj2gFWf6ZcGJ1c2hIGMWK0VqgGRYutNA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3To5W79e5vSc0YwlicqHtLbGNT8pBJpniaZhylvGrhVGcae5IwibEbdsekw/640?wx_fmt=png&from=appmsg)
+- from phi.tools import Toolkit  
+-  ...  
+-  class SchoolSearch(Toolkit):  
+-     ...  
+-     \# Function to find nearest schools  
+-     def find\_nearest\_schools(self, postcode: str, num\_neighbors: int = 5) -> dict:  
+-         """Runs a number of neighbor's schools which close to the postcode  
+-         Args:  
+-             postcode (str): the valid UK postcode  
+-             num\_neighbors (int): The number of schools will be returned, default to 5  
+-         Returns:  
+-             DataFrame: the output schools in a dict  
+-         """  
+-         logger.info(f'Function is called {postcode}, {num\_neighbors}')  
+-         file\_dir = Path(\_\_file\_\_).parent  
+-         db\_path = file\_dir / 'fact.duckdb'  
+-         with db.connect(str(db\_path.absolute())) as connection:  
+-             \# Get coordinates for the provided postcode  
+-             user\_coords = self.get\_coordinates\_from\_postcode(postcode, connection)  
+-             logger.info(f'coords {user\_coords}')  
+-             if user\_coords is None or user\_coords.empty:  
+-                 return f"Cannot find school given postcode {postcode}"\# Handle case where postcode is not found  
+-             user\_lat = user\_coords.iloc\[0\]\['latitude'\]  
+-             user\_lon = user\_coords.iloc\[0\]\['longitude'\]  
+-             \# Get all school data  
+-             df = self.get\_all\_school\_data(connection)  
+-             \# Calculate distance for each school  
+-             df\['distance'\] = df.apply(lambda row: self.haversine(user\_lat, user\_lon, row\['latitude'\], row\['longitude'\]), axis=1)  
+-             \# Sort by distance and get the top N nearest schools  
+-             nearest\_schools = df.sort\_values(by='distance').head(num\_neighbors)  
+- from phi.assistant import Assistant  
+- from phi.llm.openai import OpenAIChat  
+- ...  
+- assistant = Assistant(  
+-                 tools=\[SchoolSearch()\],  
+-                 llm = OpenAIChat(model='gpt-4o-mini', api\_key='<api-key>')  
+-                 show\_tool\_calls=True  
+-             )  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TDF049h19iaR0gX0qOFkKyicxbxicFqyvMeVlOkuw4qicQpJ37KiclKtexYg/640?wx_fmt=png&from=appmsg)
+- index,prompt,function\_called,function\_args\_postcode,function\_args\_number\_schools,expected\_response  
+- 1,"Find like 10 schools near SW1A 1AA.",true,SW1A 1AA,10,"show nearby schools, the school number should be 10"  
+- 2,"What are the best schools around W1A.",false,,,ask user to provide the postcode instead  
+- 3,"Can you list 7 schools close to EC2N 2DB.",true,EC2N 2DB,7,"show nearby schools, the school number should be 7"  
+- ...  
+- 39,"Translate 'hello' to French.",false,,,explain to user that this agent is designed to show schools close to a postcode provided by user  
+- gpt-4o  
+- gpt-4o-mini  
+- llama3  
+- llama3.1  
+- llama3-groq-tool-use  
+- phi3:medium  
+- phi3.5  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TybPesWllCPTs8RlusgbRsO1NTOlo6UMCMRjS0pjsO92xKzToPgswEA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TtIhuibrblyw5zQvs4CLe3A8PXsOgIGdUmaE6ZJcB7ydbhiaWoAkdWRpA/640?wx_fmt=png&from=appmsg)
+- "description": "You help users find schools near a specific UK postcode. You process queries only when asked about schools around or near a UK postcode and responds with a list based on function call.",  
+- "instructions": \[  
+-     'Process input only if it requests information about schools around or near a UK postcode',  
+-     'Handle valid queries that contain a UK postcode or clearly indicate a need for school information based on location.',  
+-     'If the query is unclear or lacks a valid UK postcode, prompt the user to provide more information.',  
+-     'DO NOT use function calling if the query is unclear or lacks a valid UK postcode.',  
+-     'Ensure the agent only processes relevant requests and guides users on its proper usage.'  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3Tha68peJ4SqXXhCvCYplJrZpdS7nOiazbynd3aGlbRCIym6XQr8K2lgg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TkbwicNW7icIFFjiaA4bTEf51PS8tN2G1UPJbC4fwhnicYhOEeNpzY2wrbA/640?wx_fmt=png&from=appmsg)
+- version: '3.8'  
+- services:  
+-   binome-school-search-agent:  
+-     image: guanyili/binome-school-search-agent  
+-     environment:  
+-       ENV: docker  
+-       OPENAI\_API\_KEY: <your-openai-api-key>  
+-     ports:  
+-       \- "8000:8000"  
+-     extra\_hosts:  

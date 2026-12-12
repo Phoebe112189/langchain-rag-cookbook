@@ -1,0 +1,113 @@
+# 删除报告：人工智能芯片技术深度分析（更新下载）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/人工智能芯片技术深度分析（更新下载）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__doc__da3192d7.md
+
+## 统计
+- 原始行数: 278
+- 正则后行数: 134
+- 最终行数: 134
+- 正则删除行数(估算): 47
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 47
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY9a20sP4yXu0uoGVe1DeZhpIodpm4icMzB5r3No090JXlQ5QFA0PKGWmQ/0?wx_fmt=jpeg)
+- 人工智能芯片技术深度分析（更新下载）
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 以下文章来源于智能计算芯世界 ，作者浩仔
+- [
+- ![](http://wx.qlogo.cn/mmhead/Q3auHgzwzM4ONlceHMYss7hGyk8VbObFSZv6HkSrboyxiaL4ygDCtfg/0)
+- **智能计算芯世界** .
+- 聚焦人工智能、芯片设计、异构计算、高性能计算等领域专业知识分享。
+- ](#)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY9mFjHnsw8oUkrBOvNQw0ynSjteJ1d32IhIJHibXhFXwAseC5JpM22P5w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&tp=wxpic&wxfrom=5&wx_lazy=1)
+- **资料更新下载提醒：**《**人工智能芯片技术深度分析**》资料上新，采用图文并茂，深入浅出，内容包括人工智能芯片概述、人工智能芯片关键技术、GPU芯片技术分析、FPGA芯片技术分析、ASIC芯片技术分析、类脑芯片分析、人工智能芯片专利分析、人工智能芯片全球市场分析、人工智能芯片在国内发展情况等7个章节。
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取更新**（发送更新打包链接），后续所有更新均免费发放（**目前44本资料**）。
+- **知识全解系列**
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- **服务器基础知识全解(终极版)**
+- **SSD闪存技术基础知识全解**
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZC9Xt3iabicxRaZZ5aF3pEk4ibS5F4HhLdLCib7oKiaKtK1icINRbuI5Xwyib1NJ0bGfSenfYf8Vd4ic0S9vQ/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZC9Xt3iabicxRaZZ5aF3pEk4ibSIWYSNe5MtM9eT5FxibLS2RTMBYJd6lcibzdp6cTTV3wyysZGHiaJJjzQ/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZC9Xt3iabicxRaZZ5aF3pEk4ib6ScCPM2SOibDYuFibibC8m72iaX01bB5NRBKJGho7klfv56ibWnvp2IykZw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZC9Xt3iabicxRaZZ5aF3pEk4ibzmKlJQDqdM7DrIj1tqI8beNl7SOLiafn2C77Evhl7pHJ7bCeQXP8f1w/640?wx_fmt=png&wxfrom=13&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZC9Xt3iabicxRaZZ5aF3pEk4ib3jT7PMk5j4j9zsian6zSQMWdU98BPXOsDII3KjJlBh2QU3qjbSibUnxw/640?wx_fmt=png&wxfrom=13&tp=wxpic)
+- **④ 价格优势：**受到体积小、运行速度高、功耗低等特点影响，ASIC 芯片价格远低于CPU、GPU、FPGA 芯片。当前全球市场ASIC 芯片平均价格约为3 美元，远期若达到量产规模，ASIC 芯片价格有望保持持续下降态势。
+- 中国 ASIC 芯片产品销售规模持续增长依据包括但不限于以下因素： 
+- ② 移动通信设备、头显设备（AR、VR、MR）、平板电脑、无人机、智能家居设备等消费性电子产品将成为 ASIC 芯片产品集中应用领域。 
+- ③ 以图形架构为基础的深度学习处理器盛行，ASIC 更适用于图形架构运算环境。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**259**元(原总价**499**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+- 修改于
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY9a20sP4yXu0uoGVe1DeZhpIodpm4icMzB5r3No090JXlQ5QFA0PKGWmQ/0?wx_fmt=jpeg)
+- 人工智能芯片技术深度分析（更新下载）
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 以下文章来源于智能计算芯世界 ，作者浩仔
+- [
+- ![](http://wx.qlogo.cn/mmhead/Q3auHgzwzM4ONlceHMYss7hGyk8VbObFSZv6HkSrboyxiaL4ygDCtfg/0)
+- **智能计算芯世界** .
+- 聚焦人工智能、芯片设计、异构计算、高性能计算等领域专业知识分享。
+- ](#)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY9mFjHnsw8oUkrBOvNQw0ynSjteJ1d32IhIJHibXhFXwAseC5JpM22P5w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&tp=wxpic&wxfrom=5&wx_lazy=1)
+- **资料更新下载提醒：**《**人工智能芯片技术深度分析**》资料上新，采用图文并茂，深入浅出，内容包括人工智能芯片概述、人工智能芯片关键技术、GPU芯片技术分析、FPGA芯片技术分析、ASIC芯片技术分析、类脑芯片分析、人工智能芯片专利分析、人工智能芯片全球市场分析、人工智能芯片在国内发展情况等7个章节。
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取更新**（发送更新打包链接），后续所有更新均免费发放（**目前44本资料**）。
+- **知识全解系列**
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- **服务器基础知识全解(终极版)**
+- **SSD闪存技术基础知识全解**
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZC9Xt3iabicxRaZZ5aF3pEk4ibS5F4HhLdLCib7oKiaKtK1icINRbuI5Xwyib1NJ0bGfSenfYf8Vd4ic0S9vQ/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZC9Xt3iabicxRaZZ5aF3pEk4ibSIWYSNe5MtM9eT5FxibLS2RTMBYJd6lcibzdp6cTTV3wyysZGHiaJJjzQ/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZC9Xt3iabicxRaZZ5aF3pEk4ib6ScCPM2SOibDYuFibibC8m72iaX01bB5NRBKJGho7klfv56ibWnvp2IykZw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZC9Xt3iabicxRaZZ5aF3pEk4ibzmKlJQDqdM7DrIj1tqI8beNl7SOLiafn2C77Evhl7pHJ7bCeQXP8f1w/640?wx_fmt=png&wxfrom=13&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZC9Xt3iabicxRaZZ5aF3pEk4ib3jT7PMk5j4j9zsian6zSQMWdU98BPXOsDII3KjJlBh2QU3qjbSibUnxw/640?wx_fmt=png&wxfrom=13&tp=wxpic)
+- **④ 价格优势：**受到体积小、运行速度高、功耗低等特点影响，ASIC 芯片价格远低于CPU、GPU、FPGA 芯片。当前全球市场ASIC 芯片平均价格约为3 美元，远期若达到量产规模，ASIC 芯片价格有望保持持续下降态势。
+- 中国 ASIC 芯片产品销售规模持续增长依据包括但不限于以下因素： 
+- ② 移动通信设备、头显设备（AR、VR、MR）、平板电脑、无人机、智能家居设备等消费性电子产品将成为 ASIC 芯片产品集中应用领域。 
+- ③ 以图形架构为基础的深度学习处理器盛行，ASIC 更适用于图形架构运算环境。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**259**元(原总价**499**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+- 修改于

@@ -1,0 +1,131 @@
+# 删除报告：停止构建人工智能代理_你应该构建以下内容.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/停止构建人工智能代理_你应该构建以下内容.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/_clean_reports/report__doc__8d77e0b1.md
+
+## 统计
+- 原始行数: 393
+- 正则后行数: 323
+- 最终行数: 323
+- 正则删除行数(估算): 56
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 56
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoD0Cl3eZYFmJE7Xt4Bfiap3jsOOZsjmVureUkyOibGRcZHS2Z6AkXokMw/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaojoemLUxRVULwX9ic5WsG1ne66qpa44icvLicPU6l4Vxfm12hssFx1qaQQ/640?wx_fmt=jpeg&from=appmsg)
+- 4.  **工作流控制：**LLM 输出控制使用哪些工具以及何时使用  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLNNYvcm0jKaPAnJqClPniao2tbRNzJx0icEaViaXc8ra3l8eCVZkymOzAFeP0eghUk9LfmzARYcnsyg/640?wx_fmt=jpeg&from=appmsg)增强型 LLM - 图片来自 Anthropic 的《**构建有效代理》**
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoibX7AiajmgzDiaLMEl2AAeOdGYQia06HWuIL2JkLE8XUaNak6w1Igyu6bg/640?wx_fmt=jpeg&from=appmsg)提示链工作流程 - 图片来自Anthropic 的《**构建有效代理》**
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoMdD2RJQIBOn7E6Ea1WTicB32Y6kgLs1Aoaqj58ZBJPnp6hOWIaFI0fQ/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoFeqMOEy5L94uA94Y3CLFh30RiaK2Y9HW13EY2NR4iaHuLhfmBQnaIAwg/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniao9icJJ7IwJAMjibJL1FibR7tWGY5ib4OCV4FbeqCa5JMGwMJWpLQVOBrA1Q/640?wx_fmt=png&from=appmsg)
+- #### 
+- ✅ 使用情况：任务按顺序流动  
+- ⚠️ 故障模式：如果一步失败，链就会断裂  
+- ### 
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoiaSEQL7f1Fhcmic4zGjqAZo2ffH96eKQSLUu5zXnArZZKHsoCkMibo0Rg/640?wx_fmt=png&from=appmsg)
+- 2.  同时运行所有任务并收集结果：  
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaotmGspHp0UXDWMu2WOZ5A7BblBYSV4CdnuUe8et4enSoXwH92mMs5BQ/640?wx_fmt=png&from=appmsg)
+- #### 
+- ✅ 使用情况：独立任务并发运行速度更快  
+- ⚠️ 故障模式：竞争条件、超时问题  
+- ### 
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoPBOF2fyR7ENy2dOa7R1AhOsVBrvcCrn1ABM0RKUm4knpBHhZHcfDJw/640?wx_fmt=png&from=appmsg)
+- 2.  使用选定的处理程序处理配置文件：  
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoxyg9L6TyN7jkHa4zu1FuhNee7UCXjsweqOA9aibcwttbaZK0Rh59BnQ/640?wx_fmt=png&from=appmsg)
+- #### 
+- ✅ 使用情况：不同的输入需要不同的处理  
+- ⚠️ 失败模式：边缘情况通过路由  
+- ### 
+- 1.  使用 LLM 将个人资料分类为技术或非技术：  
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoTHGH22JJj5FREfiblBvhiauoLTrfbOtFVngkZpPCIJ9V5BWN6xqTqkfg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoS7YoXc3UniatCPNCx1alrictTiaLeOpMNPUgy1ro1LXg579OePWrIlzibw/640?wx_fmt=png&from=appmsg)
+- #### 
+- ✅ 使用情况：任务需要专门处理  
+- ⚠️ 失败模式：Orchestrator 委派子任务不当或错误地分解任务  
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaofhW2H8WJC1CwRDrhVLmsRibuyfTlUyOSVu1cSnd55V6zYtysAZAyIkw/640?wx_fmt=jpeg&from=appmsg)评估器-优化器工作流程 - 图片来自Anthropic的《**构建有效代理》**
+- 1.  从个人资料生成初始电子邮件：  
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaosr3ZQtPzasoMHzf7rZrBW0aEJFc0K4YdfU158Wdj5XDvFDBB1woEMw/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoX96yf0HpvtlKfxCgibVkCPsrib7iaVkavQricCRVgmuJOj3ZYuMqDriaHibw/640?wx_fmt=png&from=appmsg)
+- #### 
+- ✅ 使用情况：输出质量比速度更重要  
+- ⚠️ 故障模式：无限优化循环  
+- #### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLNNYvcm0jKaPAnJqClPniao5f2mtERksR53sIfA9Rdmm1GfnV1TGe0Fdr78uYiaIYZTGc6YeDdlZBA/640?wx_fmt=jpeg&from=appmsg)
+- #### 
+- #### 
+- **企业自动化**  
+- *   **高风险决策**  
+- **失败点 #1：**代理人认为他们掌握了实际上并不掌握的上下文。  
+- **问题：**长篇文档导致摘要者完全忘记引用。  
+- **失败点 #2：**代理未能选择正确的工具  
+- **问题：**研究人员忽略了网络爬虫而选择一般搜索  
+- **失败点 #3：**代理无法很好地处理协调  
+- **问题：**当任务范围不明确时，协调员会放弃  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoMyktibpUib7PBbCqaIp6lfOda3BbH7yX0uOMBCibeYrDM4e1G1CO33icwA/640?wx_fmt=jpeg&from=appmsg)表格：何时使用 LLM、增强型 LLM 或代理（标题）
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoD0Cl3eZYFmJE7Xt4Bfiap3jsOOZsjmVureUkyOibGRcZHS2Z6AkXokMw/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaojoemLUxRVULwX9ic5WsG1ne66qpa44icvLicPU6l4Vxfm12hssFx1qaQQ/640?wx_fmt=jpeg&from=appmsg)
+- 4.  **工作流控制：**LLM 输出控制使用哪些工具以及何时使用  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLNNYvcm0jKaPAnJqClPniao2tbRNzJx0icEaViaXc8ra3l8eCVZkymOzAFeP0eghUk9LfmzARYcnsyg/640?wx_fmt=jpeg&from=appmsg)增强型 LLM - 图片来自 Anthropic 的《**构建有效代理》**
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoibX7AiajmgzDiaLMEl2AAeOdGYQia06HWuIL2JkLE8XUaNak6w1Igyu6bg/640?wx_fmt=jpeg&from=appmsg)提示链工作流程 - 图片来自Anthropic 的《**构建有效代理》**
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoMdD2RJQIBOn7E6Ea1WTicB32Y6kgLs1Aoaqj58ZBJPnp6hOWIaFI0fQ/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoFeqMOEy5L94uA94Y3CLFh30RiaK2Y9HW13EY2NR4iaHuLhfmBQnaIAwg/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniao9icJJ7IwJAMjibJL1FibR7tWGY5ib4OCV4FbeqCa5JMGwMJWpLQVOBrA1Q/640?wx_fmt=png&from=appmsg)
+- #### 
+- ✅ 使用情况：任务按顺序流动  
+- ⚠️ 故障模式：如果一步失败，链就会断裂  
+- ### 
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoiaSEQL7f1Fhcmic4zGjqAZo2ffH96eKQSLUu5zXnArZZKHsoCkMibo0Rg/640?wx_fmt=png&from=appmsg)
+- 2.  同时运行所有任务并收集结果：  
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaotmGspHp0UXDWMu2WOZ5A7BblBYSV4CdnuUe8et4enSoXwH92mMs5BQ/640?wx_fmt=png&from=appmsg)
+- #### 
+- ✅ 使用情况：独立任务并发运行速度更快  
+- ⚠️ 故障模式：竞争条件、超时问题  
+- ### 
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoPBOF2fyR7ENy2dOa7R1AhOsVBrvcCrn1ABM0RKUm4knpBHhZHcfDJw/640?wx_fmt=png&from=appmsg)
+- 2.  使用选定的处理程序处理配置文件：  
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoxyg9L6TyN7jkHa4zu1FuhNee7UCXjsweqOA9aibcwttbaZK0Rh59BnQ/640?wx_fmt=png&from=appmsg)
+- #### 
+- ✅ 使用情况：不同的输入需要不同的处理  
+- ⚠️ 失败模式：边缘情况通过路由  
+- ### 
+- 1.  使用 LLM 将个人资料分类为技术或非技术：  
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoTHGH22JJj5FREfiblBvhiauoLTrfbOtFVngkZpPCIJ9V5BWN6xqTqkfg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoS7YoXc3UniatCPNCx1alrictTiaLeOpMNPUgy1ro1LXg579OePWrIlzibw/640?wx_fmt=png&from=appmsg)
+- #### 
+- ✅ 使用情况：任务需要专门处理  
+- ⚠️ 失败模式：Orchestrator 委派子任务不当或错误地分解任务  
+- ### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaofhW2H8WJC1CwRDrhVLmsRibuyfTlUyOSVu1cSnd55V6zYtysAZAyIkw/640?wx_fmt=jpeg&from=appmsg)评估器-优化器工作流程 - 图片来自Anthropic的《**构建有效代理》**
+- 1.  从个人资料生成初始电子邮件：  
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaosr3ZQtPzasoMHzf7rZrBW0aEJFc0K4YdfU158Wdj5XDvFDBB1woEMw/640?wx_fmt=png&from=appmsg)
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoX96yf0HpvtlKfxCgibVkCPsrib7iaVkavQricCRVgmuJOj3ZYuMqDriaHibw/640?wx_fmt=png&from=appmsg)
+- #### 
+- ✅ 使用情况：输出质量比速度更重要  
+- ⚠️ 故障模式：无限优化循环  
+- #### 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLNNYvcm0jKaPAnJqClPniao5f2mtERksR53sIfA9Rdmm1GfnV1TGe0Fdr78uYiaIYZTGc6YeDdlZBA/640?wx_fmt=jpeg&from=appmsg)
+- #### 
+- #### 
+- **企业自动化**  
+- *   **高风险决策**  
+- **失败点 #1：**代理人认为他们掌握了实际上并不掌握的上下文。  
+- **问题：**长篇文档导致摘要者完全忘记引用。  
+- **失败点 #2：**代理未能选择正确的工具  
+- **问题：**研究人员忽略了网络爬虫而选择一般搜索  
+- **失败点 #3：**代理无法很好地处理协调  
+- **问题：**当任务范围不明确时，协调员会放弃  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLNNYvcm0jKaPAnJqClPniaoMyktibpUib7PBbCqaIp6lfOda3BbH7yX0uOMBCibeYrDM4e1G1CO33icwA/640?wx_fmt=jpeg&from=appmsg)表格：何时使用 LLM、增强型 LLM 或代理（标题）

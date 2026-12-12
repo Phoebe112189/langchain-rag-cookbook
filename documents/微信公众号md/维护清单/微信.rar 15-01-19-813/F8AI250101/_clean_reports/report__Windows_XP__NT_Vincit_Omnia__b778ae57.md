@@ -1,0 +1,101 @@
+# 删除报告：Windows_XP的历史_NT_Vincit_Omnia.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/Windows_XP的历史_NT_Vincit_Omnia.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/_clean_reports/report__Windows_XP__NT_Vincit_Omnia__b778ae57.md
+
+## 统计
+- 原始行数: 203
+- 正则后行数: 59
+- 最终行数: 59
+- 正则删除行数(估算): 41
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 41
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44C0XnJCeGMwpWeouW0V663p9GxYjddWDMx1liaPowY0ibiaYPgDYgGpgUdg/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![不明确的](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CgnnqmzUe39zTUiaic4tibbXGIopD89icNyURqXKMiaMP74OdDbK7IEeYQQQ/640?wx_fmt=png&from=appmsg "不明确的")Neptune 登录屏幕，图片来自微软和维基百科用户 Rezonansowy
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CSaicL2WVLFO9SKFNd2K9PG9wW4TE5ia6EXUPicrXibFpViaz4AT3K8PsupA/640?wx_fmt=png&from=appmsg)海王星起始页
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44C7ejamQaU03vaTNZGXibCXrmxqs0PGLHibgQkovdSVZCHI0qgBIc9owZQ/640?wx_fmt=png&from=appmsg)Neptune、帮助和支持、提交错误
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44C6YcmE6KAL8l2sgiaalNialszSo19u10qysc3HxN2DcQAlicakteFs2mXg/640?wx_fmt=jpeg&from=appmsg)开始屏幕概念，由 NTDEV 的 Ben Slivka 提供
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CFCic3PvgzSPHm4JlIvUqe2nehpBKXLEGycXm3M5XY7mhlOcKkBXWE5g/640?wx_fmt=jpeg&from=appmsg)开始屏幕概念，由 NTDEV 的 Ben Slivka 提供
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CaB0UwPUsy7daDfDRwJ5mZWRoiam7glGicZLia3xiaAANTZKS6Ivxn0Yw7A/640?wx_fmt=jpeg&from=appmsg)Windows 娱乐中心概念图，由 NTDEV 提供，作者为 Ben Slivka
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CQ7rQUNPyuVoyrOcO8Z8fhzkE9UO83iczNY1ciaSQdvFT0L7pg7fSfRicQ/640?wx_fmt=jpeg&from=appmsg)Outlook Express 概念，由 NTDEV 的 Ben Slivka 提供
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CBdEMBmn6koJBssaPqSYM9w7Oo9kAfDPHHlWRANIKVXtfLZfthB6kNg/640?wx_fmt=jpeg&from=appmsg)Word概念，由 NTDEV 归功于 Ben Slivka
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44C3siaTQ4YWc7bIic16EZ1WScnl2csvzUZJcIuF72p9gtPiam8chtw71b4w/640?wx_fmt=png&from=appmsg)Word 文档编辑概念，由 NTDEV 的 Ben Slivka 提供
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CO5piaZfEUCJkAAoHIhOT7fbdlRysiaB7tHpzOGT8Gn4V37HBrMQU5CAg/640?wx_fmt=png&from=appmsg)Whistler Beta 1 启动屏幕
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CKsib31xlq7bYTF48KXIxvQKPExRnJntnjF9vqQl3l6kT6TnPZf7GBXw/640?wx_fmt=png&from=appmsg)Whistler Beta 安装程序
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CkZSRicPYHRm1mOomM4aVhkic62JdUNpf5cR3S3fJMmIYibtzawK5rnPoA/640?wx_fmt=jpeg&from=appmsg)惠斯勒 Beta 1 OOBE
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44Cx5IgsY6zRYOzqXSQLzH0DAXuVlUw2N75qPG9gekNTw15BRxTHob6jQ/640?wx_fmt=jpeg&from=appmsg)Whistler Beta 1 桌面版
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CJ7R9fFl6kKD3kmOaklibjJQicJlAHJrEVuTicuTdibFGs7ezJoPRWKQrQw/640?wx_fmt=png&from=appmsg)惠斯勒 Beta 1 探索者
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CR7uouEgo1vnwCia4BGaXFcRnB9I9znbkyw7fgTpePEibTDw53ZtHqSBg/640?wx_fmt=jpeg&from=appmsg)Frog Design 的 Windows Whistler/2002/XP 徽标设计概念
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CfKGvVDLslAkuETLmK143hZapNJxCZv0soDUSTTxogf2oem7GKgibRjA/640?wx_fmt=jpeg&from=appmsg)Frog Design 的 Windows Whistler/2002/XP 徽标设计概念
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CD5fVGZJwkDcWn7KwhAOgmPHyyGdHfd8OPPkkOaHdaRyL0GAiaP2jt4A/640?wx_fmt=jpeg&from=appmsg)Frog Design 的 Windows Whistler/2002/XP 徽标设计概念
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CDKh93VHVQ513NLdJlWD6GgccuOeQwosLbVlNbccfnXpxJmvpZes5Dw/640?wx_fmt=jpeg&from=appmsg)Frog Design 的 Windows Whistler/2002/XP 徽标设计概念
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44C7R9F8uoZJn0IQUOwH282knljKxSHNpLnIhoUZWuScxYUgwNKH2XV7g/640?wx_fmt=jpeg&from=appmsg)Frog Design 的 Windows 徽标和信头概念
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44Ca89yE7FgzA7r8JKIjfX10VbXe6LhibxLgDaia40p2urR5ZRsN7Xt6uLA/640?wx_fmt=jpeg&from=appmsg)Windows 盒子和安装媒体设计由 Frog Design 提供
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CRNS13ae0iaPzW58YFJHyU7fruGGibyPBE1c84EAwLpZytL7HXGA44F2g/640?wx_fmt=jpeg&from=appmsg)Windows XP 开始菜单、徽标和媒体播放器由 Frog Design 设计
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CpewqWcxteRzDVjEjKhbqibTIpaXOtDialWf8PHLGgBwRsJrpQwnX23Lg/640?wx_fmt=png&from=appmsg)Whistler Beta 2 自动运行
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CsVcaGMFiawlddWC4fu4saxXCxtQ7QgeoG2hgszD28HlI79mJAImZ0Mg/640?wx_fmt=jpeg&from=appmsg)Whistler Beta 2 安装程序
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44C72qFt0Ycwicw85PlLUibqQESvicPnQ13ojQpicv8sRbiav5RibCR1WdDE02Q/640?wx_fmt=png&from=appmsg)Whistler Beta 2 登录屏幕
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CzupPnbWib2yZDyafGlKNWeDSdDxPtNzT8IOmNBbKW5icY8oJDRyYau8g/640?wx_fmt=jpeg&from=appmsg)Whistler Beta 2 桌面版
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CfwvDB7R9A4BnoFBgszQ5yG4PKTS0SRfUspqayqvLjyibgplN1Js405g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44COITPG8ovSt2Q2MYicFoic5kZibM1tz98ElGksFWvYRQAziaw1R3MzaYSIA/640?wx_fmt=png&from=appmsg)Windows XP，安装屏幕
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44C8jgdsQOaYnvCic2FUWqN07zibia5Bt9IFuiclqAniacZqKqrSkAUQqbS8Ow/640?wx_fmt=png&from=appmsg)Windows XP 磁盘分区屏幕
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CnygWXqwicFkSMzqmLia9x14hxDYXTkWuqGxNHZeiatWI0AM5iaK1PfjYBA/640?wx_fmt=png&from=appmsg)Windows XP 安装程序正在格式化
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CdHIMuYOtaDTIVhr9UVZzaQehF9W12QEw6xCEf77dcV09wRuRxYDtAA/640?wx_fmt=png&from=appmsg)Windows XP 安装程序将安装程序复制到磁盘
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CGqgr5Y1Xl7CibNtBep0EEVl2ficJWoASRTtDlThX7zZibdqeIibl2aZQww/640?wx_fmt=jpeg&from=appmsg)Windows XP 安装，第二阶段
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CqLXseApuJpIcloYVPBcWa06D4ZOHJdMysy80m3cZ7MOicC7GnSdiaemA/640?wx_fmt=jpeg&from=appmsg)XP OOBE
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CDYOjhAT3bEDW2EqCyADpuI5ibUtrQazzlQnSR86RklPnAlorQxP8icMg/640?wx_fmt=png&from=appmsg)Windows XP，欢迎屏幕
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CUd2XYbzDyIXY2xXXQVBd2OvxkFDqO8avQR0oqgrQ9Gud46fpxt8ib9Q/640?wx_fmt=jpeg&from=appmsg)Windows XP，Luna 桌面
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CibOcQTescrFfD0rGWbGPPmqPRyRjeU4ujNRwfoC8TnSUhYU9OrQicjicA/640?wx_fmt=jpeg&from=appmsg)Windows XP，资源管理器
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44ChLicOsqqAScwOPMHlr8jdu00hJNk1CtJ7b5bOKGaFj3lrHmCRtJNEWw/640?wx_fmt=jpeg&from=appmsg)Windows XP，月神绿
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44ChYGDvlIQlMc6Yz5zyic60DOiad1Qv5xQPgGKQIYl55yLo2VJiaz3fxefg/640?wx_fmt=jpeg&from=appmsg)Windows XP，月神银
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44Cl79zb7pske4CCPl3T08OVAa3a6y6YyMBSgibvCUekjkEIibEE03HiccAA/640?wx_fmt=jpeg&from=appmsg)Windows XP，经典版
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44C0XnJCeGMwpWeouW0V663p9GxYjddWDMx1liaPowY0ibiaYPgDYgGpgUdg/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![不明确的](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CgnnqmzUe39zTUiaic4tibbXGIopD89icNyURqXKMiaMP74OdDbK7IEeYQQQ/640?wx_fmt=png&from=appmsg "不明确的")Neptune 登录屏幕，图片来自微软和维基百科用户 Rezonansowy
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CSaicL2WVLFO9SKFNd2K9PG9wW4TE5ia6EXUPicrXibFpViaz4AT3K8PsupA/640?wx_fmt=png&from=appmsg)海王星起始页
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44C7ejamQaU03vaTNZGXibCXrmxqs0PGLHibgQkovdSVZCHI0qgBIc9owZQ/640?wx_fmt=png&from=appmsg)Neptune、帮助和支持、提交错误
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44C6YcmE6KAL8l2sgiaalNialszSo19u10qysc3HxN2DcQAlicakteFs2mXg/640?wx_fmt=jpeg&from=appmsg)开始屏幕概念，由 NTDEV 的 Ben Slivka 提供
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CFCic3PvgzSPHm4JlIvUqe2nehpBKXLEGycXm3M5XY7mhlOcKkBXWE5g/640?wx_fmt=jpeg&from=appmsg)开始屏幕概念，由 NTDEV 的 Ben Slivka 提供
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CaB0UwPUsy7daDfDRwJ5mZWRoiam7glGicZLia3xiaAANTZKS6Ivxn0Yw7A/640?wx_fmt=jpeg&from=appmsg)Windows 娱乐中心概念图，由 NTDEV 提供，作者为 Ben Slivka
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CQ7rQUNPyuVoyrOcO8Z8fhzkE9UO83iczNY1ciaSQdvFT0L7pg7fSfRicQ/640?wx_fmt=jpeg&from=appmsg)Outlook Express 概念，由 NTDEV 的 Ben Slivka 提供
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CBdEMBmn6koJBssaPqSYM9w7Oo9kAfDPHHlWRANIKVXtfLZfthB6kNg/640?wx_fmt=jpeg&from=appmsg)Word概念，由 NTDEV 归功于 Ben Slivka
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44C3siaTQ4YWc7bIic16EZ1WScnl2csvzUZJcIuF72p9gtPiam8chtw71b4w/640?wx_fmt=png&from=appmsg)Word 文档编辑概念，由 NTDEV 的 Ben Slivka 提供
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CO5piaZfEUCJkAAoHIhOT7fbdlRysiaB7tHpzOGT8Gn4V37HBrMQU5CAg/640?wx_fmt=png&from=appmsg)Whistler Beta 1 启动屏幕
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CKsib31xlq7bYTF48KXIxvQKPExRnJntnjF9vqQl3l6kT6TnPZf7GBXw/640?wx_fmt=png&from=appmsg)Whistler Beta 安装程序
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CkZSRicPYHRm1mOomM4aVhkic62JdUNpf5cR3S3fJMmIYibtzawK5rnPoA/640?wx_fmt=jpeg&from=appmsg)惠斯勒 Beta 1 OOBE
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44Cx5IgsY6zRYOzqXSQLzH0DAXuVlUw2N75qPG9gekNTw15BRxTHob6jQ/640?wx_fmt=jpeg&from=appmsg)Whistler Beta 1 桌面版
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CJ7R9fFl6kKD3kmOaklibjJQicJlAHJrEVuTicuTdibFGs7ezJoPRWKQrQw/640?wx_fmt=png&from=appmsg)惠斯勒 Beta 1 探索者
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CR7uouEgo1vnwCia4BGaXFcRnB9I9znbkyw7fgTpePEibTDw53ZtHqSBg/640?wx_fmt=jpeg&from=appmsg)Frog Design 的 Windows Whistler/2002/XP 徽标设计概念
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CfKGvVDLslAkuETLmK143hZapNJxCZv0soDUSTTxogf2oem7GKgibRjA/640?wx_fmt=jpeg&from=appmsg)Frog Design 的 Windows Whistler/2002/XP 徽标设计概念
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CD5fVGZJwkDcWn7KwhAOgmPHyyGdHfd8OPPkkOaHdaRyL0GAiaP2jt4A/640?wx_fmt=jpeg&from=appmsg)Frog Design 的 Windows Whistler/2002/XP 徽标设计概念
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CDKh93VHVQ513NLdJlWD6GgccuOeQwosLbVlNbccfnXpxJmvpZes5Dw/640?wx_fmt=jpeg&from=appmsg)Frog Design 的 Windows Whistler/2002/XP 徽标设计概念
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44C7R9F8uoZJn0IQUOwH282knljKxSHNpLnIhoUZWuScxYUgwNKH2XV7g/640?wx_fmt=jpeg&from=appmsg)Frog Design 的 Windows 徽标和信头概念
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44Ca89yE7FgzA7r8JKIjfX10VbXe6LhibxLgDaia40p2urR5ZRsN7Xt6uLA/640?wx_fmt=jpeg&from=appmsg)Windows 盒子和安装媒体设计由 Frog Design 提供
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CRNS13ae0iaPzW58YFJHyU7fruGGibyPBE1c84EAwLpZytL7HXGA44F2g/640?wx_fmt=jpeg&from=appmsg)Windows XP 开始菜单、徽标和媒体播放器由 Frog Design 设计
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CpewqWcxteRzDVjEjKhbqibTIpaXOtDialWf8PHLGgBwRsJrpQwnX23Lg/640?wx_fmt=png&from=appmsg)Whistler Beta 2 自动运行
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CsVcaGMFiawlddWC4fu4saxXCxtQ7QgeoG2hgszD28HlI79mJAImZ0Mg/640?wx_fmt=jpeg&from=appmsg)Whistler Beta 2 安装程序
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44C72qFt0Ycwicw85PlLUibqQESvicPnQ13ojQpicv8sRbiav5RibCR1WdDE02Q/640?wx_fmt=png&from=appmsg)Whistler Beta 2 登录屏幕
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CzupPnbWib2yZDyafGlKNWeDSdDxPtNzT8IOmNBbKW5icY8oJDRyYau8g/640?wx_fmt=jpeg&from=appmsg)Whistler Beta 2 桌面版
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CfwvDB7R9A4BnoFBgszQ5yG4PKTS0SRfUspqayqvLjyibgplN1Js405g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44COITPG8ovSt2Q2MYicFoic5kZibM1tz98ElGksFWvYRQAziaw1R3MzaYSIA/640?wx_fmt=png&from=appmsg)Windows XP，安装屏幕
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44C8jgdsQOaYnvCic2FUWqN07zibia5Bt9IFuiclqAniacZqKqrSkAUQqbS8Ow/640?wx_fmt=png&from=appmsg)Windows XP 磁盘分区屏幕
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CnygWXqwicFkSMzqmLia9x14hxDYXTkWuqGxNHZeiatWI0AM5iaK1PfjYBA/640?wx_fmt=png&from=appmsg)Windows XP 安装程序正在格式化
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CdHIMuYOtaDTIVhr9UVZzaQehF9W12QEw6xCEf77dcV09wRuRxYDtAA/640?wx_fmt=png&from=appmsg)Windows XP 安装程序将安装程序复制到磁盘
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CGqgr5Y1Xl7CibNtBep0EEVl2ficJWoASRTtDlThX7zZibdqeIibl2aZQww/640?wx_fmt=jpeg&from=appmsg)Windows XP 安装，第二阶段
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CqLXseApuJpIcloYVPBcWa06D4ZOHJdMysy80m3cZ7MOicC7GnSdiaemA/640?wx_fmt=jpeg&from=appmsg)XP OOBE
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CDYOjhAT3bEDW2EqCyADpuI5ibUtrQazzlQnSR86RklPnAlorQxP8icMg/640?wx_fmt=png&from=appmsg)Windows XP，欢迎屏幕
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CUd2XYbzDyIXY2xXXQVBd2OvxkFDqO8avQR0oqgrQ9Gud46fpxt8ib9Q/640?wx_fmt=jpeg&from=appmsg)Windows XP，Luna 桌面
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44CibOcQTescrFfD0rGWbGPPmqPRyRjeU4ujNRwfoC8TnSUhYU9OrQicjicA/640?wx_fmt=jpeg&from=appmsg)Windows XP，资源管理器
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44ChLicOsqqAScwOPMHlr8jdu00hJNk1CtJ7b5bOKGaFj3lrHmCRtJNEWw/640?wx_fmt=jpeg&from=appmsg)Windows XP，月神绿
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44ChYGDvlIQlMc6Yz5zyic60DOiad1Qv5xQPgGKQIYl55yLo2VJiaz3fxefg/640?wx_fmt=jpeg&from=appmsg)Windows XP，月神银
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJwt3BiacBQGMmoPDeyQR44Cl79zb7pske4CCPl3T08OVAa3a6y6YyMBSgibvCUekjkEIibEE03HiccAA/640?wx_fmt=jpeg&from=appmsg)Windows XP，经典版

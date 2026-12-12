@@ -1,0 +1,63 @@
+[Unit]
+Description=Local SQS daemon for graph write ingestion
+After=network.target
+Wants=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/workspace/langchain-rag-cookbook
+
+# Option A: inline env vars (replace placeholders)
+Environment=AWS_REGION=ap-southeast-1
+Environment=SQS_QUEUE_URL=https://sqs.ap-southeast-1.amazonaws.com/<ACCOUNT_ID>/<QUEUE_NAME>
+Environment=PYTHONUNBUFFERED=1
+
+# Option B: use EnvironmentFile instead (uncomment and create the file)
+# EnvironmentFile=/etc/langchain-rag-cookbook/sqs-daemon.env
+
+ExecStart=/usr/bin/python3 /workspace/langchain-rag-cookbook/scripts/local_sqs_daemon.py \
+  --sqs-queue-url ${SQS_QUEUE_URL} \
+  --aws-region ${AWS_REGION} \
+  --python-bin /usr/bin/python3 \
+  --fetch-script /workspace/langchain-rag-cookbook/scripts/fetch_graph_write_queue_from_s3.py \
+  --apply-script /workspace/langchain-rag-cookbook/scripts/apply_graph_writes.py \
+  --work-dir /workspace/langchain-rag-cookbook \
+  --local-dir /workspace/langchain-rag-cookbook/test_outputs/sqs_daemon \
+  --neo4j-uri bolt://127.0.0.1:7687 \
+  --neo4j-user neo4j \
+  --neo4j-password <NEO4J_PASSWORD>
+
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+KillSignal=SIGTERM
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=sqs-daemon
+
+[Install]
+WantedBy=multi-user.target
+
+# -----------------------------------------------------------------------------
+# Install commands (copy to shell after replacing placeholders):
+#
+# sudo mkdir -p /etc/systemd/system
+# sudo cp /workspace/langchain-rag-cookbook/scripts/deploy/sqs_daemon.service \
+#   /etc/systemd/system/sqs_daemon.service
+#
+# # Optional: if using EnvironmentFile
+# # sudo mkdir -p /etc/langchain-rag-cookbook
+# # sudo tee /etc/langchain-rag-cookbook/sqs-daemon.env >/dev/null <<'ENVEOF'
+# # AWS_REGION=ap-southeast-1
+# # SQS_QUEUE_URL=https://sqs.ap-southeast-1.amazonaws.com/<ACCOUNT_ID>/<QUEUE_NAME>
+# # ENVEOF
+#
+# sudo systemctl daemon-reload
+# sudo systemctl enable sqs_daemon.service
+# sudo systemctl start sqs_daemon.service
+# sudo systemctl status sqs_daemon.service --no-pager
+# sudo journalctl -u sqs_daemon.service -f
+# -----------------------------------------------------------------------------

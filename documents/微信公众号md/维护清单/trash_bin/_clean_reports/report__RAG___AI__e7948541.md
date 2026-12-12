@@ -1,0 +1,203 @@
+# 删除报告：如何为_RAG_应用程序和_AI_代理添加记忆.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/如何为_RAG_应用程序和_AI_代理添加记忆.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__RAG___AI__e7948541.md
+
+## 统计
+- 原始行数: 217
+- 正则后行数: 203
+- 最终行数: 203
+- 正则删除行数(估算): 92
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 92
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDjxbiaUfMmA5g3FGHBOxw9tvd5Bjrs8ehbFzdZV9R6ctURia9pF0bpoWRWPyCDq74t20peS9R9fYQ/0?wx_fmt=jpeg)
+- 3rdSon 3rdSon [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDjxbiaUfMmA5g3FGHBOxw9YVz52CRmPTz6ibgpHrzSY7G95Qf7YNoQMATjFDNus9cm0pF2QW3jibCg/640?wx_fmt=png&from=appmsg)
+- > 
+- > 
+- > 
+- > 
+- openai  
+- python-dotenv   
+- langchain-openai  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDjxbiaUfMmA5g3FGHBOxw9u8UHcD4ttaf3ndoaoicKlKpNClsTDSF0R4jVRpnUGfsgaC4oeJB6tSA/640?wx_fmt=png&from=appmsg)
+- > 
+- > 
+- > 3\. 使用 LLM 检查当前问题是否与前一个问题相关的函数。如果相关，它将使用当前问题和之前的问题创建一个新的独立问题。这个问题现在将被嵌入并发送到矢量数据库或 AI 代理，具体取决于您正在构建的内容。  
+- from pymongo import MongoClient  
+- from datetime import datetime  
+- from bson.objectid import ObjectId  
+- \# Connect to MongoDB (modify the URI to match your setup)  
+- client = MongoClient("mongodb://localhost:27017/")  
+- db = client\["your\_database\_name"\] # The name of your database  
+- collection = db\["my\_ai\_application"\] # The name of the collection  
+- \# Sample document to be inserted  
+- document = {  
+-     "\_id": ObjectId("66c990f566416e871fdd0b43"),  # you can omit this to auto-generate  
+-     "question": "Who is the President of America?",  
+-     "email": "[\[email protected\]](/cdn-cgi/l/email-protection)",  
+-     "response": "The current president of the United States is Joe Biden.",  
+-     "chatId": "52ded9ebd9ac912c8433b699455eb655",  
+-     "userId": "6682632b88c6b314ce887716",  
+-     "isActive": True,  
+-     "isDeleted": False,  
+-     "createdAt": datetime(2024, 8, 24, 7, 51, 17, 503000),  
+-     "updatedAt": datetime(2024, 8, 24, 7, 51, 17, 503000)  
+- }  
+- \# Insert the document into the collection  
+- result = collection.insert\_one(document)  
+- > 
+- > 
+- from pymongo import MongoClient  
+- from datetime import datetime  
+- from bson.objectid import ObjectId  
+- \# Connect to MongoDB (modify the URI to match your setup)  
+- client = MongoClient("mongodb://localhost:27017/")  
+- db = client\["your\_database\_name"\] # The name of your database  
+- collection = db\["my\_ai\_application"\] # The name of the collection  
+- \# Sample document to be inserted  
+- document = {  
+-     "\_id": ObjectId("66c990f566416e871fdd0b43"),  # you can omit this to auto-generate  
+-     "question": "Who is the President of America?",  
+-     "email": "[\[email protected\]](/cdn-cgi/l/email-protection)",  
+-     "response": "The current president of the United States is Joe Biden.",  
+-     "chatId": "52ded9ebd9ac912c8433b699455eb655",  
+-     "userId": "6682632b88c6b314ce887716",  
+-     "isActive": True,  
+-     "isDeleted": False,  
+-     "createdAt": datetime(2024, 8, 24, 7, 51, 17, 503000),  
+-     "updatedAt": datetime(2024, 8, 24, 7, 51, 17, 503000)  
+- }  
+- \# Insert the document into the collection  
+- result = collection.insert\_one(document)  
+- > 
+- 下面我们将创建一个名为 的系统提示符`new_question_modifier`，然后在我们将要定义的函数中使用该系统提示符。  
+- from typing import List  
+- client = MongoClient("mongodb://localhost:27017/")  
+- db = client.your\_database\_name  
+- collection = db.my\_ai\_application  
+- \# no need to initialize this connection if you had already done it  
+- def get\_last\_three\_questions(email: str, chat\_id: str) -> List\[str\]:  
+-     """  
+-     Retrieves the last three questions asked by a user in a specific chat session.  
+-     Args:  
+-         email (str): The user's email address used to filter results.  
+-         chat\_id (str): The unique identifier for the chat session.  
+-     Returns:  
+-         List\[str\]: A list containing the last three questions asked by the user,  
+-                    ordered from most recent to oldest.  
+-     """  
+-     query = {"email": email, "chatId": chat\_id}  
+-     results = collection.find(query).sort("createdAt", -1).limit(3)  
+-     questions = \[result\["question"\] for result in results\]  
+-     return questions  
+- \# Call the function  
+- > 独立问题是指 LLM 无需事先了解过去的对话即可理解的问题。  
+- > 
+- > 
+- > 
+- > 
+- > 
+- > 
+- > 
+- > 
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDjxbiaUfMmA5g3FGHBOxw9tvd5Bjrs8ehbFzdZV9R6ctURia9pF0bpoWRWPyCDq74t20peS9R9fYQ/0?wx_fmt=jpeg)
+- 3rdSon 3rdSon [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDjxbiaUfMmA5g3FGHBOxw9YVz52CRmPTz6ibgpHrzSY7G95Qf7YNoQMATjFDNus9cm0pF2QW3jibCg/640?wx_fmt=png&from=appmsg)
+- > 
+- > 
+- > 
+- > 
+- openai  
+- python-dotenv   
+- langchain-openai  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDjxbiaUfMmA5g3FGHBOxw9u8UHcD4ttaf3ndoaoicKlKpNClsTDSF0R4jVRpnUGfsgaC4oeJB6tSA/640?wx_fmt=png&from=appmsg)
+- > 
+- > 
+- > 3\. 使用 LLM 检查当前问题是否与前一个问题相关的函数。如果相关，它将使用当前问题和之前的问题创建一个新的独立问题。这个问题现在将被嵌入并发送到矢量数据库或 AI 代理，具体取决于您正在构建的内容。  
+- from pymongo import MongoClient  
+- from datetime import datetime  
+- from bson.objectid import ObjectId  
+- \# Connect to MongoDB (modify the URI to match your setup)  
+- client = MongoClient("mongodb://localhost:27017/")  
+- db = client\["your\_database\_name"\] # The name of your database  
+- collection = db\["my\_ai\_application"\] # The name of the collection  
+- \# Sample document to be inserted  
+- document = {  
+-     "\_id": ObjectId("66c990f566416e871fdd0b43"),  # you can omit this to auto-generate  
+-     "question": "Who is the President of America?",  
+-     "email": "[\[email protected\]](/cdn-cgi/l/email-protection)",  
+-     "response": "The current president of the United States is Joe Biden.",  
+-     "chatId": "52ded9ebd9ac912c8433b699455eb655",  
+-     "userId": "6682632b88c6b314ce887716",  
+-     "isActive": True,  
+-     "isDeleted": False,  
+-     "createdAt": datetime(2024, 8, 24, 7, 51, 17, 503000),  
+-     "updatedAt": datetime(2024, 8, 24, 7, 51, 17, 503000)  
+- }  
+- \# Insert the document into the collection  
+- result = collection.insert\_one(document)  
+- > 
+- > 
+- from pymongo import MongoClient  
+- from datetime import datetime  
+- from bson.objectid import ObjectId  
+- \# Connect to MongoDB (modify the URI to match your setup)  
+- client = MongoClient("mongodb://localhost:27017/")  
+- db = client\["your\_database\_name"\] # The name of your database  
+- collection = db\["my\_ai\_application"\] # The name of the collection  
+- \# Sample document to be inserted  
+- document = {  
+-     "\_id": ObjectId("66c990f566416e871fdd0b43"),  # you can omit this to auto-generate  
+-     "question": "Who is the President of America?",  
+-     "email": "[\[email protected\]](/cdn-cgi/l/email-protection)",  
+-     "response": "The current president of the United States is Joe Biden.",  
+-     "chatId": "52ded9ebd9ac912c8433b699455eb655",  
+-     "userId": "6682632b88c6b314ce887716",  
+-     "isActive": True,  
+-     "isDeleted": False,  
+-     "createdAt": datetime(2024, 8, 24, 7, 51, 17, 503000),  
+-     "updatedAt": datetime(2024, 8, 24, 7, 51, 17, 503000)  
+- }  
+- \# Insert the document into the collection  
+- result = collection.insert\_one(document)  
+- > 
+- 下面我们将创建一个名为 的系统提示符`new_question_modifier`，然后在我们将要定义的函数中使用该系统提示符。  
+- from typing import List  
+- client = MongoClient("mongodb://localhost:27017/")  
+- db = client.your\_database\_name  
+- collection = db.my\_ai\_application  
+- \# no need to initialize this connection if you had already done it  
+- def get\_last\_three\_questions(email: str, chat\_id: str) -> List\[str\]:  
+-     """  
+-     Retrieves the last three questions asked by a user in a specific chat session.  
+-     Args:  
+-         email (str): The user's email address used to filter results.  
+-         chat\_id (str): The unique identifier for the chat session.  
+-     Returns:  
+-         List\[str\]: A list containing the last three questions asked by the user,  
+-                    ordered from most recent to oldest.  
+-     """  
+-     query = {"email": email, "chatId": chat\_id}  
+-     results = collection.find(query).sort("createdAt", -1).limit(3)  
+-     questions = \[result\["question"\] for result in results\]  
+-     return questions  
+- \# Call the function  
+- > 独立问题是指 LLM 无需事先了解过去的对话即可理解的问题。  
+- > 
+- > 
+- > 
+- > 
+- > 
+- > 
+- > 
+- > 

@@ -1,0 +1,1635 @@
+{
+  "status": "ok",
+  "doc_id": "c4a93d52982e",
+  "doc_id_v2": "3c31c466d42532125d08",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "c4a93d52982ec9d3f379016d239a06c3fec18089a770a2c0e4b925b83692251e",
+  "source_path_canonical": "documents/研报/ah股/中国锂行业2026年展望-china lithium/中国锂行业2026年展望-china lithium.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国锂行业2026年展望-China lithium",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国锂行业2026年展望-China lithium/中国锂行业2026年展望-China lithium.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国锂行业2026年展望-China lithium/中国锂行业2026年展望-China lithium+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国锂行业2026年展望-China lithium/中国锂行业2026年展望-China lithium+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "China lithium: 2026F outlook",
+  "subtitle": "Incremental ESS demand driving global lithium demand growth",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "9 January 2026",
+  "publish_date_iso": "2026-01-09T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1767916800,
+  "ingest_time": 1776855921,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 16,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 124,
+      "header": 34,
+      "footer": 1,
+      "image": 18,
+      "page_number": 15,
+      "table": 4,
+      "list": 2
+    },
+    "table_count": 4,
+    "image_count": 18,
+    "text_count": 124,
+    "list_count": 2
+  },
+  "tickers": [
+    "ESS",
+    "MAR"
+  ],
+  "primary_ticker": "ESS",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "yield",
+    "capacity",
+    "shortage",
+    "performance",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_004_b8298f4f",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "ESS",
+      "object": "supply",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Supply-demand likely to be in tight balance in 2026F;",
+      "evidence_span": {
+        "start": 62,
+        "end": 115
+      },
+      "section_path": "2026F outlook",
+      "section_heading": "2026F outlook",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.0625,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Supply-demand likely to be in tight balance in 2026F",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7409,
+        "calibrated": 0.7312,
+        "final": 0.7312
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_87c125bc",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "ESS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "limited impact on ESS demand yet",
+      "evidence_span": {
+        "start": 115,
+        "end": 149
+      },
+      "section_path": "2026F outlook",
+      "section_heading": "2026F outlook",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "ess"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_007_2a5fba34",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ESS",
+      "object": "pe",
+      "value": "$21",
+      "numeric_value": 21.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We expect global lithium demand to record a CAGR of $21\\%$ over 2026-27F, mainly fueled by a $35\\%$ ESS-related demand CAGR. We see incremental ESS battery demand leading to: (1) improved IRRs for independent projects in China given supportive policies;",
+      "evidence_span": {
+        "start": 213,
+        "end": 466
+      },
+      "section_path": "Incremental ESS demand driving global lithium demand growth",
+      "section_heading": "Incremental ESS demand driving global lithium demand growth",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "ess"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "We expect global lithium demand to record a CAGR of $21\\%$ over 2026-27F, mainly fueled by a $35\\%$ ESS-related demand CAGR. We see incremental ESS battery demand leading to: (1) improved IRRs for ind",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7804,
+        "calibrated": 0.7692,
+        "final": 0.7692
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_ab32858e",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ESS",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "and (2) higher ESS demand in the US as a result of power shortage accelerated by fast-growing AI data center installations. For EV-related lithium usage, we forecast an $18\\%$ demand CAGR over 2026-27F on larger battery size per vehicle and continued penetration of electric heavy-duty trucks offsetting the weakness in",
+      "evidence_span": {
+        "start": 466,
+        "end": 786
+      },
+      "section_path": "Incremental ESS demand driving global lithium demand growth",
+      "section_heading": "Incremental ESS demand driving global lithium demand growth",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "ess",
+        "fast"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1113,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "and (2) higher ESS demand in the US as a result of power shortage accelerated by fast-growing AI data center installations. For EV-related lithium usage, we forecast an $18\\%$ demand CAGR over 2026-27",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7804,
+        "calibrated": 0.7692,
+        "final": 0.7692
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_419fa5c5",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "ESS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "passenger EV sales in China.",
+      "evidence_span": {
+        "start": 786,
+        "end": 816
+      },
+      "section_path": "Incremental ESS demand driving global lithium demand growth",
+      "section_heading": "Incremental ESS demand driving global lithium demand growth",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_011_58ee63e7",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "KEY",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We expect incremental lithium supplies in 2026F to be contributed by a ramp-up of key projects (e.g. Greenbushes CGP3 in Australia, Goulamina in Mali, etc) and a few pipeline projects scheduled to commission this year, such as the Manono Northeast project in DRC. We see swing factors in the form of: (1) mining permit r",
+      "evidence_span": {
+        "start": 880,
+        "end": 1200
+      },
+      "section_path": "Narrowing supply surplus on slower lithium supply expansion",
+      "section_heading": "Narrowing supply surplus on slower lithium supply expansion",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "key"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "KEY",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_66979dc5",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "ESS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "egulation and environment protection requirement in Jiangxi Province, which may impact the output of China lepidolite production;",
+      "evidence_span": {
+        "start": 1200,
+        "end": 1329
+      },
+      "section_path": "Narrowing supply surplus on slower lithium supply expansion",
+      "section_heading": "Narrowing supply surplus on slower lithium supply expansion",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "NODE_TRANSITION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "environment protection requirement in Jiangxi Province, which may impact the output of China lepidolite production",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.487,
+        "calibrated": 0.4875,
+        "final": 0.4875
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_013_103c3ab4",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "ESS",
+      "object": "forecast",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "and (2) resumption progress of previously suspended mines (i.e. Australia and Africa). We estimate global lithium capacity to grow by $17\\% / 10\\%$ in 2026/27F, leading to a narrowing supply surplus of 218/60kt LCE (lithium carbonate equivalent). We expect global lithium supply-demand to become tightly balanced in 202",
+      "evidence_span": {
+        "start": 1329,
+        "end": 1649
+      },
+      "section_path": "Narrowing supply surplus on slower lithium supply expansion",
+      "section_heading": "Narrowing supply surplus on slower lithium supply expansion",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.0345,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Africa). We estimate global lithium capacity to grow by $17\\% / 10\\%$ in 2026/27F, leading to a narrowing supply surplus of 218/60kt LCE (lithium carbonate equivalent). We expect global lithium supply",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8296,
+        "calibrated": 0.8164,
+        "final": 0.8164
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_0ce78af2",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "ESS",
+      "object": "scenario",
+      "value": "180",
+      "numeric_value": 180.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "With continued improvement in the global lithium supply-demand situation, we raise our price forecasts for lithium carbonate to CNY180k and CNY200k per tonne (annual average basis) for 2026F and 2027F, respectively. We see potential upside to our base-case scenario in the event of any further supply shock with negative",
+      "evidence_span": {
+        "start": 1737,
+        "end": 2057
+      },
+      "section_path": "Price outlook: CNY180k/200k per tonne LCE for 2026/27F as base-case scenario",
+      "section_heading": "Price outlook: CNY180k/200k per tonne LCE for 2026/27F as base-case scenario",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "With continued improvement in the global lithium supply-demand situation, we raise our price forecasts for lithium carbonate to CNY180k",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7967,
+        "calibrated": 0.7848,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_context_resolved"
+      }
+    },
+    {
+      "fact_id": "fact_016_089adb79",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "ESS",
+      "object": "forecast",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "impact on global lithium output, such as any unexpected delay in key projects, and new restrictive policies in key producing countries. On the other hand, we see downside risks to our price forecasts from lower-than-expected EV or ESS demand.",
+      "evidence_span": {
+        "start": 2057,
+        "end": 2301
+      },
+      "section_path": "Price outlook: CNY180k/200k per tonne LCE for 2026/27F as base-case scenario",
+      "section_heading": "Price outlook: CNY180k/200k per tonne LCE for 2026/27F as base-case scenario",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "ess",
+        "key"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6694,
+        "calibrated": 0.6626,
+        "final": 0.6626
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_179ffad3",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ESS",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "One of the key concerns about lithium price rally is the potential negative impact on downstream ESS demand, which we recognize as the key growth driver for lithium consumption in 2026-27F. According to our sensitivity analysis, for domestic independent ESS projects in China, every CNY10k/tonne increase in the price of",
+      "evidence_span": {
+        "start": 2374,
+        "end": 2694
+      },
+      "section_path": "Sensitivity analysis: ESS demand is less sensitive to lithium prices",
+      "section_heading": "Sensitivity analysis: ESS demand is less sensitive to lithium prices",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "ess",
+        "key"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7804,
+        "calibrated": 0.7692,
+        "final": 0.7692
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_52730ebd",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ESS",
+      "object": "observed_metric",
+      "value": "0.2",
+      "numeric_value": 0.2,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "lithium carbonate leads to an approximately 0.2pp decline in IRRs. Assuming current subsidy policies sustain, most of the ESS projects in China should be able to maintain a favourable IRR level of over $6\\%$ with lithium carbonate price of CNY200k/tonne, in our view. Overseas ESS projects are less sensitive to battery",
+      "evidence_span": {
+        "start": 2694,
+        "end": 3014
+      },
+      "section_path": "Sensitivity analysis: ESS demand is less sensitive to lithium prices",
+      "section_heading": "Sensitivity analysis: ESS demand is less sensitive to lithium prices",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are",
+        "ess"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "lithium carbonate leads to an approximately 0.2pp decline in IRRs. Assuming current subsidy policies sustain, most of the ESS projects in China should be able to maintain a favourable IRR level of ove",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_6e0c0255",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "ESS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "cell costs, in our view.",
+      "evidence_span": {
+        "start": 3014,
+        "end": 3040
+      },
+      "section_path": "Sensitivity analysis: ESS demand is less sensitive to lithium prices",
+      "section_heading": "Sensitivity analysis: ESS demand is less sensitive to lithium prices",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_022_106bf5e9",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "COST",
+      "object": "rating_recommendation",
+      "value": "002",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We believe the rising lithium price should benefit the upstream lithium miners the most, especially producers with cost advantages. We expect the major Chinese lithium refiners such as Ganfeng Lithium (002460 CH, Neutral) and Tianqi Lithium (002466 CH, Neutral) to benefit from improving refinery margins and growing sel",
+      "evidence_span": {
+        "start": 3075,
+        "end": 3395
+      },
+      "section_path": "Impact on battery supply chain",
+      "section_heading": "Impact on battery supply chain",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7409,
+        "calibrated": 0.7312,
+        "final": 0.7312
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_2634b33e",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "ESS",
+      "object": "rating_recommendation",
+      "value": "300",
+      "numeric_value": 300.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "f-sufficiency rate. We believe the mid-stream cathode makers will pass through most of the cost inflation to battery cell makers, and leading battery players such as CATL (300750 CH, Buy) appear relatively well positioned to raise battery ASPs to mitigate the impact on their margin profiles.",
+      "evidence_span": {
+        "start": 3395,
+        "end": 3688
+      },
+      "section_path": "Impact on battery supply chain",
+      "section_heading": "Impact on battery supply chain",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "cost",
+        "well"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1388,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "f-sufficiency rate. We believe the mid-stream cathode makers will pass through most of the cost inflation to battery cell makers,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7409,
+        "calibrated": 0.7312,
+        "final": 0.7312
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_50a489e2",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ESS",
+      "object": "pe",
+      "value": "$33",
+      "numeric_value": 33.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "According to SNE Research, global EV battery usage grew $33\\%$ y-y to 1046GWh in 11M25 (link). We believe China was the major contributor to the EV battery demand growth in 2025, with $37\\%$ y-y growth in EV battery usage in 11M25, while demand from non-China markets grew $26\\%$ y-y over the same period. We expect EV s",
+      "evidence_span": {
+        "start": 3796,
+        "end": 4116
+      },
+      "section_path": "Demand growth driven by ESS",
+      "section_heading": "Demand growth driven by ESS",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7804,
+        "calibrated": 0.7692,
+        "final": 0.7692
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_c87f2b84",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ESS",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ales growth to moderate in 2026F, as a result of relatively less policy support in some regions, e.g. the phaseout of EV purchase tax exemption in China and 30D tax credit in the US. On the other hand, we believe battery demand may outgrow EV sales in 2026F, owing to: (1) higher unit battery size per vehicle, e.g. Chin",
+      "evidence_span": {
+        "start": 4116,
+        "end": 4436
+      },
+      "section_path": "Demand growth driven by ESS",
+      "section_heading": "Demand growth driven by ESS",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "ales growth to moderate in 2026F, as a result of relatively less policy support in some regions, e.g. the phaseout of EV purchase tax exemption in China",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_62f6d002",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "ESS",
+      "object": "comparative",
+      "value": "$100",
+      "numeric_value": 100.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "a requires plug-in hybrid electric vehicles (PHEVs) to have minimum driving range of $100\\mathrm{km}$ (vs 42km previously), in order to remain eligible for the $50\\%$ purchase tax exemption in 2026-27;",
+      "evidence_span": {
+        "start": 4436,
+        "end": 4637
+      },
+      "section_path": "Demand growth driven by ESS",
+      "section_heading": "Demand growth driven by ESS",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "a requires plug-in hybrid electric vehicles (PHEVs) to have minimum driving range of $100\\mathrm{km}$ (vs 42km previously), in order to remain eligible for the $50\\%$ purchase tax exemption in 2026-27",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7632,
+        "calibrated": 0.7527,
+        "final": 0.7527
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_545d45a1",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ESS",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "(2) the strong electrification trend in the commercial vehicle sector, such as penetration into the heavy-duty truck (HDT) segment, which may help mitigate the drag from passenger vehicles. According to the China Automotive Battery Innovation Alliance (CABIA), average battery usage per vehicle for new energy vehicles",
+      "evidence_span": {
+        "start": 4637,
+        "end": 4957
+      },
+      "section_path": "Demand growth driven by ESS",
+      "section_heading": "Demand growth driven by ESS",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "ASP_TREND",
+        "best_score": 0.0286,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "(2) the strong electrification trend in the commercial vehicle sector, such as penetration into the heavy-duty truck (HDT) segment, which may help mitigate the drag from passenger vehicles. According ",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_d755f533",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ESS",
+      "object": "pe",
+      "value": "$19",
+      "numeric_value": 19.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "(NEVs) in China grew $19\\%$ y-y to $55.2\\mathrm{kWh}$ in 2025, with monthly usage reaching $69.1\\mathrm{kWh}$ in Dec-2025. Battery usage for commercial NEVs (i.e. bus, truck, specialized vehicle) was $\\sim 200\\mathrm{kWh}$ per vehicle in 2025, which is 3-4x the usage by passenger NEVs. According to CV World, cumulative",
+      "evidence_span": {
+        "start": 4957,
+        "end": 5277
+      },
+      "section_path": "Demand growth driven by ESS",
+      "section_heading": "Demand growth driven by ESS",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-09T00:00:00+00:00",
+        "observation_time": 1767916800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7804,
+        "calibrated": 0.7692,
+        "final": 0.7692
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_002",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "EQUITY: ALTERNATIVE ENERGY",
+      "evidence_span": {
+        "start": 17,
+        "end": 44
+      },
+      "section_path": "China lithium",
+      "section_heading": "China lithium",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_025",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Global EV Batteries & Materials",
+      "evidence_span": {
+        "start": 3710,
+        "end": 3742
+      },
+      "section_path": "Research Analysts",
+      "section_heading": "Research Analysts",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "SUPPLY_CHAIN_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 4,
+      "VALUATION_FACT": 8,
+      "FORECAST_FACT": 2,
+      "RISK_SCENARIO_FACT": 1,
+      "OBSERVED_METRIC_FACT": 1,
+      "RATING_RECOMMENDATION_FACT": 2,
+      "COMPARATIVE_FACT": 1
+    },
+    "avg_fact_confidence": 0.6798,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 15,
+    "low_confidence_count": 5,
+    "observation_count": 2,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 5,
+    "fact_candidate_count": 291,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 1,
+    "shadow_scored_observation_count": 2,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 5,
+      "RATE_PATH": 2,
+      "SUPPLY_CHAIN_CONSTRAINT": 1,
+      "NODE_TRANSITION": 1,
+      "CAPACITY_BOTTLENECK": 1,
+      "ASP_TREND": 1
+    },
+    "section_index_count": 10,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 10,
+      "pattern_counts": {
+        "phone": 5,
+        "analyst_identity": 4,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 1,
+        "email": 1,
+        "disclaimer": 2,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 2
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China lithium: 2026F outlook",
+    "subtitle": "Incremental ESS demand driving global lithium demand growth",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-01-09T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1767916800,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

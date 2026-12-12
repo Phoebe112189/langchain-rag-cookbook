@@ -1,0 +1,109 @@
+# 删除报告：AI现状深度洞察_基于100万亿Token的实证研究（a16z报告）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/AI现状深度洞察_基于100万亿Token的实证研究（a16z报告）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__AI___100_Token_a16z__0ad0cfed.md
+
+## 统计
+- 原始行数: 938
+- 正则后行数: 886
+- 最终行数: 886
+- 正则删除行数(估算): 45
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 45
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxwTFibk5ic1Xg77Gx4VqGG0ibxRXlF1l7tgmkyHyicwaapdx3jXuW1jpFmw/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx5OtJMQIx28ox2qa5jqDSicicauYOjAzIAib4iaU5HsIuOfl84uVRs13Shg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxE9E8KGZcHAd0sU8lC43gDfrjE8tN7hRejHalJFYiaCicM2bTEz1A53Eg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxgcv7pUE5NicdGPynmYmYyGhszAY17VMVbloKsePqSial9I6rL0uvRQvQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx3lsqYIrT9CqPiaLoLP01RicNPKwvlZDxrwGLMgZMWKDxbfxZ8mdgRiaMg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx1ZRicy1VpLCg17ItMmia0rib9XjMcBnLED87TuW6lCpvCegl03yDcchHg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxJFEZs6vhKMaBRsibXAKIfzmIYOPwktHV7fHV75WiaAKMia1160pghuW2g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxwaJiaTq4quvOlLNBvfujFtic70kMXy3wgvJ0aiavHfTOWwsibYuKlb7sfg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx2IoDd8NXuZriaw9agDZQRg7ULnsYcPABic6OyraAoyYpJ3HcmLFew5Ng/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxtJrlZlxUFCUS38UhlqDO664w9bVot5Bt8COTiayReVtWD8icoEGOicL4w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxBhC31INfWd9suIZlU6sjniaz1ZdoI4MJXWpLib0lJ0syB097ib0Dv5a2g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxSBVtKNFic7XagANcMe7HJAvkatNyk38HdMBtIOksb0OoyaseQ2CxIsg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx7ibS3Vs1vjFE5khzTibY3eqQJJkc3Jdn6IynyHeVOf7IoPKiazscunyEw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxdkskDI1Vw1EhVe69yicD6fAIiaW61YtBNjGO1QvHIAsq3Uxgoqc80F8g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx2519Tibo6UjrxVKJRDSBjkH9TyVTW5BSdGjaiaw9DRtbr87a8bNuRF1g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxrqSiahm7x1Rn2uGo0Xyl6IPAm16KLicyDouAjaEL743RibRCp8XZRqvBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx5pHT0xhFwErLEQVlH8h2d8tuMdsB5iakh3BFZj4sNFPgfufTb7QPrdg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxbDLfTpCicfX2U6oMmMTXIgyo8iaNEuGLRJ9vlNW2n0SLwo7Rn4aQ0tcg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx7Xvic0HibvYRktic0RahxcFsklcpqaXQXU8NCMMNrYzAf8R7oiabIia74FQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxJ7WZ1JnZJB5Vc7tDyia4ZicAtTJX5E9SDSrHfb5s4nrTGgcaY1T3DlnA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxMJkNIicibBwqCjOWicWePRdXsgl5GnAlSFSGUWlicF8MMKOhCJFB0Ll3Hw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx8tSRWmF74oup6QspMQ4UERvTtOGm9ILJJjQBb9hoYv7zvSVGBncUKw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxNARHAKiaRw2GVKhhkGGee4AA93r3eONKicZAVEApU0DorkLfTI98nqmg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxBEueDibrIGnykoK4weZTkGh0cGNAp1cgvIjLuhQ3FSnF3htQIpcBYtQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxuPdZtCPIpibC6k9bndPONjHwU0Ojq3jfZ4g3BhGRdMu8gD9cBibLYz2A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxbZeCLYibrQlzG2dExy2pAhkeTcLjoGiaYmBf2nKb8w3DKNQMbH3THoXg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxm5HvwNoW8tOrVNaGCVlvYbSQMf54LWXA7HGFibGaKBElzfRDm9HRAFg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxyzZXEFN7VRcFLpUOMLWqKzsWbRdb4MczrtP5E0FfGqtVjOuibib7xBlQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxVSQcrgppdea9JibMcPAysiaxkEKyw2vmttJzHsWNCIILMXUv3j0Qq40w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxmiaIicvx9S7cdQeE2bFxjg8aEWciaTPiaNCtpBOj7wzkDKUpabRshmOVCw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxO605ozQDGUqTFI51Gz30U5AIibAYYTtZeibBFaibDJTJEUEA9jq6e8hQw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxpbzgiaYAtLQYEGvxAuCubB8owgF4GySicbZJLKXMFsO2de91NmYCY6QA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx8kor9ricGbUw67T7HWjfJf2licmiaMakT83vR5G8wk1rnLMOMTnoJ3D1g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx1ccYjEbP47Zrsia21icJ2CXZ18Ha2r2H7XM2cGDzia5wRTmWcVJU0UNew/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxha50nWMx8oz4m4KQ4ofEwdxNOrO9z9sP43B6zI2T0SXnYHAQTJIVbQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxofoW5a1PxfSm6sBnomQiaibymaxUvicmicwgyycic2tzb9Gia2IMdVtY0iaMg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxZx35c2kh2TSwxzm8GgHoItsSBPnll06NMOde39urc73P4aPVGSBngQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxQd2qTejPUUZq7OT7PQlic3kbwLaMDkCYeh2ZibxiaAicfI5Z1iaeeYlULaA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxGNfTzFWIgBuPN5dNrPQoibgiaaD57BzdibDDobFy0B2licwa9Prr3VlZcw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxPXu6KZQTgkrnfibCLzQR9g0MoIUndQX2sCt8dibZtViadNoxyyerfvfaA/640?wx_fmt=png&from=appmsg)
+- 优质领导者，如 Anthropic 的Claude 3.7 Sonnet和Claude Sonnet 4，命令约 2 美元每1M Token成本并仍达到高使用量，表明用户愿意为优越的推理和可靠性规模支付。高效巨人，像 Google 的 Gemini 2.0 Flash和DeepSeek V3 0324，将强性能与低于 0.40 美元每 1MToken价格配对并实现类似使用水平，使其成为高量或长上下文工作负载的有吸引力的默认选项。长尾模型，包括 Qwen 2 7B Instruct和IBM Granite 4.0 Micro，以几美分每 1MToken定价，却坐落于约 10^2.9 的总使用量，反映了来自较弱性能、有限可见性或较少集成的约束。最后，优质专家，如 OpenAI 的 GPT-4和GPT-5 Pro，占据高成本、低使用象限：约 35 美元每 1MToken和使用量近 10^3.4，它们节约用于细分、高风险工作负载，其中输出质量远重于边际Token成本。
+- 数据显示LLM生态结构多元。没有单一模型或提供商主导；相反，用户沿多轴选择系统，如能力、延迟、价格和信任，取决于上下文。这种异构性并非瞬时阶段，而是市场的基本属性。它促进快速迭代并减少对任何单一模型或堆栈的系统依赖。
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=3)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxwTFibk5ic1Xg77Gx4VqGG0ibxRXlF1l7tgmkyHyicwaapdx3jXuW1jpFmw/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx5OtJMQIx28ox2qa5jqDSicicauYOjAzIAib4iaU5HsIuOfl84uVRs13Shg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxE9E8KGZcHAd0sU8lC43gDfrjE8tN7hRejHalJFYiaCicM2bTEz1A53Eg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxgcv7pUE5NicdGPynmYmYyGhszAY17VMVbloKsePqSial9I6rL0uvRQvQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx3lsqYIrT9CqPiaLoLP01RicNPKwvlZDxrwGLMgZMWKDxbfxZ8mdgRiaMg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx1ZRicy1VpLCg17ItMmia0rib9XjMcBnLED87TuW6lCpvCegl03yDcchHg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxJFEZs6vhKMaBRsibXAKIfzmIYOPwktHV7fHV75WiaAKMia1160pghuW2g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxwaJiaTq4quvOlLNBvfujFtic70kMXy3wgvJ0aiavHfTOWwsibYuKlb7sfg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx2IoDd8NXuZriaw9agDZQRg7ULnsYcPABic6OyraAoyYpJ3HcmLFew5Ng/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxtJrlZlxUFCUS38UhlqDO664w9bVot5Bt8COTiayReVtWD8icoEGOicL4w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxBhC31INfWd9suIZlU6sjniaz1ZdoI4MJXWpLib0lJ0syB097ib0Dv5a2g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxSBVtKNFic7XagANcMe7HJAvkatNyk38HdMBtIOksb0OoyaseQ2CxIsg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx7ibS3Vs1vjFE5khzTibY3eqQJJkc3Jdn6IynyHeVOf7IoPKiazscunyEw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxdkskDI1Vw1EhVe69yicD6fAIiaW61YtBNjGO1QvHIAsq3Uxgoqc80F8g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx2519Tibo6UjrxVKJRDSBjkH9TyVTW5BSdGjaiaw9DRtbr87a8bNuRF1g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxrqSiahm7x1Rn2uGo0Xyl6IPAm16KLicyDouAjaEL743RibRCp8XZRqvBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx5pHT0xhFwErLEQVlH8h2d8tuMdsB5iakh3BFZj4sNFPgfufTb7QPrdg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxbDLfTpCicfX2U6oMmMTXIgyo8iaNEuGLRJ9vlNW2n0SLwo7Rn4aQ0tcg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx7Xvic0HibvYRktic0RahxcFsklcpqaXQXU8NCMMNrYzAf8R7oiabIia74FQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxJ7WZ1JnZJB5Vc7tDyia4ZicAtTJX5E9SDSrHfb5s4nrTGgcaY1T3DlnA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxMJkNIicibBwqCjOWicWePRdXsgl5GnAlSFSGUWlicF8MMKOhCJFB0Ll3Hw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx8tSRWmF74oup6QspMQ4UERvTtOGm9ILJJjQBb9hoYv7zvSVGBncUKw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxNARHAKiaRw2GVKhhkGGee4AA93r3eONKicZAVEApU0DorkLfTI98nqmg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxBEueDibrIGnykoK4weZTkGh0cGNAp1cgvIjLuhQ3FSnF3htQIpcBYtQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxuPdZtCPIpibC6k9bndPONjHwU0Ojq3jfZ4g3BhGRdMu8gD9cBibLYz2A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxbZeCLYibrQlzG2dExy2pAhkeTcLjoGiaYmBf2nKb8w3DKNQMbH3THoXg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxm5HvwNoW8tOrVNaGCVlvYbSQMf54LWXA7HGFibGaKBElzfRDm9HRAFg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxyzZXEFN7VRcFLpUOMLWqKzsWbRdb4MczrtP5E0FfGqtVjOuibib7xBlQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxVSQcrgppdea9JibMcPAysiaxkEKyw2vmttJzHsWNCIILMXUv3j0Qq40w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxmiaIicvx9S7cdQeE2bFxjg8aEWciaTPiaNCtpBOj7wzkDKUpabRshmOVCw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxO605ozQDGUqTFI51Gz30U5AIibAYYTtZeibBFaibDJTJEUEA9jq6e8hQw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxpbzgiaYAtLQYEGvxAuCubB8owgF4GySicbZJLKXMFsO2de91NmYCY6QA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx8kor9ricGbUw67T7HWjfJf2licmiaMakT83vR5G8wk1rnLMOMTnoJ3D1g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrx1ccYjEbP47Zrsia21icJ2CXZ18Ha2r2H7XM2cGDzia5wRTmWcVJU0UNew/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxha50nWMx8oz4m4KQ4ofEwdxNOrO9z9sP43B6zI2T0SXnYHAQTJIVbQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxofoW5a1PxfSm6sBnomQiaibymaxUvicmicwgyycic2tzb9Gia2IMdVtY0iaMg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxZx35c2kh2TSwxzm8GgHoItsSBPnll06NMOde39urc73P4aPVGSBngQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxQd2qTejPUUZq7OT7PQlic3kbwLaMDkCYeh2ZibxiaAicfI5Z1iaeeYlULaA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxGNfTzFWIgBuPN5dNrPQoibgiaaD57BzdibDDobFy0B2licwa9Prr3VlZcw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picQm7ibPRrtN61uzLj6ACPrxPXu6KZQTgkrnfibCLzQR9g0MoIUndQX2sCt8dibZtViadNoxyyerfvfaA/640?wx_fmt=png&from=appmsg)
+- 优质领导者，如 Anthropic 的Claude 3.7 Sonnet和Claude Sonnet 4，命令约 2 美元每1M Token成本并仍达到高使用量，表明用户愿意为优越的推理和可靠性规模支付。高效巨人，像 Google 的 Gemini 2.0 Flash和DeepSeek V3 0324，将强性能与低于 0.40 美元每 1MToken价格配对并实现类似使用水平，使其成为高量或长上下文工作负载的有吸引力的默认选项。长尾模型，包括 Qwen 2 7B Instruct和IBM Granite 4.0 Micro，以几美分每 1MToken定价，却坐落于约 10^2.9 的总使用量，反映了来自较弱性能、有限可见性或较少集成的约束。最后，优质专家，如 OpenAI 的 GPT-4和GPT-5 Pro，占据高成本、低使用象限：约 35 美元每 1MToken和使用量近 10^3.4，它们节约用于细分、高风险工作负载，其中输出质量远重于边际Token成本。
+- 数据显示LLM生态结构多元。没有单一模型或提供商主导；相反，用户沿多轴选择系统，如能力、延迟、价格和信任，取决于上下文。这种异构性并非瞬时阶段，而是市场的基本属性。它促进快速迭代并减少对任何单一模型或堆栈的系统依赖。
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=3)

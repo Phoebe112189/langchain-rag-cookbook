@@ -1,0 +1,1711 @@
+{
+  "status": "ok",
+  "doc_id": "cda1ba8c92f9",
+  "doc_id_v2": "58cbf4f9fd0998c90631",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "cda1ba8c92f9d04c85faba2c69712b9befd0a98d607b9870763a574b7be8429c",
+  "source_path_canonical": "documents/研报/ah股/中国宏观:中国能否抵御油价冲击?-china musings-can china withstand the oil shock/中国宏观:中国能否抵御油价冲击?-china musings-can china withstand the oil shock.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国宏观：中国能否抵御油价冲击？-China Musings-Can China Withstand the Oil Shock",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国宏观：中国能否抵御油价冲击？-China Musings-Can China Withstand the Oil Shock/中国宏观：中国能否抵御油价冲击？-China Musings-Can China Withstand the Oil Shock.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国宏观：中国能否抵御油价冲击？-China Musings-Can China Withstand the Oil Shock/中国宏观：中国能否抵御油价冲击？-China Musings-Can China Withstand the Oil Shock+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国宏观：中国能否抵御油价冲击？-China Musings-Can China Withstand the Oil Shock/中国宏观：中国能否抵御油价冲击？-China Musings-Can China Withstand the Oil Shock+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "China Musings | Asia Pacific: Can China Withstand the Oil Shock?",
+  "subtitle": "Key Takeaways",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "April 6, 2026 07:58 PM GMT",
+  "publish_date_iso": "2026-04-06T19:58:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1775505480,
+  "ingest_time": 1776855816,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 5,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 59,
+      "list": 2,
+      "image": 5,
+      "header": 17,
+      "page_number": 4,
+      "footer": 2
+    },
+    "table_count": 0,
+    "image_count": 5,
+    "text_count": 59,
+    "list_count": 2
+  },
+  "tickers": [
+    "MS",
+    "UPS"
+  ],
+  "primary_ticker": "UPS",
+  "causal_signals": [
+    "cost",
+    "tco",
+    "capacity",
+    "shortage",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_1cff8ac6",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "UPS",
+      "object": "supply",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We cut 2026e GDP growth just 10bps if oil averages US $110/bbl in 2Q then recedes, given China's energy fungibility and policy flexibility. In a risk case, oil reaching US$ 150-180/bbl through 2Q could slow growth to $4.2\\%$ this year. Geopolitics may entrench supply-centric policy, delaying rebalancing.",
+      "evidence_span": {
+        "start": 70,
+        "end": 376
+      },
+      "section_path": "Can China Withstand the Oil Shock?",
+      "section_heading": "Can China Withstand the Oil Shock?",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "POLICY_EXPECTATION_GAP",
+        "best_score": 0.037,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "policy flexibility. In a risk case, oil reaching US$ 150-180/bbl through 2Q could slow growth to $4.2\\%$ this year. Geopolitics may entrench supply-centric policy, delaying rebalancing.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.736,
+        "calibrated": 0.7266,
+        "final": 0.7266
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_54e37f01",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "LOW",
+      "object": "inflation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "China fares better than its peers amid a sizable yet not extreme oil shock, given its energy fungibility and policy flexibility with low starting inflation.",
+      "evidence_span": {
+        "start": 394,
+        "end": 551
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "low"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.205,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "policy flexibility with low starting inflation.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6661,
+        "calibrated": 0.6594,
+        "final": 0.6594
+      },
+      "industry_context": {
+        "ticker": "LOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_983014d2",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "UPS",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Yet the geopolitical backdrop remains highly fluid, and it risks entrenching Beijing's supply-centric policy and delay of rebalancing.",
+      "evidence_span": {
+        "start": 551,
+        "end": 686
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "POLICY_EXPECTATION_GAP",
+        "best_score": 0.0833,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "it risks entrenching Beijing's supply-centric policy",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6949,
+        "calibrated": 0.6871,
+        "final": 0.6871
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_d2595110",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "UPS",
+      "object": "observed_metric",
+      "value": "$110",
+      "numeric_value": 110.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Base case – oil stays at US$110/bbl in 2Q then recedes: We cut GDP growth 10bps, to 4.7%;",
+      "evidence_span": {
+        "start": 686,
+        "end": 775
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_0a8d8b28",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "UPS",
+      "object": "forecast",
+      "value": "4.5%",
+      "numeric_value": 4.5,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "YoY trough at 4.5% in 2Q before normalizing to 4.7-4.8% in 2H.",
+      "evidence_span": {
+        "start": 775,
+        "end": 839
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_dd8199ca",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "UPS",
+      "object": "rate",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Policy to protect downside to growth: we expect further budget front-loading in 2Q, 0.5ppt of GDP fiscal top-ups in 3Q, and 10bps modest rate cut in 2H.",
+      "evidence_span": {
+        "start": 839,
+        "end": 992
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "ups"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.205,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "10bps modest rate cut in 2H.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7962,
+        "calibrated": 0.7844,
+        "final": 0.7844
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_c6edb603",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "UPS",
+      "object": "policy",
+      "value": "$150",
+      "numeric_value": 150.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "■ Risk case--oil heading to US$150/bbl: China's real GDP slows to 4.2% in 2026, with a global demand slowdown and margin squeeze outweighing more policy easing.",
+      "evidence_span": {
+        "start": 992,
+        "end": 1153
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "POLICY_EXPECTATION_GAP",
+        "best_score": 0.0833,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "margin squeeze outweighing more policy easing.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_context_resolved"
+      }
+    },
+    {
+      "fact_id": "fact_013_48caea7b",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "UPS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "e think the reality lies somewhere in between.",
+      "evidence_span": {
+        "start": 1794,
+        "end": 1841
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_014_bce2f3b9",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "UPS",
+      "object": "observed_metric",
+      "value": "$110",
+      "numeric_value": 110.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2027",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "A sizable yet not extreme oil shock remains our base case, for now: Our global commodities strategist now sees Brent staying elevated at US $110/bbl in 2Q26, before easing towards US$ 90/bbl by 4Q26 and US$80/bbl in 2027 – still well higher than pre–conflict levels of US$60–70/bbl though. This path assumes the effectiv",
+      "evidence_span": {
+        "start": 1842,
+        "end": 2162
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "now",
+        "well"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "A sizable yet not extreme oil shock remains our base case, for now: Our global commodities strategist now sees Brent staying elevated at US $110/bbl in 2Q26, before easing towards US$ 90/bbl by 4Q26",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_76837a0a",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "UPS",
+      "object": "flow",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "e closure of the Strait of Hormuz lasts through end April. Oil flows recover only gradually thereafter, while global stockbuilding demand would see a structural increase, keeping prices elevated for longer.",
+      "evidence_span": {
+        "start": 2162,
+        "end": 2369
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "e closure of the Strait of Hormuz lasts through end April. Oil flows recover only gradually thereafter, while global stockbuilding demand would see a structural increase, keeping prices elevated for l",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6072,
+        "calibrated": 0.6029,
+        "final": 0.6029
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_e088303c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY ASIA LIMITED+",
+      "evidence_span": {
+        "start": 2408,
+        "end": 2437
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_018_a806ab73",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "UPS",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 1: How higher oil prices would affect China's economic outlook",
+      "evidence_span": {
+        "start": 2474,
+        "end": 2545
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_eacf8118",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "UPS",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 2: China's three layers of defense against the oil shock",
+      "evidence_span": {
+        "start": 2546,
+        "end": 2611
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Exhibit 2: China's three layers of defense against the oil shock",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_c30b42c7",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "UPS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "evidence_span": {
+        "start": 2694,
+        "end": 2821
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_023_18d5de4b",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "UPS",
+      "object": "inflation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "China should fare better, though it is not immune: Higher oil prices would hit China's economy through terms of trade shock and downstream margin squeeze. But unlike many other net oil importing countries, which face production disruptions owing to energy shortage and constrained policy space amid elevated inflation, C",
+      "evidence_span": {
+        "start": 2841,
+        "end": 3161
+      },
+      "section_path": "Further Musings",
+      "section_heading": "Further Musings",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "constrained policy space amid elevated inflation, C",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6793,
+        "calibrated": 0.6721,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_024_00f657c2",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "UPS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "hina is better positioned, with three layers of defense:",
+      "evidence_span": {
+        "start": 3161,
+        "end": 3218
+      },
+      "section_path": "Further Musings",
+      "section_heading": "Further Musings",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_025_deee76a2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "UPS",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Layer 1 - A resilient energy structure to sustain production: Strategic oil stockpiles, a coal-heavy energy mix (Exhibit 3), and an increasingly renewable backed power system (Exhibit 4) help shield energy-intensive manufacturing when high energy costs force curtailments elsewhere. As a case in point, aluminum capaci",
+      "evidence_span": {
+        "start": 3219,
+        "end": 3539
+      },
+      "section_path": "Further Musings",
+      "section_heading": "Further Musings",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "A resilient energy structure to sustain production: Strategic oil stockpiles, a coal-heavy energy mix (Exhibit 3),",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_51bb9378",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "UPS",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Layer 2 – Administrative retail fuel pricing mechanism to protect consumers: Under the current framework, the NDRC smooths retail gasoline and diesel price increases when Brent is in the US $80–130/bbl range, and caps them when Brent exceeds US$ 130/bbl. This mechanism helps cushion the near-term oil price hit to con",
+      "evidence_span": {
+        "start": 3915,
+        "end": 4235
+      },
+      "section_path": "Further Musings",
+      "section_heading": "Further Musings",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "Layer 2 – Administrative retail fuel pricing mechanism to protect consumers: Under the current framework, the NDRC smooths retail gasoline",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_5867c2eb",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "UPS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "sumer purchasing power.",
+      "evidence_span": {
+        "start": 4235,
+        "end": 4259
+      },
+      "section_path": "Further Musings",
+      "section_heading": "Further Musings",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_030_71a1e9fe",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "UPS",
+      "object": "inflation",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Layer 3 - Relatively more policy flexibility with low starting inflation: While the March NPC kept the initial fiscal budget broadly flat vs. 2025, Beijing has the option to further front-load spending in 2Q to mitigate the oil shock, and introduce a supplementary budget of $\\sim 0.5\\%$ of GDP as early as 3Q to suppo",
+      "evidence_span": {
+        "start": 4259,
+        "end": 4579
+      },
+      "section_path": "Further Musings",
+      "section_heading": "Further Musings",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-06T19:58:00+00:00",
+        "observation_time": 1775505480
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "has",
+        "low"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1133,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Relatively more policy flexibility with low starting inflation: While the March NPC kept the initial fiscal budget broadly flat vs. 2025, Beijing has the option to further front-load spending in 2Q to",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7962,
+        "calibrated": 0.7844,
+        "final": 0.7844
+      },
+      "industry_context": {
+        "ticker": "UPS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "The oil shock dominates investor debate. The geopolitical backdrop remains highly fluid – ongoing conflict and rhetoric surrounding the Middle East dims hopes of near term de escalation. Even if the Strait reopens, slow supply normalization and inventory rebuilding could keep oil prices elevated. Against this backdrop,",
+      "evidence_span": {
+        "start": 1154,
+        "end": 1474
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INVENTORY_CYCLE",
+        "best_score": 0.0909,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "inventory rebuilding could keep oil prices elevated. Against this backdrop,",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "views on China diverge. Optimists see reflation, resilient supply chains, and potential gains in global trade share. Pessimists warn that an extreme oil shock would hit global demand and thus China's exports, and heightened geopolitical uncertainties would entrench a supply first policy bias that delays rebalancing. W",
+      "evidence_span": {
+        "start": 1474,
+        "end": 1794
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "views on China diverge. Optimists see reflation, resilient supply chains,",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "(Continued in the following section)",
+      "evidence_span": {
+        "start": 2370,
+        "end": 2407
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/83e8635d3e1de4391f1637b4a6e5a08ca561a3fef9f8d5d8c3170c92ecdf19c8.jpg)",
+      "evidence_span": {
+        "start": 2612,
+        "end": 2692
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "ty in Europe and parts of emerging markets has been curtailed by high power prices and outages, while China—supported by abundant, reliable and cheaper power—continues to dominate global output. In parallel, China's mature coal to chemicals chain (e.g. methanol, olefins) could become economically viable at high oil pri",
+      "evidence_span": {
+        "start": 3539,
+        "end": 3859
+      },
+      "section_path": "Further Musings",
+      "section_heading": "Further Musings",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "parts of emerging markets has been curtailed by high power prices",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "ces, providing partial substitution for petrochemicals.",
+      "evidence_span": {
+        "start": 3859,
+        "end": 3915
+      },
+      "section_path": "Further Musings",
+      "section_heading": "Further Musings",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "SUPPLY_CHAIN_FACT": 2,
+      "MACRO_POLICY_FACT": 5,
+      "OBSERVED_METRIC_FACT": 6,
+      "FORECAST_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 5,
+      "POSITIONING_FLOW_FACT": 1
+    },
+    "avg_fact_confidence": 0.6406,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 12,
+    "low_confidence_count": 8,
+    "observation_count": 6,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 7,
+    "fact_candidate_count": 161,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 3,
+    "shadow_scored_observation_count": 5,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 7,
+      "POLICY_EXPECTATION_GAP": 3,
+      "INFLATION_EXPECTATION": 3,
+      "RATE_PATH": 1,
+      "INVENTORY_CYCLE": 1
+    },
+    "section_index_count": 4,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 18,
+      "pattern_counts": {
+        "phone": 6,
+        "analyst_identity": 8,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 4,
+        "email": 4,
+        "disclaimer": 2,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China Musings | Asia Pacific: Can China Withstand the Oil Shock?",
+    "subtitle": "Key Takeaways",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-04-06T19:58:00+00:00",
+    "publish_timezone": "GMT",
+    "observation_time": 1775505480,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

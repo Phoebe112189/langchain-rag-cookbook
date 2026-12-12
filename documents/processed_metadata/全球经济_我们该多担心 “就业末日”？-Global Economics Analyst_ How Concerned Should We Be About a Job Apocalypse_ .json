@@ -1,0 +1,149 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "AI",
+            "type": "Product"
+        },
+        {
+            "name": "Labor Productivity",
+            "type": "Metric"
+        },
+        {
+            "name": "Jobs",
+            "type": "Sector"
+        },
+        {
+            "name": "US Work Hours",
+            "type": "Metric"
+        },
+        {
+            "name": "Peak Gross Unemployment Rate",
+            "type": "Macro"
+        },
+        {
+            "name": "Computer-related Occupations",
+            "type": "Sector"
+        },
+        {
+            "name": "Gig Economy",
+            "type": "Sector"
+        },
+        {
+            "name": "Pet Care",
+            "type": "Sector"
+        },
+        {
+            "name": "Joseph Briggs",
+            "type": "Person"
+        },
+        {
+            "name": "Sarah Dong",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "Labor Productivity",
+            "type": "FORECAST_UPLIFT",
+            "properties": {
+                "year": "Adoption_Period/E",
+                "value": "15%",
+                "numeric_value": 0.15,
+                "unit": "percentage",
+                "logic": "Goldman Sachs baseline forecast for AI-driven labor productivity uplift",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI",
+            "target": "US Work Hours",
+            "type": "AUTOMATION_POTENTIAL",
+            "properties": {
+                "year": "Full_Adoption/E",
+                "value": "25%",
+                "numeric_value": 0.25,
+                "unit": "percentage",
+                "logic": "AI can potentially automate tasks accounting for 25% of all US work hours",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI",
+            "target": "Jobs",
+            "type": "LABOR_DISPLACEMENT",
+            "properties": {
+                "year": "Adoption_Period/E",
+                "value": "6-7%",
+                "numeric_value": 0.065,
+                "unit": "percentage",
+                "logic": "Estimated displacement of jobs over the AI adoption period based on historical productivity/job loss relationship",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI",
+            "target": "Peak Gross Unemployment Rate",
+            "type": "UNEMPLOYMENT_IMPACT",
+            "properties": {
+                "year": "10Y_Adoption/E",
+                "value": "> 0.5 pp",
+                "numeric_value": 0.005,
+                "unit": "percentage_points",
+                "logic": "Anticipated increase in peak gross unemployment rate under a 10-year adoption assumption",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Computer-related Occupations",
+            "type": "NEW_JOB_CREATION",
+            "properties": {
+                "year": "30-40Y_Historical",
+                "value": "> 6mn",
+                "numeric_value": 6000000.0,
+                "unit": "count",
+                "logic": "Workers currently employed in occupations that did not exist 30-40 years ago",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Gig Economy",
+            "type": "NEW_JOB_CREATION",
+            "properties": {
+                "year": "30-40Y_Historical",
+                "value": "8-9mn",
+                "numeric_value": 8500000.0,
+                "unit": "count",
+                "logic": "Employment in roles enabled by the gig economy, e-commerce, and content creation",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Pet Care",
+            "type": "SPECIALIZATION_DRIVEN_JOBS",
+            "properties": {
+                "year": "30Y_Historical",
+                "value": "1mn",
+                "numeric_value": 1000000.0,
+                "unit": "count",
+                "logic": "Jobs in specialization sectors (pet care, tutoring) that emerged due to income gains",
+                "weight": 0.6,
+                "is_forecast": false
+            }
+        }
+    ]
+}

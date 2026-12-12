@@ -1,0 +1,229 @@
+# 删除报告：VMware_Private_AI_Foundation技术概述及演示.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/VMware_Private_AI_Foundation技术概述及演示.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__VMware_Private_AI_Foundation__3fdf873b.md
+
+## 统计
+- 原始行数: 757
+- 正则后行数: 700
+- 最终行数: 700
+- 正则删除行数(估算): 105
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 105
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2Zeqo6VibdXnITuMOVrtVibY6CfMN4D16RFleq0ia4SlBd4dYqj1CbmfZA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 8.  深度学习虚拟机 (Deep Learning VM): 预配置的虚拟机镜像，包含 Ubuntu 操作系统、虚拟 GPU、Docker 运行时和 PyTorch，用于开发和测试模型。也称为 AI 工作站 (AI Workstation)。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2icvc7HSTY3j74m9xDuwzrt2sZpS0h6kiacdlAhaUFE6yFSISNBrJT52w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2z2dBicyfCDiaNcCTjeibft6ibJfDzY2JKMficiblsfz5odMJ60DLibDbqz5yg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ20uY5q5v5QDcwAonETtQ57zgw2ia2walQV5MKv2G5DfXVqYKWiadrX9Ug/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2EDbWn7H0icG39w1YKVibRPU2gN0auopQD8PusHFyMzrdglfwTicsKR2Ew/640?wx_fmt=png&from=appmsg)
+- 这不仅仅发生在一个人的电脑上,而是在许多人的电脑上,或是多个数据科学团队共同协作。每个人都在做稍有不同的事情,他们使用不同的工具包和平台:PyTorch、TensorFlow,这一切都在不断变化。每周都有新的模型,每月都有新的工具包。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2E9gP2HVkKAZgPhOqs1LcFEdZwXDRyNh0puz52BnlaPvDtDqlx5Nrxg/640?wx_fmt=png&from=appmsg)
+- 第二个问题是,直到现在,数据科学家大部分时间都在处理服务基础设施、流程自动化,试图使用Shell脚本快速搭建这些基础设施,然后监控系统以查看GPU是否真的如他们所想的那样被使用。这并不是他们的本职工作,而是IT部门的职责。  
+- Mitch Ashley:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2ElRI7mGWBhl6YWzIuNJlZNgz3vrMBNK4lfJ3qdichyv0fkl2Ae6YP2g/640?wx_fmt=png&from=appmsg)
+- 您问到vSAN是否是必需的。vSAN是管理域的必需品,管理域是控制VMware Cloud Foundation(VCF)中所有其他域的主域。  
+- 我们在这里有一个关注点的分离——管理关注点和工作负载关注点之间的分离。这些域是大的,可能是整个数据科学部门的域。您可能是一个拥有多个子公司的企业,每个子公司可能都有自己的工作负载域。我们的理念是隔离。我们保持这些的独立性。  
+- 例如,每个工作负载域都有自己的vCenter来管理。但我们添加了一些工具,如自动化工具(您即将看到的)、操作管理工具和数据服务,用于生成向量数据库。我们将这些工具添加到管理域中,它们在工作负载域中发挥作用。它们实际配置的内容在工作负载域中。  
+- 因此,被配置的内容是一些简单的称为AI工作站的东西——可以理解为单个VM,即深度学习虚拟机(Deep Learning VM)。我不断提到深度学习虚拟机,稍后会告诉您这是什么。这里是测试这些内容的地方。当事情变得更加复杂并需要扩展时,我们会为您即时生成一个Kubernetes集群,以便您可以快速投入工作。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2OicE9eKg9Yhmk4WZFYoLPfb9clHXZibNqo1cWu8HFVWyPPBVUBnXwNVg/640?wx_fmt=png&from=appmsg)
+- Ray Lucchesi:  
+- Justin Murray:  
+- Justin Murray:  
+- Ray Lucchesi:  
+- Justin Murray:  
+- Ray Lucchesi:  
+- Justin Murray:  
+- Jay Cuthrell:  
+- Justin Murray:  
+- Jay Cuthrell:  
+- Justin Murray:  
+- Justin Warren:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2KwVNWvKgWV0svYUickIQRiaicSrcwic65g62iayahjx0h9Y51b4RmibSvbmA/640?wx_fmt=png&from=appmsg)
+- Justin Murray:  
+- Jay Cuthrell:  
+- Justin Murray:  
+- Ray Lucchesi:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2TuSKcaabribFJ0aRs0HdYo0jqYTho5QP3VQ7zlFTLvJiaYuxB7W00TsQ/640?wx_fmt=png&from=appmsg)
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2eBGM9eBRFNs18pXSpM45Bo8tYd3OPI0P79LhibBtgEKiax6KR7Tkumug/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2rot4rHClCyWpI2tF60kdxziaT8AshoiclasZhM9yJZ6LCicndib8GDzDcw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2qWdl6r2SBBkFStQvun9fKXtdXjWKZJQVibCdXsNFUDuZ0oocKyneZwg/640?wx_fmt=png&from=appmsg)
+- Andy Banta:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ22Rwic36aRwr7l33iaeUWSNxPpfIhkYvQGDiccDOJyicHLYanKddPhdDHiaA/640?wx_fmt=png&from=appmsg)
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2RMKlfA3G29XvbEwSPb4wYq3gzUlIFdiagWbicqEhicwbvZKwhbiamibEQHw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2NQwJQdQ53cNRhHenBzSbrwndV70gzwOsxSu9VXIrZicMbKXLvYOkcgQ/640?wx_fmt=png&from=appmsg)
+- Justin Warren:  
+- Justin Murray:  
+- Jay Cuthrell:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ26eqlqKd5zYA4cZeZEdWE0JBpUvslL1dENib8u0C4CiaVqJ8csUibVMeDQ/640?wx_fmt=png&from=appmsg)
+- Jay Cuthrell:  
+- Justin Murray:  
+- Jay Cuthrell:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2KkR9EicH8wq4IVNeTOKT40UcbtwCCzqvqw2lj3RiatotTltRGeIPicrdA/640?wx_fmt=png&from=appmsg)
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2qiaPFZnQmpoZ4ABvLqr8DkxsvaDiaiaeF3fJLFkhydaFdZicK11ogW6ubg/640?wx_fmt=png&from=appmsg)
+- Alastair Cooke:  
+- Justin Murray:  
+- Alastair Cooke:  
+- Justin Murray:  
+- Alastair Cooke:  
+- Justin Murray:  
+- Alastair Cooke:  
+- Justin Murray:  
+- Alastair Cooke:  
+- Justin Murray:  
+- Ray Lucchesi:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2Dbk4kB9OYwq95uxcZBgvPzq0y5jpAbuYGiakia85ibicfoSVlSqXfOUnBw/640?wx_fmt=png&from=appmsg)
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2H4pGCA4FnpMwQiah2iaficTl6iauRibXpca17LV3wyooyibgk8W3IiaEzu88Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ26MLaHKdKBP9g79Gxy85XjX5ahsnl3TRjicUSy8Ncsgk0OKaV0ibosX1Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ22can6OeR7B6verOHRwt8mZRIxdBE0HfMHBb8z0WMPf0ialm6NicKgkicw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2mHoolZz32Xgx2KaQQcrx0ZTDw1mdj34w2HbKnkBLibs0j8ZHlZ1wD7g/640?wx_fmt=png&from=appmsg)
+- Ray Lucchesi:  
+- Justin Murray:  
+- Jay Cuthrell:  
+- Justin Murray:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2DHghf0z7MibgrLqHLicPR8s999Ry4m78EpuTOm0j17NdejpJRicibT1rww/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2hUcpqTKhJQicwLGb7Msoz3L1rW3nJCib7FyzHgeic2iamVibKwd6ItMu05A/640?wx_fmt=png&from=appmsg)
+- Ray Lucchesi:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2NyrQNez5UOZwaxhyVJibIsZddTFhb3hHGdGAklEAGdlPVpC4shPH9hA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2xxiaIpPv7IIcNzzc8wzLiaDU0nDEwiceTArJ9boOPptx2TdJndETlu8bA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2rEluQHXHe8DQRqHWwXMhzmYrCKUicic903F6USauyIBib3dmocce7CjSQ/640?wx_fmt=png&from=appmsg)
+- Ray Lucchesi:  
+- Justin Murray:  
+- Ray Lucchesi:  
+- Justin Murray:  
+- Ray Lucchesi:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2n9ScHFhcrAWMNyuvn5jbZSmjVypDIn1a4ZR0KvBbeqjEiciaoExaqxYg/640?wx_fmt=png&from=appmsg)
+- Justin Murray:  
+- Frederic Van Haren:  
+- Justin Murray:  
+- Frederic Van Haren:  
+- Justin Murray:  
+- Ray Lucchesi:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2Zeqo6VibdXnITuMOVrtVibY6CfMN4D16RFleq0ia4SlBd4dYqj1CbmfZA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 8.  深度学习虚拟机 (Deep Learning VM): 预配置的虚拟机镜像，包含 Ubuntu 操作系统、虚拟 GPU、Docker 运行时和 PyTorch，用于开发和测试模型。也称为 AI 工作站 (AI Workstation)。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2icvc7HSTY3j74m9xDuwzrt2sZpS0h6kiacdlAhaUFE6yFSISNBrJT52w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2z2dBicyfCDiaNcCTjeibft6ibJfDzY2JKMficiblsfz5odMJ60DLibDbqz5yg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ20uY5q5v5QDcwAonETtQ57zgw2ia2walQV5MKv2G5DfXVqYKWiadrX9Ug/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2EDbWn7H0icG39w1YKVibRPU2gN0auopQD8PusHFyMzrdglfwTicsKR2Ew/640?wx_fmt=png&from=appmsg)
+- 这不仅仅发生在一个人的电脑上,而是在许多人的电脑上,或是多个数据科学团队共同协作。每个人都在做稍有不同的事情,他们使用不同的工具包和平台:PyTorch、TensorFlow,这一切都在不断变化。每周都有新的模型,每月都有新的工具包。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2E9gP2HVkKAZgPhOqs1LcFEdZwXDRyNh0puz52BnlaPvDtDqlx5Nrxg/640?wx_fmt=png&from=appmsg)
+- 第二个问题是,直到现在,数据科学家大部分时间都在处理服务基础设施、流程自动化,试图使用Shell脚本快速搭建这些基础设施,然后监控系统以查看GPU是否真的如他们所想的那样被使用。这并不是他们的本职工作,而是IT部门的职责。  
+- Mitch Ashley:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2ElRI7mGWBhl6YWzIuNJlZNgz3vrMBNK4lfJ3qdichyv0fkl2Ae6YP2g/640?wx_fmt=png&from=appmsg)
+- 您问到vSAN是否是必需的。vSAN是管理域的必需品,管理域是控制VMware Cloud Foundation(VCF)中所有其他域的主域。  
+- 我们在这里有一个关注点的分离——管理关注点和工作负载关注点之间的分离。这些域是大的,可能是整个数据科学部门的域。您可能是一个拥有多个子公司的企业,每个子公司可能都有自己的工作负载域。我们的理念是隔离。我们保持这些的独立性。  
+- 例如,每个工作负载域都有自己的vCenter来管理。但我们添加了一些工具,如自动化工具(您即将看到的)、操作管理工具和数据服务,用于生成向量数据库。我们将这些工具添加到管理域中,它们在工作负载域中发挥作用。它们实际配置的内容在工作负载域中。  
+- 因此,被配置的内容是一些简单的称为AI工作站的东西——可以理解为单个VM,即深度学习虚拟机(Deep Learning VM)。我不断提到深度学习虚拟机,稍后会告诉您这是什么。这里是测试这些内容的地方。当事情变得更加复杂并需要扩展时,我们会为您即时生成一个Kubernetes集群,以便您可以快速投入工作。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2OicE9eKg9Yhmk4WZFYoLPfb9clHXZibNqo1cWu8HFVWyPPBVUBnXwNVg/640?wx_fmt=png&from=appmsg)
+- Ray Lucchesi:  
+- Justin Murray:  
+- Justin Murray:  
+- Ray Lucchesi:  
+- Justin Murray:  
+- Ray Lucchesi:  
+- Justin Murray:  
+- Jay Cuthrell:  
+- Justin Murray:  
+- Jay Cuthrell:  
+- Justin Murray:  
+- Justin Warren:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2KwVNWvKgWV0svYUickIQRiaicSrcwic65g62iayahjx0h9Y51b4RmibSvbmA/640?wx_fmt=png&from=appmsg)
+- Justin Murray:  
+- Jay Cuthrell:  
+- Justin Murray:  
+- Ray Lucchesi:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2TuSKcaabribFJ0aRs0HdYo0jqYTho5QP3VQ7zlFTLvJiaYuxB7W00TsQ/640?wx_fmt=png&from=appmsg)
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2eBGM9eBRFNs18pXSpM45Bo8tYd3OPI0P79LhibBtgEKiax6KR7Tkumug/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2rot4rHClCyWpI2tF60kdxziaT8AshoiclasZhM9yJZ6LCicndib8GDzDcw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2qWdl6r2SBBkFStQvun9fKXtdXjWKZJQVibCdXsNFUDuZ0oocKyneZwg/640?wx_fmt=png&from=appmsg)
+- Andy Banta:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ22Rwic36aRwr7l33iaeUWSNxPpfIhkYvQGDiccDOJyicHLYanKddPhdDHiaA/640?wx_fmt=png&from=appmsg)
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2RMKlfA3G29XvbEwSPb4wYq3gzUlIFdiagWbicqEhicwbvZKwhbiamibEQHw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2NQwJQdQ53cNRhHenBzSbrwndV70gzwOsxSu9VXIrZicMbKXLvYOkcgQ/640?wx_fmt=png&from=appmsg)
+- Justin Warren:  
+- Justin Murray:  
+- Jay Cuthrell:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ26eqlqKd5zYA4cZeZEdWE0JBpUvslL1dENib8u0C4CiaVqJ8csUibVMeDQ/640?wx_fmt=png&from=appmsg)
+- Jay Cuthrell:  
+- Justin Murray:  
+- Jay Cuthrell:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2KkR9EicH8wq4IVNeTOKT40UcbtwCCzqvqw2lj3RiatotTltRGeIPicrdA/640?wx_fmt=png&from=appmsg)
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2qiaPFZnQmpoZ4ABvLqr8DkxsvaDiaiaeF3fJLFkhydaFdZicK11ogW6ubg/640?wx_fmt=png&from=appmsg)
+- Alastair Cooke:  
+- Justin Murray:  
+- Alastair Cooke:  
+- Justin Murray:  
+- Alastair Cooke:  
+- Justin Murray:  
+- Alastair Cooke:  
+- Justin Murray:  
+- Alastair Cooke:  
+- Justin Murray:  
+- Ray Lucchesi:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2Dbk4kB9OYwq95uxcZBgvPzq0y5jpAbuYGiakia85ibicfoSVlSqXfOUnBw/640?wx_fmt=png&from=appmsg)
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2H4pGCA4FnpMwQiah2iaficTl6iauRibXpca17LV3wyooyibgk8W3IiaEzu88Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ26MLaHKdKBP9g79Gxy85XjX5ahsnl3TRjicUSy8Ncsgk0OKaV0ibosX1Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ22can6OeR7B6verOHRwt8mZRIxdBE0HfMHBb8z0WMPf0ialm6NicKgkicw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2mHoolZz32Xgx2KaQQcrx0ZTDw1mdj34w2HbKnkBLibs0j8ZHlZ1wD7g/640?wx_fmt=png&from=appmsg)
+- Ray Lucchesi:  
+- Justin Murray:  
+- Jay Cuthrell:  
+- Justin Murray:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2DHghf0z7MibgrLqHLicPR8s999Ry4m78EpuTOm0j17NdejpJRicibT1rww/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2hUcpqTKhJQicwLGb7Msoz3L1rW3nJCib7FyzHgeic2iamVibKwd6ItMu05A/640?wx_fmt=png&from=appmsg)
+- Ray Lucchesi:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2NyrQNez5UOZwaxhyVJibIsZddTFhb3hHGdGAklEAGdlPVpC4shPH9hA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2xxiaIpPv7IIcNzzc8wzLiaDU0nDEwiceTArJ9boOPptx2TdJndETlu8bA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2rEluQHXHe8DQRqHWwXMhzmYrCKUicic903F6USauyIBib3dmocce7CjSQ/640?wx_fmt=png&from=appmsg)
+- Ray Lucchesi:  
+- Justin Murray:  
+- Ray Lucchesi:  
+- Justin Murray:  
+- Ray Lucchesi:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibkGK5PicichYCXQUWxbLpgJ2n9ScHFhcrAWMNyuvn5jbZSmjVypDIn1a4ZR0KvBbeqjEiciaoExaqxYg/640?wx_fmt=png&from=appmsg)
+- Justin Murray:  
+- Frederic Van Haren:  
+- Justin Murray:  
+- Frederic Van Haren:  
+- Justin Murray:  
+- Ray Lucchesi:  
+- Justin Murray:  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

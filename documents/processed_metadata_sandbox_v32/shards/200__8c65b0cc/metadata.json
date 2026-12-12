@@ -1,0 +1,1594 @@
+{
+  "status": "ok",
+  "doc_id": "d8d2eafac960",
+  "content_hash": "d8d2eafac960b37109956af80708951f7e2f38cd069a9161538d54e1aff0292f",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摩根大通：制药行业_对特朗普总统制药关税的评论_200_ 的比例出人意料，但有过渡期",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摩根大通：制药行业_对特朗普总统制药关税的评论_200_ 的比例出人意料，但有过渡期/摩根大通：制药行业_对特朗普总统制药关税的评论_200_ 的比例出人意料，但有过渡期.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摩根大通：制药行业_对特朗普总统制药关税的评论_200_ 的比例出人意料，但有过渡期/摩根大通：制药行业_对特朗普总统制药关税的评论_200_ 的比例出人意料，但有过渡期+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摩根大通：制药行业_对特朗普总统制药关税的评论_200_ 的比例出人意料，但有过渡期/摩根大通：制药行业_对特朗普总统制药关税的评论_200_ 的比例出人意料，但有过渡期+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/摩根大通：制药行业_对特朗普总统制药关税的评论_200_ 的比例出人意料，但有过渡期/7d5743ac-e394-4f46-aafa-680178c3ef6f_model.json"
+  },
+  "source": "JPM",
+  "source_full_name": "J.P. Morgan",
+  "source_account": "JPM",
+  "title": "Pharmaceutical Sector",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [
+    "seiji.wakao@jpmorgan.com",
+    "naoko.saito@jpmorgan.com",
+    "yugo.kamimura@jpmorgan.com"
+  ],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "09 July 2025",
+  "publish_date_iso": "2025-07-09T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1752019200,
+  "ingest_time": 1772561514,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 10,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 101,
+      "header": 44,
+      "footer": 2,
+      "page_number": 9,
+      "table": 4,
+      "list": 1
+    },
+    "table_count": 4,
+    "image_count": 0,
+    "text_count": 101,
+    "list_count": 1
+  },
+  "tickers": [
+    "AMP",
+    "JNJ",
+    "REGN",
+    "TEL"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "tco",
+    "performance"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_002_56ff3787",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "HAS",
+      "object": "pe",
+      "value": "$200",
+      "numeric_value": 200.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Comments on President Trump's pharmaceutical tariffs:  $200\\%$  figure unexpected, but has a transition period;",
+      "evidence_span": {
+        "start": 25,
+        "end": 136
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_60e15d8d",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "8",
+      "numeric_value": 8.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "At the July 8 Cabinet meeting, President Trump commented that he would soon announce tariffs on pharmaceuticals, and would apply high rates, such as  $200\\%$ , after allowing companies a 1-year to 1.5-year transition period. A transition period at the very least is thus likely, so we think the stock market's short-term",
+      "evidence_span": {
+        "start": 205,
+        "end": 525
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_c2e360f7",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "NOW",
+      "object": "pe",
+      "value": "$200",
+      "numeric_value": 200.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "concerns about tariff impact may subside for now. Further, the figure of  $200\\%$  was unexpected, but we think it necessary to patiently wait to see what the final level is. However, we believe pharmaceutical companies that make pharmaceuticals for the US outside the US will need to revise their supply chains.",
+      "evidence_span": {
+        "start": 525,
+        "end": 839
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_65560351",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Pharmaceutical tariff rate: In response to January-March 2025 quarter results, we believe it has now become the stock market's consensus view that impact from a  $25\\%$  tariff level can be controlled. Figure 1 shows tariff-related comments made by Japanese pharmaceutical companies. If  $200\\%$  tariffs are imposed, we",
+      "evidence_span": {
+        "start": 840,
+        "end": 1160
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "has",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.821,
+        "calibrated": 0.8081,
+        "final": 0.8081
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_c15eb201",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "HAS",
+      "object": "pe",
+      "value": "$200",
+      "numeric_value": 200.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "think some companies will be strongly affected based on current supply chain conditions. However, we get the impression it is too early to consider the impact of  $200\\%$  tariffs on Japanese pharmaceutical companies at face value owing to the transition period, and because the US has not officially announced tariff r",
+      "evidence_span": {
+        "start": 1160,
+        "end": 1480
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_148145ac",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ates. Meanwhile, we think President Trump talking about higher-than-expected tariffs may be designed to put pressure on companies to return manufacturing bases to the US. On April 1 the U.S. Department of Commerce also started investigating national security concerns about pharmaceutical imports under Section 232 of th",
+      "evidence_span": {
+        "start": 1480,
+        "end": 1800
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_501b303f",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "270",
+      "numeric_value": 270.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "e US Trade Expansion Act, and we do not expect pharmaceutical tariffs to be announced until after this investigation is completed. The investigation period is up to 270 days, and the president is expected to decide on measures within 90 days after receiving the investigation report.",
+      "evidence_span": {
+        "start": 1800,
+        "end": 2084
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_5a9b4aaf",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "AMP",
+      "object": "supply",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Supply chain relocation: Figures 2 & 3 show the main manufacturing bases of Japanese pharmaceutical companies. Takeda Pharmaceutical, Sumitomo Pharma, Ono Pharmaceutical, and others mainly manufacture products for the US in the US. However, we think companies with production bases outside the US will have to revise the",
+      "evidence_span": {
+        "start": 2085,
+        "end": 2405
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7778,
+        "calibrated": 0.7667,
+        "final": 0.7667
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_7d372c87",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "HAS",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "bases in the US over the long term. Because there is to be a 1-year to 15-year transition period, we think during that period pharmaceutical companies will build up inventories, so the response period has the potential to be longer than that. We think it may also be necessary to carefully examine at what stage tariffs",
+      "evidence_span": {
+        "start": 2725,
+        "end": 3045
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_965df13c",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "HAS",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "Implications for CDMO business: It is unclear how US pharmaceutical tariffs will eventually end up, but we expect CDMOs with manufacturing bases in the US to see demand grow. Among the companies we cover, Fujifilm Holdings has facilities for contract manufacturing of antibody drugs in the US. Fujifilm has already signe",
+      "evidence_span": {
+        "start": 3411,
+        "end": 3731
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7095,
+        "calibrated": 0.7011,
+        "final": 0.7011
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_dfed54c6",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "20,000",
+      "numeric_value": 20000.0,
+      "unit": null,
+      "currency": null,
+      "period": "2028",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d contracts with Janssen Pharmaceuticals (a Johnson & Johnson subsidiary) and Regeneron Pharmaceuticals covering eight 20,000L bioreactor units, Phase 1 of Fujifilm's US capex plans. As a result, we think demand could increase for Fujifilm's Phase 2 (eight more 20,000L units) scheduled to start up in 2028. However, Fuj",
+      "evidence_span": {
+        "start": 3731,
+        "end": 4051
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "johnson & johnson",
+        "regeneron pharmaceuticals"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.821,
+        "calibrated": 0.8081,
+        "final": 0.8081
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_7c352431",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "ARE",
+      "object": "supply",
+      "value": "203",
+      "numeric_value": 203.0,
+      "unit": null,
+      "currency": null,
+      "period": "2030",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ifilm's long-term outlook (2030 KPI: CDMO sales of ¥700 billion) already factors in Phase 1 and Phase 2, so even if contracts for Phase 2 are agreed early on, the company's long-term outlook should not change. We think the only possible upside would come from contract unit price growth due to tight supply/demand condit",
+      "evidence_span": {
+        "start": 4051,
+        "end": 4371
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7979,
+        "calibrated": 0.7859,
+        "final": 0.7859
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_4e17040e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Figure 1: Comments on tariff impact from each company",
+      "evidence_span": {
+        "start": 4619,
+        "end": 4675
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_52ba8e08",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "450",
+      "numeric_value": 450.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Company Name</td><td>US sales composition</td><td>Tariff impact (company comments)</td><td>Main production sites for products or API for the U.S.</td></tr><tr><td>Takeda Pharmaceutical (4502)</td><td>52%</td><td>Limited</td><td>Primarily the U.S. (The proportion of the U.S. sales revenue is approximately",
+      "evidence_span": {
+        "start": 4676,
+        "end": 4996
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_e679b0f1",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "8",
+      "numeric_value": 8.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "the proportion of import taxable value from Europe, Japan, and Singapore is approximately 8-10% of the U.S. sales revenue)</td></tr><tr><td>Astellas Pharma (4503)</td><td>44%</td><td>Incorporated to some extent in FY25 guidance (details not disclosed);",
+      "evidence_span": {
+        "start": 5001,
+        "end": 5254
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_b914f6c7",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "LEN",
+      "object": "guidance",
+      "value": "451",
+      "numeric_value": 451.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Contracting with U.S. CDMO is possible but difficult in the short term</td><td>Not disclosed</td></tr><tr><td>Chugai Pharmaceutical (4519)</td><td>-</td><td>Not disclosed (discuss with Roche)</td><td>Japan (via Switzerland)</td></tr><tr><td>Eisai (4523)</td><td>33%</td><td>Not incorporated in FY25 guidance</td><td>Len",
+      "evidence_span": {
+        "start": 5297,
+        "end": 5617
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "len"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "LEN",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_06c5c4a2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "456",
+      "numeric_value": 456.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "vima (API) is primarily Japan. Lekenbi (API) is currently manufactured in Switzerland, with plans for manufacturing in the U.S.</td></tr><tr><td>Daiichi Sankyo (4568)</td><td>&gt;",
+      "evidence_span": {
+        "start": 5617,
+        "end": 5796
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_033_3acdf1b7",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "guidance",
+      "value": "28%",
+      "numeric_value": 28.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "28%</td><td>Not incorporated in FY25 guidance;",
+      "evidence_span": {
+        "start": 5796,
+        "end": 5842
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6611,
+        "calibrated": 0.6546,
+        "final": 0.6546
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_034_e2bc646f",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "AMP",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Optimizing ADC supply chain primarily in Japan and the U.S. with CMO and own sites;",
+      "evidence_span": {
+        "start": 5842,
+        "end": 5926
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7095,
+        "calibrated": 0.7011,
+        "final": 0.7011
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_035_c4ebe359",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "ARE",
+      "object": "rating_recommendation",
+      "value": "457",
+      "numeric_value": 457.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ADC facilities construction started at New Albany site, additional investment in the U.S. is not expected to increase ADC capital investment beyond mid-term plan targets</td><td>Current main production sites are considered to be Japan, but details are not disclosed</td></tr><tr><td>Otsuka Holdings (4578)</td><td>45%</",
+      "evidence_span": {
+        "start": 5926,
+        "end": 6246
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "JPM",
+        "publish_date_iso": "2025-07-09T00:00:00+00:00",
+        "observation_time": 1752019200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7778,
+        "calibrated": 0.7667,
+        "final": 0.7667
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "possible for investors' tariff-related concerns to subside for now",
+      "evidence_span": {
+        "start": 136,
+        "end": 204
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMP",
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "ir supply chains. It is difficult for companies without manufacturing facilities in the US to establish and operate US bases in short order, so we believe they will need to use contract development & manufacturing organization (CDMO) and other services in the short term and medium term, and then establish manufacturing",
+      "evidence_span": {
+        "start": 2405,
+        "end": 2725
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "are imposed, such as the active pharmaceutical ingredient (API) or final product stages.",
+      "evidence_span": {
+        "start": 3045,
+        "end": 3135
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMP",
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Japan Equity Research",
+      "evidence_span": {
+        "start": 3136,
+        "end": 3158
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMP",
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Biotechnology & Pharmaceuticals/ Medical Technologies & Services",
+      "evidence_span": {
+        "start": 3159,
+        "end": 3224
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Seiji Wakao, Ph.D. AC",
+      "evidence_span": {
+        "start": 3225,
+        "end": 3247
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMP",
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "JPMorgan Securities Japan Co., Ltd.",
+      "evidence_span": {
+        "start": 3256,
+        "end": 3292
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMP",
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "JPMorgan Securities Japan Co., Ltd.",
+      "evidence_span": {
+        "start": 3293,
+        "end": 3329
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMP",
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Seiji Wakao, Ph.D. AC",
+      "evidence_span": {
+        "start": 3330,
+        "end": 3352
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMP",
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Asia Pacific Equity Research",
+      "evidence_span": {
+        "start": 3355,
+        "end": 3384
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMP",
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_022",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "J.P.Morgan",
+      "evidence_span": {
+        "start": 3399,
+        "end": 3410
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:entity_grounding_fail",
+      "candidate_type": "CAUSAL_CLAIM_FACT",
+      "evidence_text": "ions, or Fujifilm announcing additional investment because demand is booming. We believe the stock market may not automatically view additional capex as a good thing, given that Fujifilm's cash flow previously deteriorated due to CDMO investment.",
+      "evidence_span": {
+        "start": 4371,
+        "end": 4618
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMP",
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Respond by increasing inventory as needed;",
+      "evidence_span": {
+        "start": 5254,
+        "end": 5297
+      },
+      "section_path": "Pharmaceutical Sector",
+      "section_heading": "Pharmaceutical Sector",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 9,
+      "OBSERVED_METRIC_FACT": 4,
+      "SUPPLY_CHAIN_FACT": 3,
+      "RATING_RECOMMENDATION_FACT": 2,
+      "FORECAST_FACT": 2
+    },
+    "avg_fact_confidence": 0.774,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 20,
+    "low_confidence_count": 0,
+    "observation_count": 13,
+    "sentinel_block_count": 9,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 280,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 1,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 62,
+      "pattern_counts": {
+        "phone": 28,
+        "email": 28,
+        "analyst_identity": 8,
+        "disclaimer": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Pharmaceutical Sector",
+    "subtitle": null,
+    "source": "JPM",
+    "source_full_name": "J.P. Morgan",
+    "publish_date_iso": "2025-07-09T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1752019200,
+    "analyst_names": [],
+    "analyst_emails": [
+      "seiji.wakao@jpmorgan.com",
+      "naoko.saito@jpmorgan.com",
+      "yugo.kamimura@jpmorgan.com"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

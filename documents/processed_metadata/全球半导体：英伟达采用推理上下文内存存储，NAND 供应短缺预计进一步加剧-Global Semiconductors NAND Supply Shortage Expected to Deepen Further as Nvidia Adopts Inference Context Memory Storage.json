@@ -1,0 +1,171 @@
+{
+    "company_focus": "Citigroup",
+    "entities": [
+        {
+            "name": "Citigroup",
+            "type": "Company"
+        },
+        {
+            "name": "Nvidia",
+            "type": "Company"
+        },
+        {
+            "name": "WDC",
+            "type": "Company"
+        },
+        {
+            "name": "Micron",
+            "type": "Company"
+        },
+        {
+            "name": "SK Hynix",
+            "type": "Company"
+        },
+        {
+            "name": "Samsung",
+            "type": "Company"
+        },
+        {
+            "name": "Vera Rubin",
+            "type": "Product"
+        },
+        {
+            "name": "BlueField-4",
+            "type": "Product"
+        },
+        {
+            "name": "Inference Context Memory Storage",
+            "type": "Product"
+        },
+        {
+            "name": "KV Cache",
+            "type": "Metric"
+        },
+        {
+            "name": "NAND Demand",
+            "type": "Metric"
+        },
+        {
+            "name": "16TB TLC SSD",
+            "type": "Product"
+        },
+        {
+            "name": "HBM",
+            "type": "Product"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Nvidia",
+            "target": "Inference Context Memory Storage",
+            "type": "PRODUCT_LAUNCH",
+            "properties": {
+                "year": "2026-E",
+                "value": "Vera Rubin Platform",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Nvidia to adopt ICMS powered by BlueField-4 to resolve memory bottlenecks in inference.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Inference Context Memory Storage",
+            "target": "KV Cache",
+            "type": "TECHNOLOGY_LOGIC",
+            "properties": {
+                "year": "2026",
+                "value": "Offloading",
+                "numeric_value": 5.0,
+                "unit": "x_performance",
+                "logic": "Offloading KV Cache to scalable storage aims to achieve 5x tokens per second and 5x power efficiency.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Vera Rubin",
+            "target": "NAND Demand",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026-E",
+                "value": "1,162TB per server",
+                "numeric_value": 1162.0,
+                "unit": "TB/server",
+                "logic": "Each Vera Rubin server is expected to require an additional 1,162TB of SSD NAND.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citigroup",
+            "target": "NAND Demand",
+            "type": "MARKET_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "34.6bn 8Gb Equiv.",
+                "numeric_value": 34600000000.0,
+                "unit": "8Gb_Equiv",
+                "logic": "ICMS adoption translates to 2.8% of global NAND demand upside in 2026.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citigroup",
+            "target": "NAND Demand",
+            "type": "MARKET_FORECAST",
+            "properties": {
+                "year": "2027-E",
+                "value": "115.2bn 8Gb Equiv.",
+                "numeric_value": 115200000000.0,
+                "unit": "8Gb_Equiv",
+                "logic": "Projected demand upside grows to 9.3% of global NAND demand by 2027.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "NAND Demand",
+            "target": "WDC",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Beneficiary",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Supply shortage intensification expected to benefit NAND-focused vendors like WDC (SanDisk).",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Inference Context Memory Storage",
+            "target": "HBM",
+            "type": "COMPLEMENTARY_REL",
+            "properties": {
+                "year": "2026",
+                "value": "Memory Extension",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "ICMS extends memory capacity beyond the limits of HBM for large-scale inference.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Inference Context Memory Storage",
+            "target": "16TB TLC SSD",
+            "type": "COMPONENT_REQUIREMENT",
+            "properties": {
+                "year": "2026",
+                "value": "Standard spec",
+                "numeric_value": 16.0,
+                "unit": "TB",
+                "logic": "The new architecture is expected to adopt high-density 16TB TLC SSDs for scalable storage.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        }
+    ]
+}

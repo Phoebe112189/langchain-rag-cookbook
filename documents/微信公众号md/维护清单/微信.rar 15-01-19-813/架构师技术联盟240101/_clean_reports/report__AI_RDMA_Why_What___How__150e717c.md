@@ -1,0 +1,103 @@
+# 删除报告：AI网络背景下RDMA的Why_What___How.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/AI网络背景下RDMA的Why_What___How.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__AI_RDMA_Why_What___How__150e717c.md
+
+## 统计
+- 原始行数: 277
+- 正则后行数: 206
+- 最终行数: 206
+- 正则删除行数(估算): 42
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 42
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDphhPZbrQUlsdMRLoXjLcd5Tsvufp52NAHToMqabAdiccBYOuswicRIibLglJDibXyR0epL5OyqUCgZg/0?wx_fmt=jpeg)
+- 王艳 王艳 [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAzycqFX2s19QjtQhQt5onibpJgE1vxBK5eoic2MYxxZwNuyLrPXrR3XT8Oh3ufg9msQBKEia6YCGHfQ/640?wx_fmt=png)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- **作者：**王艳 奇异摩尔研发团队前端设计总监，拥有20多年集成电路前端设计经验，专注于有线和无线通信网络中MAC层、PHY层的SoC开发以及数据中心SoC高速接口IP设计。熟悉Ethernet、XG-PON、3GPP等网络相关标准协议和SoC设计开发，熟悉PCIe，UCIe等C2C, D2D高速接口协议及IP设计开发。
+- **来源：**[**AI网络背景下RDMA的Why，What & How**](https://mp.weixin.qq.com/s?__biz=Mzg4Nzc2NjYxMQ==&mid=2247489034&idx=1&sn=2079ec2c4b671d046f7d754d247605a8&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5y22nVoHWZVS3zuwOMHB7msyA1letZkz9OdiclDp0C8XD3445hdicYLWg/640?wx_fmt=png&from=appmsg)
+- 在传统数据传输方案中，内存数据访问和网络数据传输分属两套语义集合。数据传输中CPU承担了大量工作。应用程序先申请资源，再通知Socket，内核态驱动程序完成TCP/IP报文封装，最后由NIC的网络接口发送到对端。数据在发送节点需要依次经过Application Buffer、Socket Buffer、Transfer Protocol buffer。到达接收节点后同样需经过多次反向内存拷贝，内核态驱动程序完成TCP/IP报文解封装，应用程序最终将数据写入系统物理内存。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5alSRvdpYJGMtGbaZL5nDWibvdD786gLk8EQd0iallFhUiarmfhswia48zA/640?wx_fmt=png&from=appmsg)
+- 2.硬件完成数据报文封装和传输，且可支持多个并发通信，因此传输带宽高、时延低、抖动小； 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5XIgNUKIeicLHeMecFeicPGlhIvdZ8QVAibiapv7icoOyZA4BOWRY11g3z3A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5XxIL0MvnjcEBKv7XCd4BeDRqZ9M3D23lAMCTpSH8dKpX0rForyezsA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5fpArTmSONwbkt9m3fwsAM0VTdMv4XIFPI4ibYxPDQySOucMYeo7cGXQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5qrKVBKWrKQIgrUr1bhnXVDJ8p2VibjTrOz7EFNMC0tvCsNlseNibKryA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5MZibHlXGAMRxT0LjPFBnmq5RiczbBXKibB1EficpfcrQfHrxicxct2Dluhg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5NWibj6Q7Oqq14Jh9N1jGvWJvPPRd27SficXdUhbbSgyJh1u76HCfblMw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5aH0pkoIdwK3J4Xns0TZiclrZ3HQwRt4QmRibsEGzsknNG0KpunAOvaHA/640?wx_fmt=png&from=appmsg)
+- WQE Process Engine从QP Manager模块中读取缓存的WQE并执行以下任务：验证传入的WQE是否存在任何无效操作码,检索MR，创建RDMA数据包的包头，触发内部DMA引擎通过DMA方式从Application Memory读取数据封装成RoCE v2数据包发送到以太网模块。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5UTGkRXPR1rItxAxvZLibmVYarzseGo2hxgCcib4gTicdqDTChdiagia1qhQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr53jqmWTrkVjseS7ft1btmQs6vY7f83KKFo6V3wTNIoibslyEUuicww5sg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5Td5YMfveGtIrLibVb2dSEankReu4ZvIylVcibm8Ej1ePVJv6J6sebozQ/640?wx_fmt=png&from=appmsg)
+- **下载链接：**
+- **全店铺技术资料打包(全)**
+- ****架构师技术全店资料打包汇总(全)****
+- **服务器基础知识全解(终极版)**
+- **存储系统基础知识全解** 
+- **RDMA技术专题汇总（1）**
+- **RDMA技术专题汇总（2）**
+- **RDMA技术专题汇总（3）**
+- **RDMA技术专题汇总（4）**
+- **RDMA技术专题汇总（5）**
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**339**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDphhPZbrQUlsdMRLoXjLcd5Tsvufp52NAHToMqabAdiccBYOuswicRIibLglJDibXyR0epL5OyqUCgZg/0?wx_fmt=jpeg)
+- 王艳 王艳 [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAzycqFX2s19QjtQhQt5onibpJgE1vxBK5eoic2MYxxZwNuyLrPXrR3XT8Oh3ufg9msQBKEia6YCGHfQ/640?wx_fmt=png)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- **作者：**王艳 奇异摩尔研发团队前端设计总监，拥有20多年集成电路前端设计经验，专注于有线和无线通信网络中MAC层、PHY层的SoC开发以及数据中心SoC高速接口IP设计。熟悉Ethernet、XG-PON、3GPP等网络相关标准协议和SoC设计开发，熟悉PCIe，UCIe等C2C, D2D高速接口协议及IP设计开发。
+- **来源：**[**AI网络背景下RDMA的Why，What & How**](https://mp.weixin.qq.com/s?__biz=Mzg4Nzc2NjYxMQ==&mid=2247489034&idx=1&sn=2079ec2c4b671d046f7d754d247605a8&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5y22nVoHWZVS3zuwOMHB7msyA1letZkz9OdiclDp0C8XD3445hdicYLWg/640?wx_fmt=png&from=appmsg)
+- 在传统数据传输方案中，内存数据访问和网络数据传输分属两套语义集合。数据传输中CPU承担了大量工作。应用程序先申请资源，再通知Socket，内核态驱动程序完成TCP/IP报文封装，最后由NIC的网络接口发送到对端。数据在发送节点需要依次经过Application Buffer、Socket Buffer、Transfer Protocol buffer。到达接收节点后同样需经过多次反向内存拷贝，内核态驱动程序完成TCP/IP报文解封装，应用程序最终将数据写入系统物理内存。 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5alSRvdpYJGMtGbaZL5nDWibvdD786gLk8EQd0iallFhUiarmfhswia48zA/640?wx_fmt=png&from=appmsg)
+- 2.硬件完成数据报文封装和传输，且可支持多个并发通信，因此传输带宽高、时延低、抖动小； 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5XIgNUKIeicLHeMecFeicPGlhIvdZ8QVAibiapv7icoOyZA4BOWRY11g3z3A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5XxIL0MvnjcEBKv7XCd4BeDRqZ9M3D23lAMCTpSH8dKpX0rForyezsA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5fpArTmSONwbkt9m3fwsAM0VTdMv4XIFPI4ibYxPDQySOucMYeo7cGXQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5qrKVBKWrKQIgrUr1bhnXVDJ8p2VibjTrOz7EFNMC0tvCsNlseNibKryA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5MZibHlXGAMRxT0LjPFBnmq5RiczbBXKibB1EficpfcrQfHrxicxct2Dluhg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5NWibj6Q7Oqq14Jh9N1jGvWJvPPRd27SficXdUhbbSgyJh1u76HCfblMw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5aH0pkoIdwK3J4Xns0TZiclrZ3HQwRt4QmRibsEGzsknNG0KpunAOvaHA/640?wx_fmt=png&from=appmsg)
+- WQE Process Engine从QP Manager模块中读取缓存的WQE并执行以下任务：验证传入的WQE是否存在任何无效操作码,检索MR，创建RDMA数据包的包头，触发内部DMA引擎通过DMA方式从Application Memory读取数据封装成RoCE v2数据包发送到以太网模块。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5UTGkRXPR1rItxAxvZLibmVYarzseGo2hxgCcib4gTicdqDTChdiagia1qhQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr53jqmWTrkVjseS7ft1btmQs6vY7f83KKFo6V3wTNIoibslyEUuicww5sg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCDmO4L6ukOP4icQgicGibLIr5Td5YMfveGtIrLibVb2dSEankReu4ZvIylVcibm8Ej1ePVJv6J6sebozQ/640?wx_fmt=png&from=appmsg)
+- **下载链接：**
+- **全店铺技术资料打包(全)**
+- ****架构师技术全店资料打包汇总(全)****
+- **服务器基础知识全解(终极版)**
+- **存储系统基础知识全解** 
+- **RDMA技术专题汇总（1）**
+- **RDMA技术专题汇总（2）**
+- **RDMA技术专题汇总（3）**
+- **RDMA技术专题汇总（4）**
+- **RDMA技术专题汇总（5）**
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**339**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

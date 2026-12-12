@@ -1,0 +1,261 @@
+# 删除报告：使用_LLaVA_和_RAG_对皮肤病学图像进行语义理解.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/使用_LLaVA_和_RAG_对皮肤病学图像进行语义理解.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/_clean_reports/report__LLaVA___RAG__bc987885.md
+
+## 统计
+- 原始行数: 495
+- 正则后行数: 433
+- 最终行数: 433
+- 正则删除行数(估算): 206
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 206
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyNSKibQCWuTwR58EjWYK6ibRArpzZw7V2YdJgd97U6AtI1nd9XPCZvTgA/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyH6l4y1qibdIIgHa9WdiaMHZQgicaHrlZDr8S1A1mgpazm1vibtc4nb71vQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyW0hsVPQP4906UTCtQkB2g5Ovq5nEcYGzK3PZNDPtjcGI7iaTkvrPA4w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyksm4Bx2uw6qe3MiaRtvK299oibKTq54Vjk6wyNfqbOaot3tQeJWf2ojw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJySU55GUrjk7Mrflt2hyLibSdUaTc6KIZVqibZGK5PEaWickWQB9Jwz7HHQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJy8ImGeGmWLBjUdSvudLmM2XdMicwMsFbjnfymoe80NdU7xbm2NsOsPZA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJy2oMx2Azq2WxxbeAls7WRtFUDQRddXhaypVlGJj0EZLV1G7JEECPo9w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyp6nsSnuFBH9AxQJFrTNIpFtWEX6tOxzNoPGVu3fV1jtU0RLicmoHEIA/640?wx_fmt=png&from=appmsg)
+- from transformers import LlavaForConditionalGeneration  
+- llava = LlavaForConditionalGeneration.from\_pretrained(  
+-     "llava-hf/llava-v1.6-vicuna-7b-hf",   
+-     torch\_dtype=torch.float32,   
+-     device\_map = 'auto',   
+- )  
+- \# Save Separately  
+- torch.save(llava.vision\_tower, './vision\_tower.pt')  
+- torch.save(llava.multi\_modal\_projector, './multi\_modal\_projector.pt')  
+- from transformers import AutoTokenizer,AutoImageProcessor  
+- from PIL import Image  
+- from transformers.models.auto.configuration\_auto import CONFIG\_MAPPING  
+- \# Step1: Load Everything in 16  
+- device = 'cuda:1'  
+- vision\_tower = torch.load('./vision\_tower.pt').to(device, torch.float16)  
+- image\_processor = AutoImageProcessor.from\_pretrained("llava-hf/llava-v1.6-vicuna-7b-hf")  
+- multi\_modal\_projector = torch.load('./multi\_modal\_projector.pt').to(device, torch.float16)  
+- language\_model = torch.load('./language\_model.pt').to(device, torch.float16)  
+- \# Set configurations  
+- image\_token\_index = 32000  
+- image\_grid\_pinpoints = \[\[336, 672\], \[672, 336\], \[672, 672\], \[1008, 336\], \[336, 1008\]\]  
+- vision\_config = CONFIG\_MAPPING\["clip\_vision\_model"\](intermediate\_size=4096, hidden\_size=1024, patch\_size=14, image\_size=336, num\_hidden\_layers=24, num\_attention\_heads=16, vocab\_size=32000, projection\_dim=768,)  
+- \# Step2: Extract the Prompt embeddings  
+- prompt = "USER: <image>\\n The patient's fitzpatrick skin type is Type IV, which means burns minimally, always tans well (moderate brown). . The patient is American Indian or Alaska native. The texture of the skin problem is raised or bumpy.  The skin problem comes with itching symptoms. The skin problem doesn't come with other symptoms. The patient's skin problem has been MORE THAN ONE YEAR.Please give a valid diagnose.\\nASSISTANT:"  
+- input\_ids = tokenizer(prompt, return\_tensors='pt')\['input\_ids'\].to(device)  
+- attention\_mask = tokenizer(prompt, return\_tensors='pt')\['attention\_mask'\].to(device)  
+- for\_inputs\_embeds\_ids = input\_ids.clone()  
+- for\_inputs\_embeds\_ids\[(input\_ids == image\_token\_index)\] = 0  
+- \# Step3: Getting Image Feature  
+- Image\_path = YOUR\_IMAGE\_PATH  
+- images = Image.open(Image\_path).convert('RGB')  
+- pixel\_values = image\_processor(images, return\_tensors='pt')\["pixel\_values"\]\[0\].to(device)  
+- \# -2 is the original llava config  
+- vision\_feature\_layer = -2  
+- image\_features = vision\_tower(pixel\_values, output\_hidden\_states=True)  
+- selected\_image\_feature = image\_features.hidden\_states\[vision\_feature\_layer\]  
+- \# Using the default vision feature select strategy, drop first embeddings  
+- \# Step4: Project from image to language representation  
+- image\_features = multi\_modal\_projector(selected\_image\_feature)  
+- \# Step5: Prepare image features for merging  
+- \# Reshape, unpad and then pack each image\_feature into a single image\_features tensor containing all visual vectors  
+- image\_features, feature\_lens = pack\_image\_features(  
+-                     image\_features,  
+-                     image\_sizes = \[image\_sizes\],  
+-                     image\_newline=None,  
+- def \_merge\_input\_ids\_with\_image\_features(image\_features, feature\_lens, inputs\_embeds, input\_ids, attention\_mask, position\_ids=None, labels=None, image\_token\_index=None, ignore\_index=-100,):  
+-         image\_token\_index = 32000  
+-         ignore\_index = ignore\_index  
+-         with torch.no\_grad():  
+-             num\_images = feature\_lens.size(0)  
+-             num\_image\_features, embed\_dim = image\_features.shape  
+-             if feature\_lens.sum() != num\_image\_features:  
+-                 raise ValueError(f"{feature\_lens=} / {feature\_lens.sum()} != {image\_features.shape=}")  
+-             batch\_size = input\_ids.shape\[0\]  
+-             \_left\_padding = torch.any(attention\_mask\[:, 0\] == 0)  
+-             \_right\_padding = torch.any(attention\_mask\[:, -1\] == 0)  
+-             left\_padding = True  
+-             if batch\_size > 1:  
+-                 if \_left\_padding andnot \_right\_padding:  
+-                     left\_padding = True  
+-                 elifnot \_left\_padding and \_right\_padding:  
+-                     left\_padding = False  
+-                 elifnot \_left\_padding andnot \_right\_padding:  
+-                     left\_padding = True  
+-                 else:  
+-                     \# invalid attention\_mask  
+-                     raise ValueError(f"both side of attention\_mask has zero, invalid. {attention\_mask}")  
+-             \# Whether to turn off right padding  
+-             \# 1. Create a mask to know where special image tokens are  
+-             special\_image\_token\_mask = input\_ids == image\_token\_index  
+-             num\_special\_image\_tokens = torch.sum(special\_image\_token\_mask, dim=-1)  
+-             \# Reserve for padding of num\_images  
+-             total\_num\_special\_image\_tokens = torch.sum(special\_image\_token\_mask)  
+-             if total\_num\_special\_image\_tokens != num\_images:  
+-                 raise ValueError(  
+-                     f"Number of image tokens in input\_ids ({total\_num\_special\_image\_tokens}) different from num\_images ({num\_images})."  
+-                 )  
+-             \# Compute the maximum embed dimension, max\_image\_feature\_lens is max\_feature\_lens per batch  
+-             feature\_lens = feature\_lens.to(input\_ids.device)  
+-             feature\_lens\_batch = feature\_lens.split(num\_special\_image\_tokens.tolist(), dim=0)  
+-             feature\_lens\_batch\_sum = torch.tensor(\[x.sum() for x in feature\_lens\_batch\], device=input\_ids.device)  
+-             embed\_sequence\_lengths = (  
+-                 (attention\_mask == 1).long().sum(-1) - num\_special\_image\_tokens + feature\_lens\_batch\_sum  
+-             )  
+-             max\_embed\_dim = embed\_sequence\_lengths.max()  
+-             batch\_indices, non\_image\_indices = torch.where((input\_ids != image\_token\_index) & (attention\_mask == 1))  
+-             \# 2. Compute the positions where text should be written  
+-             special\_image\_token\_mask = special\_image\_token\_mask.long()  
+-             special\_image\_token\_mask\[special\_image\_token\_mask == 1\] = feature\_lens - 1  
+-             new\_token\_positions = torch.cumsum((special\_image\_token\_mask + 1), -1) - 1  
+-             if left\_padding:  
+-                 new\_token\_positions += max\_embed\_dim - 1 - new\_token\_positions\[:, -1:\]  
+-             text\_to\_overwrite = new\_token\_positions\[batch\_indices, non\_image\_indices\]  
+-         \# 3. Create the full embedding, already padded to the maximum position  
+-         final\_embedding = torch.zeros(  
+-             batch\_size, max\_embed\_dim, embed\_dim, dtype=inputs\_embeds.dtype, device=inputs\_embeds.device  
+-         )  
+-         final\_attention\_mask = torch.zeros(  
+-             batch\_size, max\_embed\_dim, dtype=attention\_mask.dtype, device=inputs\_embeds.device  
+-         )  
+-         final\_input\_ids = torch.full(  
+-             (batch\_size, max\_embed\_dim), pad\_token\_id, dtype=input\_ids.dtype, device=inputs\_embeds.device  
+-         )  
+-         \# Double check: set the corresponding tensors into their correct target device.  
+-         target\_device = inputs\_embeds.device  
+-         batch\_indices, non\_image\_indices, text\_to\_overwrite = (  
+-             batch\_indices.to(target\_device),  
+-             non\_image\_indices.to(target\_device),  
+-             text\_to\_overwrite.to(target\_device),  
+-         )  
+- ...(其余 86 行省略)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyNSKibQCWuTwR58EjWYK6ibRArpzZw7V2YdJgd97U6AtI1nd9XPCZvTgA/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyH6l4y1qibdIIgHa9WdiaMHZQgicaHrlZDr8S1A1mgpazm1vibtc4nb71vQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyW0hsVPQP4906UTCtQkB2g5Ovq5nEcYGzK3PZNDPtjcGI7iaTkvrPA4w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyksm4Bx2uw6qe3MiaRtvK299oibKTq54Vjk6wyNfqbOaot3tQeJWf2ojw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJySU55GUrjk7Mrflt2hyLibSdUaTc6KIZVqibZGK5PEaWickWQB9Jwz7HHQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJy8ImGeGmWLBjUdSvudLmM2XdMicwMsFbjnfymoe80NdU7xbm2NsOsPZA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJy2oMx2Azq2WxxbeAls7WRtFUDQRddXhaypVlGJj0EZLV1G7JEECPo9w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIO6HibYDMV03yrUFYhHvHJyp6nsSnuFBH9AxQJFrTNIpFtWEX6tOxzNoPGVu3fV1jtU0RLicmoHEIA/640?wx_fmt=png&from=appmsg)
+- from transformers import LlavaForConditionalGeneration  
+- llava = LlavaForConditionalGeneration.from\_pretrained(  
+-     "llava-hf/llava-v1.6-vicuna-7b-hf",   
+-     torch\_dtype=torch.float32,   
+-     device\_map = 'auto',   
+- )  
+- \# Save Separately  
+- torch.save(llava.vision\_tower, './vision\_tower.pt')  
+- torch.save(llava.multi\_modal\_projector, './multi\_modal\_projector.pt')  
+- from transformers import AutoTokenizer,AutoImageProcessor  
+- from PIL import Image  
+- from transformers.models.auto.configuration\_auto import CONFIG\_MAPPING  
+- \# Step1: Load Everything in 16  
+- device = 'cuda:1'  
+- vision\_tower = torch.load('./vision\_tower.pt').to(device, torch.float16)  
+- image\_processor = AutoImageProcessor.from\_pretrained("llava-hf/llava-v1.6-vicuna-7b-hf")  
+- multi\_modal\_projector = torch.load('./multi\_modal\_projector.pt').to(device, torch.float16)  
+- language\_model = torch.load('./language\_model.pt').to(device, torch.float16)  
+- \# Set configurations  
+- image\_token\_index = 32000  
+- image\_grid\_pinpoints = \[\[336, 672\], \[672, 336\], \[672, 672\], \[1008, 336\], \[336, 1008\]\]  
+- vision\_config = CONFIG\_MAPPING\["clip\_vision\_model"\](intermediate\_size=4096, hidden\_size=1024, patch\_size=14, image\_size=336, num\_hidden\_layers=24, num\_attention\_heads=16, vocab\_size=32000, projection\_dim=768,)  
+- \# Step2: Extract the Prompt embeddings  
+- prompt = "USER: <image>\\n The patient's fitzpatrick skin type is Type IV, which means burns minimally, always tans well (moderate brown). . The patient is American Indian or Alaska native. The texture of the skin problem is raised or bumpy.  The skin problem comes with itching symptoms. The skin problem doesn't come with other symptoms. The patient's skin problem has been MORE THAN ONE YEAR.Please give a valid diagnose.\\nASSISTANT:"  
+- input\_ids = tokenizer(prompt, return\_tensors='pt')\['input\_ids'\].to(device)  
+- attention\_mask = tokenizer(prompt, return\_tensors='pt')\['attention\_mask'\].to(device)  
+- for\_inputs\_embeds\_ids = input\_ids.clone()  
+- for\_inputs\_embeds\_ids\[(input\_ids == image\_token\_index)\] = 0  
+- \# Step3: Getting Image Feature  
+- Image\_path = YOUR\_IMAGE\_PATH  
+- images = Image.open(Image\_path).convert('RGB')  
+- pixel\_values = image\_processor(images, return\_tensors='pt')\["pixel\_values"\]\[0\].to(device)  
+- \# -2 is the original llava config  
+- vision\_feature\_layer = -2  
+- image\_features = vision\_tower(pixel\_values, output\_hidden\_states=True)  
+- selected\_image\_feature = image\_features.hidden\_states\[vision\_feature\_layer\]  
+- \# Using the default vision feature select strategy, drop first embeddings  
+- \# Step4: Project from image to language representation  
+- image\_features = multi\_modal\_projector(selected\_image\_feature)  
+- \# Step5: Prepare image features for merging  
+- \# Reshape, unpad and then pack each image\_feature into a single image\_features tensor containing all visual vectors  
+- image\_features, feature\_lens = pack\_image\_features(  
+-                     image\_features,  
+-                     image\_sizes = \[image\_sizes\],  
+-                     image\_newline=None,  
+- def \_merge\_input\_ids\_with\_image\_features(image\_features, feature\_lens, inputs\_embeds, input\_ids, attention\_mask, position\_ids=None, labels=None, image\_token\_index=None, ignore\_index=-100,):  
+-         image\_token\_index = 32000  
+-         ignore\_index = ignore\_index  
+-         with torch.no\_grad():  
+-             num\_images = feature\_lens.size(0)  
+-             num\_image\_features, embed\_dim = image\_features.shape  
+-             if feature\_lens.sum() != num\_image\_features:  
+-                 raise ValueError(f"{feature\_lens=} / {feature\_lens.sum()} != {image\_features.shape=}")  
+-             batch\_size = input\_ids.shape\[0\]  
+-             \_left\_padding = torch.any(attention\_mask\[:, 0\] == 0)  
+-             \_right\_padding = torch.any(attention\_mask\[:, -1\] == 0)  
+-             left\_padding = True  
+-             if batch\_size > 1:  
+-                 if \_left\_padding andnot \_right\_padding:  
+-                     left\_padding = True  
+-                 elifnot \_left\_padding and \_right\_padding:  
+-                     left\_padding = False  
+-                 elifnot \_left\_padding andnot \_right\_padding:  
+-                     left\_padding = True  
+-                 else:  
+-                     \# invalid attention\_mask  
+-                     raise ValueError(f"both side of attention\_mask has zero, invalid. {attention\_mask}")  
+-             \# Whether to turn off right padding  
+-             \# 1. Create a mask to know where special image tokens are  
+-             special\_image\_token\_mask = input\_ids == image\_token\_index  
+-             num\_special\_image\_tokens = torch.sum(special\_image\_token\_mask, dim=-1)  
+-             \# Reserve for padding of num\_images  
+-             total\_num\_special\_image\_tokens = torch.sum(special\_image\_token\_mask)  
+-             if total\_num\_special\_image\_tokens != num\_images:  
+-                 raise ValueError(  
+-                     f"Number of image tokens in input\_ids ({total\_num\_special\_image\_tokens}) different from num\_images ({num\_images})."  
+-                 )  
+-             \# Compute the maximum embed dimension, max\_image\_feature\_lens is max\_feature\_lens per batch  
+-             feature\_lens = feature\_lens.to(input\_ids.device)  
+-             feature\_lens\_batch = feature\_lens.split(num\_special\_image\_tokens.tolist(), dim=0)  
+-             feature\_lens\_batch\_sum = torch.tensor(\[x.sum() for x in feature\_lens\_batch\], device=input\_ids.device)  
+-             embed\_sequence\_lengths = (  
+-                 (attention\_mask == 1).long().sum(-1) - num\_special\_image\_tokens + feature\_lens\_batch\_sum  
+-             )  
+-             max\_embed\_dim = embed\_sequence\_lengths.max()  
+-             batch\_indices, non\_image\_indices = torch.where((input\_ids != image\_token\_index) & (attention\_mask == 1))  
+-             \# 2. Compute the positions where text should be written  
+-             special\_image\_token\_mask = special\_image\_token\_mask.long()  
+-             special\_image\_token\_mask\[special\_image\_token\_mask == 1\] = feature\_lens - 1  
+-             new\_token\_positions = torch.cumsum((special\_image\_token\_mask + 1), -1) - 1  
+-             if left\_padding:  
+-                 new\_token\_positions += max\_embed\_dim - 1 - new\_token\_positions\[:, -1:\]  
+-             text\_to\_overwrite = new\_token\_positions\[batch\_indices, non\_image\_indices\]  
+-         \# 3. Create the full embedding, already padded to the maximum position  
+-         final\_embedding = torch.zeros(  
+-             batch\_size, max\_embed\_dim, embed\_dim, dtype=inputs\_embeds.dtype, device=inputs\_embeds.device  
+-         )  
+-         final\_attention\_mask = torch.zeros(  
+-             batch\_size, max\_embed\_dim, dtype=attention\_mask.dtype, device=inputs\_embeds.device  
+-         )  
+-         final\_input\_ids = torch.full(  
+-             (batch\_size, max\_embed\_dim), pad\_token\_id, dtype=input\_ids.dtype, device=inputs\_embeds.device  
+-         )  
+-         \# Double check: set the corresponding tensors into their correct target device.  
+-         target\_device = inputs\_embeds.device  
+-         batch\_indices, non\_image\_indices, text\_to\_overwrite = (  
+-             batch\_indices.to(target\_device),  
+-             non\_image\_indices.to(target\_device),  
+-             text\_to\_overwrite.to(target\_device),  
+-         )  
+- ...(其余 86 行省略)

@@ -1,0 +1,21 @@
+# 删除报告：人工智能无法解决这些人类只需几秒钟就能解决的难题____为什么有些谜题连超级智能的人工智能都难以解决_但对人类来说却很容易.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/F8AI250101/人工智能无法解决这些人类只需几秒钟就能解决的难题____为什么有些谜题连超级智能的人工智能都难以解决_但对人类来说却很容易.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/F8AI250101/_clean_reports/report__doc__edd5bd4c.md
+
+## 统计
+- 原始行数: 77
+- 正则后行数: 77
+- 最终行数: 77
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

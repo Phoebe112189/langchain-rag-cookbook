@@ -1,0 +1,29 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "019c9422-5a95-7ea2-b0e2-11b029225890",
+  "thread_id": "019c9422-5a95-7ea2-b0e2-11b029225890",
+  "task_id": "handoff_mainline_20260225_20260228",
+  "run_id": null,
+  "source_app": "harness",
+  "ts": "2026-03-29T10:51:49.217899+00:00",
+  "event_type": "brief_snapshot",
+  "retention_class": "long",
+  "topic_tags": [
+    "handoff",
+    "mainline",
+    "metadata",
+    "normalization",
+    "facts",
+    "confidence"
+  ],
+  "excerpt": "Mainline Handoff Brief (2026-02-25 ~ 2026-02-28)\nScope: 事实层结构化元数据增强与归一化（非 UCB 迁移）。\nKey outcomes:\n1. 建立 metadata_layer 与 logic_facts 双层解耦；metadata 不再混入逻辑事实均分。\n2. 事实层置信度体系重构：从模型直出转向可解释、可校准打分（含 dynamic calibration / clipped geometric mean 讨论与实现迭代）。\n3. 事实类型与关系规范化推进：围绕 relation.type 碎片化与 coverage 不足做补全优先级。\n4. 引入/强化抽样 LLM 复核（fact + metadata）、负样例回灌（few-shot）、误杀审计与降噪 hook。\n5. v3 执行链路完成：模块化改造、40篇批跑、v2/v3 对照、产物落库。\nCritical implementation context:\n- 核心脚本：skills/report-metadata-agent/scripts/extract_report_metadata.py\n- choose_llm_client 路由曾导致 DeepSeek 未优先，后续被要求统一 DeepSeek 路径。\n- 该阶段有效会话窗口为 2026-02-25~2026-02-28；2026-03-29 主要是 UCB 对接与迁移修复。\nSuggested continue point:\n- 优先回归验证 metadata/facts 分层指标与 confidence 校准稳定性，再推进下一轮 schema freeze 与评测基线固化。",
+  "summary": "Mainline Handoff Brief (2026-02-25 ~ 2026-02-28)\nScope: 事实层结构化元数据增强与归一化（非 UCB 迁移）。\nKey outcomes:\n1. 建立 metadata_layer 与 logic_facts 双层解耦；metadata 不再混入逻辑事实均分。\n2. 事实层置信度体系重构：从模型直出转向可解释、可校准打分（含 dynamic calibration / clipped geometric mean 讨论与实现迭代）。\n3. 事实类型与关系规范化推进：围绕 relation.type 碎片化与 coverage 不足做补全优先级。\n4. 引入/强化抽样 LLM 复核（fact + metadata）、负样例回灌（few-shot）、误杀审计与降噪 hook。\n5. v3 执行链路完成：模块化改造、40篇批跑、v2/v3 对照、产物落库。\nCritical implementation context:\n- 核心脚本：skills/report-metadata-agent/scripts/extract_report_metadata.py\n- choose_llm_client 路由曾导致 DeepSeek 未优先，后续被要求统一 DeepSeek 路径。\n- 该阶段有效会话窗口为 2026-02-25~2026-02-28；2026-03-29 主要是 UCB 对接与迁移修复。\nSuggested continue point:\n- 优先回归验证 metadata/facts 分层指标与 confidence 校准稳定性，再推进下一轮 schema freeze 与评测基线固化。",
+  "payload": {
+    "query_id": "019c9422-5a95-7ea2-b0e2-11b029225890",
+    "window_start": "2026-02-25T00:00:00+00:00",
+    "window_end": "2026-03-01T00:00:00+00:00",
+    "exclude_topic": "ucb_migration"
+  },
+  "need_raw": false,
+  "importance": 95
+}

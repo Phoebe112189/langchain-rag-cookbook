@@ -1,0 +1,1996 @@
+{
+  "status": "ok",
+  "doc_id": "274f4af89454",
+  "content_hash": "274f4af894545aadf88ecf83ce6a0ed2ee99a0c41d82c55cf7066630f6fc4449",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bofa Hartnett：做空市场泡沫的5个信号",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bofa Hartnett：做空市场泡沫的5个信号/Bofa Hartnett：做空市场泡沫的5个信号.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bofa Hartnett：做空市场泡沫的5个信号/Bofa Hartnett：做空市场泡沫的5个信号+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bofa Hartnett：做空市场泡沫的5个信号/Bofa Hartnett：做空市场泡沫的5个信号+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bofa Hartnett：做空市场泡沫的5个信号/c4bd3f9d-fda8-487e-bd16-81381f336787_model.json"
+  },
+  "source": "BOFA",
+  "source_full_name": "BofA Securities",
+  "source_account": "BOFA",
+  "title": "Bofa Hartnett 做空市场泡沫的 5 个信号",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "zh",
+  "publish_date_raw": "September 16, 2025",
+  "publish_date_iso": "2025-09-16T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1757980800,
+  "ingest_time": 1772363621,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 10,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 36,
+      "image": 11,
+      "header": 10,
+      "list": 2,
+      "table": 1
+    },
+    "table_count": 1,
+    "image_count": 11,
+    "text_count": 36,
+    "list_count": 2
+  },
+  "tickers": [
+    "META",
+    "ORCL"
+  ],
+  "primary_ticker": "META",
+  "causal_signals": [
+    "vs",
+    "成本"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_005_0c757590",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": "META",
+      "object": "causal_claim",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "而且做空它们的时机即将到来，因为就在我们展示甲骨文债券的破裂程度不断加剧的一天后……甲骨文5年期信用违约互换（CDS）达到两年来的最高水平”……",
+      "evidence_span": {
+        "start": 240,
+        "end": 313
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.8029,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "AI_ROI"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_009_37753058",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "META",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "BofA GLOBAL RESEARCH",
+      "evidence_span": {
+        "start": 442,
+        "end": 463
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.1688
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      },
+      "llm_review": {
+        "verdict": "unsupported",
+        "confidence_delta": -0.3,
+        "note": "证据文本'BofA GLOBAL RESEARCH'为机构来源标识，属于metadata层而非逻辑事实",
+        "model": "MiniMax-M2.5",
+        "provider": "scnet"
+      }
+    },
+    {
+      "fact_id": "fact_011_fb5be72d",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ORCL",
+      "object": "pe",
+      "value": "600亿美元",
+      "numeric_value": 600.0,
+      "unit": "亿美元",
+      "currency": "USD",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "“在OpenAI承诺每年向甲骨文（Oracle）支付600亿美元后，甲骨文的股价飙升了  $25\\%$  。",
+      "evidence_span": {
+        "start": 495,
+        "end": 549
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "oracle"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "“在OpenAI承诺每年向甲骨文（Oracle）支付600亿美元后",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "ORCL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_dcfaa352",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "META",
+      "object": "observed_metric",
+      "value": "4.5",
+      "numeric_value": 4.5,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "这些设施将需要4.5吉瓦的电力（相当于2.25座胡佛水坝或4座核电站），同时甲骨文还需增加借款—其资产负债率已达  $500\\%$  ，而亚马逊为  $50\\%$  ，微软为  $30\\%$  ，Meta和谷歌则更低。",
+      "evidence_span": {
+        "start": 586,
+        "end": 695
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "meta"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8583,
+        "final": 0.8583
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_c7b2178c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "META",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Debt to equity ratios of Direct Al stocks",
+      "evidence_span": {
+        "start": 717,
+        "end": 761
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_018_84d83344",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "预测",
+      "value": "26",
+      "numeric_value": 26.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "这就是为什么他本周的首个重大预测是，人工智能相关债券即将遭遇抛售（这场抛售可能会引发更广泛的人工智能泡沫破裂），因此“在26年做空大科技企业债券。",
+      "evidence_span": {
+        "start": 852,
+        "end": 925
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6599,
+        "calibrated": 0.7335,
+        "final": 0.7335
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_47cf98f7",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "META",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "从甲骨文公司的信用违约互换（CDS）转向纽约市的CDS，在那里，一位公开承认自己是共产主义者的市长将在三天多一点的时间里当选。",
+      "evidence_span": {
+        "start": 1001,
+        "end": 1064
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_022_f9d24afd",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "60",
+      "numeric_value": 60.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "他惊讶地发现，纽约市的CDS价差被锁定在60个基点的低位……",
+      "evidence_span": {
+        "start": 1064,
+        "end": 1095
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6599,
+        "calibrated": 0.7235,
+        "final": 0.7235
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_37753058",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "META",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "BofA GLOBAL RESEARCH",
+      "evidence_span": {
+        "start": 1312,
+        "end": 1333
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.1688
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      },
+      "llm_review": {
+        "verdict": "unsupported",
+        "confidence_delta": -0.3,
+        "note": "证据文本'BofA GLOBAL RESEARCH'为机构来源标识，属于metadata层而非逻辑事实",
+        "model": "MiniMax-M2.5",
+        "provider": "scnet"
+      }
+    },
+    {
+      "fact_id": "fact_028_7e16ff35",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "通胀",
+      "value": "64%",
+      "numeric_value": 64.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "而全球范围内的降息潮和对收益的追逐意味着，债券（目前）并不担心解决不平等问题的民粹主义政策（64%的人认为生活成本是纽约市长选举的最大议题），这也是Hartnett的第二个警告关乎“更高的通胀和债务风险”的原因。",
+      "evidence_span": {
+        "start": 1334,
+        "end": 1440
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "而全球范围内的降息潮和对收益的追逐意味着",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7637,
+        "calibrated": 0.7531,
+        "final": 0.7531
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_60e72db8",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "macro_policy",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "回到大约一年前，提醒我们在进入2025年时，最大的熊市风险是：i）债券收益率无序上升，ii）贸易战，以及iii）美联储加息",
+      "evidence_span": {
+        "start": 1442,
+        "end": 1504
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7146,
+        "calibrated": 0.706,
+        "final": 0.706
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_a895e104",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "META",
+      "object": "risk",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Chart 2: The Fail Risks of 2025",
+      "evidence_span": {
+        "start": 1588,
+        "end": 1622
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Chart 2: The Fail Risks of 2025",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.04,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.8129,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "SUPPLY_CHAIN_CONSTRAINT"
+        ],
+        "confidence_bonus": 0.04
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_032_99b23418",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "META",
+      "object": "observed_metric",
+      "value": "24",
+      "numeric_value": 24.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Nov'24 Global FMS...\"Which of the following developments would be most bearish in 25?",
+      "evidence_span": {
+        "start": 1622,
+        "end": 1707
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8583,
+        "final": 0.8583
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_033_776af81d",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "META",
+      "object": "风险",
+      "value": "10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": null,
+      "period": "2021年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "所有这些尾部风险都没有发生：10个月后，i）美国国债波动率（MOVE）处于2021年以来的最低水平……",
+      "evidence_span": {
+        "start": 1710,
+        "end": 1762
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.04,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.8129,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "SUPPLY_CHAIN_CONSTRAINT"
+        ],
+        "confidence_bonus": 0.04
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_034_a538f73b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "META",
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": "2021",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Chart 3: Treasury volatility falls to lowest level since 2021",
+      "evidence_span": {
+        "start": 1763,
+        "end": 1827
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8583,
+        "final": 0.8583
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_035_70d2e0bc",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "META",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MOVE Index (US bond market volatility)",
+      "evidence_span": {
+        "start": 1827,
+        "end": 1868
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_038_37753058",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "META",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "BofA GLOBAL RESEARCH",
+      "evidence_span": {
+        "start": 2003,
+        "end": 2024
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.1688
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      },
+      "llm_review": {
+        "verdict": "unsupported",
+        "confidence_delta": -0.3,
+        "note": "证据文本'BofA GLOBAL RESEARCH'为机构来源标识，属于metadata层而非逻辑事实",
+        "model": "MiniMax-M2.5",
+        "provider": "scnet"
+      }
+    },
+    {
+      "fact_id": "fact_039_928b05b7",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "macro_policy",
+      "value": "$50",
+      "numeric_value": 50.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2025年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ii)我们达成了一项美中贸易协议，以及iii)美联储在股市处于高位、信贷利差处于低位的情况下下降息……这也是黄金上涨  $50\\%$  、国际市场上涨  $30\\%$  、美国股市上涨  $20\\%$  的原因（还记得2025年初Hartnett的BIG交易建议吗？",
+      "evidence_span": {
+        "start": 2025,
+        "end": 2158
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "以及iii)美联储在股市处于高位、信贷利差处于低位的情况下下降息……这也是黄金上涨  $50\\%$  、国际市场上涨  $30\\%$  、美国股市上涨  $20\\%$  的原因（还记得2025年初Hartnett的BIG交易建议吗",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7146,
+        "calibrated": 0.706,
+        "final": 0.706
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_040_5be6c75b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "75亿美元",
+      "numeric_value": 75.0,
+      "unit": "亿美元",
+      "currency": "USD",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "话又说回来，黄金的表现可能有点过于强劲了，上周黄金流出量达到75亿美元，创下单周流出纪录，但这是在过去4周流入590亿美元之后出现的情况。",
+      "evidence_span": {
+        "start": 2162,
+        "end": 2231
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6599,
+        "calibrated": 0.7235,
+        "final": 0.7235
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_041_506271b4",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "META",
+      "object": "flow",
+      "value": "10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Chart 10: Record outflow from gold after big $59bn inflow past 4m Gold fund flows (weekly and 4-week moving average, Sbn)",
+      "evidence_span": {
+        "start": 2233,
+        "end": 2357
+      },
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2025-09-16T00:00:00+00:00",
+        "observation_time": 1757980800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8379,
+        "calibrated": 0.8244,
+        "final": 0.8244
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_002",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Hartnett上周预测，中美达成协议可能标志着涨势的结束——在他Flow Show后的第二天，一项温和的协议就几乎立即达成——一周后，结果尚未可知：股市在最初上涨后出现下滑，此后几乎回吐了所有涨幅。",
+      "evidence_span": {
+        "start": 31,
+        "end": 131
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "因此，我们将密切关注本周市场的走势，看看这位美银策略师是否再次准确把握了市场动向。",
+      "evidence_span": {
+        "start": 131,
+        "end": 172
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "但有一点我们可以肯定，那就是Hartnett对人工智能整体日益增长的悲观态度，以及人工智能债券尤其将成为下一个泡沫这一事实……",
+      "evidence_span": {
+        "start": 174,
+        "end": 238
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "“人工智能资本支出热潮是由收入、现金流……以及债务来支撑的",
+      "evidence_span": {
+        "start": 464,
+        "end": 494
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "然而，OpenAI目前尚未赚取这笔资金，甲骨文也尚未建成所需的云计算设施。",
+      "evidence_span": {
+        "start": 549,
+        "end": 586
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "OpenAI目前尚未赚取这笔资金",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "换句话说，科技资本周期可能即将发生改变。",
+      "evidence_span": {
+        "start": 695,
+        "end": 715
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "“人工智能通过导致失业对美国国债有利多影响”，但在公司债券方面，“科技利差可能已经触底”。",
+      "evidence_span": {
+        "start": 807,
+        "end": 852
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "”这也是英国央行上周所表达的观点。",
+      "evidence_span": {
+        "start": 925,
+        "end": 942
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Hartnett：“人工智能已经掌控了股票市场，因此看涨理由是，人工智能很快将掌控债券市场并推动收益率下降。",
+      "evidence_span": {
+        "start": 944,
+        "end": 998
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_025",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/1ea9f15aa65cb7c3db3fa0cb765ca4d58acecb4f432c1ba03221faacb5bb5018.jpg)",
+      "evidence_span": {
+        "start": 1178,
+        "end": 1260
+      }
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/c8f469b1561808fca3e9db11f16fe786f8e66c1aba5d07c5c40398c12ca874b5.jpg)",
+      "evidence_span": {
+        "start": 1506,
+        "end": 1588
+      }
+    },
+    {
+      "observation_id": "obs_036",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/f18f4dbb3908dd95cce79691c596ba4aeb62fb0838e1e7205f658b5b860c725a.jpg)",
+      "evidence_span": {
+        "start": 1869,
+        "end": 1951
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "CAUSAL_CLAIM_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 6,
+      "VALUATION_FACT": 1,
+      "OBSERVED_METRIC_FACT": 5,
+      "FORECAST_FACT": 1,
+      "MACRO_POLICY_FACT": 3,
+      "RISK_SCENARIO_FACT": 2,
+      "POSITIONING_FLOW_FACT": 1
+    },
+    "avg_fact_confidence": 0.6134,
+    "high_confidence_count": 3,
+    "medium_confidence_count": 8,
+    "low_confidence_count": 9,
+    "observation_count": 12,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 9,
+    "fact_candidate_count": 152,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 5,
+      "pattern_counts": {
+        "phone": 5
+      }
+    },
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 9,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 3,
+      "RATE_PATH": 2
+    },
+    "high_value_observation_count": 0
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Bofa Hartnett 做空市场泡沫的 5 个信号",
+    "subtitle": null,
+    "source": "BOFA",
+    "source_full_name": "BofA Securities",
+    "publish_date_iso": "2025-09-16T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1757980800,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "llm_fact_review": {
+    "status": "ok",
+    "applied_reviews": 3,
+    "reviewed_candidates": 3,
+    "feedback_cases": [
+      {
+        "fact_id": "fact_009_37753058",
+        "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+        "doc_type": "Strategy Outlook",
+        "calibrated_score": 0.4688,
+        "llm_review_score": 0.15,
+        "score_gap": 0.3188,
+        "verdict": "unsupported",
+        "note": "证据文本'BofA GLOBAL RESEARCH'为机构来源标识，属于metadata层而非逻辑事实",
+        "prompt_fix_instruction": "Avoid similar mismatch: if evidence is mostly metadata/header noise, down-rank extraction and grounding. Require stronger numeric/period/entity signals before labeling as logic fact.",
+        "negative_fewshot": {
+          "evidence_text": "BofA GLOBAL RESEARCH",
+          "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+          "expected_behavior": "Treat as observation or lower confidence unless structured fact signals are present."
+        },
+        "run_id": "20260325_191602",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bofa Hartnett：做空市场泡沫的5个信号",
+        "source": "BOFA"
+      },
+      {
+        "fact_id": "fact_027_37753058",
+        "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+        "doc_type": "Strategy Outlook",
+        "calibrated_score": 0.4688,
+        "llm_review_score": 0.15,
+        "score_gap": 0.3188,
+        "verdict": "unsupported",
+        "note": "证据文本'BofA GLOBAL RESEARCH'为机构来源标识，属于metadata层而非逻辑事实",
+        "prompt_fix_instruction": "Avoid similar mismatch: if evidence is mostly metadata/header noise, down-rank extraction and grounding. Require stronger numeric/period/entity signals before labeling as logic fact.",
+        "negative_fewshot": {
+          "evidence_text": "BofA GLOBAL RESEARCH",
+          "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+          "expected_behavior": "Treat as observation or lower confidence unless structured fact signals are present."
+        },
+        "run_id": "20260325_191602",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bofa Hartnett：做空市场泡沫的5个信号",
+        "source": "BOFA"
+      },
+      {
+        "fact_id": "fact_038_37753058",
+        "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+        "doc_type": "Strategy Outlook",
+        "calibrated_score": 0.4688,
+        "llm_review_score": 0.15,
+        "score_gap": 0.3188,
+        "verdict": "unsupported",
+        "note": "证据文本'BofA GLOBAL RESEARCH'为机构来源标识，属于metadata层而非逻辑事实",
+        "prompt_fix_instruction": "Avoid similar mismatch: if evidence is mostly metadata/header noise, down-rank extraction and grounding. Require stronger numeric/period/entity signals before labeling as logic fact.",
+        "negative_fewshot": {
+          "evidence_text": "BofA GLOBAL RESEARCH",
+          "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+          "expected_behavior": "Treat as observation or lower confidence unless structured fact signals are present."
+        },
+        "run_id": "20260325_191602",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bofa Hartnett：做空市场泡沫的5个信号",
+        "source": "BOFA"
+      }
+    ],
+    "reflow_result": {
+      "status": "skipped",
+      "reason": "no_reflow_candidates",
+      "reflow_candidates": 0,
+      "restored_count": 0,
+      "high_value_observation_count": 0
+    },
+    "sampled": true
+  },
+  "feedback_case_count": 3
+}

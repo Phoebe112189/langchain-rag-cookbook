@@ -1,0 +1,105 @@
+# 删除报告：AI异构计算架构对比分析.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/AI异构计算架构对比分析.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__AI__ca7c55ce.md
+
+## 统计
+- 原始行数: 210
+- 正则后行数: 77
+- 最终行数: 77
+- 正则删除行数(估算): 43
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 43
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZA7bib5H5yK2wQmMlCo5lUyBQafKJ6IwUG2OC079uia8mz4FaO1dQIdr4Vv16p76ycch9ibTu3Qj9y2Q/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 以下文章来源于智能计算芯世界 ，作者浩仔
+- [
+- ![](http://wx.qlogo.cn/mmhead/Q3auHgzwzM4ONlceHMYss7hGyk8VbObFSZv6HkSrboyxiaL4ygDCtfg/0)
+- **智能计算芯世界** .
+- 聚焦人工智能、芯片设计、异构计算、高性能计算等领域专业知识分享。
+- ](#)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZA7bib5H5yK2wQmMlCo5lUyBNyrpN8lbAWkAp1XKFQJNIBF74N7JdKHNbgP3A6gDzFnN0yJibaSKibdQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&tp=wxpic&wxfrom=5&wx_lazy=1)
+- **书店上新，下载提醒！**《**人工智能芯片技术深度分析**》采用图文并茂，深入浅出，内容包括**人工智能芯片概述**、**人工智能芯片关键技术**、**GPU芯片技术分析**、**FPGA芯片技术分析**、**ASIC芯片技术分析**、**类脑芯片分析**、**人工智能芯片专利分析**、**人工智能芯片全球市场分析**、**人工智能芯片在国内发展情况**等7个章节。
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**，后续所有更新均免费发放（**目前44本资料**）。
+- **知识全解系列**
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- **服务器基础知识全解(终极版)**
+- **SSD闪存技术基础知识全解**
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCMuniaetr0B1fibibq0N4nzzRoNaEkVaSa6fXx1xGTvDSIN2bOdib7gLnBwNU4tgjajic5VBzGnsj2TSw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCMuniaetr0B1fibibq0N4nzzRicAEh6NyHUIEgpGiamzb3JXI6YAksRkr42ktIoz0EekAicHfYJkLvNDibA/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCMuniaetr0B1fibibq0N4nzzRX1ic0DRLtk1cria8q6Ao10twHYU6G9pvWeXWKjElB2Cm8AuAAH4edMtg/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCMuniaetr0B1fibibq0N4nzzRmCFns4qXHdPiaz9ibRicuuL79TLuK72KibTiakCGGjopuFR3C3JYfYOeSGg/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCMuniaetr0B1fibibq0N4nzzRzxwaQSOkhtuxTAQCD4fyuiar78d2hQjABmwwcbJr2pvLHibibgDic83fDA/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCMuniaetr0B1fibibq0N4nzzR9wOdfLm4xAQCl4ONxCHDRQcAtAFErD083xZib26GREaCjerCRnVSFqQ/640?wx_fmt=png&wxfrom=13&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCMuniaetr0B1fibibq0N4nzzRDBfDwfW70E0ARnXQMAZqtoPHziaDUx4ss2yjEevs6iaZGiaQSIb4h2sicw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCMuniaetr0B1fibibq0N4nzzR9f1UN7HkeVyxK39EtB2rXpNPEicGGtZozH1bjKrQddJph1JibQVp7xhQ/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZA7bib5H5yK2wQmMlCo5lUyBQafKJ6IwUG2OC079uia8mz4FaO1dQIdr4Vv16p76ycch9ibTu3Qj9y2Q/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 以下文章来源于智能计算芯世界 ，作者浩仔
+- [
+- ![](http://wx.qlogo.cn/mmhead/Q3auHgzwzM4ONlceHMYss7hGyk8VbObFSZv6HkSrboyxiaL4ygDCtfg/0)
+- **智能计算芯世界** .
+- 聚焦人工智能、芯片设计、异构计算、高性能计算等领域专业知识分享。
+- ](#)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZA7bib5H5yK2wQmMlCo5lUyBNyrpN8lbAWkAp1XKFQJNIBF74N7JdKHNbgP3A6gDzFnN0yJibaSKibdQ/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&tp=wxpic&wxfrom=5&wx_lazy=1)
+- **书店上新，下载提醒！**《**人工智能芯片技术深度分析**》采用图文并茂，深入浅出，内容包括**人工智能芯片概述**、**人工智能芯片关键技术**、**GPU芯片技术分析**、**FPGA芯片技术分析**、**ASIC芯片技术分析**、**类脑芯片分析**、**人工智能芯片专利分析**、**人工智能芯片全球市场分析**、**人工智能芯片在国内发展情况**等7个章节。
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**，后续所有更新均免费发放（**目前44本资料**）。
+- **知识全解系列**
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- **服务器基础知识全解(终极版)**
+- **SSD闪存技术基础知识全解**
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCMuniaetr0B1fibibq0N4nzzRoNaEkVaSa6fXx1xGTvDSIN2bOdib7gLnBwNU4tgjajic5VBzGnsj2TSw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCMuniaetr0B1fibibq0N4nzzRicAEh6NyHUIEgpGiamzb3JXI6YAksRkr42ktIoz0EekAicHfYJkLvNDibA/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCMuniaetr0B1fibibq0N4nzzRX1ic0DRLtk1cria8q6Ao10twHYU6G9pvWeXWKjElB2Cm8AuAAH4edMtg/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCMuniaetr0B1fibibq0N4nzzRmCFns4qXHdPiaz9ibRicuuL79TLuK72KibTiakCGGjopuFR3C3JYfYOeSGg/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCMuniaetr0B1fibibq0N4nzzRzxwaQSOkhtuxTAQCD4fyuiar78d2hQjABmwwcbJr2pvLHibibgDic83fDA/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCMuniaetr0B1fibibq0N4nzzR9wOdfLm4xAQCl4ONxCHDRQcAtAFErD083xZib26GREaCjerCRnVSFqQ/640?wx_fmt=png&wxfrom=13&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCMuniaetr0B1fibibq0N4nzzRDBfDwfW70E0ARnXQMAZqtoPHziaDUx4ss2yjEevs6iaZGiaQSIb4h2sicw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCMuniaetr0B1fibibq0N4nzzR9f1UN7HkeVyxK39EtB2rXpNPEicGGtZozH1bjKrQddJph1JibQVp7xhQ/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

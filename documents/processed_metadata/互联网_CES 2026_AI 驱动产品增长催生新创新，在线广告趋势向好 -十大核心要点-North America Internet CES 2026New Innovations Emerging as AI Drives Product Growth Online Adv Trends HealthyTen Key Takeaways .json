@@ -1,0 +1,187 @@
+{
+    "company_focus": "North America Internet Sector / Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "CES 2026",
+            "type": "Event"
+        },
+        {
+            "name": "Amazon",
+            "type": "Company"
+        },
+        {
+            "name": "Google",
+            "type": "Company"
+        },
+        {
+            "name": "Meta",
+            "type": "Company"
+        },
+        {
+            "name": "Pinterest",
+            "type": "Company"
+        },
+        {
+            "name": "The Trade Desk (TTD)",
+            "type": "Company"
+        },
+        {
+            "name": "Snap",
+            "type": "Company"
+        },
+        {
+            "name": "DoorDash",
+            "type": "Company"
+        },
+        {
+            "name": "Uber",
+            "type": "Company"
+        },
+        {
+            "name": "AI Agents",
+            "type": "Product"
+        },
+        {
+            "name": "Smart Glasses",
+            "type": "Product"
+        },
+        {
+            "name": "Connected TV (CTV)",
+            "type": "Sector"
+        },
+        {
+            "name": "Retail Media",
+            "type": "Sector"
+        },
+        {
+            "name": "Online Advertising",
+            "type": "Sector"
+        },
+        {
+            "name": "E-commerce",
+            "type": "Sector"
+        },
+        {
+            "name": "Revenue Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "ARPU",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "AI Agents",
+            "target": "Online Advertising",
+            "type": "IMPACT_OBSERVATION",
+            "properties": {
+                "year": "2026",
+                "value": "Precision improvement",
+                "logic": "AI Agents 正在从实验室走向应用，通过更深层的个性化推荐提升在线广告的精准度和转化率。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Smart Glasses",
+            "target": "Meta",
+            "type": "PRODUCT_FOCUS",
+            "properties": {
+                "year": "2026",
+                "value": "Key hardware pillar",
+                "logic": "Meta 在 CES 2026 展示了更成熟的智能眼镜生态，被视为通往未来增强现实广告的桥梁。",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Online Advertising",
+            "type": "MARKET_OUTLOOK",
+            "properties": {
+                "year": "2026",
+                "value": "Healthy trends",
+                "logic": "高盛观察到 2026 年在线广告需求依然稳健，特别是在零售媒体和短视频领域。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "The Trade Desk (TTD)",
+            "target": "Connected TV (CTV)",
+            "type": "MARKET_LEADERSHIP",
+            "properties": {
+                "year": "2026",
+                "value": "Share gain",
+                "logic": "TTD 继续受益于广告预算从传统电视向联网电视（CTV）的结构性转移。",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Amazon",
+            "target": "Retail Media",
+            "type": "DOMINANCE_POSITION",
+            "properties": {
+                "year": "2026",
+                "value": "Ad stack integration",
+                "logic": "亚马逊通过将广告堆栈与其庞大的电商物流数据深度集成，进一步巩固了其在零售媒体的领先地位。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Pinterest",
+            "target": "E-commerce",
+            "type": "STRATEGIC_ACTION",
+            "properties": {
+                "year": "2026",
+                "value": "Shoppability enhancement",
+                "logic": "Pinterest 致力于提升平台的‘可购物性’，通过 AI 缩短从发现到购买的路径。",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Uber",
+            "target": "Revenue Growth",
+            "type": "FINANCIAL_TREND",
+            "properties": {
+                "year": "2026",
+                "value": "Advertising tailwind",
+                "logic": "Uber 的广告业务增长成为其利润增长的重要贡献者，利用行程数据进行精准营销。",
+                "weight": 0.7,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Google",
+            "type": "EQUITY_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy focus",
+                "logic": "谷歌在搜索领域的 AI 整合（如 SGE）被认为正在改善用户搜索体验并创造新广告位。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "DoorDash",
+            "target": "Local Services",
+            "type": "MARKET_EXPANSION",
+            "properties": {
+                "year": "2026",
+                "value": "Beyond food delivery",
+                "logic": "DoorDash 在 CES 展示了其在杂货、零售等非餐饮配送领域的横向扩张进展。",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

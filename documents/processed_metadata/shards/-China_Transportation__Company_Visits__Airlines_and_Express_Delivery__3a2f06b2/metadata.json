@@ -1,0 +1,1714 @@
+{
+  "status": "ok",
+  "doc_id": "26c469c39030",
+  "doc_id_v2": "31d4f546efe79d3561ac",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "26c469c390305fbe278ce438e146ea51630c595eb4f26d97ee25d3b36c341b16",
+  "source_path_canonical": "documents/研报/ah股/中国交通运输_企业调研_航空与快递-china transportation_ company visits_ airlines and express delivery/中国交通运输_企业调研_航空与快递-china transportation_ company visits_ airlines and express delivery.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国交通运输_企业调研_航空与快递-China Transportation_ Company Visits_ Airlines and Express Delivery",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国交通运输_企业调研_航空与快递-China Transportation_ Company Visits_ Airlines and Express Delivery/中国交通运输_企业调研_航空与快递-China Transportation_ Company Visits_ Airlines and Express Delivery.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国交通运输_企业调研_航空与快递-China Transportation_ Company Visits_ Airlines and Express Delivery/中国交通运输_企业调研_航空与快递-China Transportation_ Company Visits_ Airlines and Express Delivery+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国交通运输_企业调研_航空与快递-China Transportation_ Company Visits_ Airlines and Express Delivery/中国交通运输_企业调研_航空与快递-China Transportation_ Company Visits_ Airlines and Express Delivery+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "China Transportation | Asia Pacific: Company Visits: Airlines and Express Delivery",
+  "subtitle": "Stock implications:",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "January 27, 2026 02:59 PM GMT",
+  "publish_date_iso": "2026-01-27T14:59:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1769525940,
+  "ingest_time": 1776855771,
+  "doc_type": "Market Data",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 10,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 124,
+      "list": 6,
+      "header": 32,
+      "page_number": 9,
+      "footer": 4,
+      "table": 3
+    },
+    "table_count": 3,
+    "image_count": 0,
+    "text_count": 124,
+    "list_count": 6
+  },
+  "tickers": [
+    "AMP",
+    "MS",
+    "PDD"
+  ],
+  "primary_ticker": "PDD",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "yield",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_71a73dbc",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "PDD",
+      "object": "supply",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Managements from express delivery companies see healthy industry volume growth and sustained effects from anti-involution. Airlines' supply chain constrains will remain, supporting the group's up-cycle in 2026 and beyond.",
+      "evidence_span": {
+        "start": 88,
+        "end": 310
+      },
+      "section_path": "Company Visits: Airlines and Express Delivery",
+      "section_heading": "Company Visits: Airlines and Express Delivery",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_cec93ba0",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "PDD",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Airlines – Up-cycle thesis remains intact: Our meeting with Spring Airlines reconfirmed our view on the industry's up-cycle. Spring's management expects potential disruptions from engine maintenance to persist in China, if not escalating, in 2026. That said, industry effective supply growth will likely remain tight, de",
+      "evidence_span": {
+        "start": 311,
+        "end": 631
+      },
+      "section_path": "Company Visits: Airlines and Express Delivery",
+      "section_heading": "Company Visits: Airlines and Express Delivery",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7601,
+        "calibrated": 0.7497,
+        "final": 0.7497
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_96ad5f22",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "PDD",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2026, and expects industry pricing upside and Spring's own capacity growth to bring robust earnings growth in 2026.",
+      "evidence_span": {
+        "start": 951,
+        "end": 1067
+      },
+      "section_path": "Company Visits: Airlines and Express Delivery",
+      "section_heading": "Company Visits: Airlines and Express Delivery",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_14b32d2d",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "PDD",
+      "object": "comparative",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as comparative statement due to explicit comparison markers.",
+      "evidence_text": "Express delivery – Domestic volume outlook better than feared;",
+      "evidence_span": {
+        "start": 1068,
+        "end": 1130
+      },
+      "section_path": "Company Visits: Airlines and Express Delivery",
+      "section_heading": "Company Visits: Airlines and Express Delivery",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6371,
+        "calibrated": 0.6317,
+        "final": 0.6317
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_ac040308",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "PDD",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "anti-involution initiatives may sustain in 2026: Managements from companies we visited are not overly pessimistic on industry volume growth, despite slower Dec-25 market volume growth, and think high single-digit to low-teens volume growth is achievable in 2026, in view of stabilizing impacts from recent disruptions (",
+      "evidence_span": {
+        "start": 1130,
+        "end": 1450
+      },
+      "section_path": "Company Visits: Airlines and Express Delivery",
+      "section_heading": "Company Visits: Airlines and Express Delivery",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "low"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7601,
+        "calibrated": 0.7497,
+        "final": 0.7497
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_1409404c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TGT",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "see details on the next page). Anti-involution initiatives will remain in place, but with more flexible enforcements. Only leading players continue to target market share gains in 2026, while relatively small players we visited can accept near-term market share erosion, per our understanding.",
+      "evidence_span": {
+        "start": 1450,
+        "end": 1744
+      },
+      "section_path": "Company Visits: Airlines and Express Delivery",
+      "section_heading": "Company Visits: Airlines and Express Delivery",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7601,
+        "calibrated": 0.7497,
+        "final": 0.7497
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_4ebdc341",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "PDD",
+      "object": "pe",
+      "value": "30",
+      "numeric_value": 30.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Overseas logistics market remains under the spotlight: J&T expects to expand into 30 countries in the next 10 years. While still at an early stage, the partnership with SF expands J&T's overseas addressable market, particularly in LatAM, Central America and Europe, enabling it to partner with Chinese enterprises going",
+      "evidence_span": {
+        "start": 1745,
+        "end": 2065
+      },
+      "section_path": "Company Visits: Airlines and Express Delivery",
+      "section_heading": "Company Visits: Airlines and Express Delivery",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_eb6f69c4",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "WELL",
+      "object": "pe",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Airlines up-cycle is playing out. We see potential positive catalysts from pricing during the peak season, as well as on international routes. We continue to favor Big 3 airlines H shares and Spring Airlines.",
+      "evidence_span": {
+        "start": 2543,
+        "end": 2754
+      },
+      "section_path": "Stock implications:",
+      "section_heading": "Stock implications:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "well"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "WELL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_0bfc381b",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "ARE",
+      "object": "forecast",
+      "value": "$5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "- SPA's management mentioned pre CNY bookings are strong: Industry supply growth is expected to be modest at $5 - 6\\%$ YoY (vs. $+11\\%$ last year). This suggests a supportive supply/demand backdrop for pricing.",
+      "evidence_span": {
+        "start": 3759,
+        "end": 3970
+      },
+      "section_path": "Chinese New Year (CNY) Travel Outlook",
+      "section_heading": "Chinese New Year (CNY) Travel Outlook",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7838,
+        "calibrated": 0.7725,
+        "final": 0.7725
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_11eea91d",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "PDD",
+      "object": "pe",
+      "value": "40",
+      "numeric_value": 40.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Management also noted some uncertainties related with the second half of the 40-day Spring Rush period. Industry participants are concerned about post CNY softness, especially business travel, which could be affected by the National People's Congress meetings in early March.",
+      "evidence_span": {
+        "start": 4108,
+        "end": 4386
+      },
+      "section_path": "Chinese New Year (CNY) Travel Outlook",
+      "section_heading": "Chinese New Year (CNY) Travel Outlook",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "day"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7375,
+        "calibrated": 0.728,
+        "final": 0.728
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_6c3d0e20",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "PDD",
+      "object": "forecast",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Managements expect industry fleet take-off growth to be $\\sim 3\\%$ YoY in 2026, continuing to be dragged by: 1) OEM delivery delays;",
+      "evidence_span": {
+        "start": 4443,
+        "end": 4575
+      },
+      "section_path": "Industry Supply Outlook and Supply Chain Disruptions",
+      "section_heading": "Industry Supply Outlook and Supply Chain Disruptions",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7838,
+        "calibrated": 0.7725,
+        "final": 0.7725
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_14891339",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "ARE",
+      "object": "supply",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "and 2) effective capacity erosion due to engine issues. Engine related disruptions for the industry are expected to be most severe during 2026-28, implying multi year supply tightness, Spring expects.",
+      "evidence_span": {
+        "start": 4575,
+        "end": 4777
+      },
+      "section_path": "Industry Supply Outlook and Supply Chain Disruptions",
+      "section_heading": "Industry Supply Outlook and Supply Chain Disruptions",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7838,
+        "calibrated": 0.7725,
+        "final": 0.7725
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_034_4f0f25cc",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "LOW",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Managements expect stable domestic demand growth in 2026, and believe there is still room for industry passenger load factor (PLF) improvement during low season. However, there is limited room for further upsides to PLF during peak seasons. Pricing hikes during peak season appear to be more rational actions from the in",
+      "evidence_span": {
+        "start": 4805,
+        "end": 5125
+      },
+      "section_path": "Industry Demand Outlook",
+      "section_heading": "Industry Demand Outlook",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "low"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7601,
+        "calibrated": 0.7497,
+        "final": 0.7497
+      },
+      "industry_context": {
+        "ticker": "LOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_041_2cecacbc",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "COST",
+      "object": "inflation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Unfavorable factors: Overseas' cost inflation;",
+      "evidence_span": {
+        "start": 5601,
+        "end": 5647
+      },
+      "section_path": "Cost Dynamics",
+      "section_heading": "Cost Dynamics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5282,
+        "calibrated": 0.5271,
+        "final": 0.5271
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_046_51797ad2",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "PDD",
+      "object": "capacity",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "were largely digested. Capacity reductions on Japanese routes may be partially absorbed by Southeast Asia and Korea routes.",
+      "evidence_span": {
+        "start": 5989,
+        "end": 6113
+      },
+      "section_path": "Impacts from Japanese Routes",
+      "section_heading": "Impacts from Japanese Routes",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6486,
+        "calibrated": 0.6427,
+        "final": 0.6427
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_048_5d069308",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "PDD",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Inbound tourists represent growing incremental demand, especially helpful in off peak seasons. Management sees 1ppt annual load factor uplift from inbound traffic structurally for the industry per annum in 2025 and 2026.",
+      "evidence_span": {
+        "start": 6132,
+        "end": 6353
+      },
+      "section_path": "Inbound Travel",
+      "section_heading": "Inbound Travel",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7601,
+        "calibrated": 0.7497,
+        "final": 0.7497
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_053_ac4136ee",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "PDD",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2) reduction of government subsidies on home appliance and electronics;",
+      "evidence_span": {
+        "start": 6732,
+        "end": 6804
+      },
+      "section_path": "Industry volume growth outlook",
+      "section_heading": "Industry volume growth outlook",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7012,
+        "calibrated": 0.6931,
+        "final": 0.6931
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_054_f6c90c13",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "PDD",
+      "object": "pe",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "and 3) an earlier New Year promotion in 2025. Companies expect a mild impact from anti-involution given that the price hike is just Rmb0.1-0.2 per parcel. Management remains positive on industry volume growth outlook in 2026, considering disruptions mentioned above will gradually normalize.",
+      "evidence_span": {
+        "start": 6804,
+        "end": 7097
+      },
+      "section_path": "Industry volume growth outlook",
+      "section_heading": "Industry volume growth outlook",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7601,
+        "calibrated": 0.7497,
+        "final": 0.7497
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_055_0b836d75",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "LOW",
+      "object": "rating_recommendation",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- YTO expects the industry to deliver high-single digit to low teens volume growth, with YTO outperforming market by 5-10ppt.",
+      "evidence_span": {
+        "start": 7098,
+        "end": 7224
+      },
+      "section_path": "Industry volume growth outlook",
+      "section_heading": "Industry volume growth outlook",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "low"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6755,
+        "calibrated": 0.6684,
+        "final": 0.6684
+      },
+      "industry_context": {
+        "ticker": "LOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_056_28f4890c",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "PDD",
+      "object": "forecast",
+      "value": "10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "- Yunda anticipates slower YoY industry volume growth but still sees $\\sim 10\\%$ industry volume growth in 2026. Rural area demand could become a new growth engine, supported by favorable policies from government and e-commerce platforms. Yunda expects soft YoY growth for itself in 1H26 but a stronger 2H26 on base effe",
+      "evidence_span": {
+        "start": 7224,
+        "end": 7544
+      },
+      "section_path": "Industry volume growth outlook",
+      "section_heading": "Industry volume growth outlook",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-01-27T14:59:00+00:00",
+        "observation_time": 1769525940
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7838,
+        "calibrated": 0.7725,
+        "final": 0.7725
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "spite accelerated aircraft deliveries. Management sees industry-level price hike potential in the domestic market during peak seasons thanks to elevated utilization as well as on international routes led by more rational competition. For Spring Airlines, management sees limited negative effects from Japanese routes in",
+      "evidence_span": {
+        "start": 631,
+        "end": 951
+      },
+      "section_path": "Company Visits: Airlines and Express Delivery",
+      "section_heading": "Company Visits: Airlines and Express Delivery",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "abroad. YTO also aims to continue to invest in international business, leveraging its freight forwarding subsidiaries and air cargo fleet, expanding service coverage to more international markets.",
+      "evidence_span": {
+        "start": 2065,
+        "end": 2262
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Company Visits: Airlines and Express Delivery",
+      "section_heading": "Company Visits: Airlines and Express Delivery",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "- Leading players' share gain is highly likely in Express delivery. We continue to believe ZTO and YTO are likely consolidating market share, driving sustained cost-efficiency gains as well as service-quality premiums, which could support margin expansion.",
+      "evidence_span": {
+        "start": 2286,
+        "end": 2543
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Stock implications:",
+      "section_heading": "Stock implications:",
+      "section_level": 1,
+      "alias_ambiguity": true,
+      "matched_aliases": [
+        "are",
+        "cost",
+        "well"
+      ]
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "MORGAN STANLEY ASIA LIMITED+",
+      "evidence_span": {
+        "start": 2755,
+        "end": 2784
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Stock implications:",
+      "section_heading": "Stock implications:",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+      "evidence_span": {
+        "start": 2906,
+        "end": 3226
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "INFRASTRUCTURE",
+      "section_heading": "INFRASTRUCTURE",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_022",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "making their investment decision.",
+      "evidence_span": {
+        "start": 3226,
+        "end": 3260
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "INFRASTRUCTURE",
+      "section_heading": "INFRASTRUCTURE",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "# For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "evidence_span": {
+        "start": 3261,
+        "end": 3390
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "section_heading": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_024",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "+ = Analysts employed by non-U.S. affiliates are not registered with FINRA, may not be associated persons of the member and may not be subject to FINRA restrictions on communications with a subject company, public appearances and trading securities held by a research analyst account.",
+      "evidence_span": {
+        "start": 3391,
+        "end": 3676
+      },
+      "section_path": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "section_heading": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "- Pricing: Management expects relatively resilient pricing for the Spring Rush period, given more rational competition from the industry.",
+      "evidence_span": {
+        "start": 3970,
+        "end": 4108
+      },
+      "section_path": "Chinese New Year (CNY) Travel Outlook",
+      "section_heading": "Chinese New Year (CNY) Travel Outlook",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_035",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "International demand growth outlook remains stronger than that for domestic, supported by low base in certain markets (e.g., Thailand last year) as well as possible RMB appreciation.",
+      "evidence_span": {
+        "start": 5134,
+        "end": 5317
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Industry Demand Outlook",
+      "section_heading": "Industry Demand Outlook",
+      "section_level": 1,
+      "alias_ambiguity": true,
+      "matched_aliases": [
+        "low",
+        "well"
+      ]
+    },
+    {
+      "observation_id": "obs_036",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Management is more optimistic toward yield performance on international routes given more rational competition and fewer price-sensitive passengers.",
+      "evidence_span": {
+        "start": 5318,
+        "end": 5467
+      },
+      "section_path": "Industry Demand Outlook",
+      "section_heading": "Industry Demand Outlook",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_038",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Favorable factors: Higher aircraft utilization;",
+      "evidence_span": {
+        "start": 5485,
+        "end": 5532
+      },
+      "section_path": "Cost Dynamics",
+      "section_heading": "Cost Dynamics",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_039",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "RMB appreciation (USD-dominated cost to benefit);",
+      "evidence_span": {
+        "start": 5532,
+        "end": 5582
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Cost Dynamics",
+      "section_heading": "Cost Dynamics",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_040",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "low fuel prices.",
+      "evidence_span": {
+        "start": 5582,
+        "end": 5600
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Cost Dynamics",
+      "section_heading": "Cost Dynamics",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_042",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "higher expenses on engine maintenance and spare parts.",
+      "evidence_span": {
+        "start": 5647,
+        "end": 5703
+      },
+      "section_path": "Cost Dynamics",
+      "section_heading": "Cost Dynamics",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_044",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Managements think Japan demand remains volatile but has largely normalized after last year's disruptions. Airlines have trimmed frequency, but pricing remains solid.",
+      "evidence_span": {
+        "start": 5736,
+        "end": 5902
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Impacts from Japanese Routes",
+      "section_heading": "Impacts from Japanese Routes",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_045",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "For Spring Airlines, management noted that the effects from Japanese market exposure",
+      "evidence_span": {
+        "start": 5903,
+        "end": 5988
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Impacts from Japanese Routes",
+      "section_heading": "Impacts from Japanese Routes",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_049",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "For Spring Airlines, current inbound contribution remains low, partly given that the company does not actively push transfer strategies.",
+      "evidence_span": {
+        "start": 6354,
+        "end": 6491
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Inbound Travel",
+      "section_heading": "Inbound Travel",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_052",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:entity_grounding_fail",
+      "candidate_type": "CAUSAL_CLAIM_FACT",
+      "evidence_text": "Managements from companies we visited indicated that the near term softness is mainly due to: 1) stricter implementation of e commerce taxes since 4Q25;",
+      "evidence_span": {
+        "start": 6580,
+        "end": 6732
+      },
+      "reflow_candidate": true,
+      "subject_hint": "PDD",
+      "section_path": "Industry volume growth outlook",
+      "section_heading": "Industry volume growth outlook",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "SUPPLY_CHAIN_FACT": 3,
+      "VALUATION_FACT": 10,
+      "COMPARATIVE_FACT": 1,
+      "FORECAST_FACT": 3,
+      "MACRO_POLICY_FACT": 1,
+      "OBSERVED_METRIC_FACT": 1,
+      "RATING_RECOMMENDATION_FACT": 1
+    },
+    "avg_fact_confidence": 0.7196,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 17,
+    "low_confidence_count": 3,
+    "observation_count": 19,
+    "sentinel_block_count": 13,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 292,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 19,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 24,
+      "pattern_counts": {
+        "analyst_identity": 18,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 4,
+        "email": 4,
+        "phone": 4,
+        "disclaimer": 4,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 3
+      }
+    },
+    "noise_pattern_suggestions": [
+      {
+        "pattern": "(important disclosures?|analyst certification|investment ratings|for important disclosures|免责声明|风险提示|评级说明)",
+        "tag": "disclaimer",
+        "trigger_reason": "evidence_only_no_structure",
+        "example_text": "# For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+        "run_id": "ahgu_full_20260422_relax_model",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国交通运输_企业调研_航空与快递-China Transportation_ Company Visits_ Airlines and Express Delivery",
+        "doc_type": "Market Data"
+      }
+    ]
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China Transportation | Asia Pacific: Company Visits: Airlines and Express Delivery",
+    "subtitle": "Stock implications:",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-01-27T14:59:00+00:00",
+    "publish_timezone": "GMT",
+    "observation_time": 1769525940,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

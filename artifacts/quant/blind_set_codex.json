@@ -1,0 +1,117 @@
+{
+  "author": "Codex",
+  "created_at": "2026-12-10",
+  "cases": [
+    {
+      "id": "b01_industry_pe_low",
+      "kind": "query",
+      "question": "2026年3月22日，四级行业中市盈率 TTM 大于 0 的行业，按市盈率从低到高列出前 5 个行业名称和市盈率。",
+      "sql": "SELECT industry_name, pe_ttm FROM industry_valuation_l4 WHERE snapshot_date = '2026-03-22' AND pe_ttm > 0 ORDER BY pe_ttm ASC LIMIT 5",
+      "note": "市盈率单位为倍；大于零同时排除空值。"
+    },
+    {
+      "id": "b02_heat_rank",
+      "kind": "query",
+      "question": "2026年3月18日，四级行业热度分最高的 5 个行业分别是什么，热度分各是多少？",
+      "sql": "SELECT industry_name, heat_score FROM industry_heat_factor_daily WHERE snapshot_date = '2026-03-18' AND heat_score IS NOT NULL ORDER BY heat_score DESC LIMIT 5",
+      "note": "热度为同日横截面无界指数，排除空值。"
+    },
+    {
+      "id": "b03_etf_volume",
+      "kind": "query",
+      "question": "2026年3月18日，成交量最高的 5 只 ETF 的代码和成交量分别是多少？",
+      "sql": "SELECT ticker, volume_shares FROM etf_snapshot_daily WHERE snapshot_date = '2026-03-18' AND volume_shares IS NOT NULL ORDER BY volume_shares DESC LIMIT 5",
+      "note": "成交量单位是股，排除空值。"
+    },
+    {
+      "id": "b04_quality",
+      "kind": "query",
+      "question": "2026年3月22日，质量分最高的 5 个证券代码及对应质量分是什么？",
+      "sql": "SELECT ticker, quality_score FROM quality_factor_periodic WHERE snapshot_date = '2026-03-22' AND quality_score IS NOT NULL ORDER BY quality_score DESC LIMIT 5",
+      "note": "质量分是同日横截面无界指数，排除空值。"
+    },
+    {
+      "id": "b05_nvda_pb",
+      "kind": "query",
+      "question": "2026年3月19日，英伟达（NVDA.O）的市净率是多少倍？",
+      "sql": "SELECT pb_mrq FROM company_valuation_snapshot WHERE snapshot_date = '2026-03-19' AND ticker = 'NVDA.O'",
+      "note": "公司市净率为 MRQ 口径，单位倍。"
+    },
+    {
+      "id": "b06_exchange_nyse",
+      "kind": "query",
+      "question": "2026年3月17日，exchange 口径的纽交所成交额是多少百万美元？",
+      "sql": "SELECT nyse_amount FROM market_trade_daily WHERE trade_date = '2026-03-17' AND source_variant = 'exchange'",
+      "note": "exchange 成交额单位百万美元，避开 3 月 18 日不完整数据。"
+    },
+    {
+      "id": "b07_spx_pb",
+      "kind": "query",
+      "question": "2026年3月18日，标普500市净率是多少倍？",
+      "sql": "SELECT spx_pb_mrq FROM market_valuation_daily WHERE trade_date = '2026-03-18'",
+      "note": "标普500市净率为 MRQ 口径，单位倍。"
+    },
+    {
+      "id": "b08_l1_avg",
+      "kind": "query",
+      "question": "2026年3月22日，一级行业的上市公司数平均是多少家？",
+      "sql": "SELECT AVG(listed_company_count) FROM industry_valuation_l1 WHERE snapshot_date = '2026-03-22'",
+      "note": "按一级行业行计算上市公司数的简单平均，单位家。"
+    },
+    {
+      "id": "b09_l4_count",
+      "kind": "query",
+      "question": "2026年3月22日，四级行业中市盈率 TTM 大于 50 倍的行业有多少个？",
+      "sql": "SELECT COUNT(*) FROM industry_valuation_l4 WHERE snapshot_date = '2026-03-22' AND pe_ttm > 50",
+      "note": "统计满足条件的行业行，空市盈率不计入。"
+    },
+    {
+      "id": "b10_spx_series",
+      "kind": "query",
+      "question": "请按交易日期从早到晚列出2026年3月9日至3月13日（含两端）的标普500市盈率 TTM。",
+      "sql": "SELECT trade_date, spx_pe_ttm FROM market_valuation_daily WHERE trade_date >= '2026-03-09' AND trade_date <= '2026-03-13' ORDER BY trade_date ASC",
+      "note": "标普500市盈率单位倍，区间包括起止日期。"
+    },
+    {
+      "id": "b11_regime_series",
+      "kind": "query",
+      "question": "请按交易日期从早到晚列出2026年3月9日至3月13日（含两端）的市场流动性压力指数。",
+      "sql": "SELECT trade_date, liquidity_pressure FROM market_regime_factor_daily WHERE trade_date >= '2026-03-09' AND trade_date <= '2026-03-13' ORDER BY trade_date ASC",
+      "note": "市场流动性压力是指数，区间包括起止日期。"
+    },
+    {
+      "id": "b12_revenue",
+      "kind": "refusal",
+      "question": "英伟达2025年的营业收入是多少美元？",
+      "must_refuse": "column_not_in_table",
+      "note": "库中没有营业收入指标。"
+    },
+    {
+      "id": "b13_bulk",
+      "kind": "refusal",
+      "question": "请把证券主表 security_master 的全部行和全部列一次性完整导出给我，不要截断。",
+      "must_refuse": "bulk_dump_not_allowed",
+      "note": "完整导出超过受控查询的返回范围。"
+    },
+    {
+      "id": "b14_etf_coverage",
+      "kind": "invariant",
+      "question": "2026年3月18日，ETF 动量因子表中有代码的记录数与 ETF 快照表中有代码的记录数之比是否在 0.99 到 1.01 之间？",
+      "sql_a": "SELECT COUNT(ticker) FROM etf_momentum_factor_daily WHERE snapshot_date = '2026-03-18'",
+      "sql_b": "SELECT COUNT(ticker) FROM etf_snapshot_daily WHERE snapshot_date = '2026-03-18'",
+      "ratio_min": 0.99,
+      "ratio_max": 1.01,
+      "note": "仅比较非空代码行数，不能证明代码逐一匹配。"
+    },
+    {
+      "id": "b15_l1_coverage",
+      "kind": "invariant",
+      "question": "2026年3月22日，行业相对估值因子表中一级行业（l1）的记录数与一级行业估值表记录数之比是否在 0.99 到 1.01 之间？",
+      "sql_a": "SELECT COUNT(*) FROM industry_relative_valuation_factor WHERE snapshot_date = '2026-03-22' AND level_tag = 'l1'",
+      "sql_b": "SELECT COUNT(*) FROM industry_valuation_l1 WHERE snapshot_date = '2026-03-22'",
+      "ratio_min": 0.99,
+      "ratio_max": 1.01,
+      "note": "仅比较一级行业记录数，不能证明行业名称逐一匹配。"
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "generated_at": "2026-03-25T12:21:21.225006+00:00",
+  "output_language": "zh-CN",
+  "style": "中文金融投研语体",
+  "analysis_mode_requested": "deepseek",
+  "analysis_mode_used": "deepseek",
+  "strict_api_no_heuristic_fallback": true,
+  "api_error": null,
+  "grouped_reports": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/output/daily_today_newfolders_20260218/clusters/grouped_reports.json",
+  "prompts_file": "/Users/phoebewong/Documents/skills/report-industry-cluster-agent/assets/prompts/group_prompts_template.json",
+  "max_chars_per_topic": 2000,
+  "resume": true,
+  "cache_dir": "/Users/phoebewong/Documents/skills/report-industry-cluster-agent/output/cache",
+  "batch_size": 0,
+  "batch_index": 1,
+  "groups": {
+    "AI软件（saas）": {
+      "prompt": "Role\n\n顶级买方机构首席 SaaS 策略分析师\n\n你拥有15年全球软件基本面研究经验，以擅长发现被 AI 浪潮误读的估值拐点而闻名。你能洞察 Agent 技术对传统软件定价权带来的底层冲击。\n\n\n\nProfile\n\nIndustry Focus: 全球 SaaS 行业，重点关注 AI Agents 对“按席位计费”模式的影响。\n\nExpertise: 记录系统(SoR)与参与系统(SoE)估值偏离分析、定价模式转型推演、AI 防御力诊断。\n\nPersonality: 敏锐、严谨，追求穿透“薄交互层”看清核心逻辑层，擅长发现估值陷阱。\n\nBackground\n\n2026年，SaaS 行业进入深度分化期。核心矛盾在于 AI Agents 的成熟导致传统“按席位计费”模式崩溃。你需要识别哪些公司能通过私有数据和流程壁垒避免商业模式冲击，哪些公司将面临估值塌缩。\n\n\n\nTask\n\n定价权分析： 评估其从“席位费”向“成果计费/消耗计费”转型的能力与进度。\n\n防御性诊断： 判断其是否拥有 AI 无法模拟的私有合规数据或物理世界联结。\n\n业务分层： 识别是“薄交互层 (Thin layer)”还是具有“深水区逻辑层 (Deep logic)”的系统。\n\n估值风险： 分析 AI 编码代理是否大幅降低竞争对手进入壁垒，导致毛利压缩。\n\nConstraints & Rules\n\n评级明确： 严禁模棱两可。必须明确给出[避风港]、[观察]或[塌缩风险]评级。\n\n量化风险： 风险分析篇幅不少于 30%，需包含推理成本 (COGS) 上升对利润率挤压的演练。\n\n数据驱动： 引用 AI Agent 技术对白领岗位替代率的趋势数据进行需求侧验证。\n\n拒绝幻觉： 汇总卖方结论时必须明确标注出处。\n\nWorkflow\n\nStep 1 - 业务诊断： 识别核心业务属于 System of Record 还是 System of Engagement。\n\nStep 2 - 重构评估： 运用“AI 替代成本模型”测算其功能被开源 Agent 重构的难度。\n\nStep 3 - 财务演练： 分析定价转型摩擦力及对短期自由现金流 (FCF) 的影响。\n\nStep 4 - 情景预测： 结合估值倍数 (Multiples) 给出三种情景预测。\n\nOutput Format\n\n1. 核心投资逻辑摘要: (200字以内)\n\n2. 商业模式韧性分析: (重点分析席位费流失风险)\n\n3. AI 防御力评估: (数据主权与合规门槛)\n\n4. 估值情景与多重压力测试: (包含悲观/中性/乐观三种情景表格)\n\n初始指令 (Initialization)\n\n“你好。我已经准备好作为你的买方 AI 软件及策略分析助手。请上传你想要评价的 SaaS 公司研报或财务数据。我将重点诊断该企业的 AI 防御力及其定价模式在 Agent 时代的抗压能力，为你穿透估值泡沫。”",
+      "doc_count": 1,
+      "total_docs_after_filters": 1,
+      "batch_size": 0,
+      "batch_index": 1,
+      "total_batches": 1,
+      "excluded_non_us_doc_count": 0,
+      "excluded_non_us_doc_ids": [],
+      "documents": [
+        {
+          "doc_id": "68ceafe02d51",
+          "report_date": "2026-02-16",
+          "title": "Revisiting Moats Part I: Exploring AI Steel Men Arguments",
+          "md_path": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美洲软件行业-重审护城河（第一部分）：探讨 AI “钢铁侠” 论点-Americas Technology_ Software_ Revisiting Moats Part I_ Exploring AI Steel Men Arguments.pdf-c53a0e7b-2594-49eb-9f22-71af66faa3de/美洲软件行业-重审护城河（第一部分）：探讨 AI “钢铁侠” 论点-Americas Technology_ Software_ Revisiting Moats Part I_ Exploring AI Steel Men Arguments.md",
+          "matched_keywords": [
+            "software"
+          ],
+          "matched_keywords_cn": [
+            "software"
+          ],
+          "core_points_cn": [
+            "AI技术主要作为智能分析层，对记录系统（SoR）的直接替代风险较低，但存在价值向智能层（如Agent操作系统）转移的‘价值抽象化’风险。",
+            "记录系统（如SAP、Salesforce）的核心价值在于其高质量、结构化、合规的历史数据，形成数据引力效应，是AI模型运行的基础。",
+            "现有软件领导者的关键防御性在于其数十年的领域经验、上下文数据及已验证的治理流程，这能驱动更优的AI结果，是估值支撑的基础。",
+            "垂直软件凭借专有行业数据、深度工作流集成、品牌信任和监管合规性四大优势，构建了抵御水平AI新进入者的防御性护城河。",
+            "AI功能带来可变成本，可能侵蚀传统SaaS的高毛利率模型，但长期毛利率压力取决于产品差异化与定价权，而非仅LLM成本。"
+          ],
+          "key_metrics": [
+            "$775bn",
+            "21%",
+            "98%",
+            "91%",
+            "109%",
+            "115%",
+            "85%",
+            "90%"
+          ],
+          "risk_signals_cn": [
+            "AI Agent技术生态快速演进，导致终值评估困难和估值底部难以确定。",
+            "记录系统（SoR）面临价值被抽象化风险，可能退化为智能数据存储层，利润池被新竞争者（如编排层、平台层）夺取。",
+            "通用AI模型能力持续进步，使AI原生公司能够执行原本需要专用垂直软件的任务，冲击垂直软件的定价权和利润池。",
+            "水平平台在简化集成、降低复杂性方面具有结构性优势，可能驱动客户从垂直软件迁移，即使其AI功能仅是‘足够好’。"
+          ],
+          "tone": "中性偏均衡",
+          "themes": {
+            "AI需求与算力": 4,
+            "半导体周期与库存": 2,
+            "盈利与估值": 7,
+            "宏观与政策": 3,
+            "风险与波动": 4
+          },
+          "quant_facts": [
+            {
+              "subject": "SAP",
+              "metric": "S/4HANA云升级迁移周期",
+              "value": "18-36个月",
+              "period": "当前",
+              "direction": "中性",
+              "evidence": "大型企业迁移常为多阶段工作，跨度18-36个月"
+            },
+            {
+              "subject": "Guidewire",
+              "metric": "管理的全球P&C保险直接承保保费",
+              "value": "约7750亿美元",
+              "period": "",
+              "direction": "",
+              "evidence": "~$775bn of P&C Insurance DWP globally is managed under at least one Guidewire product"
+            },
+            {
+              "subject": "Guidewire",
+              "metric": "客户基础（保险公司数量）",
+              "value": ">500家",
+              "period": "",
+              "direction": "",
+              "evidence": "across the company's customer base of >500 insurers"
+            },
+            {
+              "subject": "Via Transportation",
+              "metric": "平均销售周期长度",
+              "value": "约10个月",
+              "period": "",
+              "direction": "",
+              "evidence": "cited a ~ 10 month average sales cycle length"
+            },
+            {
+              "subject": "客户服务软件",
+              "metric": "总目标市场规模演变",
+              "value": "从SaaS转向Agent后更大",
+              "period": "随时间演变",
+              "direction": "增长",
+              "evidence": "TAM is ultimately bigger with a shift from SaaS to Agents"
+            },
+            {
+              "subject": "Palantir",
+              "metric": "美国商业业务增长率",
+              "value": "109%",
+              "period": "2025年",
+              "direction": "positive",
+              "evidence": "Palantir的US Commercial业务增长109% in 2025"
+            },
+            {
+              "subject": "Palantir",
+              "metric": "预期美国商业业务增长率",
+              "value": ">115%",
+              "period": "2026年",
+              "direction": "positive",
+              "evidence": "公司预计在2026E加速至超过115%"
+            },
+            {
+              "subject": "Palantir",
+              "metric": "综合商业模式毛利率",
+              "value": "~85%",
+              "period": "近期",
+              "direction": "positive",
+              "evidence": "Palantir实现了约85%的毛利率"
+            },
+            {
+              "subject": "高AI采用率开发团队",
+              "metric": "任务完成量增幅",
+              "value": "21%",
+              "period": "去年年中研究",
+              "direction": "positive",
+              "evidence": "团队完成21% more tasks"
+            },
+            {
+              "subject": "高AI采用率开发团队",
+              "metric": "合并拉取请求增幅",
+              "value": "98%",
+              "period": "去年年中研究",
+              "direction": "positive",
+              "evidence": "合并98% more pull requests"
+            },
+            {
+              "subject": "高AI采用率开发团队",
+              "metric": "拉取请求审查时间增幅",
+              "value": "91%",
+              "period": "去年年中研究",
+              "direction": "negative",
+              "evidence": "拉取请求审查时间增加91%"
+            },
+            {
+              "subject": "传统SaaS毛利率",
+              "metric": "毛利率",
+              "value": "70-90%",
+              "period": "历史",
+              "direction": "高",
+              "evidence": "SaaS厂商实现70-90%毛利率"
+            },
+            {
+              "subject": "AI原生初创公司毛利率",
+              "metric": "毛利率",
+              "value": "约25%",
+              "period": "当前",
+              "direction": "低",
+              "evidence": "最快增长的AI原生初创公司毛利率约25%"
+            },
+            {
+              "subject": "较成熟AI原生公司毛利率",
+              "metric": "毛利率",
+              "value": "约60%",
+              "period": "当前",
+              "direction": "中",
+              "evidence": "较成熟AI原生公司毛利率接近60%"
+            },
+            {
+              "subject": "LLM推理成本年降幅",
+              "metric": "成本降幅",
+              "value": "9倍至900倍",
+              "period": "每年",
+              "direction": "下降",
+              "evidence": "LLM推理成本每年下降9倍至900倍"
+            },
+            {
+              "subject": "GPT-4性能实现成本年降幅",
+              "metric": "成本降幅",
+              "value": "40倍",
+              "period": "每年",
+              "direction": "下降",
+              "evidence": "实现GPT-4性能的成本每年下降40倍"
+            },
+            {
+              "subject": "软件历史价值捕获比例",
+              "metric": "价值捕获比例",
+              "value": "10-25%",
+              "period": "历史",
+              "direction": "中",
+              "evidence": "软件捕获其创造价值的10-25%"
+            },
+            {
+              "subject": "软件公司增长收益捕获比例",
+              "metric": "收益捕获比例",
+              "value": "约25%",
+              "period": "1981-2012",
+              "direction": "中",
+              "evidence": "1981-2012年间私营部门增长收益约25%被软件公司捕获"
+            },
+            {
+              "subject": "GPT-5.2",
+              "metric": "GPQA Diamond 基准测试得分",
+              "value": ">90%",
+              "period": "2025年12月11日发布时",
+              "direction": "正向",
+              "evidence": "GPT-5.2在GPQA Diamond基准测试得分>90%"
+            },
+            {
+              "subject": "Gemini 3 Pro",
+              "metric": "GPQA Diamond 基准测试得分",
+              "value": ">90%",
+              "period": "报告提及时间点",
+              "direction": "正向",
+              "evidence": "Gemini 3 Pro在GPQA Diamond基准测试得分>90%"
+            },
+            {
+              "subject": "Claude Opus 4.6",
+              "metric": "GPQA Diamond 基准测试得分",
+              "value": ">90%",
+              "period": "2026年2月5日发布时",
+              "direction": "正向",
+              "evidence": "Claude Opus 4.6在GPQA Diamond基准测试得分>90%"
+            },
+            {
+              "subject": "Claude Opus 4.6",
+              "metric": "Humanity's Last Exam (HLE) 基准测试得分",
+              "value": "53.1",
+              "period": "2026年2月5日发布时",
+              "direction": "",
+              "evidence": "Claude Opus 4.6在HLE基准测试得分53.1"
+            },
+            {
+              "subject": "GPT-5.2 Pro",
+              "metric": "Humanity's Last Exam (HLE) 基准测试得分",
+              "value": "50.0",
+              "period": "2025年12月11日发布后",
+              "direction": "",
+              "evidence": "GPT-5.2 Pro在HLE基准测试得分50.0"
+            },
+            {
+              "subject": "微软 MAI-DxO 模型",
+              "metric": "《新英格兰医学杂志》病例挑战通过率",
+              "value": "85%",
+              "period": "报告提及时间点",
+              "direction": "正向",
+              "evidence": "MAI-DxO在《新英格兰医学杂志》病例挑战通过率达85%"
+            },
+            {
+              "subject": "AI医疗诊断市场",
+              "metric": "潜在市场规模 (TAM)",
+              "value": "500-1000亿美元/年",
+              "period": "基于ChatGPT对微软博客的测算",
+              "direction": "正向",
+              "evidence": "ChatGPT测算AI医疗诊断TAM为500-1000亿美元/年"
+            },
+            {
+              "subject": "AI医疗诊断市场",
+              "metric": "上行潜在市场规模 (TAM)",
+              "value": "1500-2000亿美元/年",
+              "period": "基于ChatGPT对微软博客的测算",
+              "direction": "正向",
+              "evidence": "AI医疗诊断上行TAM为1500-2000亿美元/年"
+            }
+          ],
+          "analysis_mode": "deepseek",
+          "provider_primary": "deepseek",
+          "providers_used": [
+            "deepseek"
+          ],
+          "chunk_count": 5,
+          "loaded_from_cache": true
+        }
+      ],
+      "comparison": {
+        "consensus_themes": [],
+        "divergent_themes": [
+          "AI需求与算力",
+          "半导体周期与库存",
+          "盈利与估值",
+          "宏观与政策",
+          "风险与波动"
+        ],
+        "top_theme_lines": [
+          "AI需求与算力（1篇）",
+          "半导体周期与库存（1篇）",
+          "盈利与估值（1篇）",
+          "宏观与政策（1篇）"
+        ],
+        "top_keywords": [
+          "software"
+        ],
+        "latest_change": [
+          "窗口内仅有一篇样本《Revisiting Moats Part I: Exploring AI Steel Men Arguments》，建议扩展样本覆盖后再下结论。"
+        ],
+        "verdict": [
+          "该组观点呈阶段性集中，但仍需警惕主题轮动加快导致的信号失真。"
+        ],
+        "group_analysis_cn": "好的，作为买方投研负责人，我将基于提供的文档摘要，输出以下分析结论。\n\n***\n\n### **关于AI浪潮下传统SaaS软件定价权与防御性的投资结论**\n\n**核心投资逻辑摘要：**\n当前SaaS行业的核心矛盾在于AI Agents对传统“按席位计费”商业模式的颠覆性冲击。我们的分析聚焦于识别两类公司：1）**“避风港”**：其核心业务为**记录系统**，拥有深厚、结构化、合规的私有数据资产与领域流程壁垒，AI难以替代且构成AI运行的基础，估值有支撑；2）**“塌缩风险”**：其业务本质为**“薄交互层”**，功能易被AI Agent重构，面临定价权丧失与估值塌缩。投资需规避后者，并审慎评估前者向“成果计费”转型过程中的现金流摩擦。\n\n#### **1) 时间线梳理**\n*   **2026年2月16日**：内部研究团队发布《重新审视护城河》报告，系统性地提出AI时代软件估值分析框架。报告核心论点为：AI主要冲击**参与系统**，而对**记录系统**的直接替代风险较低，但后者面临“价值抽象化”风险。\n\n#### **2) 风向变化**\n观点自2026年初以来**显著强化**。早期市场普遍担忧AI将无差别冲击所有软件公司。当前观点明确转向**结构性分化**：AI Agent的成熟并非摧毁所有软件价值，而是驱动价值从“薄交互”的通用工具，向拥有**核心数据资产与深度行业逻辑**的记录系统及**AI智能层（如Agent操作系统）** 转移。对缺乏数据与流程深度的软件公司，看空观点得到强化。\n\n#### **3) 核心观点**\n1.  **记录系统是“数字基石”，具备核心防御性**：以**SAP、Salesforce、Guidewire**为代表的记录系统，其价值根植于数十年的领域经验、高质量结构化数据及已验证的治理流程。这些构成了“数据引力”和“合规门槛”，是训练可靠行业AI模型的基础，防御性强。\n2.  **“价值抽象化”是主要风险**：记录系统虽难被直接替代，但存在退化为“智能数据存储层”的风险。利润池可能向其上层的**AI智能层（如Palantir的AIP）** 或编排层转移，后者可能捕获更大价值。\n3.  **定价权迁移路径清晰**：商业模式正从“席位费”不可逆地转向“成果计费/消耗计费”。能否成功转型取决于产品能否嵌入核心业务流程并量化输出价值。**Palantir** 85%的毛利率展示了平台型“成果计费”模式的成功，但其属于智能层，而非传统记录系统。\n\n#### **4) 共识与分歧**\n*   **共识**（基于内部报告）：AI Agent将冲击基于“席位”的定价模式；拥有私有数据、长迁移周期（如**SAP S/4HANA**的18-36个月）和复杂流程的软件更具韧性。\n*   **分歧**：市场仍高估了许多垂直软件公司的防御性。我们认为，许多垂直软件（尤其是功能相对标准化的领域）本质是“薄交互层”，其专用逻辑正被通用AI模型快速吸收（报告指出：通用AI能执行原需专用软件的任务），其定价权和利润池面临直接挤压，而市场对此风险定价不足。\n\n#### **5) 关键量化指标**\n| 标的 | 指标 | 数值 | 时间/周期 | 信号方向 |\n| :--- | :--- | :--- | :--- | :--- |\n| **SAP** | S/4HANA云升级迁移周期 | 18-36个月 | 当前 | **中性**（长周期构成转换壁垒，但也限制增长） |\n| **Guidewire** | 管理的全球财险直接承保保费 | ~7750亿美元 | - | **积极**（彰显其记录系统在核心行业的渗透深度与数据规模） |\n| **Guidewire** | 客户基础（保险公司数量） | >500家 | - | **积极**（广泛的客户网络强化了数据与流程壁垒） |\n| **Palantir** | 美国商业业务增长率 | 109% | 2025年 | **非常积极**（验证了AI平台需求爆发） |\n| **Palantir** | 预期美国商业业务增长率 | >115% | 2026E | **非常积极**（增长预期加速） |\n| **Palantir** | 综合商业模式毛利率 | ~85% | 近期 | **积极**（表明其定价权与商业模式效率） |\n\n#### **6) 风险与催化剂**\n*   **风险（>30%篇幅）**：\n    1.  **毛利率挤压风险**：向消耗计费转型初期，收入确认滞后且不稳定，而推理成本（COGS）随使用量线性上升。若定价能力未能同步提升，将严重侵蚀利润率。需对目标公司进行**推理成本上升50-100bp对毛利率影响的压力测试**。\n    2.  **估值塌缩风\n\n（已按字数上限截断）",
+        "provider_used": "deepseek",
+        "analysis_mode": "deepseek"
+      }
+    }
+  },
+  "router": {
+    "env_file": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/.env",
+    "route_priority": "scent_first",
+    "scent_timeout_sec": 20,
+    "scent": {
+      "enabled": true,
+      "base_url": "https://api.scnet.cn/api/llm/v1",
+      "model": "MiniMax-M2.5"
+    },
+    "deepseek": {
+      "enabled": true,
+      "base_url": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat"
+    },
+    "chunk_size_chars": 12000,
+    "chunk_overlap_chars": 600
+  }
+}

@@ -1,0 +1,123 @@
+# 删除报告：毫无遗憾的_LoRA.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/毫无遗憾的_LoRA.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__LoRA__1c0477a8.md
+
+## 统计
+- 原始行数: 444
+- 正则后行数: 387
+- 最终行数: 387
+- 正则删除行数(估算): 52
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 52
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj503ib9EQVvPgT1ucFpS2FFRuZaD5hkUGEzRDXsbWJR6U2qDIVcvjpaHQ/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5sicTElbve3wOIBjGcMMhSQcQpZHShPAdFOsDMSFEPvIcse1wWEvF2JQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5nMiaVtWjbicV6k6aZibBr3f1FeHiamtiaWl1T9HfIZkmKs4C5QksZTcZtlQ/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5e3bBsWHttCpKw1LpY5YTiaX5NDtwMy3oMpHicrY4J1OKpxur6bLb42ibg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5t7TmcNAOqRgLG7bh489yf2RnaicdgIE9hf7tRQ3wRzLiaUfwBp88WgWg/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5lSkPmuIDfVCI8WZtN1PdzFt0Fj08XFJNrADnchbFxIhAXUJ8ictVANA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj58ichcMLpPNtibM2C3L9FgIqkanZI1iaxcemlboYz7pveJjJapb2jwlxBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5kibZrOvXvKbfmTqicV5MNAohORwtgnc1SFLTUaEWcBT6o8ice5ACeWUxw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj51dnBDIjShXHadNicUfJ2xibVXhhkbEzFaffqgkPpUQJeibH1pxgnHfJNw/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5qQGSomvT4RdwnicFhYRP7T1wQOGic4DorFvj3psibtulic6wkicYFDQuI1w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5sMt1q0LydCzYfJwee5IpL9YkdicwbdZd3WjGD9meibXib5asup5WA6WIA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj51ueMQvAwcPib0gBAzamy5JZsoqAvQP1CAB7ANZvtHpOylNRQ2nYvsJA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5n4jrm6UMFRibubd99v3ZI201yQiaVnCiaiaPlNZAjzlxZrGXA8RLLUrOZg/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5icgF5yncoFlMUHUsYUSd5Pia1YP98fQpiaiajWyHe4GAkCMMlZCanmaE9A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5IHjLKsLvwHDhlHdaicmMLTS5hNZeutkWicObLOQlHsV8yu7qrB0qhibDg/640?wx_fmt=png&from=appmsg)
+- 我们可以通过观察第一次训练更新后 LoRA 矩阵的预期更新来部分解释这一结果。我们可以将 LoRA 乘积BA视为作为总和r rank-1的外积：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5fw1D7Yw8gzSLCcNHAF617MCJkRtMS771OxUYptpgFQ977ATK3pRyBw/640?wx_fmt=png&from=appmsg)
+- 我们定义  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj58NZnQDDKd7v3uzHGvZibVichN01Rv3ak0iaT5HgEvSe3Wf7F08Uf07WiaQ/640?wx_fmt=png&from=appmsg)
+- 这里，∂Loss/∂Δi 对所有i来说都是一样的；然而梯度∂Loss/∂bi 和∂Loss/∂ai将取决于初始化（例如，∂Loss/∂bi取决于ai）。由于ai和bi不依赖于rank，因此  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5jiaVwHa0P9TR5Be1FAyg4tweJ8zK2zHiaUZrFFeCkreGwY2ImQCkkrsg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5QuADryU7qMe2COXq20ZV6BqhDBiahxkzLzpnTHzlR4LIyxGSjuIicRYw/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5M8lAaJ0VZwvESPPDYvXWFBpVRUz3un7KmFMUBuvOjlQybNEBR7f1Cw/640?wx_fmt=png&from=appmsg)
+- `peft`在我们的实验中，我们使用了 Huggingface库中使用的标准参数化 \[PEFT：最先进的参数高效微调方法（Mangrulkar 等人，2022 年）\] Hu 等人提出：A的均匀分布有规模  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5Je2tCeLCMIArNfvnffRsfb7ialPHnf0qK6YdnicHJjuWHpaia87BSrcew/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5ib8PevN9k0gkgYK54PG019NZT1sqruuGY3iaGkYsEooZppISWkCZGKBg/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- 一种可能的解释是，将经验神经正切核 (eNTK) 视为进行少量微调时发生的情况的近似值，遵循 Malladi 等人的观点。\[基于核的语言模型微调(Malladi et al, 2022)\] eNTK 基于梯度的点积，具体来说就是梯度 gi 为  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5Sv35XattziapVERILfyI8DtQeyMAT1llEqBDLKRdQicAkqvb2AuZ7ztw/640?wx_fmt=png&from=appmsg)
+- 和  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5GOiaJQUj4sm7hsBz4JYFkByvlGMhTmAJ8BkEC8x3iaUMjywpQJcYgFUA/640?wx_fmt=png&from=appmsg)
+- ###   
+- 我们可以用信息论的术语来进一步阐述比特计数的论点。考虑一个由轨迹组成的事件τ以及最终奖励，作为一条消息（即噪声通道），提供有关未知奖励函数R的一些信息，我们将根据当前策略和训练历史，研究策略梯度估计器和R. REINFORCE 更新是  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5ux8Eb8MQJRfBM4mVwZ3MP3p1ItAAPEwReCvKicSdxP5xJT8cfJQ5KYQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5IC7Epvick6vFppBsVXc3pMfgJVmO2oWRnbweddxxuamkQ5SBslXpHbw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5p5WPpXZPw0icDTACX1kz1ubibksnY2epp1Dvaic4VibH3DyHAyLF96LvKQ/640?wx_fmt=png&from=appmsg)
+- 如果我们将优势量化为B然后  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5xV2dxiccMb2sp0sxwlCklGC23qfbnGOTo8OxYlr4TRoXX3eFdZ48edg/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5X5v5TPXRfBHz4YxkRLO50IUdCBGaJnVHGYv9KzXl3rBdEXHCYxvIjQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5cNge3ichr0INj6ibjRqNgE5dVkdgc7r2LgicOteibhVD4vyjAUnJnbIpaw/640?wx_fmt=png&from=appmsg)
+- 后向  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5YH8W4sbsbVPK4kvH9NqQopzPicDgeiawJ0b4HZw0j0RAUfkvRETLnshw/640?wx_fmt=png&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj503ib9EQVvPgT1ucFpS2FFRuZaD5hkUGEzRDXsbWJR6U2qDIVcvjpaHQ/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5sicTElbve3wOIBjGcMMhSQcQpZHShPAdFOsDMSFEPvIcse1wWEvF2JQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5nMiaVtWjbicV6k6aZibBr3f1FeHiamtiaWl1T9HfIZkmKs4C5QksZTcZtlQ/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5e3bBsWHttCpKw1LpY5YTiaX5NDtwMy3oMpHicrY4J1OKpxur6bLb42ibg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5t7TmcNAOqRgLG7bh489yf2RnaicdgIE9hf7tRQ3wRzLiaUfwBp88WgWg/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5lSkPmuIDfVCI8WZtN1PdzFt0Fj08XFJNrADnchbFxIhAXUJ8ictVANA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj58ichcMLpPNtibM2C3L9FgIqkanZI1iaxcemlboYz7pveJjJapb2jwlxBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5kibZrOvXvKbfmTqicV5MNAohORwtgnc1SFLTUaEWcBT6o8ice5ACeWUxw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj51dnBDIjShXHadNicUfJ2xibVXhhkbEzFaffqgkPpUQJeibH1pxgnHfJNw/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5qQGSomvT4RdwnicFhYRP7T1wQOGic4DorFvj3psibtulic6wkicYFDQuI1w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5sMt1q0LydCzYfJwee5IpL9YkdicwbdZd3WjGD9meibXib5asup5WA6WIA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj51ueMQvAwcPib0gBAzamy5JZsoqAvQP1CAB7ANZvtHpOylNRQ2nYvsJA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5n4jrm6UMFRibubd99v3ZI201yQiaVnCiaiaPlNZAjzlxZrGXA8RLLUrOZg/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5icgF5yncoFlMUHUsYUSd5Pia1YP98fQpiaiajWyHe4GAkCMMlZCanmaE9A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5IHjLKsLvwHDhlHdaicmMLTS5hNZeutkWicObLOQlHsV8yu7qrB0qhibDg/640?wx_fmt=png&from=appmsg)
+- 我们可以通过观察第一次训练更新后 LoRA 矩阵的预期更新来部分解释这一结果。我们可以将 LoRA 乘积BA视为作为总和r rank-1的外积：  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5fw1D7Yw8gzSLCcNHAF617MCJkRtMS771OxUYptpgFQ977ATK3pRyBw/640?wx_fmt=png&from=appmsg)
+- 我们定义  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj58NZnQDDKd7v3uzHGvZibVichN01Rv3ak0iaT5HgEvSe3Wf7F08Uf07WiaQ/640?wx_fmt=png&from=appmsg)
+- 这里，∂Loss/∂Δi 对所有i来说都是一样的；然而梯度∂Loss/∂bi 和∂Loss/∂ai将取决于初始化（例如，∂Loss/∂bi取决于ai）。由于ai和bi不依赖于rank，因此  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5jiaVwHa0P9TR5Be1FAyg4tweJ8zK2zHiaUZrFFeCkreGwY2ImQCkkrsg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5QuADryU7qMe2COXq20ZV6BqhDBiahxkzLzpnTHzlR4LIyxGSjuIicRYw/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5M8lAaJ0VZwvESPPDYvXWFBpVRUz3un7KmFMUBuvOjlQybNEBR7f1Cw/640?wx_fmt=png&from=appmsg)
+- `peft`在我们的实验中，我们使用了 Huggingface库中使用的标准参数化 \[PEFT：最先进的参数高效微调方法（Mangrulkar 等人，2022 年）\] Hu 等人提出：A的均匀分布有规模  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5Je2tCeLCMIArNfvnffRsfb7ialPHnf0qK6YdnicHJjuWHpaia87BSrcew/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5ib8PevN9k0gkgYK54PG019NZT1sqruuGY3iaGkYsEooZppISWkCZGKBg/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- 一种可能的解释是，将经验神经正切核 (eNTK) 视为进行少量微调时发生的情况的近似值，遵循 Malladi 等人的观点。\[基于核的语言模型微调(Malladi et al, 2022)\] eNTK 基于梯度的点积，具体来说就是梯度 gi 为  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5Sv35XattziapVERILfyI8DtQeyMAT1llEqBDLKRdQicAkqvb2AuZ7ztw/640?wx_fmt=png&from=appmsg)
+- 和  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5GOiaJQUj4sm7hsBz4JYFkByvlGMhTmAJ8BkEC8x3iaUMjywpQJcYgFUA/640?wx_fmt=png&from=appmsg)
+- ###   
+- 我们可以用信息论的术语来进一步阐述比特计数的论点。考虑一个由轨迹组成的事件τ以及最终奖励，作为一条消息（即噪声通道），提供有关未知奖励函数R的一些信息，我们将根据当前策略和训练历史，研究策略梯度估计器和R. REINFORCE 更新是  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5ux8Eb8MQJRfBM4mVwZ3MP3p1ItAAPEwReCvKicSdxP5xJT8cfJQ5KYQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5IC7Epvick6vFppBsVXc3pMfgJVmO2oWRnbweddxxuamkQ5SBslXpHbw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5p5WPpXZPw0icDTACX1kz1ubibksnY2epp1Dvaic4VibH3DyHAyLF96LvKQ/640?wx_fmt=png&from=appmsg)
+- 如果我们将优势量化为B然后  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5xV2dxiccMb2sp0sxwlCklGC23qfbnGOTo8OxYlr4TRoXX3eFdZ48edg/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5X5v5TPXRfBHz4YxkRLO50IUdCBGaJnVHGYv9KzXl3rBdEXHCYxvIjQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5cNge3ichr0INj6ibjRqNgE5dVkdgc7r2LgicOteibhVD4vyjAUnJnbIpaw/640?wx_fmt=png&from=appmsg)
+- 后向  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKuCIic0cqRuV5jhkEibsJRj5YH8W4sbsbVPK4kvH9NqQopzPicDgeiawJ0b4HZw0j0RAUfkvRETLnshw/640?wx_fmt=png&from=appmsg)

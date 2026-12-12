@@ -1,0 +1,103 @@
+# 删除报告：DPU构建新_代AI网络的优势与关键技术.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/DPU构建新_代AI网络的优势与关键技术.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__DPU___AI__782dc8f6.md
+
+## 统计
+- 原始行数: 119
+- 正则后行数: 107
+- 最终行数: 107
+- 正则删除行数(估算): 42
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 42
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZADCNmrzHjiaMxRtUPzXIrhkAPy7glFcWnnQn6C8H8jczhceibwRrWc9X0aJFIsLzMrB2olaC4Kq2ew/0?wx_fmt=jpeg)
+- Guihai Yan Guihai Yan [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&randomid=u73x6ary&tp=webp#imgIndex=1)
+- 一、算力与智能的大背景  
+- 当前，我们正处于两个“ Scaling Law”激烈碰撞的时代。⼀个是摩尔定律的Scaling Law，就是摩尔定律，⼤家的看到的共识就是摩尔定律从2015年开始就已经显著放缓了，也就意味着单位芯片面积上能提供的性能增量变得越来越小。但是我们感受到，芯片的性能还是在快速上升的，最主要的原因必然就是单颗芯片的面积变得越来越⼤。  
+- 与此同时，我们看到了另外⼀个Scaling Law，⼤模型的Scaling Law，为把芯片做⼤，把算⼒做⾼提供了直接动机。⼤模型的Scaling Law发现的关键现象就是越多的模型参数，越⾼的算⼒、越⼤的数据集，就能提供越⾼的预测精度，俗称“⼤⼒出奇迹”。这不是黔驴技穷，⽽可能是智能“涌现”的必要条件。⾄此，我们看到了智能与算⼒构成了闭环，并相互强化。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZADCNmrzHjiaMxRtUPzXIrhkZIdYGT0OQVL5DogaPevVByohFupUp8qaM9tAxlUzJ5C7Zme1aEUhKg/640?wx_fmt=png&from=appmsg)
+- 算⼒来自于各种形式的并⾏计算系统。算⼒即涉及到应用层面的数据共享、同步、⼀致性、任务划分、调度、容错等问题，也涉及到物理结构层面的带宽、延迟、⽹络拓扑、传输协议、物理距离、能耗、制冷等等问题。今天的报告内容主要关注⾼速⽹络的问题，讨论在当前这个“算⼒即智能”的时代给⾼速⽹络带来了什么样的变化和挑战。认清这个变化可能就能看到其中蕴藏着的机遇。  
+- 二、AI芯片们  
+- 首先我们看⼀下芯片。⽏庸置疑，AI需要“AI芯片”。但是AI芯片应该包括哪些核⼼芯片类型呢？单纯的GPU或者NPU是显然不够的。况且GPU出现30年，AI这个概念出现更早的多，但为什么之前GPU不被称之为AI芯片呢。还有现在⼀些优化的很好的AI算法，在CPU上也可以执⾏，或者用FPGA来加速AI算法执⾏的案例也不胜枚举，那这些CPU和FPGA也可以贴上AI芯片的标签吗？还有⼀些类脑芯片，Neuromorphic芯片，⼤都不够成熟，甚⾄不能执⾏当前主流的⼤模型算法，好像称之为AI芯片还是有点尴尬。这个问题其实不是要咬⽂嚼字，⽽是试图准确刻画在这⼀次如此重要的科技⾰命下，定位到真正的⾰命性的芯片，就好比PC时代定义了通用处理器芯片，移动互联⽹定义了智能⼿机的芯片。  
+- 当然，构建AI基础设施必须要CPU，但是我们通常不把CPU称之为AI芯片，原因是CPU技术先于AI技术的发展，没有理由在AI时代就将其冠以AI芯片的称谓。实则也没有必要，个⼈认为CPU已经是构建起来了我们整个信息化⼤厦的最粗的那根支柱，其地位之重要并不需要AI来加持。现在真正存在变数的两类芯片是负责多精度⾼密度计算的GPU/NPU芯片，和负责⾼速IO的DPU/IPU/NIC芯片。这两类芯片的演进与AI技术的发展直接相关。没有AI技术的发展，NVIDIA不会成为当前全球最具价值的企业。没有AI的发展，也不会急剧催⽣对⾼带宽、低延迟⽹络的要求，NVLink技术也不会成为⾏业的标杆，也就不会有后来的NVL72超节点AI服务器。  
+- 鉴于此，我们尝试给出AI芯片的⼀种“定义”：具备与特定AI算法的运算特征⾼度匹配的计算架构的芯片或芯片组就可称之为 AI 芯片。这里所谓“定义”，不需要教条的理解，更多是为了⽅便后续的描述和分类。这里的运算特征主要取决于算法，包括模型可并⾏、数据可并⾏、流⽔线并⾏、数据精度自适应、迭代、概率性与确定性、Memory footprint、非线性运算、Softmax等，计算架构主要取决于硬件实现，包括计算单元、缓存结构、阵列规模、互联拓扑、IO 带宽、指令集、可扩展性、虚拟化支持、处理延时、运⾏能耗、可靠性设计等。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZADCNmrzHjiaMxRtUPzXIrhkBp1xnfkkXVSTEZUAyibhJV8MCJZWdJcdLlecpn3eIryicpjWqB0gG3qw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZADCNmrzHjiaMxRtUPzXIrhkiaiaXDJw3XGIruIXus70ciaWcp0kKE0whcG6cFQeBRHYAn5FJ9vEKRycg/640?wx_fmt=png&from=appmsg)
+- 三、超并行的GPU/NPU架构  
+- 首先，在计算层面，从⼀个简单的PE，最后构建为⼀个超节点的过程，技术路线很清晰。比如，假设⼀个PE理想情况下每个时钟周期可以完成128个INT8的MAC（乘累加）操作，每128个PE组成⼀个Group，每8个Group组成⼀个Cluster，⼀颗芯片由4个Cluster组成，总计有4096个PE，所以每个时钟周期的峰值性能就是512K个操作，假设系统运⾏主频为1G，那么芯片的峰值性能就是512Tops/s @INT8——基本就是现在的主流AI算⼒芯片的标称性能。  
+- 限于篇幅，这里就不再展开了。但是有⼀点是确定的，那就是单芯片的算⼒要求越⾼，PE的数量规模就⼀定越⼤，随之片上存储器诸如HBM的容量就必须要越⼤，访问这些存储的带宽要求也就越⾼，出⼊芯片的IO带宽也必然越⾼。⼀个经验规则就是“10倍率定律”，内部HBM访存的带宽，是IO带宽的10倍，PE间的互连⽹络的对分带宽是HBM带宽的10倍。例如，如果芯片的IO带宽是800Gbps，那么对应的HBM的带宽应该是8Tbps量级。可以⼤体作为⼀个参考。  
+- 四、AI网络催生DPU芯片的大发展  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZADCNmrzHjiaMxRtUPzXIrhkGKlD79jpjC1tqUXJ5tZATibDWbnibaIeI7jsP6DHxudAE5Fw3W9m8XBA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZADCNmrzHjiaMxRtUPzXIrhkBg7b7Qaq2cOfrAWhgZ4icJaEe6uHBTENDnfLr4ZzsfiaGWLI53n3bR5Q/640?wx_fmt=png&from=appmsg)
+- 在过去两年，⾏业对于⽹络的关注度空前上升，各种“Link”犹如雨后春笋，NVLink，UALink，EtherLink，ALink等等，其原因是AI对于⽹络的需求已经不可能用原来的⽹络技术通过量变来给予满⾜，已经到了要触发质变的时候。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZADCNmrzHjiaMxRtUPzXIrhk5gWnbpjgI0TaqqKkCibl4bmoGibkcCTTbg4dlDxRGI9aaj1G8sWAkghA/640?wx_fmt=png&from=appmsg)
+- 通常意义的“⽹络”也是⼀个很⼤的领域，伴随着因特⽹和⽆线通信技术的发展，传统的通信⽹络已经成为⼈类历史发展最重要的基础设施之⼀。当前AI模型对算⼒需求的急剧攀升，使得面向智算中⼼的⾼带宽低延迟⽹络也随之成为技术发展的⼀个热点，例如英伟达提出的NVLink技术。这也是计算机系统架构又⼀次应需求的变化⽽演进的经典案例。不同于传统的基于TCP/IP的以“尽量服务”为设计原则的⽹络协议，除了带宽延迟指标不在⼀个数量级以外，面向AI模型的智算中⼼⽹络需要的是确定性的“⽆损”⽹络，典型如在超算中普遍采用的IB⽹络——⼀种RDMA⽹络。不同的⽹络协议需要设计不同的⽹络芯片来满⾜，所以面向AI⽹络的芯片，也理所当然成为当下最重要的机遇之⼀。  
+- 当⼤语⾔模型（LLM）的参数量已经从千亿（GPT-3）达到万亿（Kimi K2），没有任何单⼀的GPU/NPU能够容纳⼀个完整的⼤型模型及其在训练过程中产⽣的梯度和优化器状态，即便模型能被勉强装⼊，单个GPU/NPU的算⼒也⽆法在合理的时间内完成训练或推理任务。将模型的训练和推理拆分到多个GPU/NPU上协同处理成为唯⼀可⾏的路径，⽹络是实现多GPU/NPU协同计算的的刚需。 
+- 超级以太⽹（UEC）总结了⼀个AI/HPC⽹络的特征图，将Scale-Up，Scale-Out，PCIE/CXL和以太⽹所在系统中的位置做了⼀个划分，可以作为参考。AI⽹络作为支撑诸如LLM分布式训练等AI计算的核⼼基础设施，其整体架构通常可以划分为如图所示三个主要部分：前端（Frontend）⽹络、后端（Backend）Scale-Out⽹络和后端Scale-Up⽹络。前端⽹络是数据中⼼的基础运营⽹络，负责将所有计算节点与外部世界（如互联⽹用户或存储集群）连接起来。Scale-Out⽹络的主要作用是连接计算集群内的各个服务器或超节点，普遍基于Ethernet或者InfiniBand实现。Scale-Out⽹络通常与前端⽹络物理隔离，以确保关键的计算流量不受⼲扰。后端Scale-Up⽹络是用于服务器或超节点内加速器（XPU）的短距离⾼速互联技术。设计目标上看，Scale-Up带宽是Scale-Out带宽的⼀个数量级以上。Scale-Up⽹络典型代表包括 NVIDIA的NVLink、AMD的Infinity Fabric、Broadcom的Scale-UP Ethernet以及业界标准UALink等。这类⽹络的特点是提供超⾼的带宽（Tbps级）、极低的延迟（通常在亚微秒级别）和面向加速器的内存语义访问能⼒。  
+- 当然，对于整个系统⽽⾔，当前，Scale-Up和Scale-Out都是极其重要的，我们在10年前深⼊的研究过针对处理器设计的Scale-Up和Scale-Out的关系问题，最后得到的最重要的结论就是⼆者虽然都是提升性能的⼿段，但是作用是不可相互替代。这个结论放在今天的AI计算架构下，仍然适用。  
+- 六、Scale-Up的共性技术  
+- 国内外主流⽅案，⽆论是NVIDIA的封闭⽣态NVLink，还是UALink、Broadcom SUE等开放标准，均展现出鲜明的共性。  
+- 1）超⾼带宽与超低延迟：所有Scale-Up技术的核⼼目标完全⼀致：为LLM训练中对通信极其敏感的集合通信原语（如All-Reduce和All-to-All）提供极致性能。它们的带宽目标普遍在Tbps级别，XPU-XPU延迟目标则追求亚微秒级别，从⽽最⼤限度地减少XPU的等待时间，提升计算效率。  
+- 2）支持面向XPU计算核⼼的内存语义访问：这是Scale-Up技术与传统RDMA⽹络的关键区别。⼏乎所有⽅案（NVLink, SUE, UALink, UB-Mesh, EthLink等）都支持内存语义，允许⼀个XPU的计算核⼼直接对另⼀个XPU的显存进⾏load/store/atomic操作，如同访问本地内存。这省去了传统RDMA需要的数据“拷贝-计算”流程，实现了“计算在远端”，极⼤降低了访存开销和延迟。  
+- 3）主流采用单跳（Single-Hop）全连接交换拓扑以及Mesh拓扑：为实现域内任意两个XPU间可预测的、均⼀的低延迟，基于交换机的单跳全连接（Non-blocking Fully-Connected Crossbar）拓扑成为事实上的主流选择。⽆论是NVIDIA自DGX-2以来采用的NVSwitch⽅案，还是Broadcom SUE和UALink规范首选的“Single Hop Switch”拓扑，其核⼼思想都是通过中⼼交换层，让任意XPU到另⼀XPU的通信都只需“⼀跳”，避免了多跳带来的延迟抖动和拥塞。 
+- 4）内置的可靠传输机制：⾼速互联必须保证数据的完整性和可靠性。所有Scale-Up⽅案都在协议栈的不同层次内置了可靠性机制。这包括物理层的前向纠错（FEC），数据链路层的链路级重传（LLR），信元流控（CFBC）和⽹络层的Go-back-N、ACK/NAK机制和CRC校验。其中物理层和链路层可靠传输和完整性机制普遍依赖于最新以太⽹，⽹络层则专属于Scale-Up协议。  
+- 5）与计算单元的紧密硬件集成：Scale-Up互联并非简单的外部⽹卡，⽽是与XPU芯片紧密集成的片上系统的⼀部分。  
+- 七、DPU的“变形记”  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZADCNmrzHjiaMxRtUPzXIrhkQNRUIOOakrSXJr6m5h5FGIgHCCJdaB3lEicMUBcs2U6iaz8B9icfgMACw/640?wx_fmt=png&from=appmsg)
+- 这个观点有其合理性，但是只反映了DPU的⼴度，不反映深度。DPU不仅仅是NIC，SmartNIC发展的延续，⽽是为了适应AI原⽣、云原⽣的创新产品。比如从⼴度⽽⾔，DPU既可以支持云原⽣⽹络里的OVS，存储卸载、弹性裸⾦属服务器等应用，也可以支持⽹络底层的⽆损⽹络，自定义流控算法，安全加密算法卸载等。但是，当前的的⼀些⽹络，是有专用属性的，正所谓Domain-Specific Networking，需要与应用深度的结合，比如Scale-Up⽹络就可以被视为⼀种专用⽹络连接各种XPU，自然需要⼀种DPU的变体来支持。我们认为⼤体有三种DPU的变体：  
+- 1）DPU-Endpoint：DPU作为独立的设备，内置于服务器中，连接在服务器内部的⾼速总线上，比如PCIE。这也是当前DPU最常见的⼀种呈现⽅式。DPU-Endpoint的功能是传统NIC的延伸，在增加带宽的同时，增加了⼤量的应用卸载能⼒。可以说DPU-Endpoint就是把原来的被动响应的NIC变成了⼀个主动配合⽹络的IO服务器，因此在涉及⽹络数据的计算、⽹络协议、存储协议、安全机制等维度给予了系统极⼤的灵活性和优化空间。  
+- 2）DPU-Switch：DPU作为数据交换的中⼼，配合DPU-Endpoint构造全联接的单跳⽆损⽹络拓扑。⾼速⽹络发展的⼀个技术趋势是“Smart  Edge，Dumb Core”，这里Edge指服务器，或者更确切来说就是上⽹络IO设备，⽽Core指核⼼交换机，就是交换设备。意思是Edge端要承担更多的任务，解决业务复杂度的问题，⽽交换端要极其⾼效，解决⾼基（High-Radix）组⽹的问题——这才能⾼效地满⾜当前⼤模型算⼒对于⼤带宽、低延迟、⽆损⽹络的需求。  
+- 3）DPU-Phy：DPU与算⼒芯片融合，作为算⼒芯片组⽹的直接出⼝。传统的算⼒芯片的⾼速IO主要有两类：PCIE和DDR，前者用于和宿主服务器交互数据，后者直接连接⼤容量DDR存储器。显然，这些都是不具备组⽹条件的IO，⽽DPU可以作为⾼速的⽹络IO，天然具备组⽹的条件，与⼤算⼒芯片集成，可以直接连接交换机。这个目前在博通提出的Scale-Up⽹络协议SUE里得到了直接的体现。这不仅可以节省系统成本，还破解了PCIE等⾼速总线的瓶颈，开辟了全新的独立后端⽹络。  
+- 八、立足当下，用产品迭代开拓DPU的广阔前景  
+- DPU的出现就是为了将⾼速IO的数据处理整合到⼀套体系化的数据流处理架构中，并且继承SDN等软件定义技术的协议⽆关性和应用⽆关性，做到通用和可独立演进。DPU从诞⽣之初，就带着⽹络基因，并且天⽣倾向于通过数据加速处理来优化系统的性能，通过全栈协议支持对CPU屏蔽⽹络的多样性和⽹络传输天然的不可靠性。当前国际上DPU的代表性厂商有AMD、NVIDIA、Intel、Marvell等，这些厂商都把DPU当作⼀条重要的产品线来对待。但凡之前涉及到⾼速⽹络业务的厂商，⼤都会斥巨资投⼊DPU的研发或并购DPU。国内的字节跳动也披露自研DPU，2024年投⼊了800亿元在相关的研发上，预计后续2025年投⼊还将翻倍，将DPU与GPU结合使用，自研虚拟化技术，VPC内同时支持TCP和RDMA的虚拟NIC技术，自研了vSwitch，相较于OVS，PPS提升3倍多，单机包转发性能达到5000万包每秒，延迟低⾄20微秒。这些优势都是深⼊结合DPU技术才能做到。  
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZADCNmrzHjiaMxRtUPzXIrhkAPy7glFcWnnQn6C8H8jczhceibwRrWc9X0aJFIsLzMrB2olaC4Kq2ew/0?wx_fmt=jpeg)
+- Guihai Yan Guihai Yan [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&randomid=u73x6ary&tp=webp#imgIndex=1)
+- 一、算力与智能的大背景  
+- 当前，我们正处于两个“ Scaling Law”激烈碰撞的时代。⼀个是摩尔定律的Scaling Law，就是摩尔定律，⼤家的看到的共识就是摩尔定律从2015年开始就已经显著放缓了，也就意味着单位芯片面积上能提供的性能增量变得越来越小。但是我们感受到，芯片的性能还是在快速上升的，最主要的原因必然就是单颗芯片的面积变得越来越⼤。  
+- 与此同时，我们看到了另外⼀个Scaling Law，⼤模型的Scaling Law，为把芯片做⼤，把算⼒做⾼提供了直接动机。⼤模型的Scaling Law发现的关键现象就是越多的模型参数，越⾼的算⼒、越⼤的数据集，就能提供越⾼的预测精度，俗称“⼤⼒出奇迹”。这不是黔驴技穷，⽽可能是智能“涌现”的必要条件。⾄此，我们看到了智能与算⼒构成了闭环，并相互强化。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZADCNmrzHjiaMxRtUPzXIrhkZIdYGT0OQVL5DogaPevVByohFupUp8qaM9tAxlUzJ5C7Zme1aEUhKg/640?wx_fmt=png&from=appmsg)
+- 算⼒来自于各种形式的并⾏计算系统。算⼒即涉及到应用层面的数据共享、同步、⼀致性、任务划分、调度、容错等问题，也涉及到物理结构层面的带宽、延迟、⽹络拓扑、传输协议、物理距离、能耗、制冷等等问题。今天的报告内容主要关注⾼速⽹络的问题，讨论在当前这个“算⼒即智能”的时代给⾼速⽹络带来了什么样的变化和挑战。认清这个变化可能就能看到其中蕴藏着的机遇。  
+- 二、AI芯片们  
+- 首先我们看⼀下芯片。⽏庸置疑，AI需要“AI芯片”。但是AI芯片应该包括哪些核⼼芯片类型呢？单纯的GPU或者NPU是显然不够的。况且GPU出现30年，AI这个概念出现更早的多，但为什么之前GPU不被称之为AI芯片呢。还有现在⼀些优化的很好的AI算法，在CPU上也可以执⾏，或者用FPGA来加速AI算法执⾏的案例也不胜枚举，那这些CPU和FPGA也可以贴上AI芯片的标签吗？还有⼀些类脑芯片，Neuromorphic芯片，⼤都不够成熟，甚⾄不能执⾏当前主流的⼤模型算法，好像称之为AI芯片还是有点尴尬。这个问题其实不是要咬⽂嚼字，⽽是试图准确刻画在这⼀次如此重要的科技⾰命下，定位到真正的⾰命性的芯片，就好比PC时代定义了通用处理器芯片，移动互联⽹定义了智能⼿机的芯片。  
+- 当然，构建AI基础设施必须要CPU，但是我们通常不把CPU称之为AI芯片，原因是CPU技术先于AI技术的发展，没有理由在AI时代就将其冠以AI芯片的称谓。实则也没有必要，个⼈认为CPU已经是构建起来了我们整个信息化⼤厦的最粗的那根支柱，其地位之重要并不需要AI来加持。现在真正存在变数的两类芯片是负责多精度⾼密度计算的GPU/NPU芯片，和负责⾼速IO的DPU/IPU/NIC芯片。这两类芯片的演进与AI技术的发展直接相关。没有AI技术的发展，NVIDIA不会成为当前全球最具价值的企业。没有AI的发展，也不会急剧催⽣对⾼带宽、低延迟⽹络的要求，NVLink技术也不会成为⾏业的标杆，也就不会有后来的NVL72超节点AI服务器。  
+- 鉴于此，我们尝试给出AI芯片的⼀种“定义”：具备与特定AI算法的运算特征⾼度匹配的计算架构的芯片或芯片组就可称之为 AI 芯片。这里所谓“定义”，不需要教条的理解，更多是为了⽅便后续的描述和分类。这里的运算特征主要取决于算法，包括模型可并⾏、数据可并⾏、流⽔线并⾏、数据精度自适应、迭代、概率性与确定性、Memory footprint、非线性运算、Softmax等，计算架构主要取决于硬件实现，包括计算单元、缓存结构、阵列规模、互联拓扑、IO 带宽、指令集、可扩展性、虚拟化支持、处理延时、运⾏能耗、可靠性设计等。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZADCNmrzHjiaMxRtUPzXIrhkBp1xnfkkXVSTEZUAyibhJV8MCJZWdJcdLlecpn3eIryicpjWqB0gG3qw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZADCNmrzHjiaMxRtUPzXIrhkiaiaXDJw3XGIruIXus70ciaWcp0kKE0whcG6cFQeBRHYAn5FJ9vEKRycg/640?wx_fmt=png&from=appmsg)
+- 三、超并行的GPU/NPU架构  
+- 首先，在计算层面，从⼀个简单的PE，最后构建为⼀个超节点的过程，技术路线很清晰。比如，假设⼀个PE理想情况下每个时钟周期可以完成128个INT8的MAC（乘累加）操作，每128个PE组成⼀个Group，每8个Group组成⼀个Cluster，⼀颗芯片由4个Cluster组成，总计有4096个PE，所以每个时钟周期的峰值性能就是512K个操作，假设系统运⾏主频为1G，那么芯片的峰值性能就是512Tops/s @INT8——基本就是现在的主流AI算⼒芯片的标称性能。  
+- 限于篇幅，这里就不再展开了。但是有⼀点是确定的，那就是单芯片的算⼒要求越⾼，PE的数量规模就⼀定越⼤，随之片上存储器诸如HBM的容量就必须要越⼤，访问这些存储的带宽要求也就越⾼，出⼊芯片的IO带宽也必然越⾼。⼀个经验规则就是“10倍率定律”，内部HBM访存的带宽，是IO带宽的10倍，PE间的互连⽹络的对分带宽是HBM带宽的10倍。例如，如果芯片的IO带宽是800Gbps，那么对应的HBM的带宽应该是8Tbps量级。可以⼤体作为⼀个参考。  
+- 四、AI网络催生DPU芯片的大发展  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZADCNmrzHjiaMxRtUPzXIrhkGKlD79jpjC1tqUXJ5tZATibDWbnibaIeI7jsP6DHxudAE5Fw3W9m8XBA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZADCNmrzHjiaMxRtUPzXIrhkBg7b7Qaq2cOfrAWhgZ4icJaEe6uHBTENDnfLr4ZzsfiaGWLI53n3bR5Q/640?wx_fmt=png&from=appmsg)
+- 在过去两年，⾏业对于⽹络的关注度空前上升，各种“Link”犹如雨后春笋，NVLink，UALink，EtherLink，ALink等等，其原因是AI对于⽹络的需求已经不可能用原来的⽹络技术通过量变来给予满⾜，已经到了要触发质变的时候。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZADCNmrzHjiaMxRtUPzXIrhk5gWnbpjgI0TaqqKkCibl4bmoGibkcCTTbg4dlDxRGI9aaj1G8sWAkghA/640?wx_fmt=png&from=appmsg)
+- 通常意义的“⽹络”也是⼀个很⼤的领域，伴随着因特⽹和⽆线通信技术的发展，传统的通信⽹络已经成为⼈类历史发展最重要的基础设施之⼀。当前AI模型对算⼒需求的急剧攀升，使得面向智算中⼼的⾼带宽低延迟⽹络也随之成为技术发展的⼀个热点，例如英伟达提出的NVLink技术。这也是计算机系统架构又⼀次应需求的变化⽽演进的经典案例。不同于传统的基于TCP/IP的以“尽量服务”为设计原则的⽹络协议，除了带宽延迟指标不在⼀个数量级以外，面向AI模型的智算中⼼⽹络需要的是确定性的“⽆损”⽹络，典型如在超算中普遍采用的IB⽹络——⼀种RDMA⽹络。不同的⽹络协议需要设计不同的⽹络芯片来满⾜，所以面向AI⽹络的芯片，也理所当然成为当下最重要的机遇之⼀。  
+- 当⼤语⾔模型（LLM）的参数量已经从千亿（GPT-3）达到万亿（Kimi K2），没有任何单⼀的GPU/NPU能够容纳⼀个完整的⼤型模型及其在训练过程中产⽣的梯度和优化器状态，即便模型能被勉强装⼊，单个GPU/NPU的算⼒也⽆法在合理的时间内完成训练或推理任务。将模型的训练和推理拆分到多个GPU/NPU上协同处理成为唯⼀可⾏的路径，⽹络是实现多GPU/NPU协同计算的的刚需。 
+- 超级以太⽹（UEC）总结了⼀个AI/HPC⽹络的特征图，将Scale-Up，Scale-Out，PCIE/CXL和以太⽹所在系统中的位置做了⼀个划分，可以作为参考。AI⽹络作为支撑诸如LLM分布式训练等AI计算的核⼼基础设施，其整体架构通常可以划分为如图所示三个主要部分：前端（Frontend）⽹络、后端（Backend）Scale-Out⽹络和后端Scale-Up⽹络。前端⽹络是数据中⼼的基础运营⽹络，负责将所有计算节点与外部世界（如互联⽹用户或存储集群）连接起来。Scale-Out⽹络的主要作用是连接计算集群内的各个服务器或超节点，普遍基于Ethernet或者InfiniBand实现。Scale-Out⽹络通常与前端⽹络物理隔离，以确保关键的计算流量不受⼲扰。后端Scale-Up⽹络是用于服务器或超节点内加速器（XPU）的短距离⾼速互联技术。设计目标上看，Scale-Up带宽是Scale-Out带宽的⼀个数量级以上。Scale-Up⽹络典型代表包括 NVIDIA的NVLink、AMD的Infinity Fabric、Broadcom的Scale-UP Ethernet以及业界标准UALink等。这类⽹络的特点是提供超⾼的带宽（Tbps级）、极低的延迟（通常在亚微秒级别）和面向加速器的内存语义访问能⼒。  
+- 当然，对于整个系统⽽⾔，当前，Scale-Up和Scale-Out都是极其重要的，我们在10年前深⼊的研究过针对处理器设计的Scale-Up和Scale-Out的关系问题，最后得到的最重要的结论就是⼆者虽然都是提升性能的⼿段，但是作用是不可相互替代。这个结论放在今天的AI计算架构下，仍然适用。  
+- 六、Scale-Up的共性技术  
+- 国内外主流⽅案，⽆论是NVIDIA的封闭⽣态NVLink，还是UALink、Broadcom SUE等开放标准，均展现出鲜明的共性。  
+- 1）超⾼带宽与超低延迟：所有Scale-Up技术的核⼼目标完全⼀致：为LLM训练中对通信极其敏感的集合通信原语（如All-Reduce和All-to-All）提供极致性能。它们的带宽目标普遍在Tbps级别，XPU-XPU延迟目标则追求亚微秒级别，从⽽最⼤限度地减少XPU的等待时间，提升计算效率。  
+- 2）支持面向XPU计算核⼼的内存语义访问：这是Scale-Up技术与传统RDMA⽹络的关键区别。⼏乎所有⽅案（NVLink, SUE, UALink, UB-Mesh, EthLink等）都支持内存语义，允许⼀个XPU的计算核⼼直接对另⼀个XPU的显存进⾏load/store/atomic操作，如同访问本地内存。这省去了传统RDMA需要的数据“拷贝-计算”流程，实现了“计算在远端”，极⼤降低了访存开销和延迟。  
+- 3）主流采用单跳（Single-Hop）全连接交换拓扑以及Mesh拓扑：为实现域内任意两个XPU间可预测的、均⼀的低延迟，基于交换机的单跳全连接（Non-blocking Fully-Connected Crossbar）拓扑成为事实上的主流选择。⽆论是NVIDIA自DGX-2以来采用的NVSwitch⽅案，还是Broadcom SUE和UALink规范首选的“Single Hop Switch”拓扑，其核⼼思想都是通过中⼼交换层，让任意XPU到另⼀XPU的通信都只需“⼀跳”，避免了多跳带来的延迟抖动和拥塞。 
+- 4）内置的可靠传输机制：⾼速互联必须保证数据的完整性和可靠性。所有Scale-Up⽅案都在协议栈的不同层次内置了可靠性机制。这包括物理层的前向纠错（FEC），数据链路层的链路级重传（LLR），信元流控（CFBC）和⽹络层的Go-back-N、ACK/NAK机制和CRC校验。其中物理层和链路层可靠传输和完整性机制普遍依赖于最新以太⽹，⽹络层则专属于Scale-Up协议。  
+- 5）与计算单元的紧密硬件集成：Scale-Up互联并非简单的外部⽹卡，⽽是与XPU芯片紧密集成的片上系统的⼀部分。  
+- 七、DPU的“变形记”  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZADCNmrzHjiaMxRtUPzXIrhkQNRUIOOakrSXJr6m5h5FGIgHCCJdaB3lEicMUBcs2U6iaz8B9icfgMACw/640?wx_fmt=png&from=appmsg)
+- 这个观点有其合理性，但是只反映了DPU的⼴度，不反映深度。DPU不仅仅是NIC，SmartNIC发展的延续，⽽是为了适应AI原⽣、云原⽣的创新产品。比如从⼴度⽽⾔，DPU既可以支持云原⽣⽹络里的OVS，存储卸载、弹性裸⾦属服务器等应用，也可以支持⽹络底层的⽆损⽹络，自定义流控算法，安全加密算法卸载等。但是，当前的的⼀些⽹络，是有专用属性的，正所谓Domain-Specific Networking，需要与应用深度的结合，比如Scale-Up⽹络就可以被视为⼀种专用⽹络连接各种XPU，自然需要⼀种DPU的变体来支持。我们认为⼤体有三种DPU的变体：  
+- 1）DPU-Endpoint：DPU作为独立的设备，内置于服务器中，连接在服务器内部的⾼速总线上，比如PCIE。这也是当前DPU最常见的⼀种呈现⽅式。DPU-Endpoint的功能是传统NIC的延伸，在增加带宽的同时，增加了⼤量的应用卸载能⼒。可以说DPU-Endpoint就是把原来的被动响应的NIC变成了⼀个主动配合⽹络的IO服务器，因此在涉及⽹络数据的计算、⽹络协议、存储协议、安全机制等维度给予了系统极⼤的灵活性和优化空间。  
+- 2）DPU-Switch：DPU作为数据交换的中⼼，配合DPU-Endpoint构造全联接的单跳⽆损⽹络拓扑。⾼速⽹络发展的⼀个技术趋势是“Smart  Edge，Dumb Core”，这里Edge指服务器，或者更确切来说就是上⽹络IO设备，⽽Core指核⼼交换机，就是交换设备。意思是Edge端要承担更多的任务，解决业务复杂度的问题，⽽交换端要极其⾼效，解决⾼基（High-Radix）组⽹的问题——这才能⾼效地满⾜当前⼤模型算⼒对于⼤带宽、低延迟、⽆损⽹络的需求。  
+- 3）DPU-Phy：DPU与算⼒芯片融合，作为算⼒芯片组⽹的直接出⼝。传统的算⼒芯片的⾼速IO主要有两类：PCIE和DDR，前者用于和宿主服务器交互数据，后者直接连接⼤容量DDR存储器。显然，这些都是不具备组⽹条件的IO，⽽DPU可以作为⾼速的⽹络IO，天然具备组⽹的条件，与⼤算⼒芯片集成，可以直接连接交换机。这个目前在博通提出的Scale-Up⽹络协议SUE里得到了直接的体现。这不仅可以节省系统成本，还破解了PCIE等⾼速总线的瓶颈，开辟了全新的独立后端⽹络。  
+- 八、立足当下，用产品迭代开拓DPU的广阔前景  
+- DPU的出现就是为了将⾼速IO的数据处理整合到⼀套体系化的数据流处理架构中，并且继承SDN等软件定义技术的协议⽆关性和应用⽆关性，做到通用和可独立演进。DPU从诞⽣之初，就带着⽹络基因，并且天⽣倾向于通过数据加速处理来优化系统的性能，通过全栈协议支持对CPU屏蔽⽹络的多样性和⽹络传输天然的不可靠性。当前国际上DPU的代表性厂商有AMD、NVIDIA、Intel、Marvell等，这些厂商都把DPU当作⼀条重要的产品线来对待。但凡之前涉及到⾼速⽹络业务的厂商，⼤都会斥巨资投⼊DPU的研发或并购DPU。国内的字节跳动也披露自研DPU，2024年投⼊了800亿元在相关的研发上，预计后续2025年投⼊还将翻倍，将DPU与GPU结合使用，自研虚拟化技术，VPC内同时支持TCP和RDMA的虚拟NIC技术，自研了vSwitch，相较于OVS，PPS提升3倍多，单机包转发性能达到5000万包每秒，延迟低⾄20微秒。这些优势都是深⼊结合DPU技术才能做到。  

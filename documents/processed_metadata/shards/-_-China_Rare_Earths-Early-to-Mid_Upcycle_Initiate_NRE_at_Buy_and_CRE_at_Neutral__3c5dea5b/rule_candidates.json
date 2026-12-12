@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "doc_id": "ff30ebcfc1b4",
+  "content_hash": "ff30ebcfc1b40cf43a2406d48bd6182da9792c7d30eff5b8040acf14291907c3",
+  "source_folder": "documents/研报/中国稀土行业 - 处于上行周期早中期，给予北方稀土 “买入” 评级、中国稀土 “中性” 评级-China Rare Earths-Early-to-Mid Upcycle Initiate NRE at Buy and CRE at Neutral",
+  "source_files": {
+    "md": "documents/研报/中国稀土行业 - 处于上行周期早中期，给予北方稀土 “买入” 评级、中国稀土 “中性” 评级-China Rare Earths-Early-to-Mid Upcycle Initiate NRE at Buy and CRE at Neutral/中国稀土行业 - 处于上行周期早中期，给予北方稀土 “买入” 评级、中国稀土 “中性” 评级-China Rare Earths-Early-to-Mid Upcycle Initiate NRE at Buy and CRE at Neutral.md",
+    "content_list": "documents/研报/中国稀土行业 - 处于上行周期早中期，给予北方稀土 “买入” 评级、中国稀土 “中性” 评级-China Rare Earths-Early-to-Mid Upcycle Initiate NRE at Buy and CRE at Neutral/中国稀土行业 - 处于上行周期早中期，给予北方稀土 “买入” 评级、中国稀土 “中性” 评级-China Rare Earths-Early-to-Mid Upcycle Initiate NRE at Buy and CRE at Neutral+内容列表.json",
+    "layout": "documents/研报/中国稀土行业 - 处于上行周期早中期，给予北方稀土 “买入” 评级、中国稀土 “中性” 评级-China Rare Earths-Early-to-Mid Upcycle Initiate NRE at Buy and CRE at Neutral/中国稀土行业 - 处于上行周期早中期，给予北方稀土 “买入” 评级、中国稀土 “中性” 评级-China Rare Earths-Early-to-Mid Upcycle Initiate NRE at Buy and CRE at Neutral+布局.json",
+    "model": "documents/研报/中国稀土行业 - 处于上行周期早中期，给予北方稀土 “买入” 评级、中国稀土 “中性” 评级-China Rare Earths-Early-to-Mid Upcycle Initiate NRE at Buy and CRE at Neutral/786738e3-e6b4-4db0-b870-bb4182705fd2_model.json"
+  },
+  "source": "CITI",
+  "source_full_name": "Citi",
+  "source_account": "CITI",
+  "title": "China Rare Earths: Early-to-Mid Upcycle: Initiate NRE at Buy and CRE at Neutral",
+  "subtitle": "CITI'S TAKE",
+  "language": "en",
+  "publish_date_raw": "10 Oct 2025 13:26:09 ET",
+  "publish_date_iso": "2025-10-10T13:26:09-05:00",
+  "publish_timezone": "ET",
+  "observation_time": 1760120769,
+  "ingest_time": 1771155765,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 87,
+  "page_count_header": 87,
+  "page_count_consistent": true,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 344,
+      "image": 86,
+      "header": 347,
+      "footer": 7,
+      "table": 45,
+      "page_number": 86,
+      "list": 32
+    },
+    "table_count": 45,
+    "image_count": 86,
+    "text_count": 344,
+    "list_count": 32
+  },
+  "tickers": [
+    "AAPL",
+    "AMP",
+    "C",
+    "ETR",
+    "MAR"
+  ],
+  "primary_ticker": "C",
+  "causal_signals": [
+    "benefit",
+    "capacity",
+    "performance",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

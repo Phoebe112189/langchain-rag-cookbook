@@ -1,0 +1,11 @@
+修正后的 DATABASE_URL（复制这个到 .env 文件）：
+
+DATABASE_URL=postgresql+psycopg://postgres.kmgfistggdkrabmbrppr:%5Bx7MJ6DvhoO9p9n2w%5D@aws-0-us-west-2.pooler.supabase.com:6543/postgres
+
+说明：
+- 密码 [x7MJ6DvhoO9p9n2w] 已被编码为 %5Bx7MJ6DvhoO9p9n2w%5D
+- [ 编码为 %5B
+- ] 编码为 %5D
+
+这样就能正确认证了！
+

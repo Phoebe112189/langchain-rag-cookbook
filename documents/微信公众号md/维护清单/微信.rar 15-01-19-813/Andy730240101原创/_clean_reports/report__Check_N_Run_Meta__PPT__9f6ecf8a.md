@@ -1,0 +1,103 @@
+# 删除报告：Check_N_Run_Meta深度学习推荐模型训练的检查点系统（演讲_PPT_论文）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/Check_N_Run_Meta深度学习推荐模型训练的检查点系统（演讲_PPT_论文）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__Check_N_Run_Meta__PPT__9f6ecf8a.md
+
+## 统计
+- 原始行数: 577
+- 正则后行数: 510
+- 最终行数: 510
+- 正则删除行数(估算): 42
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 42
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picOTPsprZJlksve1AoTfMiatb06LVFD5NzzHj4lK4X6avQHwcWc4stKLmt2t8ygx6mGst7gGtsn9xw/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatGoN99wtuFfjgte1525Go12yfqf2icz9X6K6UpjeanicWBMolhicIMpBbw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatOiclqAQQX87rUU6m21bRPSLTSdSgOYWBApiacDzgcFojDibUCVPZQoc6Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatEJGaGld0cuLm8lWpMjUjSYMicc5743F11DCLMECE4uqqPkuK3dichgMQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatWjdQ4Wxic8xwg0tSk7tN9vMfNXPEXO1VLeqib5qKc97ABVGk75JcI6QA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatqRIxEGTzgnicNyol9CZTy24Ie4xmCAwfFD7oRRCDBaOyMUbf9LCSLyg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatibiaozfL7YFyPOhZoOprpKKB1QLLKBx079f0a4VoyicNSfheftrnj6G2Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatCe0jSZmWT9B79z6lhArb1GkhamH3PJDzlFxwXh0Z5ib1ica2cKDkVnlg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiat31LmG2pibL8riazPh1QdWYdIvjXVf837fZBnY7v0sXvt91q2Ms6XZOng/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatWicRHZdAG1ic0b0A6iaJ4YmtNeAtcHnU7p5Hb5R489fHibLBWNibdWShLJw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiat4E7IRb5lbdhx5QJPvpBpDmibGZWBysLuCaGFlJ2cpkrt52pH6VS0ujw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatgL2lJeRISic981YxViclArIyt9hNJcGmksgxGL2eOvpF331nzEwmC9xg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatHicl2qK2XTA3I0ZS6l6LrYp8hcNDhCInSJpwbI7UvYabia2IgFI2IRLg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatA9lEQF3TGuShauVTMttWicIY5Ms0oafdk75FvMHE3CbUeyDibjJpkjXQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatG0WStmJHhvkSXJKRKkPickHkpjjm7RrSiaM0ictKamQvb9GHh20uXHttw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatLf4qURDicReA5rNvq7PhBSTVOaEWSel030aNeyXawkwUwMhUJy7Wdyw/640?wx_fmt=png&from=appmsg)图1：典型的推荐模型结构。该模型包含大型嵌入表（用于将稀疏特征映射为向量）和多层感知机（MLP，底部MLP，用于处理密集特征）。这些特征在顶部MLP中进行交互与组合。交互操作旨在将密集特征与稀疏特征融合，实现共同训练。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatVdpXx8cH0DYLibt9IvoKTDgvyhviae7Hxtc9H1CYb0c2NaLCJKUqKpKQ/640?wx_fmt=png&from=appmsg)图2：训练与检查点系统概览
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatyFMyNVYvfLGywfQpFTgAt1I4jZiccicbuBQqFrdwhMfic1KNoNtEcaqUQ/640?wx_fmt=png&from=appmsg)图3：我们集群中训练任务失败的累积分布函数（CDF）。其中，5分钟内失败的任务被排除，因为它们多为用户设置错误导致的简单问题。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatia4iapEQM5ia9EMHESYNqCh3m6cqvkSCwEayEibKhibfcFHyoDrYVhAooOQ/640?wx_fmt=png&from=appmsg)图4：过去两年模型大小的归一化变化趋势
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatlsakvU9wkARtgvAQIelW4q1soWiaa9iaQ1GzPo6odKoBWJwodHAHcEmg/640?wx_fmt=png&from=appmsg)图5：模型大小与训练样本数量之间的变化比例，从三个不同起始点进行测量
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiat5iarSWDtOiauuCQH5vTJjvbb4w4HHTkeGGhARo2qyiaXd9RyW8mQcPvMA/640?wx_fmt=png&from=appmsg)图6：不同时间间隔内模型大小的修改比例
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatTAywkbwk44wtoyrCCs645XCQbTCaiawUvrBWrlfCBI6qwtnFOnYFl1g/640?wx_fmt=png&from=appmsg)图7：Check-N-Run设计组件概览
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiat1SZUK9d7P30BZ2jhPia4GiaLyn6v9SvQ0VAbrgicKQqAibnY3nEPpxg1mA/640?wx_fmt=png&from=appmsg)图8：训练过程中的高层数据流示意图
+- 设S1,S2,...,SiS\_1, S\_2, ..., S\_iS1,S2,...,Si 为过去iii 个差分检查点的大小，这些检查点基于一个大小为S0S\_0S0 的完整基线检查点。这里，SSS 表示为完整基线检查点的比例，因此S0\=1S\_0 = 1S0=1。  
+- 在第i+1i+1i+1 个间隔，Check-N-Run 面临两个选择：(1) 创建一个完整的基线检查点，或 (2) 创建另一个差分检查点。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatmh30KzSDVV16BzFzx5qwHlUPTdvZicCDiaJ9OuDox2ZX6Fd30xP38EJw/640?wx_fmt=png&from=appmsg)图9：不同量化方法下量化检查点的均方误差（MSE）
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatWibSyyIBt5VumM1cFygedRAUvTLETCbS3qMJlVrfVTkwXWtmohXKaMg/640?wx_fmt=png&from=appmsg)图10：自适应非对称量化在不同位宽下，相对于简单非对称量化的均方误差（MSE）改善情况，作为分箱数量的函数
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatibhwLAvLbFZaqiaiaGYpOhCokIoCaQqQiahNUEK11obVshKffpRqad7tNQ/640?wx_fmt=png&from=appmsg)图11：不同位宽下均方误差改善的变化情况，作为数值范围比（在选择最优分箱数量后）的函数
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiat0DFI2yJNndNyNNbuFVj3YhSibxD5djrWp1ibnHOOibqFgxQ3OkRgtCMJQ/640?wx_fmt=png&from=appmsg)图12：使用自适应非对称量化时，检查点量化延迟总量与贪心算法使用的分箱数量之间的关系（比率=1.0）
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatAFEQHvicjkfo6ZTx49DegUhZZt2DM5icZhTkOngcia4ymJ6qLkibRAj6sw/640?wx_fmt=png&from=appmsg)图13：使用自适应非对称量化时，检查点量化延迟总量与贪心算法使用的分箱比率之间的关系（分箱数量分别为25和45）
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatPRuZmI0qFIZ3FuxVInhicUmtLxjic23MmibkicHmtb6bK6nY2uwpOdWiaOA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatZo2hOHK7cJ5MgrKT8S9rQAaicvVO3B0hvL17j5G6icC0gMxmufiaGYbMQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatDa0e1wfWVtQQJlkTJYLUalk9OHg5RSngAfLfGRxafPFSFDYuYdyiciaw/640?wx_fmt=png&from=appmsg)图14：在包含4亿训练样本的训练任务中，使用（a）2位、（b）3位、（c）4位量化检查点时的生命周期准确度衰退情况。图线展示了训练任务从量化检查点恢复的次数。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatWYEzG8iahWBDrH5WSEH5SrASobRkoaichxmcurYTQeyF9ND87WdShMUw/640?wx_fmt=png&from=appmsg)图15：带宽度量：不同检查点策略下每30分钟的检查点大小
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatdxiavzOibtib0AqOBmibu2W0dK03zHIFFOqA3vlYEOUicXV5J30PkL4kpqQ/640?wx_fmt=png&from=appmsg)图16：存储度量：不同检查点策略下每30分钟所需的存储容量
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatZzibq9dK0OGOjPiaiaPP6MUGm7ysNDia9DsYW8d3V8Avb2Tb99J9ydA3xQ/640?wx_fmt=png&from=appmsg)图17：检查点平均写入带宽和存储容量的整体减少情况。L表示训练任务从检查点恢复的次数。
+- **参考资料：**
+- 1.  [突破内存墙：软件定义内存技术详解及其应用（演讲/技术白皮书）](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247500811&idx=1&sn=40204a9eea7fe2513140c7563c2f18b4&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picOTPsprZJlksve1AoTfMiatb06LVFD5NzzHj4lK4X6avQHwcWc4stKLmt2t8ygx6mGst7gGtsn9xw/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatGoN99wtuFfjgte1525Go12yfqf2icz9X6K6UpjeanicWBMolhicIMpBbw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatOiclqAQQX87rUU6m21bRPSLTSdSgOYWBApiacDzgcFojDibUCVPZQoc6Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatEJGaGld0cuLm8lWpMjUjSYMicc5743F11DCLMECE4uqqPkuK3dichgMQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatWjdQ4Wxic8xwg0tSk7tN9vMfNXPEXO1VLeqib5qKc97ABVGk75JcI6QA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatqRIxEGTzgnicNyol9CZTy24Ie4xmCAwfFD7oRRCDBaOyMUbf9LCSLyg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatibiaozfL7YFyPOhZoOprpKKB1QLLKBx079f0a4VoyicNSfheftrnj6G2Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatCe0jSZmWT9B79z6lhArb1GkhamH3PJDzlFxwXh0Z5ib1ica2cKDkVnlg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiat31LmG2pibL8riazPh1QdWYdIvjXVf837fZBnY7v0sXvt91q2Ms6XZOng/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatWicRHZdAG1ic0b0A6iaJ4YmtNeAtcHnU7p5Hb5R489fHibLBWNibdWShLJw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiat4E7IRb5lbdhx5QJPvpBpDmibGZWBysLuCaGFlJ2cpkrt52pH6VS0ujw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatgL2lJeRISic981YxViclArIyt9hNJcGmksgxGL2eOvpF331nzEwmC9xg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatHicl2qK2XTA3I0ZS6l6LrYp8hcNDhCInSJpwbI7UvYabia2IgFI2IRLg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatA9lEQF3TGuShauVTMttWicIY5Ms0oafdk75FvMHE3CbUeyDibjJpkjXQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatG0WStmJHhvkSXJKRKkPickHkpjjm7RrSiaM0ictKamQvb9GHh20uXHttw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatLf4qURDicReA5rNvq7PhBSTVOaEWSel030aNeyXawkwUwMhUJy7Wdyw/640?wx_fmt=png&from=appmsg)图1：典型的推荐模型结构。该模型包含大型嵌入表（用于将稀疏特征映射为向量）和多层感知机（MLP，底部MLP，用于处理密集特征）。这些特征在顶部MLP中进行交互与组合。交互操作旨在将密集特征与稀疏特征融合，实现共同训练。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatVdpXx8cH0DYLibt9IvoKTDgvyhviae7Hxtc9H1CYb0c2NaLCJKUqKpKQ/640?wx_fmt=png&from=appmsg)图2：训练与检查点系统概览
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatyFMyNVYvfLGywfQpFTgAt1I4jZiccicbuBQqFrdwhMfic1KNoNtEcaqUQ/640?wx_fmt=png&from=appmsg)图3：我们集群中训练任务失败的累积分布函数（CDF）。其中，5分钟内失败的任务被排除，因为它们多为用户设置错误导致的简单问题。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatia4iapEQM5ia9EMHESYNqCh3m6cqvkSCwEayEibKhibfcFHyoDrYVhAooOQ/640?wx_fmt=png&from=appmsg)图4：过去两年模型大小的归一化变化趋势
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatlsakvU9wkARtgvAQIelW4q1soWiaa9iaQ1GzPo6odKoBWJwodHAHcEmg/640?wx_fmt=png&from=appmsg)图5：模型大小与训练样本数量之间的变化比例，从三个不同起始点进行测量
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiat5iarSWDtOiauuCQH5vTJjvbb4w4HHTkeGGhARo2qyiaXd9RyW8mQcPvMA/640?wx_fmt=png&from=appmsg)图6：不同时间间隔内模型大小的修改比例
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatTAywkbwk44wtoyrCCs645XCQbTCaiawUvrBWrlfCBI6qwtnFOnYFl1g/640?wx_fmt=png&from=appmsg)图7：Check-N-Run设计组件概览
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiat1SZUK9d7P30BZ2jhPia4GiaLyn6v9SvQ0VAbrgicKQqAibnY3nEPpxg1mA/640?wx_fmt=png&from=appmsg)图8：训练过程中的高层数据流示意图
+- 设S1,S2,...,SiS\_1, S\_2, ..., S\_iS1,S2,...,Si 为过去iii 个差分检查点的大小，这些检查点基于一个大小为S0S\_0S0 的完整基线检查点。这里，SSS 表示为完整基线检查点的比例，因此S0\=1S\_0 = 1S0=1。  
+- 在第i+1i+1i+1 个间隔，Check-N-Run 面临两个选择：(1) 创建一个完整的基线检查点，或 (2) 创建另一个差分检查点。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatmh30KzSDVV16BzFzx5qwHlUPTdvZicCDiaJ9OuDox2ZX6Fd30xP38EJw/640?wx_fmt=png&from=appmsg)图9：不同量化方法下量化检查点的均方误差（MSE）
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatWibSyyIBt5VumM1cFygedRAUvTLETCbS3qMJlVrfVTkwXWtmohXKaMg/640?wx_fmt=png&from=appmsg)图10：自适应非对称量化在不同位宽下，相对于简单非对称量化的均方误差（MSE）改善情况，作为分箱数量的函数
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatibhwLAvLbFZaqiaiaGYpOhCokIoCaQqQiahNUEK11obVshKffpRqad7tNQ/640?wx_fmt=png&from=appmsg)图11：不同位宽下均方误差改善的变化情况，作为数值范围比（在选择最优分箱数量后）的函数
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiat0DFI2yJNndNyNNbuFVj3YhSibxD5djrWp1ibnHOOibqFgxQ3OkRgtCMJQ/640?wx_fmt=png&from=appmsg)图12：使用自适应非对称量化时，检查点量化延迟总量与贪心算法使用的分箱数量之间的关系（比率=1.0）
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatAFEQHvicjkfo6ZTx49DegUhZZt2DM5icZhTkOngcia4ymJ6qLkibRAj6sw/640?wx_fmt=png&from=appmsg)图13：使用自适应非对称量化时，检查点量化延迟总量与贪心算法使用的分箱比率之间的关系（分箱数量分别为25和45）
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatPRuZmI0qFIZ3FuxVInhicUmtLxjic23MmibkicHmtb6bK6nY2uwpOdWiaOA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatZo2hOHK7cJ5MgrKT8S9rQAaicvVO3B0hvL17j5G6icC0gMxmufiaGYbMQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatDa0e1wfWVtQQJlkTJYLUalk9OHg5RSngAfLfGRxafPFSFDYuYdyiciaw/640?wx_fmt=png&from=appmsg)图14：在包含4亿训练样本的训练任务中，使用（a）2位、（b）3位、（c）4位量化检查点时的生命周期准确度衰退情况。图线展示了训练任务从量化检查点恢复的次数。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatWYEzG8iahWBDrH5WSEH5SrASobRkoaichxmcurYTQeyF9ND87WdShMUw/640?wx_fmt=png&from=appmsg)图15：带宽度量：不同检查点策略下每30分钟的检查点大小
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatdxiavzOibtib0AqOBmibu2W0dK03zHIFFOqA3vlYEOUicXV5J30PkL4kpqQ/640?wx_fmt=png&from=appmsg)图16：存储度量：不同检查点策略下每30分钟所需的存储容量
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picOTPsprZJlksve1AoTfMiatZzibq9dK0OGOjPiaiaPP6MUGm7ysNDia9DsYW8d3V8Avb2Tb99J9ydA3xQ/640?wx_fmt=png&from=appmsg)图17：检查点平均写入带宽和存储容量的整体减少情况。L表示训练任务从检查点恢复的次数。
+- **参考资料：**
+- 1.  [突破内存墙：软件定义内存技术详解及其应用（演讲/技术白皮书）](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247500811&idx=1&sn=40204a9eea7fe2513140c7563c2f18b4&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

@@ -1,0 +1,1739 @@
+{
+  "status": "ok",
+  "doc_id": "bfe9a7cee97d",
+  "content_hash": "bfe9a7cee97dfb633c1a80da54d69f53a28e47ddddcb432e4f6d03d4232a6dc0",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AWS 网络指标数据 - 2026 年 1 月中旬更新-AWS Web Metrics Data Hint into the Print - Mid-Jan'26 Update",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AWS 网络指标数据 - 2026 年 1 月中旬更新-AWS Web Metrics Data Hint into the Print - Mid-Jan'26 Update/AWS 网络指标数据 - 2026 年 1 月中旬更新-AWS Web Metrics Data Hint into the Print - Mid-Jan'26 Update.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AWS 网络指标数据 - 2026 年 1 月中旬更新-AWS Web Metrics Data Hint into the Print - Mid-Jan'26 Update/AWS 网络指标数据 - 2026 年 1 月中旬更新-AWS Web Metrics Data Hint into the Print - Mid-Jan'26 Update+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AWS 网络指标数据 - 2026 年 1 月中旬更新-AWS Web Metrics Data Hint into the Print - Mid-Jan'26 Update/AWS 网络指标数据 - 2026 年 1 月中旬更新-AWS Web Metrics Data Hint into the Print - Mid-Jan'26 Update+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AWS 网络指标数据 - 2026 年 1 月中旬更新-AWS Web Metrics Data Hint into the Print - Mid-Jan'26 Update/8c032f47-f432-43a5-b039-3992a254ed77_model.json"
+  },
+  "source": "BERNSTEIN",
+  "source_full_name": "Bernstein",
+  "source_account": "BERNSTEIN",
+  "title": "U.S. Internet & U.S. SMID-Cap Software: AWS Web Metrics Data: Hint into the Print - Mid-Jan'26 Update",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [
+    "mark.shmulik@bernsteinsg.com",
+    "peter.weed@bernsteinsg.com",
+    "luwei.yang@bernstingsg.com",
+    "lavnik.balyan@bernsteinsg.com",
+    "wenhuan.chang@bernsteinsg.com"
+  ],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "16 Jan 2026",
+  "publish_date_iso": "2026-01-16T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1768521600,
+  "ingest_time": 1772363620,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 26,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 196,
+      "image": 21,
+      "header": 101,
+      "footer": 54,
+      "table": 6,
+      "page_number": 25,
+      "list": 12
+    },
+    "table_count": 6,
+    "image_count": 21,
+    "text_count": 196,
+    "list_count": 12
+  },
+  "tickers": [
+    "AMP",
+    "AMZN",
+    "AVGO",
+    "DDOG",
+    "LH",
+    "MAR",
+    "MSFT"
+  ],
+  "primary_ticker": "AMZN",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "capacity",
+    "performance",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_007_238ef29f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMZN",
+      "object": "observed_metric",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "nds throughout the quarter. Here is the latest update just weeks before Q4 earnings.",
+      "evidence_span": {
+        "start": 690,
+        "end": 775
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.0625,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "nds throughout the quarter. Here is the latest update just weeks before Q4 earnings.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.8521,
+        "final": 0.8521
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_377e887f",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMZN",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2021",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Strong H2'25 web metrics signal Q4 revenue acceleration for AWS and cloud-linked infrastructure (e.g., DDOG, NET). As discussed in our prior notes, the web metrics data dipped around Liberation Day in April but has been trending upwards ever since. In fact, Q3 was our strongest since 2021 (Q3 web metrics results in Q4",
+      "evidence_span": {
+        "start": 776,
+        "end": 1096
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "ddog",
+        "day",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8128,
+        "calibrated": 0.8002,
+        "final": 0.8002
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_6e959429",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMZN",
+      "object": "observed_metric",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "revenue signals), and Q4  $1^{\\text{st}}$  half continued that momentum, but...",
+      "evidence_span": {
+        "start": 1096,
+        "end": 1176
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.8521,
+        "final": 0.8521
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_416fb59f",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMZN",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2025 strength peaked before Thanksgiving... regressed through EOY (Exhibit 2).",
+      "evidence_span": {
+        "start": 1177,
+        "end": 1256
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_ca9bb06f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMZN",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We wonder if this relates partially to IT largely accomplishing their 2025 objectives by Thanksgiving tied to unique alignment of Christmas and New Year's mid-week to end the year. Without additional IT budgets allocated until this year, IT could take some time off.",
+      "evidence_span": {
+        "start": 1257,
+        "end": 1524
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "NODE_TRANSITION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "We wonder if this relates partially to IT largely accomplishing their 2025 objectives by Thanksgiving tied to unique alignment of Christmas",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8128,
+        "calibrated": 0.8702,
+        "final": 0.8702
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_27670993",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMZN",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "How will 2026 start relative to 2022-2024?",
+      "evidence_span": {
+        "start": 1525,
+        "end": 1567
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.8521,
+        "final": 0.8521
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_c76e3b2f",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMZN",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": "2023",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Each of the last three years had its own nuance that dragged down performance in Q1 (Exhibit 3). 2023 saw cloud rationalization (and eventually the failure of SVB which didn't help), so growth went sideways. 2024 started nicely, then AI seemed to throw a wrench into IT priorities by the end of Q1 that didn't alleviate",
+      "evidence_span": {
+        "start": 1567,
+        "end": 1887
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.105,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Each of the last three years had its own nuance that dragged down performance in Q1 (Exhibit 3). 2023 saw cloud rationalization (and eventually the failure of SVB which didn't help), so growth went si",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8128,
+        "calibrated": 0.8002,
+        "final": 0.8002
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_325ab717",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": "AMZN",
+      "object": "causal_claim",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "until new IT budgets kicked in for 2025. And 2025 had DOGE start by Feb that paused IT projects (then April '25 saw a consumption drop due to macro/tariff issues before accelerating and ending the year strongly — Exhibit 5).",
+      "evidence_span": {
+        "start": 1887,
+        "end": 2113
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7999,
+        "calibrated": 0.8179,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "AI_ROI"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_015_5c91e1d1",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ARE",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "For 2026, we are hopeful to avoid any nuances and see YoY growth accelerate",
+      "evidence_span": {
+        "start": 2114,
+        "end": 2190
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "see YoY growth accelerate",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_e673f05b",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMZN",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "through H1'26. Based on our recent CIO survey, we see budgets about as strong entering 2026 as we've seen since 2018. And the focus is dominated by cloud modernization and investments in platforms (e.g., hyperscalers, databases, middleware, operations tools)",
+      "evidence_span": {
+        "start": 2191,
+        "end": 2450
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8128,
+        "calibrated": 0.8002,
+        "final": 0.8002
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_fe3d6f6e",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "AMZN",
+      "object": "forecast",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "(Exhibit 1). If it continues on a \"normal\" IT pace, it would allow the YoY growth acceleration seen in H2 to continue through H1'26, as it laps easier comps.",
+      "evidence_span": {
+        "start": 2451,
+        "end": 2609
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.8621,
+        "final": 0.8621
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_f3476225",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMZN",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Could the acceleration continue for 2H26?",
+      "evidence_span": {
+        "start": 2610,
+        "end": 2651
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.8521,
+        "final": 0.8521
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_a6ddc1dd",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMZN",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Harder, but not impossible. H2 will",
+      "evidence_span": {
+        "start": 2651,
+        "end": 2688
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.8521,
+        "final": 0.8521
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_baad6ad0",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMZN",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "see tough comps from the end of 2025. IT budgets did seem to get spent a bit more aggressively towards H2'25 (as we saw in our CIO survey and improving spending). So even with 2026's strong budget, it would probably be hard for the  $2^{\\text{nd}}$  half to improve on what we saw in 2025. Upside might come if enterpris",
+      "evidence_span": {
+        "start": 2689,
+        "end": 3009
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8128,
+        "calibrated": 0.8002,
+        "final": 0.8002
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_5d13ed03",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMZN",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "es allocate incremental spend from AI-driven savings seen in H1 (or even plans to get and reallocate that spend in H2). We will keep an eye out for this evolution as the year progresses.",
+      "evidence_span": {
+        "start": 3009,
+        "end": 3196
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1467,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "es allocate incremental spend from AI-driven savings seen in H1 (or even plans to get",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_0841ffba",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "AMZN",
+      "object": "supply",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Stepping back, what's critical in 2026 is AI demand and spend, and a continued under-supply environment despite significant capacity adds. For AWS, enterprise",
+      "evidence_span": {
+        "start": 3197,
+        "end": 3356
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "Stepping back, what's critical in 2026 is AI demand",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.04,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8206,
+        "calibrated": 0.8478,
+        "final": 0.8478
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "SUPPLY_CHAIN_CONSTRAINT"
+        ],
+        "confidence_bonus": 0.04
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_566749c7",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "NOW",
+      "object": "guidance",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": "2027",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "core spend is a box checking exercise that the SSO data checks for now. Continued revenue acceleration will require executing guidance provided in 3Q25 regarding doubling of AWS capacity by 2027 - while some lingering concerns remain around Trainium and potential capacity delays, we expect strong acceleration through 4",
+      "evidence_span": {
+        "start": 3357,
+        "end": 3677
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.1,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "potential capacity delays, we expect strong acceleration through 4",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8561,
+        "calibrated": 0.8418,
+        "final": 0.8418
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_105172b0",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Q and 1H26.",
+      "evidence_span": {
+        "start": 3677,
+        "end": 3689
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.55,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4738,
+        "calibrated": 0.5448,
+        "final": 0.5448
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_d9af7ed5",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMZN",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "BERNSTEIN TICKER TABLE",
+      "evidence_span": {
+        "start": 3690,
+        "end": 3715
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_026_7af757d2",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMZN",
+      "object": "valuation",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td rowspan=\"2\"></td><td colspan=\"5\">16 Jan 2026</td><td>TTM</td><td colspan=\"4\">Adjusted EPS</td><td colspan=\"3\">Adjusted P/E (x)</td></tr><tr><td></td><td colspan=\"2\">Closing</td><td>Price</td><td>Rel.</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Ticker</td><td>R",
+      "evidence_span": {
+        "start": 3716,
+        "end": 4036
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2026-01-16T00:00:00+00:00",
+        "observation_time": 1768521600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8128,
+        "calibrated": 0.8002,
+        "final": 0.8002
+      },
+      "industry_context": {
+        "ticker": "AMZN",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/e11a2dba962708cce02e4bfe9403d58f7073fed440650ec896f2d488db51b1a1.jpg)",
+      "evidence_span": {
+        "start": 108,
+        "end": 188
+      }
+    },
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/427b072e0960174c7b649d62225f38385cc26c7ed49a46c9ba385e7fd06a46d5.jpg)",
+      "evidence_span": {
+        "start": 197,
+        "end": 277
+      }
+    },
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/677ce51f7420fd4ef2775dc28bf057a321bf919dd638789fe929e12da27df2d9.jpg)",
+      "evidence_span": {
+        "start": 286,
+        "end": 366
+      }
+    },
+    {
+      "observation_id": "obs_006",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Over the past few years, we have been publishing on the strong correlation between engaged visits with AWS' SSO web interface (a proxy for use of AWS and thus actual resource consumption) and the following quarter's AWS non-AI revenue. We think a regular update is helpful — offering everyone a peek at the real-time tre",
+      "evidence_span": {
+        "start": 370,
+        "end": 690
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.13,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "the following quarter's AWS non-AI revenue. We think a regular update is helpful — offering everyone a peek at the real-time tre",
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 7,
+      "VALUATION_FACT": 8,
+      "CAUSAL_CLAIM_FACT": 1,
+      "FORECAST_FACT": 2,
+      "SUPPLY_CHAIN_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 1
+    },
+    "avg_fact_confidence": 0.7797,
+    "high_confidence_count": 7,
+    "medium_confidence_count": 10,
+    "low_confidence_count": 3,
+    "observation_count": 4,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 2,
+    "fact_candidate_count": 305,
+    "shadow_scored_fact_count": 19,
+    "shadow_high_alignment_fact_count": 2,
+    "shadow_scored_observation_count": 1,
+    "shadow_high_alignment_observation_count": 1,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 4,
+      "EARNINGS_EXPECTATION": 1,
+      "NODE_TRANSITION": 1,
+      "RATE_PATH": 1,
+      "CAPACITY_BOTTLENECK": 1
+    },
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 60,
+      "pattern_counts": {
+        "analyst_identity": 15,
+        "phone": 30,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 28,
+        "email": 28
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "U.S. Internet & U.S. SMID-Cap Software: AWS Web Metrics Data: Hint into the Print - Mid-Jan'26 Update",
+    "subtitle": null,
+    "source": "BERNSTEIN",
+    "source_full_name": "Bernstein",
+    "publish_date_iso": "2026-01-16T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1768521600,
+    "analyst_names": [],
+    "analyst_emails": [
+      "mark.shmulik@bernsteinsg.com",
+      "peter.weed@bernsteinsg.com",
+      "luwei.yang@bernstingsg.com",
+      "lavnik.balyan@bernsteinsg.com",
+      "wenhuan.chang@bernsteinsg.com"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

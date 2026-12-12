@@ -1,0 +1,103 @@
+# 删除报告：Arm_的_Bifrost_架构和_Mali_G52.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/Arm_的_Bifrost_架构和_Mali_G52.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__Arm___Bifrost___Mali_G52__be488554.md
+
+## 统计
+- 原始行数: 245
+- 正则后行数: 204
+- 最终行数: 204
+- 正则删除行数(估算): 42
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 42
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHok166SZnNSzs6j1MpiaQicibo9quQicWdFh6rGekicwH683EMle2WsZkdfpw/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoHD2AJR5HAUtCKqTxnrnwYxz1KeqQ4D3mb6UeKswMa3LTLn3LTXc6eQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHojw0LRy2gHnadjoq1sp4jH2S7urgts4tPf6lUHbTVu7R40vz2SJfy4Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoBuxHY22jqfWXAYboTyqUPrZ2JSRwD3raxouoZia2zT8E9kxcE12z2Ag/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoJQtYdOIfmicSqs2FbvyaeH7hEVicV5tibkj9Q9u5Hv8ISgVTXIXLzA0kg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoCwuZwCnnicmHM1R3DqT9On6dcvWGAibPfa3CSlbEXMkRfGZRRymIsBpA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHo5d17PYkqoNYiaB0ickUIVylpMJqQOWlHw6Aib8qt0Yty3Erprxr8tPWkg/640?wx_fmt=png&from=appmsg)Arm 的 Mali-G51 可以配备一个带有 1 个 TMU/ROP 的单 EE SC，或者最多配备三个带有三重 EE 设置的 2 个 TMU/ROP SC
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoDCsVKO43bM6m9MJl5j1RSKyfaHFlYOV5ibC2icwwMDqbXryDibacEUFng/640?wx_fmt=png&from=appmsg)在 Amlogic S922X 中可视化 Mali-G52
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHodq4HGfwickV257zmE9sLtcxAn0D7ia1SkvDvSHmRaEoA2U0WmTL9Sib6Q/640?wx_fmt=png&from=appmsg)可视化 S670 中的 Adreno 615。由于不确定 ROP 吞吐量如何，所以我画了一条红色的条。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoiby77WpD5eNlqeJcRkOrUvB2ZqkF99QLDABiajLFXJLcr9HRnaEKBf8A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHojr5sk2FBib5icjtXY92ibdjj1Qn7PiajFLMrCM7rAMFZ0E5FibBOdLTPnfw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoQnybFIl5zhVZQxb9vT2iaia40bPoSIjyHSdcYAKHpkWIqOzlPtUVLTJQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoDPSE91z8WejxMdqbaw65A6r4dZoE7gWX5dqPjePDHybWdPibyegVCQg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoczONJ60mLujGeN53kZvLtaSQmHPsLMGBgXqVwhoLSiahBDZKDJNCPbg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoNCuF176KgTYVggj5RyCVa26yOYUYRiayIibQoRtsMzTRsEGAv1j6tlHQ/640?wx_fmt=png&from=appmsg)当 8 个 API 线程块采用相同的分支方向时，Bifrost 会停止采取发散惩罚，而 Adreno 6xx 则希望 64 个 API 线程采用相同的方向
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHo83q2Ww28qkzAOJUXNDrBDbW5EocltYKeicaDjOSjhlSs0qFgujqhTMw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHo3XM2Hbe1hVma3ibvSBoacXZrase07eyN4vPIN0wB53dtCbowJicOZqwg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoadC7cvkmmZQQF0CLeqgHG4I6Yibv4L7uecrroZe5p2eBQZrxRUMupCQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoQ2WWSUfJaxwFXuibBh6y7TU7vf4lzlKUXozWrlOHkpYiaKAh5EibJDY9A/640?wx_fmt=png&from=appmsg)Bifrost 仅支持最大 64 KB 的 1D 纹理大小
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHovGFiathyJSK2UEJtDz6QQKedgqhF6ibwyaxNFtoibU9DNicic9Kh8kn96Yw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoFicjDgM5d16445ePvnhyAbBx9PyXvFr5jW7eg95xr0pJFTrMNvTY6LQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoyyh8lsJ3mJsgG4ricjiaNEAUaaSyYVTHhBjWHeUJhHI35Rib3CzwTmPAA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoaeMM7NFgWaM4uP5Kx7AZRXqZ87q4Y99QBY5H7IovVKCvwK9t6501fg/640?wx_fmt=png&from=appmsg)
+- > 
+- > Arm Mali GPU 最佳实践开发者指南 
+- > 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHo8ib6IC7K6hEtiaibqX0qdlWAM0xicnWPWlTFvprAv9HaUCVvQHt1iaib7cqw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHo87At9mHTa9RZkmiaStrmI1KrOfbQXZ7zp0otPPAPnARxXaeQNFXcibJw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoAMpSib2LEDEDVylS2lHIKjN79z9XkEcsfzKMyseKh56NHbE91OESOEQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHo9F3EiaBdIpia7DABYl1TibU3jjQiccibeOr4Ac6RqFaQib0a1mribibHoyuK4g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHonCj87nsxDaqX5jU2lbwxNKbINp4gCbycAzSmwSmyx1k4J5AicbChneA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHotF9ZCUVJrL9e0IWUOV3zMiahvzu1VlpibxIRPicM3iaaDnBia9HlkX8mkgQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoYWcPC9VzkF03FAAbSTLEJfzTcrjZ78QNYdea12on2s9XmoVTnwn3mA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHofpUTibPhQRBJgShnm5kgVZmuibGq5JGDib0VaGiaSQVibG982IWMagdGXGA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHo5gibvvo6Ym6YUoOn1QIJ2YulUWbzKAOjekW128Y9odics5lNJjf6xbsw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoHrs2SPibsG9WYWDOjCSQWAibn2oEria1lqOaoVskiaibTICnTH4uN9PAKbA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHo9HLyynuBgg3BThjEHhxyA4eCia2joe7yhVdTUOSUHFsrPL7QhfLK3EQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoRYQ9Jmmiak4LgWDc7hu7vHKYEUN1v2QBBgpobluENKNdp3aib7hMKo8A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoHUpdiaJN82fHuveTBreVAuAHqKuX699t8ToicwbegmtewcyhY0hfgEFg/640?wx_fmt=png&from=appmsg)可视化假设的 32 Shader Core Bifrost GPU
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoQuxTcZPNeN2WpyoattRSBxeWkJKj5EhgaaLmIOfeVGicxCibftSRLUzA/640?wx_fmt=png&from=appmsg)可视化 Adreno 690，这是 Adreno 6xx 架构的大型实现。同样不确定每个 SP 有多少个 ROP，所以那里只有一个红色条作为占位符。
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHok166SZnNSzs6j1MpiaQicibo9quQicWdFh6rGekicwH683EMle2WsZkdfpw/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoHD2AJR5HAUtCKqTxnrnwYxz1KeqQ4D3mb6UeKswMa3LTLn3LTXc6eQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHojw0LRy2gHnadjoq1sp4jH2S7urgts4tPf6lUHbTVu7R40vz2SJfy4Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoBuxHY22jqfWXAYboTyqUPrZ2JSRwD3raxouoZia2zT8E9kxcE12z2Ag/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoJQtYdOIfmicSqs2FbvyaeH7hEVicV5tibkj9Q9u5Hv8ISgVTXIXLzA0kg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoCwuZwCnnicmHM1R3DqT9On6dcvWGAibPfa3CSlbEXMkRfGZRRymIsBpA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHo5d17PYkqoNYiaB0ickUIVylpMJqQOWlHw6Aib8qt0Yty3Erprxr8tPWkg/640?wx_fmt=png&from=appmsg)Arm 的 Mali-G51 可以配备一个带有 1 个 TMU/ROP 的单 EE SC，或者最多配备三个带有三重 EE 设置的 2 个 TMU/ROP SC
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoDCsVKO43bM6m9MJl5j1RSKyfaHFlYOV5ibC2icwwMDqbXryDibacEUFng/640?wx_fmt=png&from=appmsg)在 Amlogic S922X 中可视化 Mali-G52
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHodq4HGfwickV257zmE9sLtcxAn0D7ia1SkvDvSHmRaEoA2U0WmTL9Sib6Q/640?wx_fmt=png&from=appmsg)可视化 S670 中的 Adreno 615。由于不确定 ROP 吞吐量如何，所以我画了一条红色的条。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoiby77WpD5eNlqeJcRkOrUvB2ZqkF99QLDABiajLFXJLcr9HRnaEKBf8A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHojr5sk2FBib5icjtXY92ibdjj1Qn7PiajFLMrCM7rAMFZ0E5FibBOdLTPnfw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoQnybFIl5zhVZQxb9vT2iaia40bPoSIjyHSdcYAKHpkWIqOzlPtUVLTJQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoDPSE91z8WejxMdqbaw65A6r4dZoE7gWX5dqPjePDHybWdPibyegVCQg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoczONJ60mLujGeN53kZvLtaSQmHPsLMGBgXqVwhoLSiahBDZKDJNCPbg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoNCuF176KgTYVggj5RyCVa26yOYUYRiayIibQoRtsMzTRsEGAv1j6tlHQ/640?wx_fmt=png&from=appmsg)当 8 个 API 线程块采用相同的分支方向时，Bifrost 会停止采取发散惩罚，而 Adreno 6xx 则希望 64 个 API 线程采用相同的方向
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHo83q2Ww28qkzAOJUXNDrBDbW5EocltYKeicaDjOSjhlSs0qFgujqhTMw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHo3XM2Hbe1hVma3ibvSBoacXZrase07eyN4vPIN0wB53dtCbowJicOZqwg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoadC7cvkmmZQQF0CLeqgHG4I6Yibv4L7uecrroZe5p2eBQZrxRUMupCQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoQ2WWSUfJaxwFXuibBh6y7TU7vf4lzlKUXozWrlOHkpYiaKAh5EibJDY9A/640?wx_fmt=png&from=appmsg)Bifrost 仅支持最大 64 KB 的 1D 纹理大小
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHovGFiathyJSK2UEJtDz6QQKedgqhF6ibwyaxNFtoibU9DNicic9Kh8kn96Yw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoFicjDgM5d16445ePvnhyAbBx9PyXvFr5jW7eg95xr0pJFTrMNvTY6LQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoyyh8lsJ3mJsgG4ricjiaNEAUaaSyYVTHhBjWHeUJhHI35Rib3CzwTmPAA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoaeMM7NFgWaM4uP5Kx7AZRXqZ87q4Y99QBY5H7IovVKCvwK9t6501fg/640?wx_fmt=png&from=appmsg)
+- > 
+- > Arm Mali GPU 最佳实践开发者指南 
+- > 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHo8ib6IC7K6hEtiaibqX0qdlWAM0xicnWPWlTFvprAv9HaUCVvQHt1iaib7cqw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHo87At9mHTa9RZkmiaStrmI1KrOfbQXZ7zp0otPPAPnARxXaeQNFXcibJw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoAMpSib2LEDEDVylS2lHIKjN79z9XkEcsfzKMyseKh56NHbE91OESOEQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHo9F3EiaBdIpia7DABYl1TibU3jjQiccibeOr4Ac6RqFaQib0a1mribibHoyuK4g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHonCj87nsxDaqX5jU2lbwxNKbINp4gCbycAzSmwSmyx1k4J5AicbChneA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHotF9ZCUVJrL9e0IWUOV3zMiahvzu1VlpibxIRPicM3iaaDnBia9HlkX8mkgQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoYWcPC9VzkF03FAAbSTLEJfzTcrjZ78QNYdea12on2s9XmoVTnwn3mA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHofpUTibPhQRBJgShnm5kgVZmuibGq5JGDib0VaGiaSQVibG982IWMagdGXGA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHo5gibvvo6Ym6YUoOn1QIJ2YulUWbzKAOjekW128Y9odics5lNJjf6xbsw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoHrs2SPibsG9WYWDOjCSQWAibn2oEria1lqOaoVskiaibTICnTH4uN9PAKbA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHo9HLyynuBgg3BThjEHhxyA4eCia2joe7yhVdTUOSUHFsrPL7QhfLK3EQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoRYQ9Jmmiak4LgWDc7hu7vHKYEUN1v2QBBgpobluENKNdp3aib7hMKo8A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoHUpdiaJN82fHuveTBreVAuAHqKuX699t8ToicwbegmtewcyhY0hfgEFg/640?wx_fmt=png&from=appmsg)可视化假设的 32 Shader Core Bifrost GPU
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhKkicZ1byNtqIRQVdicFn3MHoQuxTcZPNeN2WpyoattRSBxeWkJKj5EhgaaLmIOfeVGicxCibftSRLUzA/640?wx_fmt=png&from=appmsg)可视化 Adreno 690，这是 Adreno 6xx 架构的大型实现。同样不确定每个 SP 有多少个 ROP，所以那里只有一个红色条作为占位符。

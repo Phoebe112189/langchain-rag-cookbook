@@ -1,0 +1,261 @@
+# 删除报告：面向商业应用的多模态人工智能搜索.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/面向商业应用的多模态人工智能搜索.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__doc__7fa4156e.md
+
+## 统计
+- 原始行数: 603
+- 正则后行数: 584
+- 最终行数: 584
+- 正则删除行数(估算): 334
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 334
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIof0ibLtncctC3aiaHVbXib1ZTRbqx8BVWmXbPHpS6cQNAr8XGL22HfqCLgeo1SRmKtQmxHIpedwpyQ/0?wx_fmt=jpeg)
+- 乌迈尔·阿里·汗 乌迈尔·阿里·汗 [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 类别 = {   
+-     “水果”：\[ “苹果”、“香蕉”、“橙子”、“葡萄”、“芒果”、“桃子”、“菠萝” \],   
+-     “动物”：\[ “狗”、“猫”、“大象”、“老虎”、“狮子”、“猴子”、“兔子” \],   
+-     “国家”：\[ “加拿大”、“法国”、“印度”、“日本”、“巴西”、“德国”、“澳大利亚” \],   
+-     “运动”：\[ “足球”、“篮球”、“网球”、“棒球”、“板球”、“游泳”、“跑步” \],   
+-     “音乐类型”：\[ “摇滚”、“爵士”、“古典”、“嘻哈” , “流行音乐” ,   “布鲁斯” \],   
+-     “职业” : \[ “医生” , “工程师” , “老师” , “艺术家” , “厨师” , “律师” , “飞行员” \],   
+-     “交通工具” : \[ “汽车” , “自行车” , “摩托车” , “飞机” , “火车” , “船” , “公共汽车” \],   
+-     “家具” : \[ “椅子” , “桌子” , “沙发” , “床” , “书桌” , “书架” , “柜子” \],   
+-     “情绪” : \[ “快乐” , “悲伤” , “愤怒” ,“恐惧” , “惊讶” , “厌恶” , “平静” \],   
+-     “天气” : \[ “飓风” , “龙卷风” , “暴风雪” , “热浪” , “雷暴” , “雾” \],   
+-     “烹饪” : \[ “烧烤” , “煮” , “煎炸” ,“烘焙”、“蒸煮”、“烧烤”、“水煮” \]   
+- import cohere  
+- import umap  
+- import seaborn as sns  
+- import matplotlib.pyplot as plt  
+- import numpy as np  
+- import pandas as pd  
+- \# 初始化 Cohere 客户端  
+- co = cohere.Client(api\_key=os.getenv( "COHERE\_API\_KEY\_2" ))   
+- \# 展平类别和概念  
+- labels = \[\]   
+- ideas = \[\]   
+- for category, items in categories.items():   
+-     labels.extend(\[category\] len (items))   
+-     ideas.extend(items)   
+- \# 为所有具有更正的输入类型的概念生成文本嵌入  
+- embeddings = co.embed(   
+-     texts=concepts,   
+-     model= "embed-english-v3.0" ,   
+-     input\_type= "search\_document"   \# 更正后的文本输入类型  
+- ).embeddings   
+- \# 转换为 NumPy 数组  
+- \# 使用 UMAP 进行降维  
+- Reducer = umap.UMAP(n\_neighbors= 20 , random\_state= 42 )   
+- Reducer = Reducer.fit\_transform(embeddings)   
+- \# 创建 DataFrame 进行可视化  
+- df = pd.DataFrame({   
+-     "x" : Reduced\_embeddings\[:, 0 \],   
+-     "y" : Reduced\_embeddings\[:, 1 \],   
+-     "Category" : Labels,   
+-     "Concept" : Concepts   
+- })   
+- \# 使用 Seaborn  
+- 绘图 plt.figure(figsize=( 12 , 8 ))   
+- sns.scatterplot(data=df, x= "x" , y= "y" , hue= "Category" , style= "Category" , palette= "Set2" , s= 100 )   
+- \# 为每个点添加标签  
+- for i in  range (df.shape\[ 0 \]):   
+-     plt.text(df\[ "x" \]\[i\] + 0.02 , df\[ "y" \]\[i\] + 0.02 , df\[ "Concept" \]\[i\], fontsize= 9 )   
+- plt.legend(loc= "lower right" )   
+- plt.title( "Visualization of Embeddings by Category" )   
+- plt.xlabel( "UMAP 维度 1" )   
+- plt.ylabel( "UMAP 维度 2" )   
+- plt.savefig( "C:/Users/h02317/Downloads/embeddings.png" ,dpi= 600 )   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIof0ibLtncctC3aiaHVbXib1ZicA4qGEofMqic2B8CuebKBeQ8ia5YD5QVLqPAI5HxCIFKhWYxicmvPu2ibA/640?wx_fmt=png&from=appmsg)
+- import cohere   
+- import numpy as np   
+- import re   
+- import pandas as pd   
+- from tqdm import tqdm   
+- from datasets import load\_dataset   
+- import umap   
+- import altair as alt   
+- from sklearn.metrics.pairwise import cosine\_similarity   
+- import warnings   
+- from IPython.display import display, Markdown   
+- import faiss   
+- import numpy as np   
+- import pandas as pd   
+- from sklearn.preprocessing import normalize   
+- warnings.filterwarnings( 'ignore' )   
+- pd.set\_option( 'display.max\_colwidth' , None )   
+- \# 规范化嵌入（可选，但建议用于余弦相似度）  
+- embeddings = normalize(np.array(embeddings))   
+- \# 创建 FAISS 索引  
+- dimension = embeddings.shape\[ 1 \]   
+- index = faiss.IndexFlatL2(dimension)   \# L2 距离，可以使用 IndexFlatIP 进行内积（余弦相似度）  
+-  index.add(embeddings)   \# 将嵌入添加到 FAISS 索引  
+- \# 嵌入查询   
+- query\_embedding = co.embed(texts=\[query\], model= "embed-english-v3.0" , input\_type= "search\_document" ).embeddings\[ 0 \]   
+- query\_embedding = normalize(np.array(\[query\_embedding\]))   \# 规范化查询嵌入  
+- \# 搜索最近邻居  
+- k = 5   \# 最近邻居的数量  
+- distances, indices = index.search(query\_embedding, k)   
+- \# 格式化并显示结果  
+- results = pd.DataFrame({   
+-     'texts' : \[concepts\[i\] for i in indices\[ 0 \]\],   
+-     'distance' : distances\[ 0 \]   
+- })   
+- display(Markdown( f"Query: {query} " ))   
+- \# 将 DataFrame 转换为 markdown 格式  
+- def  print\_markdown\_results ( df ):   
+-     markdown\_text = f"Nearest neighbours:\\n\\n"  
+-     markdown\_text += "| 文本 | 距离 |\\n"  
+-     markdown\_text +="|-------|----------|\\n"   
+-     for \_, row in df.iterrows():   
+-         markdown\_text += f"| {row\[ 'texts' \]} | {row\[ 'distance' \]: .4 f} |\\n"  
+-     display(Markdown(markdown\_text))   
+- \# 在 markdown 中显示结果  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIof0ibLtncctC3aiaHVbXib1ZQMcK6peQ6N6WI6MIick1ibM2cc5GYSE670yhDKImatSbv5yia2FEaRHFw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIof0ibLtncctC3aiaHVbXib1Z03LJnrq32OsyzibnraUEdRkh84afxjLR9B1lHPyhfxokwCubUibzfxOw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIof0ibLtncctC3aiaHVbXib1ZQ8kjYbRxTic16xWAWYEyqqydUnILjmJkWl8lMqmNw2nQ54A2wMdhnEA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIof0ibLtncctC3aiaHVbXib1Zxo1QKDCfN081AUBdBaibHQzqTKzQ8yYzmxYudSUQ7AibM0GIWDRQabAw/640?wx_fmt=png&from=appmsg)
+- model\_name = "embed-english-v3.0"“embed-english-v3.0”  
+- api\_key = “COHERE\_API\_KEY”  
+- input\_type\_embed = “search\_document”  #对于图像嵌入，input\_type\_embed = “image”   
+- \# 创建一个 cohere 客户端。  
+- co = cohere.Client(api\_key)   
+- text = \[ 'apple' , 'chair' , 'mango' \]   
+- embeddings = co.embed(texts= list (text),   
+-                   model=model\_name,   
+- import os  
+- import time  
+- import nest\_asyncio  
+- from typing import List  
+- from dotenv import load\_dotenv  
+- from llama\_parse import LlamaParse  
+- ...(其余 214 行省略)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIof0ibLtncctC3aiaHVbXib1ZTRbqx8BVWmXbPHpS6cQNAr8XGL22HfqCLgeo1SRmKtQmxHIpedwpyQ/0?wx_fmt=jpeg)
+- 乌迈尔·阿里·汗 乌迈尔·阿里·汗 [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 类别 = {   
+-     “水果”：\[ “苹果”、“香蕉”、“橙子”、“葡萄”、“芒果”、“桃子”、“菠萝” \],   
+-     “动物”：\[ “狗”、“猫”、“大象”、“老虎”、“狮子”、“猴子”、“兔子” \],   
+-     “国家”：\[ “加拿大”、“法国”、“印度”、“日本”、“巴西”、“德国”、“澳大利亚” \],   
+-     “运动”：\[ “足球”、“篮球”、“网球”、“棒球”、“板球”、“游泳”、“跑步” \],   
+-     “音乐类型”：\[ “摇滚”、“爵士”、“古典”、“嘻哈” , “流行音乐” ,   “布鲁斯” \],   
+-     “职业” : \[ “医生” , “工程师” , “老师” , “艺术家” , “厨师” , “律师” , “飞行员” \],   
+-     “交通工具” : \[ “汽车” , “自行车” , “摩托车” , “飞机” , “火车” , “船” , “公共汽车” \],   
+-     “家具” : \[ “椅子” , “桌子” , “沙发” , “床” , “书桌” , “书架” , “柜子” \],   
+-     “情绪” : \[ “快乐” , “悲伤” , “愤怒” ,“恐惧” , “惊讶” , “厌恶” , “平静” \],   
+-     “天气” : \[ “飓风” , “龙卷风” , “暴风雪” , “热浪” , “雷暴” , “雾” \],   
+-     “烹饪” : \[ “烧烤” , “煮” , “煎炸” ,“烘焙”、“蒸煮”、“烧烤”、“水煮” \]   
+- import cohere  
+- import umap  
+- import seaborn as sns  
+- import matplotlib.pyplot as plt  
+- import numpy as np  
+- import pandas as pd  
+- \# 初始化 Cohere 客户端  
+- co = cohere.Client(api\_key=os.getenv( "COHERE\_API\_KEY\_2" ))   
+- \# 展平类别和概念  
+- labels = \[\]   
+- ideas = \[\]   
+- for category, items in categories.items():   
+-     labels.extend(\[category\] len (items))   
+-     ideas.extend(items)   
+- \# 为所有具有更正的输入类型的概念生成文本嵌入  
+- embeddings = co.embed(   
+-     texts=concepts,   
+-     model= "embed-english-v3.0" ,   
+-     input\_type= "search\_document"   \# 更正后的文本输入类型  
+- ).embeddings   
+- \# 转换为 NumPy 数组  
+- \# 使用 UMAP 进行降维  
+- Reducer = umap.UMAP(n\_neighbors= 20 , random\_state= 42 )   
+- Reducer = Reducer.fit\_transform(embeddings)   
+- \# 创建 DataFrame 进行可视化  
+- df = pd.DataFrame({   
+-     "x" : Reduced\_embeddings\[:, 0 \],   
+-     "y" : Reduced\_embeddings\[:, 1 \],   
+-     "Category" : Labels,   
+-     "Concept" : Concepts   
+- })   
+- \# 使用 Seaborn  
+- 绘图 plt.figure(figsize=( 12 , 8 ))   
+- sns.scatterplot(data=df, x= "x" , y= "y" , hue= "Category" , style= "Category" , palette= "Set2" , s= 100 )   
+- \# 为每个点添加标签  
+- for i in  range (df.shape\[ 0 \]):   
+-     plt.text(df\[ "x" \]\[i\] + 0.02 , df\[ "y" \]\[i\] + 0.02 , df\[ "Concept" \]\[i\], fontsize= 9 )   
+- plt.legend(loc= "lower right" )   
+- plt.title( "Visualization of Embeddings by Category" )   
+- plt.xlabel( "UMAP 维度 1" )   
+- plt.ylabel( "UMAP 维度 2" )   
+- plt.savefig( "C:/Users/h02317/Downloads/embeddings.png" ,dpi= 600 )   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIof0ibLtncctC3aiaHVbXib1ZicA4qGEofMqic2B8CuebKBeQ8ia5YD5QVLqPAI5HxCIFKhWYxicmvPu2ibA/640?wx_fmt=png&from=appmsg)
+- import cohere   
+- import numpy as np   
+- import re   
+- import pandas as pd   
+- from tqdm import tqdm   
+- from datasets import load\_dataset   
+- import umap   
+- import altair as alt   
+- from sklearn.metrics.pairwise import cosine\_similarity   
+- import warnings   
+- from IPython.display import display, Markdown   
+- import faiss   
+- import numpy as np   
+- import pandas as pd   
+- from sklearn.preprocessing import normalize   
+- warnings.filterwarnings( 'ignore' )   
+- pd.set\_option( 'display.max\_colwidth' , None )   
+- \# 规范化嵌入（可选，但建议用于余弦相似度）  
+- embeddings = normalize(np.array(embeddings))   
+- \# 创建 FAISS 索引  
+- dimension = embeddings.shape\[ 1 \]   
+- index = faiss.IndexFlatL2(dimension)   \# L2 距离，可以使用 IndexFlatIP 进行内积（余弦相似度）  
+-  index.add(embeddings)   \# 将嵌入添加到 FAISS 索引  
+- \# 嵌入查询   
+- query\_embedding = co.embed(texts=\[query\], model= "embed-english-v3.0" , input\_type= "search\_document" ).embeddings\[ 0 \]   
+- query\_embedding = normalize(np.array(\[query\_embedding\]))   \# 规范化查询嵌入  
+- \# 搜索最近邻居  
+- k = 5   \# 最近邻居的数量  
+- distances, indices = index.search(query\_embedding, k)   
+- \# 格式化并显示结果  
+- results = pd.DataFrame({   
+-     'texts' : \[concepts\[i\] for i in indices\[ 0 \]\],   
+-     'distance' : distances\[ 0 \]   
+- })   
+- display(Markdown( f"Query: {query} " ))   
+- \# 将 DataFrame 转换为 markdown 格式  
+- def  print\_markdown\_results ( df ):   
+-     markdown\_text = f"Nearest neighbours:\\n\\n"  
+-     markdown\_text += "| 文本 | 距离 |\\n"  
+-     markdown\_text +="|-------|----------|\\n"   
+-     for \_, row in df.iterrows():   
+-         markdown\_text += f"| {row\[ 'texts' \]} | {row\[ 'distance' \]: .4 f} |\\n"  
+-     display(Markdown(markdown\_text))   
+- \# 在 markdown 中显示结果  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIof0ibLtncctC3aiaHVbXib1ZQMcK6peQ6N6WI6MIick1ibM2cc5GYSE670yhDKImatSbv5yia2FEaRHFw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIof0ibLtncctC3aiaHVbXib1Z03LJnrq32OsyzibnraUEdRkh84afxjLR9B1lHPyhfxokwCubUibzfxOw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIof0ibLtncctC3aiaHVbXib1ZQ8kjYbRxTic16xWAWYEyqqydUnILjmJkWl8lMqmNw2nQ54A2wMdhnEA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIof0ibLtncctC3aiaHVbXib1Zxo1QKDCfN081AUBdBaibHQzqTKzQ8yYzmxYudSUQ7AibM0GIWDRQabAw/640?wx_fmt=png&from=appmsg)
+- model\_name = "embed-english-v3.0"“embed-english-v3.0”  
+- api\_key = “COHERE\_API\_KEY”  
+- input\_type\_embed = “search\_document”  #对于图像嵌入，input\_type\_embed = “image”   
+- \# 创建一个 cohere 客户端。  
+- co = cohere.Client(api\_key)   
+- text = \[ 'apple' , 'chair' , 'mango' \]   
+- embeddings = co.embed(texts= list (text),   
+-                   model=model\_name,   
+- import os  
+- import time  
+- import nest\_asyncio  
+- from typing import List  
+- from dotenv import load\_dotenv  
+- from llama\_parse import LlamaParse  
+- ...(其余 214 行省略)

@@ -1,0 +1,1996 @@
+{
+  "status": "ok",
+  "doc_id": "8458ec5a68fa",
+  "doc_id_v2": "037bbea0622e66b76a47",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "8458ec5a68fa1bc6b02b84378a6045f1a0bb4e02a20bed649ac992e417900f5e",
+  "source_path_canonical": "documents/研报/ah股/白银价格突破100美元,因中国需求确实“爆表”/白银价格突破100美元,因中国需求确实“爆表”.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/⽩银价格突破100美元，因中国需求确实“爆表”",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/⽩银价格突破100美元，因中国需求确实“爆表”/⽩银价格突破100美元，因中国需求确实“爆表”.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/⽩银价格突破100美元，因中国需求确实“爆表”/⽩银价格突破100美元，因中国需求确实“爆表”+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/⽩银价格突破100美元，因中国需求确实“爆表”/⽩银价格突破100美元，因中国需求确实“爆表”+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/⽩银价格突破100美元，因中国需求确实“爆表”/d8c4ae65-bd9b-4367-87a4-760d8cff82dd_model.json"
+  },
+  "source": "ZEROHEDGE",
+  "source_full_name": "ZeroHedge",
+  "source_account": "ZEROHEDGE",
+  "title": "白银价格突破100美元，因中国需求确实“爆表”",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "JAN 23, 2026",
+  "publish_date_iso": "2026-01-23T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1769126400,
+  "ingest_time": 1776854804,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 4,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "image": 15,
+      "text": 23,
+      "header": 7,
+      "footer": 3,
+      "page_number": 4
+    },
+    "table_count": 0,
+    "image_count": 15,
+    "text_count": 23,
+    "list_count": 0
+  },
+  "tickers": [],
+  "primary_ticker": null,
+  "causal_signals": [],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_9d3e4770",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "100",
+      "numeric_value": 100.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "现货白银价格有史以来首次突破每盎司100美元……",
+      "evidence_span": {
+        "start": 108,
+        "end": 133
+      },
+      "section_path": "白银价格突破100美元，因中国需求确实“爆表”",
+      "section_heading": "白银价格突破100美元，因中国需求确实“爆表”",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5975,
+        "calibrated": 0.5936,
+        "final": 0.5936
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_1eb917eb",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "尽管价格创下纪录且宏观关注度较高，但芝加哥商品交易所（CMX）和上海期货交易所（SHFE）的持仓量却低得惊人。",
+      "evidence_span": {
+        "start": 443,
+        "end": 498
+      },
+      "section_path": "持仓情况：",
+      "section_heading": "持仓情况：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3527,
+        "calibrated": 0.3586,
+        "final": 0.3586
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_011_b251a048",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "纽约的管理资金持仓处于1年低点，纽约商品交易所白银看跌期权的未平仓合约增长速度大幅超过看涨期权；周五收盘时，白银看跌期权未平仓合约占看涨期权的比例达到了过去10年的最高水平。",
+      "evidence_span": {
+        "start": 500,
+        "end": 587
+      },
+      "section_path": "持仓情况：",
+      "section_heading": "持仓情况：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6532,
+        "calibrated": 0.647,
+        "final": 0.647
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_ad047a8e",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": null,
+      "object": "causal_claim",
+      "value": "10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "保持紧张，因为10月强劲的出口（2100万盎司，创历史新高）——受伦敦金银市场协会（LBMA）租赁利率走高的推动——收紧了国内市场，导致上海黄金交易所（SGE）库存降至历史低点。",
+      "evidence_span": {
+        "start": 765,
+        "end": 854
+      },
+      "section_path": "中国实物市场：",
+      "section_heading": "中国实物市场：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6911,
+        "calibrated": 0.6835,
+        "final": 0.6835
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_8ddfbce3",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": null,
+      "object": "供应",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "国内供应紧张导致上海期货交易所（SHFE）和纽约商品交易所（CMX）的价格大幅走强，这使得2025年12月的净进口量为100万盎司，而2025年1月至11月的月均净进口量为580万盎司。",
+      "evidence_span": {
+        "start": 873,
+        "end": 966
+      },
+      "section_path": "中国进出口套利经济学：",
+      "section_heading": "中国进出口套利经济学：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6343,
+        "calibrated": 0.6289,
+        "final": 0.6289
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_c614751f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$90",
+      "numeric_value": 90.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "约  $90\\%$  的中国白银出口通过香港流向印度，这解释了当前香港的实物溢价。",
+      "evidence_span": {
+        "start": 968,
+        "end": 1009
+      },
+      "section_path": "中国进出口套利经济学：",
+      "section_heading": "中国进出口套利经济学：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6532,
+        "calibrated": 0.647,
+        "final": 0.647
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_20e03b33",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "与此同时，由于此前美国因关税担忧而强劲的进口（尽管这种流动现在开始逆转），伦敦金银市场协会（LBMA）系统仍然相对紧张。",
+      "evidence_span": {
+        "start": 1109,
+        "end": 1169
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3527,
+        "calibrated": 0.3586,
+        "final": 0.3586
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_022_620a49de",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "100",
+      "numeric_value": 100.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "白银价格突破100美元，因中国需求确实“爆表”",
+      "evidence_span": {
+        "start": 1227,
+        "end": 1251
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5975,
+        "calibrated": 0.5936,
+        "final": 0.5936
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_295ce1e8",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "BY TYLER DURDEN",
+      "evidence_span": {
+        "start": 1251,
+        "end": 1267
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3005,
+        "calibrated": 0.3085,
+        "final": 0.3085
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_025_015fd9d3",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "On a long enough timeline the survival rate for everyone drops to zero.",
+      "evidence_span": {
+        "start": 1308,
+        "end": 1380
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "On a long enough timeline the survival rate for everyone drops to zero.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3527,
+        "calibrated": 0.3586,
+        "final": 0.3586
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_026_99f2107c",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "-100",
+      "numeric_value": -100.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "https://www.zeohedge.com/markets/silver-tops-100-chinese-demand-literally-charts",
+      "evidence_span": {
+        "start": 1380,
+        "end": 1461
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6532,
+        "calibrated": 0.647,
+        "final": 0.647
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_033_1eb917eb",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "尽管价格创下纪录且宏观关注度较高，但芝加哥商品交易所（CMX）和上海期货交易所（SHFE）的持仓量却低得惊人。",
+      "evidence_span": {
+        "start": 1785,
+        "end": 1840
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3527,
+        "calibrated": 0.3586,
+        "final": 0.3586
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_034_b251a048",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "纽约的管理资金持仓处于1年低点，纽约商品交易所白银看跌期权的未平仓合约增长速度大幅超过看涨期权；周五收盘时，白银看跌期权未平仓合约占看涨期权的比例达到了过去10年的最高水平。",
+      "evidence_span": {
+        "start": 1841,
+        "end": 1928
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6532,
+        "calibrated": 0.647,
+        "final": 0.647
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_036_0db22e39",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$100",
+      "numeric_value": 100.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Silver Tops $100 As Chinese Demand Is Literally 'Off The Charts' | ZeroHedge",
+      "evidence_span": {
+        "start": 1958,
+        "end": 2035
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6532,
+        "calibrated": 0.647,
+        "final": 0.647
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_037_99f2107c",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "-100",
+      "numeric_value": -100.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "https://www.zeohedge.com/markets/silver-tops-100-chinese-demand-literally-charts",
+      "evidence_span": {
+        "start": 2035,
+        "end": 2116
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6532,
+        "calibrated": 0.647,
+        "final": 0.647
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_039_ad047a8e",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": null,
+      "object": "causal_claim",
+      "value": "10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "保持紧张，因为10月强劲的出口（2100万盎司，创历史新高）——受伦敦金银市场协会（LBMA）租赁利率走高的推动——收紧了国内市场，导致上海黄金交易所（SGE）库存降至历史低点。",
+      "evidence_span": {
+        "start": 2204,
+        "end": 2293
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6911,
+        "calibrated": 0.6835,
+        "final": 0.6835
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_041_8ddfbce3",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": null,
+      "object": "供应",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "国内供应紧张导致上海期货交易所（SHFE）和纽约商品交易所（CMX）的价格大幅走强，这使得2025年12月的净进口量为100万盎司，而2025年1月至11月的月均净进口量为580万盎司。",
+      "evidence_span": {
+        "start": 2306,
+        "end": 2399
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6343,
+        "calibrated": 0.6289,
+        "final": 0.6289
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_042_c614751f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$90",
+      "numeric_value": 90.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "约  $90\\%$  的中国白银出口通过香港流向印度，这解释了当前香港的实物溢价。",
+      "evidence_span": {
+        "start": 2400,
+        "end": 2441
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6532,
+        "calibrated": 0.647,
+        "final": 0.647
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_044_20e03b33",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "与此同时，由于此前美国因关税担忧而强劲的进口（尽管这种流动现在开始逆转），伦敦金银市场协会（LBMA）系统仍然相对紧张。",
+      "evidence_span": {
+        "start": 2454,
+        "end": 2514
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3527,
+        "calibrated": 0.3586,
+        "final": 0.3586
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_046_a8eacb13",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2026/1/24 00:43 Silver Tops $100 As Chinese Demand Is Literally 'Off The Charts' | ZeroHedge",
+      "evidence_span": {
+        "start": 2544,
+        "end": 2637
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "ZEROHEDGE",
+        "publish_date_iso": "2026-01-23T00:00:00+00:00",
+        "observation_time": 1769126400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6532,
+        "calibrated": 0.647,
+        "final": 0.647
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_002",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/ffadc6c823881cd97c02778d398aaeab1e591c41cf237cc91cedb477ecf84694.jpg)",
+      "evidence_span": {
+        "start": 28,
+        "end": 108
+      },
+      "section_path": "白银价格突破100美元，因中国需求确实“爆表”",
+      "section_heading": "白银价格突破100美元，因中国需求确实“爆表”",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "最近真是一段不寻常的历程啊……",
+      "evidence_span": {
+        "start": 136,
+        "end": 152
+      },
+      "section_path": "白银价格突破100美元，因中国需求确实“爆表”",
+      "section_heading": "白银价格突破100美元，因中国需求确实“爆表”",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/5e2a3e977f34efc8f3bd9701ca11a9cbbccbc2f74dbc01245fb83e3b3714aca6.jpg)",
+      "evidence_span": {
+        "start": 154,
+        "end": 234
+      },
+      "section_path": "白银价格突破100美元，因中国需求确实“爆表”",
+      "section_heading": "白银价格突破100美元，因中国需求确实“爆表”",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_006",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "更广泛的信号似乎仍是储备多元化，而非纯粹的风险对冲。",
+      "evidence_span": {
+        "start": 235,
+        "end": 261
+      },
+      "section_path": "白银价格突破100美元，因中国需求确实“爆表”",
+      "section_heading": "白银价格突破100美元，因中国需求确实“爆表”",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "显然有热钱参与其中，但首先且最重要的是，黄金是一种央行交易……这是美元过度特权的缓慢侵蚀，而非信心的突然丧失。",
+      "evidence_span": {
+        "start": 263,
+        "end": 318
+      },
+      "section_path": "白银价格突破100美元，因中国需求确实“爆表”",
+      "section_heading": "白银价格突破100美元，因中国需求确实“爆表”",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_008",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "如果要用一张图表来概括白银市场的疯狂，那就是这张……上海市场白银价格相对西方市场白银价格的溢价……",
+      "evidence_span": {
+        "start": 320,
+        "end": 370
+      },
+      "section_path": "白银价格突破100美元，因中国需求确实“爆表”",
+      "section_heading": "白银价格突破100美元，因中国需求确实“爆表”",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_009",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这似乎印证了高盛的亚当·吉拉德的观点，即中国和印度的实物需求（部分来自零售）是本轮涨势最后一波的驱动力。",
+      "evidence_span": {
+        "start": 380,
+        "end": 432
+      },
+      "section_path": "白银价格突破100美元，因中国需求确实“爆表”",
+      "section_heading": "白银价格突破100美元，因中国需求确实“爆表”",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "尽管价格走强，但市场表现依然强劲，我们认为这是由于印度零售市场的强劲实物需求（通常情况下，在（衍生品）价格快速上涨时，实物买盘会下降）。",
+      "evidence_span": {
+        "start": 601,
+        "end": 669
+      },
+      "section_path": "印度实物需求",
+      "section_heading": "印度实物需求",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/104fb740b3f799fc92272e5e423c1a95619ce52d0c650df7ce8097b2df5520fc.jpg)",
+      "evidence_span": {
+        "start": 673,
+        "end": 753
+      },
+      "section_path": "印度实物需求",
+      "section_heading": "印度实物需求",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/85e60a7d8576bf3ced83604adea9ca3705e748c7bdb49b343df77040c9bfee6f.jpg)",
+      "evidence_span": {
+        "start": 1013,
+        "end": 1093
+      },
+      "section_path": "中国进出口套利经济学：",
+      "section_heading": "中国进出口套利经济学：",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "所以，总而言之，高盛大宗商品交易部门的观点是，价格涨得太离谱了，但在看到实物溢价回落之前，他们不愿做空。",
+      "evidence_span": {
+        "start": 1173,
+        "end": 1225
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_024",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "更多资料加入知识星球：水木调研纪要 关注公众号：水木纪要",
+      "evidence_span": {
+        "start": 1267,
+        "end": 1296
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "然而，正如我们本周早些时候所指出的，尽管价格创下历史新高，高盛的大宗商品交易部门指出，纽约和上海的投机头寸仍接近低点。",
+      "evidence_span": {
+        "start": 1465,
+        "end": 1524
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "或许用本周最保守的说法，高盛Delta-One部门主管里克·普里沃罗茨基早些时候指出，黄金和白银仍处于强劲的上升趋势中。",
+      "evidence_span": {
+        "start": 1525,
+        "end": 1585
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "更广泛的信号似乎仍是储备多元化，而非纯粹的风险对冲。",
+      "evidence_span": {
+        "start": 1586,
+        "end": 1612
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_030",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "显然有热钱参与其中，但首先且最重要的是，黄金是一种央行交易……这是美元过度特权的缓慢侵蚀，而非信心的突然丧失。",
+      "evidence_span": {
+        "start": 1613,
+        "end": 1668
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_031",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "如果要用一张图表来概括白银市场的疯狂，那就是这张……上海市场白银价格相对西方市场白银价格的溢价……",
+      "evidence_span": {
+        "start": 1669,
+        "end": 1719
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_032",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "这似乎印证了高盛的亚当·吉拉德的观点，即中国和印度的实物需求（部分来自零售）是本轮涨势最后一波的驱动力。",
+      "evidence_span": {
+        "start": 1726,
+        "end": 1778
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_035",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "更多资料加入知识星球：水木调研纪要 关注公众号：水木纪要",
+      "evidence_span": {
+        "start": 1929,
+        "end": 1958
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_038",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "尽管价格走强，但市场表现依然强劲，我们认为这是由于印度零售市场的强劲实物需求（通常情况下，在（衍生品）价格快速上涨时，实物买盘会下降）。",
+      "evidence_span": {
+        "start": 2127,
+        "end": 2195
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_040",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "中国进出口套利经济学：",
+      "evidence_span": {
+        "start": 2294,
+        "end": 2306
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_043",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "伦敦金银市场协会实物：",
+      "evidence_span": {
+        "start": 2442,
+        "end": 2454
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_045",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "更多资料加入知识星球:水木调研纪要 关注公众号:水木纪要",
+      "evidence_span": {
+        "start": 2515,
+        "end": 2544
+      },
+      "section_path": "伦敦金银市场协会实物：",
+      "section_heading": "伦敦金银市场协会实物：",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 10,
+      "EVIDENCE_ONLY_FACT": 6,
+      "CAUSAL_CLAIM_FACT": 2,
+      "SUPPLY_CHAIN_FACT": 2
+    },
+    "avg_fact_confidence": 0.5545,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 2,
+    "low_confidence_count": 18,
+    "observation_count": 23,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 6,
+    "fact_candidate_count": 57,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 1,
+    "shadow_scored_observation_count": 17,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "RATE_PATH": 1
+    },
+    "section_index_count": 6,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 14,
+      "pattern_counts": {
+        "phone": 14
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "白银价格突破100美元，因中国需求确实“爆表”",
+    "subtitle": null,
+    "source": "ZEROHEDGE",
+    "source_full_name": "ZeroHedge",
+    "publish_date_iso": "2026-01-23T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1769126400,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [
+    "missing_tickers"
+  ],
+  "quality_score": 0.75,
+  "quality_action": "pass"
+}

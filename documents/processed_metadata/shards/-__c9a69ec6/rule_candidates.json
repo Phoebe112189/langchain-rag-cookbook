@@ -1,0 +1,150 @@
+{
+  "status": "ok",
+  "doc_id": "cf91d2b74a99",
+  "content_hash": "cf91d2b74a99eddc740b6daf972c247ef33142b59791de79435b055e9d07985c",
+  "source_folder": "documents/研报/博通公司 -季度业绩稳健，但焦点将在客户",
+  "source_files": {
+    "md": "documents/研报/博通公司 -季度业绩稳健，但焦点将在客户/博通公司 -季度业绩稳健，但焦点将在客户.md",
+    "content_list": "documents/研报/博通公司 -季度业绩稳健，但焦点将在客户/博通公司 -季度业绩稳健，但焦点将在客户+内容列表.json",
+    "layout": "documents/研报/博通公司 -季度业绩稳健，但焦点将在客户/博通公司 -季度业绩稳健，但焦点将在客户+布局.json",
+    "model": "documents/研报/博通公司 -季度业绩稳健，但焦点将在客户/61b9d2da-ff10-4c84-9f81-3798e7e69829_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Broadcom Inc. | North America: Solid quarter but the focus will be customer #4",
+  "subtitle": "Reaction to earnings",
+  "language": "en",
+  "publish_date_raw": "Sep 4, 2025",
+  "publish_date_iso": "2025-09-04T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1756944000,
+  "ingest_time": 1771156097,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 15,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 184,
+      "table": 20,
+      "list": 8,
+      "header": 48,
+      "page_number": 14,
+      "footer": 7,
+      "image": 7
+    },
+    "table_count": 20,
+    "image_count": 7,
+    "text_count": 184,
+    "list_count": 8
+  },
+  "tickers": [
+    "ADI",
+    "AMD",
+    "AMP",
+    "AVGO",
+    "CDNS",
+    "FDS",
+    "INTC",
+    "MAR",
+    "MCHP",
+    "META",
+    "MRVL",
+    "MS",
+    "MU",
+    "NVDA",
+    "NXPI",
+    "QCOM",
+    "SNPS",
+    "SWKS",
+    "TXN",
+    "WDC"
+  ],
+  "primary_ticker": "AVGO",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AMD",
+      "AVGO"
+    ],
+    "candidate_count": 1,
+    "relation_type_counts": {
+      "FORECAST_METRIC": 1
+    },
+    "mapped_enum_counts": {
+      "FORECAST_METRIC": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 1,
+        "accepted_candidate_count": 1,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "AVGO",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "This is one of the most credible management teams in our coverage, but it's worth noting that they have never done this type of 2-3 year forecasting before, that ASIC programs are delayed frequently, that export controls are a major factor where AVGO evades sc",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1756944000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

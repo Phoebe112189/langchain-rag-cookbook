@@ -1,0 +1,127 @@
+# 删除报告：机架服务器设计和规格介绍.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/机架服务器设计和规格介绍.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__doc__b4466d70.md
+
+## 统计
+- 原始行数: 215
+- 正则后行数: 105
+- 最终行数: 105
+- 正则删除行数(估算): 54
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 54
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBJICrE3vef6GjYibGOjLfMLUUmRaRDqWsqbuC7a2eOIObQIzDjVcQ2qheayMLkYfwdDYACwCZvvvA/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 以下文章来源于智能计算芯世界 ，作者佚名
+- [
+- ![](http://wx.qlogo.cn/mmhead/Q3auHgzwzM4ONlceHMYss7hGyk8VbObFSZv6HkSrboyxiaL4ygDCtfg/0)
+- **智能计算芯世界** .
+- 聚焦人工智能、芯片设计、异构计算、高性能计算等领域专业知识分享。
+- ](#)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBJICrE3vef6GjYibGOjLfML62u1mzhNhibK64YpUGjf8Nb4289sGpBdqpT25lcLHR0Yzymib4LvBERA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- **书店上新，下载提醒！**《SSD闪存技术基础知识全解（终极版）》采用图文并茂，深入全面形式，内容包存储概念和介质介绍、SSD概念和架构、企业级SSD关键技术、SSD架构和基本算法、SSD基本操作和使用、SSD产业链和厂商、SSD存储新介质发展趋势等7个章节。
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放。全店打包（**目前43本资料**）本次更新暂未涨价（需要的读者赶紧上车），由于打包资料持续增加且考虑已买读者权益，价格也**即将**会随之上涨，**因此，买的早就是优势。**  
+- 本文仅展现少部分原版PPT，可购买“架构师技术全店资料打包汇总(全)”43本技术打包（含后续更新），或单独购买，获取《SSD闪存技术基础知识全解（**PPT终极版**）》、《SSD闪存技术基础知识全解（**PDF终极版**）》。
+- **知识全解系列**
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- **服务器基础知识全解(终极版)**
+- **SSD闪存技术基础知识全解**
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDzibHu213XCSl0YR9a4U4Cibmrw7Sy0viblibLsSNEbOoEEZ5J9AT0DUODw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDZRX4K90rib5ViaLcGa9WPXERhbhQtZZvYTzjqCxvK1wr2BYQ48V1icSOQ/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDmcRQMQxvcjCwFE1Nf3BTFDJwibHB50tB88Hbk7XJu7lAt8zfhQBQUZw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSmhaxMoVwhBibTAVsbfiaoAvh57YF3p1BQpsialAQCOk8jm5QFrPc3XRxWLicuciaDbVGibJTe7gtnfSEA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDjY3qhEm1ms0VblCXp2ibkJlrNHttJk6alrrJckibKZJ73nM0bNEbHZfw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDpMRI8pxktw4SH1F3A09SBFa9m0enE6ovAXa7urUTh6Ttk1eu5pahKw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDcyDoegPpAmYv4xemSXnMlkq0Y8SzkGVz0ia04fDJslhRSCIESbs1Grg/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDvejbu8IAraSqibRJz002txU1XYXiacDQoGdU2fCZsE3n1t2gt7RY9ZBg/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDr65vmJBs2GPlcR90vkBz3pmW7PiafzJaXgSBEdSsKJfNBqOHQ3YUGDA/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDYGia0uTHW4IFnuVIygYFrLZkjr0unNVFMcb7C1S3XhmHsex3nFib7Cxw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDccLRnGu8ecHSnQXwibD3SsYuw0oY9Mr8o6tIKWtgJfwXbReOhtA7wibQ/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSmhaxMoVwhBibTAVsbfiaoAvSE7h3JakDQEcNhBJAKrJtjDlpeaXpG4yUJ2AZjwwbNQQpdYLXp3rjA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSmhaxMoVwhBibTAVsbfiaoAvEwJe3foWKbmg95fja9uNs9ibibcNQBdB267kDJZKy2IPU3lMku6iaIY5g/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSmhaxMoVwhBibTAVsbfiaoAvUCC5yQDc1Kjx9COmtqcbVTOzVeTyMb7aA5P7SbG9SibFvN82KCCicZBQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSmhaxMoVwhBibTAVsbfiaoAvhTqwiaibMZaLYmYDqBbNY8gbsct8ZAmiaENibyXThwXrFibAaxRz3BqFkIQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSmhaxMoVwhBibTAVsbfiaoAvM4HA1CR5NDzQol7f75ewkYoEcvEZPsLFdwGPX1caicOIUClH96bgpCA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDPtRCV8oVeeadvA2NsvkuBkTMuic3bOfw8l8lNOaxibf0rAxydibH5fTYw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDLtCsPuRiaKlIqWAxYPrSGiaRppiaxEwTzarPVF9EBrqmME5yZE0t8icIlQ/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- 全店打包（**目前43本资料**）本次更新暂未涨价（需要的读者赶紧上车），由于打包资料持续增加且考虑已买读者权益，价格也**即将**会随之上涨，**因此，买的早就是优势。**
+- 全店打包可购买“架构师技术全店资料打包汇总(全)”43本技术打包（含后续更新），或单独购买，获取《SSD闪存技术基础知识全解（**PPT终极版**）》、《SSD闪存技术基础知识全解（**PDF终极版**）》。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**43本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**489**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 修改于
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBJICrE3vef6GjYibGOjLfMLUUmRaRDqWsqbuC7a2eOIObQIzDjVcQ2qheayMLkYfwdDYACwCZvvvA/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 以下文章来源于智能计算芯世界 ，作者佚名
+- [
+- ![](http://wx.qlogo.cn/mmhead/Q3auHgzwzM4ONlceHMYss7hGyk8VbObFSZv6HkSrboyxiaL4ygDCtfg/0)
+- **智能计算芯世界** .
+- 聚焦人工智能、芯片设计、异构计算、高性能计算等领域专业知识分享。
+- ](#)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBJICrE3vef6GjYibGOjLfML62u1mzhNhibK64YpUGjf8Nb4289sGpBdqpT25lcLHR0Yzymib4LvBERA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- **书店上新，下载提醒！**《SSD闪存技术基础知识全解（终极版）》采用图文并茂，深入全面形式，内容包存储概念和介质介绍、SSD概念和架构、企业级SSD关键技术、SSD架构和基本算法、SSD基本操作和使用、SSD产业链和厂商、SSD存储新介质发展趋势等7个章节。
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放。全店打包（**目前43本资料**）本次更新暂未涨价（需要的读者赶紧上车），由于打包资料持续增加且考虑已买读者权益，价格也**即将**会随之上涨，**因此，买的早就是优势。**  
+- 本文仅展现少部分原版PPT，可购买“架构师技术全店资料打包汇总(全)”43本技术打包（含后续更新），或单独购买，获取《SSD闪存技术基础知识全解（**PPT终极版**）》、《SSD闪存技术基础知识全解（**PDF终极版**）》。
+- **知识全解系列**
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- **服务器基础知识全解(终极版)**
+- **SSD闪存技术基础知识全解**
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDzibHu213XCSl0YR9a4U4Cibmrw7Sy0viblibLsSNEbOoEEZ5J9AT0DUODw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDZRX4K90rib5ViaLcGa9WPXERhbhQtZZvYTzjqCxvK1wr2BYQ48V1icSOQ/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDmcRQMQxvcjCwFE1Nf3BTFDJwibHB50tB88Hbk7XJu7lAt8zfhQBQUZw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSmhaxMoVwhBibTAVsbfiaoAvh57YF3p1BQpsialAQCOk8jm5QFrPc3XRxWLicuciaDbVGibJTe7gtnfSEA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDjY3qhEm1ms0VblCXp2ibkJlrNHttJk6alrrJckibKZJ73nM0bNEbHZfw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDpMRI8pxktw4SH1F3A09SBFa9m0enE6ovAXa7urUTh6Ttk1eu5pahKw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDcyDoegPpAmYv4xemSXnMlkq0Y8SzkGVz0ia04fDJslhRSCIESbs1Grg/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDvejbu8IAraSqibRJz002txU1XYXiacDQoGdU2fCZsE3n1t2gt7RY9ZBg/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDr65vmJBs2GPlcR90vkBz3pmW7PiafzJaXgSBEdSsKJfNBqOHQ3YUGDA/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDYGia0uTHW4IFnuVIygYFrLZkjr0unNVFMcb7C1S3XhmHsex3nFib7Cxw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDccLRnGu8ecHSnQXwibD3SsYuw0oY9Mr8o6tIKWtgJfwXbReOhtA7wibQ/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSmhaxMoVwhBibTAVsbfiaoAvSE7h3JakDQEcNhBJAKrJtjDlpeaXpG4yUJ2AZjwwbNQQpdYLXp3rjA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSmhaxMoVwhBibTAVsbfiaoAvEwJe3foWKbmg95fja9uNs9ibibcNQBdB267kDJZKy2IPU3lMku6iaIY5g/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSmhaxMoVwhBibTAVsbfiaoAvUCC5yQDc1Kjx9COmtqcbVTOzVeTyMb7aA5P7SbG9SibFvN82KCCicZBQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSmhaxMoVwhBibTAVsbfiaoAvhTqwiaibMZaLYmYDqBbNY8gbsct8ZAmiaENibyXThwXrFibAaxRz3BqFkIQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSmhaxMoVwhBibTAVsbfiaoAvM4HA1CR5NDzQol7f75ewkYoEcvEZPsLFdwGPX1caicOIUClH96bgpCA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDPtRCV8oVeeadvA2NsvkuBkTMuic3bOfw8l8lNOaxibf0rAxydibH5fTYw/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCBMNkO8QOAYY6Fe4ubnYgDLtCsPuRiaKlIqWAxYPrSGiaRppiaxEwTzarPVF9EBrqmME5yZE0t8icIlQ/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- 全店打包（**目前43本资料**）本次更新暂未涨价（需要的读者赶紧上车），由于打包资料持续增加且考虑已买读者权益，价格也**即将**会随之上涨，**因此，买的早就是优势。**
+- 全店打包可购买“架构师技术全店资料打包汇总(全)”43本技术打包（含后续更新），或单独购买，获取《SSD闪存技术基础知识全解（**PPT终极版**）》、《SSD闪存技术基础知识全解（**PDF终极版**）》。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**43本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**489**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 修改于

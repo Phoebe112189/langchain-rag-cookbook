@@ -1,0 +1,1608 @@
+{
+  "status": "ok",
+  "doc_id": "02b5c42d9363",
+  "doc_id_v2": "ff0bc71f223296189603",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "02b5c42d93632d3ede356c5722220347902d5a5fa89a94c48616ec0f03f6963a",
+  "source_path_canonical": "documents/研报/ah股/中国股票策略:中国-香港资金流动与持仓月度追踪(2026 年 2 月)-china equity strategy-chinahk flows and positioning monthly tracker – february 2026/中国股票策略:中国-香港资金流动与持仓月度追踪(2026 年 2 月)-china equity strategy-chinahk flows and positioning monthly tracker – february 2026.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国股票策略：中国-香港资金流动与持仓月度追踪（2026 年 2 月）-China Equity Strategy-ChinaHK Flows and Positioning Monthly Tracker – February 2026",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国股票策略：中国-香港资金流动与持仓月度追踪（2026 年 2 月）-China Equity Strategy-ChinaHK Flows and Positioning Monthly Tracker – February 2026/中国股票策略：中国-香港资金流动与持仓月度追踪（2026 年 2 月）-China Equity Strategy-ChinaHK Flows and Positioning Monthly Tracker – February 2026.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国股票策略：中国-香港资金流动与持仓月度追踪（2026 年 2 月）-China Equity Strategy-ChinaHK Flows and Positioning Monthly Tracker – February 2026/中国股票策略：中国-香港资金流动与持仓月度追踪（2026 年 2 月）-China Equity Strategy-ChinaHK Flows and Positioning Monthly Tracker – February 2026+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国股票策略：中国-香港资金流动与持仓月度追踪（2026 年 2 月）-China Equity Strategy-ChinaHK Flows and Positioning Monthly Tracker – February 2026/中国股票策略：中国-香港资金流动与持仓月度追踪（2026 年 2 月）-China Equity Strategy-ChinaHK Flows and Positioning Monthly Tracker – February 2026+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "China/HK Flows and Positioning Monthly Tracker – February 2026",
+  "subtitle": "Key Takeaways",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "February 28, 2026",
+  "publish_date_iso": "2026-02-28T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1772236800,
+  "ingest_time": 1776855904,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 19,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 117,
+      "list": 7,
+      "image": 20,
+      "header": 66,
+      "page_number": 18,
+      "footer": 9,
+      "table": 11
+    },
+    "table_count": 11,
+    "image_count": 20,
+    "text_count": 117,
+    "list_count": 7
+  },
+  "tickers": [
+    "AMP",
+    "FDS",
+    "MS",
+    "MSCI",
+    "PDD"
+  ],
+  "primary_ticker": "PDD",
+  "causal_signals": [
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_0d3fa022",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "PDD",
+      "object": "flow",
+      "value": "$5.3b",
+      "numeric_value": 5.3,
+      "unit": "b",
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "US and EU mutual fund inflows to China moderated to US $5.3bn in Feb from US$ 8.6bn in Jan;",
+      "evidence_span": {
+        "start": 83,
+        "end": 174
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "EU mutual fund inflows to China moderated to US $5.3bn in Feb from US$ 8.6bn in Jan",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_33d32c43",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "PDD",
+      "object": "flow",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "active funds posted a 2nd consecutive month of net inflow.",
+      "evidence_span": {
+        "start": 174,
+        "end": 234
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_130ab1db",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "TEAM",
+      "object": "rating_recommendation",
+      "value": "300",
+      "numeric_value": 300.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "National Team selling largely paused in Feb as expected, with the CSI300 ETF outflow normalized to US $3bn after an outsized US$ 83bn outflow in Jan.",
+      "evidence_span": {
+        "start": 234,
+        "end": 384
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "team"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7409,
+        "calibrated": 0.7312,
+        "final": 0.7312
+      },
+      "industry_context": {
+        "ticker": "TEAM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_026183f9",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "PDD",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "■ Foreign mutual funds significantly trimmed Tencent and BABA in January, shifting both to UW.",
+      "evidence_span": {
+        "start": 384,
+        "end": 479
+      },
+      "section_path": "Key Takeaways",
+      "section_heading": "Key Takeaways",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.487,
+        "calibrated": 0.4875,
+        "final": 0.4875
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_008_22408537",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "PDD",
+      "object": "flow",
+      "value": "5.3b",
+      "numeric_value": 5.3,
+      "unit": "b",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Chinese equity inflows from foreign (US and EU) funds moderated to US \\(5.3bn in Feb from Jan-highs at US\\)8.6bn: Passive fund inflows slowed to US \\(4.5bn (vs. US\\)7.4bn in Jan) and active funds recorded a second consecutive month of net inflow at US\\)0.7bn (vs. US$1.2bn in Jan) (Exhibit 2).",
+      "evidence_span": {
+        "start": 523,
+        "end": 819
+      },
+      "section_path": "Foreign-domiciled long-only fund flows:",
+      "section_heading": "Foreign-domiciled long-only fund flows:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "EU) funds moderated to US \\(5.3bn in Feb from Jan-highs at US\\)8.6bn: Passive fund inflows slowed to US \\(4.5bn (vs. US\\)7.4bn in Jan)",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_8e2999a0",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ALL",
+      "object": "pe",
+      "value": "-26",
+      "numeric_value": -26.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Based on the latest available data (with most funds having disclosed position data up to Jan-26), Global, EM and AxJ funds all trimmed China active weights to 1.4ppt, 5.9ppt, and 1.9ppts underweight, respectively (Exhibit 1).",
+      "evidence_span": {
+        "start": 819,
+        "end": 1047
+      },
+      "section_path": "Foreign-domiciled long-only fund flows:",
+      "section_heading": "Foreign-domiciled long-only fund flows:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "all"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "Based on the latest available data (with most funds having disclosed position data up to Jan-26), Global, EM",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "ALL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_1d11205b",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "PDD",
+      "object": "flow",
+      "value": "50 M",
+      "numeric_value": 50.0,
+      "unit": "M",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- More details: Fund Flows in China/HK Equities, Fund Positions Changes vs. Last Month - Top 50 Mutual Fund Holdings.",
+      "evidence_span": {
+        "start": 1047,
+        "end": 1165
+      },
+      "section_path": "Foreign-domiciled long-only fund flows:",
+      "section_heading": "Foreign-domiciled long-only fund flows:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "More details: Fund Flows in China/HK Equities, Fund Positions Changes vs. Last Month",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7726,
+        "calibrated": 0.7617,
+        "final": 0.7617
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_a197cb05",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "TEAM",
+      "object": "rating_recommendation",
+      "value": "300",
+      "numeric_value": 300.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- National Team selling largely paused in February as we had expected, with the CSI 300 ETF outflow normalized to US $3bn after the outsize US$ 83bn outflow in January (Exhibit 10).",
+      "evidence_span": {
+        "start": 1195,
+        "end": 1377
+      },
+      "section_path": "A-share market liquidity:",
+      "section_heading": "A-share market liquidity:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "team"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7409,
+        "calibrated": 0.7312,
+        "final": 0.7312
+      },
+      "industry_context": {
+        "ticker": "TEAM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_dc95ddd3",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "PDD",
+      "object": "flow",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Retail investor activity in A-shares pulled back in February after the January highs and mid-January regulatory cooling measures. Both new registered accounts and small order net inflows reverted to the monthly average since 2025 (Exhibit 11, Exhibit 12).",
+      "evidence_span": {
+        "start": 1377,
+        "end": 1635
+      },
+      "section_path": "A-share market liquidity:",
+      "section_heading": "A-share market liquidity:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "REGULATORY",
+        "best_score": 0.0909,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "mid-January regulatory cooling measures. Both new registered accounts",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_434dcb0e",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "PDD",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "- More details: A-share Liquidity Track.",
+      "evidence_span": {
+        "start": 1635,
+        "end": 1676
+      },
+      "section_path": "A-share market liquidity:",
+      "section_heading": "A-share market liquidity:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "More details: A-share Liquidity Track.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4226,
+        "calibrated": 0.4257,
+        "final": 0.4257
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_proposition_macro"
+      }
+    },
+    {
+      "fact_id": "fact_016_8e17ba71",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "PDD",
+      "object": "flow",
+      "value": "$8b",
+      "numeric_value": 8.0,
+      "unit": "b",
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Southbound flow moderated slightly to US $8bn in February (vs. US$ 9bn in January) partly due to the extended CNY holiday closure (Exhibit 3).",
+      "evidence_span": {
+        "start": 1710,
+        "end": 1855
+      },
+      "section_path": "Southbound / Northbound flow:",
+      "section_heading": "Southbound / Northbound flow:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Southbound flow moderated slightly to US $8bn in February (vs. US$ 9bn in January) partly due to the extended CNY holiday closure (Exhibit 3).",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7247,
+        "calibrated": 0.7157,
+        "final": 0.7157
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_554c5380",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "PDD",
+      "object": "flow",
+      "value": "300",
+      "numeric_value": 300.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Foreign passive fund flows into the CSI 300 (a proxy for northbound flow) continued to see moderate outflow in February ( Exhibit 19).",
+      "evidence_span": {
+        "start": 1855,
+        "end": 1992
+      },
+      "section_path": "Southbound / Northbound flow:",
+      "section_heading": "Southbound / Northbound flow:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Foreign passive fund flows into the CSI 300 (a proxy for northbound flow) continued to see moderate outflow in February ( Exhibit 19).",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7726,
+        "calibrated": 0.7617,
+        "final": 0.7617
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_e088303c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY ASIA LIMITED+",
+      "evidence_span": {
+        "start": 1993,
+        "end": 2022
+      },
+      "section_path": "Southbound / Northbound flow:",
+      "section_heading": "Southbound / Northbound flow:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_019_ef255882",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "MORGAN STANLEY ASIA (SINGAPORE) PTE.+",
+      "evidence_span": {
+        "start": 2032,
+        "end": 2070
+      },
+      "section_path": "Southbound / Northbound flow:",
+      "section_heading": "Southbound / Northbound flow:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_020_8963d93d",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "PDD",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "# Exhibit 1: Active weights of China/HK equities by regional fund category and manager domicile",
+      "evidence_span": {
+        "start": 2076,
+        "end": 2172
+      },
+      "section_path": "Exhibit 1: Active weights of China/HK equities by regional fund category and manager domicile",
+      "section_heading": "Exhibit 1: Active weights of China/HK equities by regional fund category and manager domicile",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_cf7e3f04",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+      "evidence_span": {
+        "start": 2175,
+        "end": 2495
+      },
+      "section_path": "Exhibit 1: Active weights of China/HK equities by regional fund category and manager domicile",
+      "section_heading": "Exhibit 1: Active weights of China/HK equities by regional fund category and manager domicile",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.487,
+        "calibrated": 0.4875,
+        "final": 0.4875
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_022_91962e53",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "PDD",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "making their investment decision.",
+      "evidence_span": {
+        "start": 2495,
+        "end": 2529
+      },
+      "section_path": "Exhibit 1: Active weights of China/HK equities by regional fund category and manager domicile",
+      "section_heading": "Exhibit 1: Active weights of China/HK equities by regional fund category and manager domicile",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.467,
+        "calibrated": 0.4684,
+        "final": 0.4684
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_023_e0c319ea",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "PDD",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "# For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "evidence_span": {
+        "start": 2530,
+        "end": 2659
+      },
+      "section_path": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "section_heading": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.487,
+        "calibrated": 0.4875,
+        "final": 0.4875
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_027_888efbda",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "TECH",
+      "object": "comparative",
+      "value": "23",
+      "numeric_value": 23.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- By sector: Active fund managers added the most active weights in Capital Goods, Bank and Tech Hardware vs. last month, while they trimmed most in Consumer Discretionary Distribution & Retail, Media & Entertainment, and Insurance (Exhibit 23).",
+      "evidence_span": {
+        "start": 3021,
+        "end": 3266
+      },
+      "section_path": "For foreign-domiciled mutual funds",
+      "section_heading": "For foreign-domiciled mutual funds",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tech"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "Tech Hardware vs. last month, while they trimmed most in Consumer Discretionary Distribution & Retail, Media & Entertainment,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7409,
+        "calibrated": 0.7312,
+        "final": 0.7312
+      },
+      "industry_context": {
+        "ticker": "TECH",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_3c509945",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "PDD",
+      "object": "comparative",
+      "value": "20",
+      "numeric_value": 20.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- By company: PDD, Zijing Mining and CATL were most added, while BABA, Tencent and China Life Insurance were most trimmed vs. last month (Exhibit 20).",
+      "evidence_span": {
+        "start": 3266,
+        "end": 3417
+      },
+      "section_path": "For foreign-domiciled mutual funds",
+      "section_heading": "For foreign-domiciled mutual funds",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-28T00:00:00+00:00",
+        "observation_time": 1772236800
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "pdd"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7048,
+        "calibrated": 0.6967,
+        "final": 0.6967
+      },
+      "industry_context": {
+        "ticker": "PDD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_024",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "$+ =$ Analysts employed by non-U.S. affiliates are not registered with FINRA, may not be associated persons of the member and may not be subject to FINRA restrictions on communications with a subject company, public appearances and trading securities held by a research analyst account.",
+      "evidence_span": {
+        "start": 2660,
+        "end": 2947
+      },
+      "section_path": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "section_heading": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "POSITIONING_FLOW_FACT": 7,
+      "RATING_RECOMMENDATION_FACT": 2,
+      "EVIDENCE_ONLY_FACT": 7,
+      "VALUATION_FACT": 1,
+      "OBSERVED_METRIC_FACT": 1,
+      "COMPARATIVE_FACT": 2
+    },
+    "avg_fact_confidence": 0.643,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 13,
+    "low_confidence_count": 7,
+    "observation_count": 1,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 7,
+    "fact_candidate_count": 368,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 1,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "RATE_PATH": 4,
+      "AI_ROI": 4,
+      "REGULATORY": 1
+    },
+    "section_index_count": 13,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 42,
+      "pattern_counts": {
+        "analyst_identity": 29,
+        "phone": 13,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 5,
+        "email": 5,
+        "disclaimer": 2,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China/HK Flows and Positioning Monthly Tracker – February 2026",
+    "subtitle": "Key Takeaways",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-02-28T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1772236800,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

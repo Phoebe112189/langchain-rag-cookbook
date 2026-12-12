@@ -1,0 +1,161 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Metric"
+        },
+        {
+            "name": "Trump Administration",
+            "type": "Macro"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "AI",
+            "type": "Macro"
+        },
+        {
+            "name": "GLP-1s",
+            "type": "Macro"
+        },
+        {
+            "name": "S&P 500 EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Market Concentration",
+            "type": "Metric"
+        },
+        {
+            "name": "DOGE (Department of Government Efficiency)",
+            "type": "Macro"
+        },
+        {
+            "name": "Supreme Court",
+            "type": "Macro"
+        },
+        {
+            "name": "Chris Hussey",
+            "type": "Person"
+        },
+        {
+            "name": "David Kostin",
+            "type": "Person"
+        },
+        {
+            "name": "Jan Hatzius",
+            "type": "Person"
+        },
+        {
+            "name": "Alec Phillips",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "S&P 500",
+            "type": "PERFORMANCE_RECORD",
+            "properties": {
+                "year": "2025",
+                "value": "~17% rise",
+                "numeric_value": 0.17,
+                "unit": "percentage",
+                "logic": "Investors digested tariffs, AI, and geopolitical risks in a market that trended 'up and to the right'.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "S&P 500 EPS",
+            "type": "EARNINGS_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$305",
+                "numeric_value": 305.0,
+                "unit": "USD",
+                "logic": "Estimates rose from $288 to $305 over the year, supported by economic acceleration and AI adoption.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Market Concentration",
+            "type": "MARKET_OBSERVATION",
+            "properties": {
+                "year": "2025-YE",
+                "value": "41% in top 10 stocks",
+                "numeric_value": 0.41,
+                "unit": "percentage",
+                "logic": "Market concentration intensified, with the top 10 stocks now accounting for 41% of S&P 500 market cap.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Trump Administration",
+            "target": "DOGE (Department of Government Efficiency)",
+            "type": "POLICY_SHIFT",
+            "properties": {
+                "year": "2025-2026",
+                "value": "Government downsizing",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Implementation of DOGE and sweeping efforts to shrink the size of the Federal government.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AI",
+            "target": "Infrastructure Phase",
+            "type": "TRANSITION_TREND",
+            "properties": {
+                "year": "2026",
+                "value": "Custom chips integration",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Transition within the AI infrastructure phase to incorporate custom chips in addition to NVDA.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Supreme Court",
+            "target": "Tariffs",
+            "type": "CATALYST_WATCH",
+            "properties": {
+                "year": "2026",
+                "value": "Legality ruling",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Expected ruling on the legality of the Trump Administration's tariff regime.",
+                "weight": 0.7,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Jan Hatzius",
+            "target": "Macro Outlook 2026",
+            "type": "ECONOMIC_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "Sturdy Growth",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Macro outlook characterized by sturdy growth, stagnant jobs, and stable prices.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        }
+    ]
+}

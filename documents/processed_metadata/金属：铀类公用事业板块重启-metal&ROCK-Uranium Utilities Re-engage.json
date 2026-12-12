@@ -1,0 +1,153 @@
+{
+    "company_focus": "Uranium Market & Utilities / Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Cameco (CCJ)",
+            "type": "Company"
+        },
+        {
+            "name": "Kazatomprom (KAP)",
+            "type": "Company"
+        },
+        {
+            "name": "Uranium Energy Corp (UEC)",
+            "type": "Company"
+        },
+        {
+            "name": "Constellation Energy",
+            "type": "Company"
+        },
+        {
+            "name": "Vistra",
+            "type": "Company"
+        },
+        {
+            "name": "Uranium",
+            "type": "Product"
+        },
+        {
+            "name": "U3O8",
+            "type": "Product"
+        },
+        {
+            "name": "Term Contracting",
+            "type": "Sector"
+        },
+        {
+            "name": "Inventory",
+            "type": "Metric"
+        },
+        {
+            "name": "Spot Price",
+            "type": "Metric"
+        },
+        {
+            "name": "Long-term Price",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Utilities",
+            "target": "Term Contracting",
+            "type": "MARKET_ACTIVITY",
+            "properties": {
+                "year": "2026-1Q",
+                "value": "Re-engaging",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Nuclear utilities are returning to the term market for long-term uranium procurement after a period of relative quiet.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "U3O8",
+            "type": "PRICE_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "$110/lb",
+                "numeric_value": 110.0,
+                "unit": "USD/lb",
+                "logic": "Goldman Sachs maintains an end-2026 spot price forecast for U3O8 at $110/lb.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Uranium",
+            "target": "Long-term Price",
+            "type": "PRICE_TREND",
+            "properties": {
+                "year": "2026-01",
+                "value": "$82/lb",
+                "numeric_value": 82.0,
+                "unit": "USD/lb",
+                "logic": "Long-term uranium contract prices have firmed to approximately $82/lb.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Kazatomprom (KAP)",
+            "target": "Production Capacity",
+            "type": "MARKET_RISK",
+            "properties": {
+                "year": "2026-E",
+                "value": "Ongoing constraints",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Potential production shortfalls from Kazatomprom remain a key supply-side concern for the market.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Cameco (CCJ)",
+            "target": "Market Position",
+            "type": "SUPPLY_LEADER",
+            "properties": {
+                "year": "2026",
+                "value": "Strategic beneficiary",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Cameco remains well-positioned to benefit from the shift towards secure, Western-aligned nuclear fuel supply chains.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Uranium Energy Corp (UEC)",
+            "target": "Production",
+            "type": "STRATEGIC_ACTION",
+            "properties": {
+                "year": "2026-E",
+                "value": "Restarting domestic mines",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "UEC is actively moving toward restarting its US-based ISR uranium production assets.",
+                "weight": 0.7,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Constellation Energy",
+            "target": "Nuclear Power",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Extended operations",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Life extensions and capacity uprates for existing nuclear fleets are supporting long-term uranium demand.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

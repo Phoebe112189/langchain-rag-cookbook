@@ -1,0 +1,141 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "Real GDP Growth",
+            "type": "Macro"
+        },
+        {
+            "name": "Unemployment Rate",
+            "type": "Macro"
+        },
+        {
+            "name": "Fed Funds Rate",
+            "type": "Metric"
+        },
+        {
+            "name": "ISM Services Index",
+            "type": "Metric"
+        },
+        {
+            "name": "ISM Manufacturing Index",
+            "type": "Metric"
+        },
+        {
+            "name": "Consumer Spending",
+            "type": "Metric"
+        },
+        {
+            "name": "Trade Deficit",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Morgan Stanley",
+            "target": "Real GDP Growth",
+            "type": "FORECAST_REVISION",
+            "properties": {
+                "year": "2026-E",
+                "value": "+2.4% (from 1.8%)",
+                "numeric_value": 0.024,
+                "unit": "percentage",
+                "logic": "Revised higher due to incoming activity data pointing to greater momentum.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Unemployment Rate",
+            "type": "MACRO_MONITORING",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "4.4%",
+                "numeric_value": 0.044,
+                "unit": "percentage",
+                "logic": "The unemployment rate fell in December to 4.4% from 4.5% in November.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Fed Funds Rate",
+            "type": "POLICY_FORECAST",
+            "properties": {
+                "year": "2026-Q2",
+                "value": "25bp cut (June)",
+                "numeric_value": -0.0025,
+                "unit": "percentage",
+                "logic": "Delayed from January/April due to faster growth and tariff pass-through uncertainty.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Fed Funds Rate",
+            "type": "POLICY_FORECAST",
+            "properties": {
+                "year": "2026-Q3",
+                "value": "25bp cut (September)",
+                "numeric_value": -0.0025,
+                "unit": "percentage",
+                "logic": "Second forecasted cut based on expected disinflation later in the year.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "ISM Services Index",
+            "type": "MACRO_MONITORING",
+            "properties": {
+                "year": "2025-12",
+                "value": "54.4",
+                "numeric_value": 54.4,
+                "unit": "index_point",
+                "logic": "Improved in December; employment subcomponent rose to 52.0.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Consumer Spending",
+            "target": "Real GDP Growth",
+            "type": "GROWTH_DRIVER",
+            "properties": {
+                "year": "2025-Q3",
+                "value": "+3.5%",
+                "numeric_value": 0.035,
+                "unit": "percentage",
+                "logic": "Strong upside surprise in Q3, particularly in services (3.7% q/q saar).",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Trade Deficit",
+            "target": "Real GDP Growth",
+            "type": "GROWTH_DRIVER",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "-$29.4bn",
+                "numeric_value": -29400000000.0,
+                "unit": "USD",
+                "logic": "Trade deficit surprised to the downside in October; net trade to contribute to 4Q growth.",
+                "weight": 0.6,
+                "is_forecast": false
+            }
+        }
+    ]
+}

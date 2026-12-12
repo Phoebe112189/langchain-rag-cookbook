@@ -1,0 +1,215 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Broadcom",
+            "type": "Company"
+        },
+        {
+            "name": "NVIDIA",
+            "type": "Company"
+        },
+        {
+            "name": "Microsoft",
+            "type": "Company"
+        },
+        {
+            "name": "Amazon",
+            "type": "Company"
+        },
+        {
+            "name": "Alphabet",
+            "type": "Company"
+        },
+        {
+            "name": "Micron Technology",
+            "type": "Company"
+        },
+        {
+            "name": "Amphenol",
+            "type": "Company"
+        },
+        {
+            "name": "TE Connectivity",
+            "type": "Company"
+        },
+        {
+            "name": "GE Vernova",
+            "type": "Company"
+        },
+        {
+            "name": "Quanta Services",
+            "type": "Company"
+        },
+        {
+            "name": "EMCOR Group",
+            "type": "Company"
+        },
+        {
+            "name": "Eli Lilly",
+            "type": "Company"
+        },
+        {
+            "name": "Novo Nordisk",
+            "type": "Company"
+        },
+        {
+            "name": "Coinbase",
+            "type": "Company"
+        },
+        {
+            "name": "Robinhood",
+            "type": "Company"
+        },
+        {
+            "name": "AeroVironment",
+            "type": "Company"
+        },
+        {
+            "name": "Rocket Lab",
+            "type": "Company"
+        },
+        {
+            "name": "Tesla",
+            "type": "Company"
+        },
+        {
+            "name": "MP Materials",
+            "type": "Company"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Macro"
+        },
+        {
+            "name": "Artificial Intelligence",
+            "type": "Sector"
+        },
+        {
+            "name": "Cardiology",
+            "type": "Sector"
+        },
+        {
+            "name": "Rare Earths",
+            "type": "Sector"
+        },
+        {
+            "name": "Nuclear Energy",
+            "type": "Sector"
+        },
+        {
+            "name": "GDP Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "EPS",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Broadcom",
+            "target": "Artificial Intelligence",
+            "type": "New_Leader",
+            "properties": {
+                "year": "2026-E",
+                "value": "Market Emerging",
+                "logic": "人工智能基础设施进入新阶段，AVGO等新公司崭露头角"
+            }
+        },
+        {
+            "source": "Micron Technology",
+            "target": "Stock Price",
+            "type": "Increase",
+            "properties": {
+                "year": "2026-E",
+                "value": "Soaring",
+                "logic": "受益于全球计算能力建设对存储器的需求"
+            }
+        },
+        {
+            "source": "GE Vernova",
+            "target": "Artificial Intelligence",
+            "type": "Beneficiary",
+            "properties": {
+                "year": "2026-E",
+                "value": "Growth",
+                "logic": "AI需求引发电力竞争，燃气轮机供应商获益"
+            }
+        },
+        {
+            "source": "Novo Nordisk",
+            "target": "EPS",
+            "type": "Decrease",
+            "properties": {
+                "year": "2026-E",
+                "value": "-33%",
+                "logic": "价格和销量受挫导致2026年每股收益预期下调"
+            }
+        },
+        {
+            "source": "Biopharma",
+            "target": "Cardiology",
+            "type": "Strategic_Shift",
+            "properties": {
+                "year": "2026-E",
+                "value": "Renaissance",
+                "logic": "领域关注点从肥胖症药物转向心脏病学复兴"
+            }
+        },
+        {
+            "source": "China",
+            "target": "GDP Growth",
+            "type": "Outperform",
+            "properties": {
+                "year": "2026-E",
+                "value": "Above Consensus",
+                "logic": "即使在关税环境下，技术进步和出口领先仍推动增长"
+            }
+        },
+        {
+            "source": "China",
+            "target": "Robot Taxi Market",
+            "type": "Market_Size",
+            "properties": {
+                "year": "2035-E",
+                "value": "47 Billion USD",
+                "logic": "中国在自动驾驶领域处于领先地位"
+            }
+        },
+        {
+            "source": "European Defense",
+            "target": "Investment",
+            "type": "Requirement",
+            "properties": {
+                "year": "2026-2030E",
+                "value": "160 Billion USD",
+                "logic": "欧洲大陆重新军事化以赶上俄罗斯的投资需求"
+            }
+        },
+        {
+            "source": "Nuclear Energy",
+            "target": "Artificial Intelligence",
+            "type": "Support",
+            "properties": {
+                "year": "2026-E",
+                "value": "Clean Energy Powering AI",
+                "logic": "AI革命对能源的巨大需求促使核能复兴"
+            }
+        },
+        {
+            "source": "Federal Reserve",
+            "target": "Monetary Policy",
+            "type": "Uncertainty",
+            "properties": {
+                "year": "2026-Q1/E",
+                "value": "Leadership Change",
+                "logic": "围绕美联储主席任命及降息节奏的争论主导上半年"
+            }
+        }
+    ]
+}

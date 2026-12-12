@@ -1,0 +1,147 @@
+{
+  "status": "ok",
+  "doc_id": "9f1b5eab4caa",
+  "content_hash": "9f1b5eab4caa862019bf1d2f446338ab08245b97644315ee60aaa1cec47da2a9",
+  "source_folder": "documents/研报/博通公司-为何不长期持有-2026 年新增 100 亿美元",
+  "source_files": {
+    "md": "documents/研报/博通公司-为何不长期持有-2026 年新增 100 亿美元/博通公司-为何不长期持有-2026 年新增 100 亿美元.md",
+    "content_list": "documents/研报/博通公司-为何不长期持有-2026 年新增 100 亿美元/博通公司-为何不长期持有-2026 年新增 100 亿美元+内容列表.json",
+    "layout": "documents/研报/博通公司-为何不长期持有-2026 年新增 100 亿美元/博通公司-为何不长期持有-2026 年新增 100 亿美元+布局.json",
+    "model": "documents/研报/博通公司-为何不长期持有-2026 年新增 100 亿美元/6fc8737f-92a9-4c59-91ef-c72bd70420ac_model.json"
+  },
+  "source": "BARC",
+  "source_full_name": "Barclays",
+  "source_account": "BARC",
+  "title": "Why Not Stay For Longer- $10B Added in '26",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "4 September 2025",
+  "publish_date_iso": "2025-09-04T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1756944000,
+  "ingest_time": 1771156100,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 14,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 202,
+      "table": 11,
+      "image": 3,
+      "header": 26,
+      "footer": 18,
+      "page_number": 13,
+      "list": 4
+    },
+    "table_count": 11,
+    "image_count": 3,
+    "text_count": 202,
+    "list_count": 4
+  },
+  "tickers": [
+    "AAPL",
+    "AMP",
+    "AVGO",
+    "MAR",
+    "MRVL",
+    "MU",
+    "NDAQ",
+    "NVDA",
+    "NXPI",
+    "QCOM",
+    "STX",
+    "SWKS",
+    "TXN",
+    "WDC"
+  ],
+  "primary_ticker": "AVGO",
+  "causal_signals": [
+    "benefit",
+    "yield",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AAPL",
+      "AVGO"
+    ],
+    "candidate_count": 1,
+    "relation_type_counts": {
+      "FORECAST_METRIC": 1
+    },
+    "mapped_enum_counts": {
+      "FORECAST_METRIC": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 1,
+        "accepted_candidate_count": 1,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "AAPL",
+        "target_eid_candidate": "METRIC_EPS",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Our downside case of  $250 is based upon 28x our downside CY26E EPS of$ 9.00, which assumes share loss at AAPL, continued Enterprise weakness, and slower than expected AI ramp.",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1756944000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

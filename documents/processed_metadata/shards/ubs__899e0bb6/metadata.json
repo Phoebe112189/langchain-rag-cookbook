@@ -1,0 +1,1772 @@
+{
+  "status": "ok",
+  "doc_id": "0755dc9edb98",
+  "doc_id_v2": "cd5350b5228378d6e839",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "0755dc9edb981e40b3bcd0d216b04593b9761d24b8dc617b8ab2c78d8195a6f8",
+  "source_path_canonical": "documents/研报/ah股/ubs 英维克/ubs 英维克.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/ubs 英维克",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/ubs 英维克/ubs 英维克.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/ubs 英维克/ubs 英维克+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/ubs 英维克/ubs 英维克+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/ubs 英维克/6696a5f1-cde2-4201-8d1a-7d3434a22e5b_model.json"
+  },
+  "source": "UBS",
+  "source_full_name": "UBS",
+  "source_account": "UBS",
+  "title": "First Read: Shenzhen Envicool Technology Co., Ltd",
+  "subtitle": "Vertiv reported blockbuster orders",
+  "analyst_names": [
+    "LSEG Eikon"
+  ],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "11 Feb 2026",
+  "publish_date_iso": "2026-02-11T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1770768000,
+  "ingest_time": 1776854803,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 13,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 124,
+      "image": 2,
+      "table": 9,
+      "header": 4,
+      "footer": 16,
+      "page_number": 11
+    },
+    "table_count": 9,
+    "image_count": 2,
+    "text_count": 124,
+    "list_count": 0
+  },
+  "tickers": [
+    "AVGO"
+  ],
+  "primary_ticker": "AVGO",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "tco",
+    "yield",
+    "capacity",
+    "performance",
+    "better",
+    "worse",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_005_334c3bbb",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "AVGO",
+      "object": "forecast",
+      "value": "11",
+      "numeric_value": 11.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "On Feb 11, 2026, Vertiv reported strong Q425 results. Orders came in at $8.4B in 4Q25 which was roughly double the top-end of street expectations, and much higher than historical run-rate of US$ 3.5-4bn. This drove a doubling in the backlog YoY. Against this backdrop, VRT guided to organic sales growth of 27-29% in FY2",
+      "evidence_span": {
+        "start": 154,
+        "end": 474
+      },
+      "section_path": "Strong order intake and positive outlook from peer Vertiv",
+      "section_heading": "Strong order intake and positive outlook from peer Vertiv",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.12,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "much higher than historical run-rate of US$ 3.5-4bn. This drove a doubling in the backlog YoY. Against this backdrop, VRT guided to organic sales growth of 27-29% in FY2",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8609,
+        "calibrated": 0.9265,
+        "final": 0.9265
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_51874015",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "15b",
+      "numeric_value": 15.0,
+      "unit": "b",
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Backlog reached US\\(15bn with book to bill ratio at 2.9x. During the earnings call, management commented that the company is still in the early innings of this secular growth trend, and backlog should grow further into 2026. Vertiv share price increased by \\(20\\%+\\) after the results.",
+      "evidence_span": {
+        "start": 478,
+        "end": 764
+      },
+      "section_path": "Strong order intake and positive outlook from peer Vertiv",
+      "section_heading": "Strong order intake and positive outlook from peer Vertiv",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "ASP_TREND",
+        "best_score": 0.0435,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Backlog reached US\\(15bn with book to bill ratio at 2.9x. During the earnings call, management commented that the company is still in the early innings of this secular growth trend,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8188,
+        "calibrated": 0.836,
+        "final": 0.836
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_6d1e1d83",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AVGO",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "As highlighted in our report, we see a higher TAM and increasing possibility of spillover demand extending beyond industry incumbents. Reiterate Buy.",
+      "evidence_span": {
+        "start": 802,
+        "end": 952
+      },
+      "section_path": "Positive read-across for Envicool",
+      "section_heading": "Positive read-across for Envicool",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "increasing possibility of spillover demand extending beyond industry incumbents. Reiterate Buy.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.06,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7394,
+        "calibrated": 0.7899,
+        "final": 0.7899
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EXPECTATION_GAP",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.06
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_5c98d8b9",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "12-month rating",
+      "evidence_span": {
+        "start": 1055,
+        "end": 1071
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7595,
+        "calibrated": 0.7791,
+        "final": 0.7791
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_389ac66c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TGT",
+      "object": "valuation",
+      "value": "12m",
+      "numeric_value": 12.0,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "12m price target",
+      "evidence_span": {
+        "start": 1077,
+        "end": 1094
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7595,
+        "calibrated": 0.7491,
+        "final": 0.7491
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_fe9603f3",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "11",
+      "numeric_value": 11.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Price (11 Feb 2026)",
+      "evidence_span": {
+        "start": 1106,
+        "end": 1126
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7595,
+        "calibrated": 0.7791,
+        "final": 0.7791
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_59c2562c",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "002",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "RIC: 002837.SZ BBG: 002837 CS",
+      "evidence_span": {
+        "start": 1137,
+        "end": 1167
+      },
+      "section_path": "Equities",
+      "section_heading": "Equities",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7595,
+        "calibrated": 0.7791,
+        "final": 0.7791
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_1f3a3621",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "52",
+      "numeric_value": 52.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>52-wk range</td><td>Rmb113.20-23.22</td></tr><tr><td>Market cap.</td><td>Rmb96.4b/US$13.9b</td></tr><tr><td>Shares o/s</td><td>969m (ORD)</td></tr><tr><td>Free float</td><td>57%</td></tr><tr><td>Avg. daily volume (&#x27;",
+      "evidence_span": {
+        "start": 1200,
+        "end": 1435
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "<table><tr><td>52-wk range</td><td>Rmb113.20-23.22</td></tr><tr><td>Market cap.</td><td>Rmb96.4b/US$13.9b</td></tr><tr><td>Shares o/s</td><td>969m (ORD)</td></tr><tr><td>Free float</td><td>57%</td></t",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8183,
+        "final": 0.8183
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_e5bb359f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "000",
+      "numeric_value": 0.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "000)</td><td>54,459</td></tr><tr><td>Avg. daily value (m)</td><td>Rmb5,025.6</td></tr><tr><td>Common s/h equity (12/25E)</td><td>Rmb3.39b</td></tr><tr><td>P/BV (12/25E)</td><td>28.7x</td></tr><tr><td>Net debt to EBITDA (12/25E)</td><td>NM</td></tr></table>",
+      "evidence_span": {
+        "start": 1435,
+        "end": 1692
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "000)</td><td>54,459</td></tr><tr><td>Avg. daily value (m)</td><td>Rmb5,025.6</td></tr><tr><td>Common s/h equity (12/25E)</td><td>Rmb3.39b</td></tr><tr><td>P/BV (12/25E)</td><td>28.7x</td></tr><tr><td>",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8183,
+        "final": 0.8183
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_e4b26d15",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AVGO",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "EPS (UBS, diluted) (Rmb)",
+      "evidence_span": {
+        "start": 1693,
+        "end": 1718
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_019_ff2b7f67",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td></td><td>UBS</td><td>Cons.</td></tr><tr><td>12/25E</td><td>0.64</td><td>0.67</td></tr><tr><td>12/26E</td><td>1.67</td><td>1.16</td></tr><tr><td>12/27E</td><td>4.58</td><td>1.81</td></tr></table>",
+      "evidence_span": {
+        "start": 1719,
+        "end": 1929
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8183,
+        "final": 0.8183
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_dd837e89",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Highlights (Rmbm)</td><td>12/22</td><td>12/23</td><td>12/24</td><td>12/25E</td><td>12/26E</td><td>12/27E</td><td>12/28E</td><td>12/29E</td></tr><tr><td>Revenues</td><td>2,923</td><td>3,529</td><td>4,589</td><td>6,399</td><td>10,100</td><td>18,192</td><td>22,525</td><td>27,959</td></tr><tr><td>EBIT (UBS)<",
+      "evidence_span": {
+        "start": 1961,
+        "end": 2281
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8183,
+        "final": 0.8183
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_151bb342",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "332",
+      "numeric_value": 332.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "/td><td>332</td><td>438</td><td>538</td><td>788</td><td>1,921</td><td>5,119</td><td>6,562</td><td>8,469</td></tr><tr><td>Net earnings (UBS)</td><td>280</td><td>344</td><td>453</td><td>626</td><td>1,633</td><td>4,473</td><td>5,759</td><td>7,479</td></tr><tr><td>EPS (UBS, diluted) (Rmb)</td><td>0.29</td><td>0.36</td><td>",
+      "evidence_span": {
+        "start": 2281,
+        "end": 2601
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.0312,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "/td><td>332</td><td>438</td><td>538</td><td>788</td><td>1,921</td><td>5,119</td><td>6,562</td><td>8,469</td></tr><tr><td>Net earnings (UBS)</td><td>280</td><td>344</td><td>453</td><td>626</td><td>1,63",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8183,
+        "final": 0.8183
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_02e8a50b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "0.47",
+      "numeric_value": 0.47,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "0.47</td><td>0.64</td><td>1.67</td><td>4.58</td><td>5.89</td><td>7.65</td></tr><tr><td>DPS (net) (Rmb)</td><td>0.09</td><td>0.12</td><td>0.15</td><td>0.21</td><td>0.55</td><td>1.51</td><td>1.95</td><td>2.53</td></tr><tr><td>Net (debt) / cash</td><td>191</td><td>341</td><td>100</td><td>51</td><td>(58)</td><td>185</td><t",
+      "evidence_span": {
+        "start": 2601,
+        "end": 2921
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8183,
+        "final": 0.8183
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_6917ac52",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "valuation",
+      "value": "2,085",
+      "numeric_value": 2085.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d>2,085</td><td>4,697</td></tr><tr><td>Profitability/valuation</td><td>12/22</td><td>12/23</td><td>12/24</td><td>12/25E</td><td>12/26E</td><td>12/27E</td><td>12/28E</td><td>12/29E</td></tr><tr><td>EBIT (UBS) margin %</td><td>11.4</td><td>12.4</td><td>11.7</td><td>12.3</td><td>19.0</td><td>28.1</td><td>29.1</td><td>30.3",
+      "evidence_span": {
+        "start": 2921,
+        "end": 3241
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_000a3683",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "valuation",
+      "value": "18.4",
+      "numeric_value": 18.4,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "</td></tr><tr><td>ROIC (EBIT) %</td><td>18.4</td><td>21.6</td><td>21.7</td><td>25.5</td><td>46.4</td><td>75.6</td><td>66.8</td><td>67.6</td></tr><tr><td>EV/EBITDA (UBS core) x</td><td>30.5</td><td>29.8</td><td>29.1</td><td>&gt;",
+      "evidence_span": {
+        "start": 3241,
+        "end": 3468
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "</td></tr><tr><td>ROIC (EBIT) %</td><td>18.4</td><td>21.6</td><td>21.7</td><td>25.5</td><td>46.4</td><td>75.6</td><td>66.8</td><td>67.6</td></tr><tr><td>EV/EBITDA (UBS core) x</td><td>30.5</td><td>29.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_3f2b493d",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AVGO",
+      "object": "valuation",
+      "value": "100",
+      "numeric_value": 100.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "100</td><td>46.3</td><td>18.0</td><td>13.9</td><td>10.5</td></tr><tr><td>P/E (UBS, diluted) x</td><td>44.5</td><td>45.6</td><td>41.2</td><td>NM</td><td>59.5</td><td>21.7</td><td>16.9</td><td>13.0</td></tr><tr><td>Equity FCF (UBS) yield %</td><td>0.7</td><td>1.2</td><td>(1.1)</td><td>0.2</td><td>0.2</td><td>0.9</td><td>",
+      "evidence_span": {
+        "start": 3468,
+        "end": 3788
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "NODE_TRANSITION",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "100</td><td>46.3</td><td>18.0</td><td>13.9</td><td>10.5</td></tr><tr><td>P/E (UBS, diluted) x</td><td>44.5</td><td>45.6</td><td>41.2</td><td>NM</td><td>59.5</td><td>21.7</td><td>16.9</td><td>13.0</td>",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_c9fe8323",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "3.6",
+      "numeric_value": 3.6,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "3.6</td><td>4.7</td></tr><tr><td>Dividend yield (net) %</td><td>0.7</td><td>0.7</td><td>0.8</td><td>0.2</td><td>0.6</td><td>1.5</td><td>2.0</td><td>2.5</td></tr></table>",
+      "evidence_span": {
+        "start": 3788,
+        "end": 3958
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8183,
+        "final": 0.8183
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_a92f0e5b",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "AVGO",
+      "object": "forecast",
+      "value": "60.8%",
+      "numeric_value": 60.8,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Forecast price appreciation</td><td>60.8%</td></tr><tr><td>Forecast dividend yield</td><td>0.2%</td></tr><tr><td>Forecast stock return</td><td>61.0%</td></tr><tr><td>Market return assumption</td><td>6.8%</td></tr><tr><td>Forecast excess return</td><td>54.2%</td></tr></table>",
+      "evidence_span": {
+        "start": 3978,
+        "end": 4269
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.8683,
+        "final": 0.8683
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_9f801c32",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AVGO",
+      "object": "observed_metric",
+      "value": "200",
+      "numeric_value": 200.0,
+      "unit": null,
+      "currency": null,
+      "period": "2005",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Founded in 2005, Envicool is a leading thermal management company in China. It provides a full line of cooling solutions for various industries, such as telecom, data centres, energy storage and transportation.",
+      "evidence_span": {
+        "start": 4293,
+        "end": 4504
+      },
+      "section_path": "Company Description",
+      "section_heading": "Company Description",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "UBS",
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8188,
+        "calibrated": 0.836,
+        "final": 0.836
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_009",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/5f6603ec5fa5de264acc9fcc96ca7bc04a123a73c33d4c50007e2dd8c3dd75e3.jpg)",
+      "evidence_span": {
+        "start": 954,
+        "end": 1034
+      },
+      "section_path": "Positive read-across for Envicool",
+      "section_heading": "Positive read-across for Envicool",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Forecast returns",
+      "evidence_span": {
+        "start": 3960,
+        "end": 3977
+      },
+      "section_path": "Trading data and key metrics",
+      "section_heading": "Trading data and key metrics",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "FORECAST_FACT": 2,
+      "OBSERVED_METRIC_FACT": 12,
+      "RATING_RECOMMENDATION_FACT": 1,
+      "VALUATION_FACT": 4,
+      "EVIDENCE_ONLY_FACT": 1
+    },
+    "avg_fact_confidence": 0.7952,
+    "high_confidence_count": 2,
+    "medium_confidence_count": 17,
+    "low_confidence_count": 1,
+    "observation_count": 2,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 1,
+    "fact_candidate_count": 268,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 1,
+    "shadow_scored_observation_count": 1,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 3,
+      "RATE_PATH": 2,
+      "ASP_TREND": 1,
+      "EARNINGS_EXPECTATION": 1,
+      "NODE_TRANSITION": 1
+    },
+    "section_index_count": 10,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 19,
+      "pattern_counts": {
+        "analyst_identity": 10,
+        "phone": 5,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 3,
+        "email": 3,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 1,
+        "disclaimer": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "First Read: Shenzhen Envicool Technology Co., Ltd",
+    "subtitle": "Vertiv reported blockbuster orders",
+    "source": "UBS",
+    "source_full_name": "UBS",
+    "publish_date_iso": "2026-02-11T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1770768000,
+    "analyst_names": [
+      "LSEG Eikon"
+    ],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [],
+    "score": 1.0
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

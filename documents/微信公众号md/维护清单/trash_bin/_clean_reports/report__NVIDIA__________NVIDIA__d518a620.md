@@ -1,0 +1,125 @@
+# 删除报告：计算的未来_NVIDIA_的王冠正在下滑__需求整合_改变计算组合_定制硅片和分布式训练将损害_NVIDIA_的领先地位_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/计算的未来_NVIDIA_的王冠正在下滑__需求整合_改变计算组合_定制硅片和分布式训练将损害_NVIDIA_的领先地位_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__NVIDIA__________NVIDIA__d518a620.md
+
+## 统计
+- 原始行数: 235
+- 正则后行数: 210
+- 最终行数: 210
+- 正则删除行数(估算): 53
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 53
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAp30rSjYBbia96icyfRvZpkjRLanl6NubLUib76zr1hFiaciarcVvac8QasA/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAPTDeRlfZAPRskZn9qTiaCkMxhxDILzOibTseWrOtblpuMwLh8eQuIq9Q/640?wx_fmt=jpeg&from=appmsg)
+- 没有人像英伟达那样从规模化假设中获益良多。在人工智能蓬勃发展和 GPU垄断的推动下，英伟达成为历史上规模化速度最快的硬件公司——在 13 个月内市值增长 2 万亿美元，利润率堪比 SaaS 。 
+- 尽管 H100 一代可能代表着定价能力的巅峰（新款B200 的利润率较低，而 COGS 较高），但由于缺乏替代品，他们将继续印钞。 
+- 悬而未决的问题是长期（>6年）耐用性1。超大规模企业（谷歌、微软、亚马逊和 Meta）正在积极整合人工智能需求，成为人工智能加速器的主要消费者；同时开发具有竞争力、高可信度的芯片。 
+- 在这种模式下，NVIDIA 可能会失去性能最高的 GPU ；其影响将波及 AI 堆栈的各个层面——从晶圆厂和半导体到基础设施、云、模型开发人员和应用层。 
+- NVIDIA 的困境是由超大规模企业对 AI 工作负载和加速器需求的整合所致，这为更精密的定制芯片和不断发展的基础设施需求奠定了基础。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAqiasCyC7lvF9ro4K4LpbEibwOacXGvW8kkGNdt80zFZgEk349c1BeuKg/640?wx_fmt=jpeg&from=appmsg)
+- 目前，NVIDIA 数据中心需求的约 50% 来自超大规模企业，另一半来自大量初创企业、企业、风险投资公司和国家财团。 
+- 这一份额将会缩减——初创企业在 GPU 上的大举支出不过是昙花一现，只是为了在激烈的市场竞争中占据一席之地。如今，大多数初创企业对控制或基础设施的要求已经不高，云计算能更好地服务他们。 
+- 与此同时，规模较小的独立云平台（Coreweave、Lambda、Crusoe、Runpod 等）的未来充满不确定性。NVIDIA 通过直接投资和优先 GPU 分配来支撑这些业务，以推动碎片化并减少它们对超大规模云平台的依赖。然而，由于缺乏产品多样性、基础设施和人才来进行交叉销售和建立锁定，它们面临着长期的逆风；这迫使它们不得不出售商品化的 H100 小时。NVIDIA的产能提升已经侵蚀了最初假设中蕴含的稀缺性和诱人的利润率，同时也削弱了优惠分配的“护城河”。这些公司也高度依赖第三方需求，并且一直依靠GPU 担保债务+ 雄心勃勃的融资来快速扩张，最终达到具有竞争力的规模经济。这种做法能否奏效尚无定论，但情况看起来不容乐观。第三方需求低迷的影响已经从小型云平台的高可用性和GPU 小时成本的下降中显现出来。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAHQ9vrB26bXqY3m9suoxejsmOLUJ1CfGZG3dC5IG6nbfBHxhic4cDgsg/640?wx_fmt=jpeg&from=appmsg)
+- 自去年以来，降价已使成本降低了 40% 以上，且没有停止的迹象。这对独立云的耐用性和单位经济效益来说是灾难性的。目前，您可以以每小时 1.99 美元的价格租用 GPU 。按照这样的价格，供应商的净资产收益率 (ROE) 不到 10%；如果价格跌至每小时 1.65 美元以下，他们将承受损失。这种痛苦可能被掩盖了。2折旧周期较长（A100 的使用寿命超过 4 年？），但最终会造成影响。届时，NVIDIA 将几乎没有其他渠道来满足需求。
+- 相比之下，外部超大规模云需求增长迅速。需求如此之高，以至于开发人员（甚至OpenAI ！）都面临着长期短缺的问题，交货时间长达数月。内部需求进一步加剧了这一情况，50-70%的总计算量用于前沿训练运行和主要发布（例如 Copilot、Gemini、Meta AI）的推理。尽管每年的资本支出都在 200 亿美元以上，但所有主要云平台都已满负荷运转。凭借其规模和基础设施经验，“三大”云提供商最有能力摊销折旧和停机成本，同时提供卓越的灵活性、安全性和可靠性。因此，AI 服务利润率很高，客户信任度很高。 
+- 这些结构性优势正是最初推动从本地迁移到云端的优势。超大规模企业将继续发力，并准备提升 AI 工作负载的市场份额。因此，我们已经开始看到 NVIDIA 的收入大幅整合：在其第二季度财报中，一家云服务提供商占据了季度数据中心的 29%（39 亿美元的采购额或约 13 万台 H100 处理器）。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAXkCL3yARawkwC8rycTB61hgxFxWLFiaHQ1okcgLOgmicGWZ5dQnlSvyg/640?wx_fmt=jpeg&from=appmsg)
+- 超大规模客户面临极大风险3他们一心一意地专注于降低成本、替代产品和内部芯片研发。为此，他们（以及Marvell 、Broadcom 、Astera 、Arista和AIchip等主要设计合作伙伴）投入了大量资金和工程人才，积极削弱 NVIDIA 的核心业务。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAtkWFQOhm53X6NjQFAUSS5S3h2IEZ5B7SMQia2Q16Pib1ZiaCh0lbicPKog/640?wx_fmt=jpeg&from=appmsg)
+- 谷歌就是一个典型的例子。他们传统的工作负载（搜索、广告、翻译）使他们成为加速计算和 ML 推理的最大消费者之一。因此，他们自 2013 年以来一直在内部研发 AI 加速器 (TPU) 。虽然现在的开发需要多年的时间，但 TPU v1从启动到部署只用了15 个月——在有限的预算、人才和1978 年论文的架构下。因此，TPU 的性能令人惊讶。它们比 H100 更便宜，可用于推理，并且在大规模训练运行中具有竞争力——Gemini-Ultra（一种 GPT-4 级）前沿模型专门在TPU V4 集群上进行训练（这些集群已经有两代了！）。 
+- 大型企业也已转向。Midjourney专门在 TPU 上进行训练，而 Anthropic使用 v5e 进行推理。最近，苹果选择在 TPU V4 和 V5p 的混合架构上（而非 NVIDIA）训练其 SOTA 3B 参数本地模型。 
+- 至关重要的是，TPU + JAX 的效率如此之高，以至于它们几乎完全取代了 NVIDIA GPU，用于 Google 的内部 AI 工作负载。这包括 Deepmind（！）、Gemini 的训练 + 推理以及 YouTube 的 DLRM。员工们几乎记不清上次使用 NVIDIA 是什么时候了。几乎所有剩余的需求都来自外部 GCP 客户，但即便如此，TPU 也在积极增加，以服务于更多工作负载并进一步限制NVIDIA 的支出。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zALvrss00Gk69OjXc8RZsHbZ98gpjVwJSAqQG3bYBGFTPacQPvSbFEhA/640?wx_fmt=jpeg&from=appmsg)
+- 微软同样专注于加强内部芯片开发力度5300名员工凭借过往的芯片经验（例如Xbox）以及与AMD（最终在2025-2026年与Marvell达成合作）的密切合作，推出了第一代Maia 100加速器及其配套的Cobalt 100 CPU（基于ARM架构，用于替代Ampere）。Maia加速器令人印象深刻；其原始FLOPS性能可与H100相媲美，但受到HBM带宽的限制（这可能是由于其在LLM之前的设计和针对CNN的优化）。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAwoUav1Z15aIq9DUIqnT2hcYJ0icpiacQD0iakLVyF2DWRXyTUhxTc0t4g/640?wx_fmt=jpeg&from=appmsg)
+- 在软件方面，微软推出了Maia SDK——一款兼容 Pytorch 的编译器，依靠OpenAI 的 Triton框架来取代 CUDA6。Triton 既高效又高度抽象于底层硬件，这使其具有通用性，并且对 ML 工程师来说非常易懂。微软正在推动使用 Triton 来标准化和简化自定义内核开发。他们还推出了一种新的数据格式（MX v1.0）来标准化跨提供商的量化。这将使定制芯片和第三方芯片无缝互操作，并为开发人员提供完全的可移植性；实际上是将 NVIDIA 商品化。Maia 还处于早期阶段，但已经在生产中测试过；为 Bing Chat（现为 Copilot）和 Github Copilot 提供推理服务。未来的用例将包括第三方推理（OAI）、训练微软的GPT4 级内部模型（MAI-1）以及为 Azure 客户提供服务。 
+- 甚至 Meta 也正在涉足定制芯片领域，并提供有意义的生产工作负载。早期的 Meta 芯片经过优化，可为 Instagram 和 Reels 提供排名、广告和推荐工作负载 (DLRM)。随着第二代MTIA 芯片和支持它的定制软件堆栈的推出，这种情况发生了改变。这些 V2 芯片旨在为 Instagram 和 WhatsApp 上的 Meta AI 角色/聊天提供 AI 推理应用；它们已经部署到数据中心，并在生产中为用例提供服务。Meta 致力于扩展这些芯片的范围，特别是在合成数据生成方面。Llama 3.1 依靠它进行监督微调和提炼，以预训练较小的模型。在扎克伯格看来，巨大的推理能力是未来前沿模型训练的优先事项。虽然 Meta 仍在收购 NVIDIA ，但他们的发展方向很明确。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAgxS2tvQs64ILnrny6CRI90vHo03bohVuIq8Br9JiaVw3oiaw2sQEPvkA/640?wx_fmt=jpeg&from=appmsg)
+- 最终，超大规模厂商在开发和部署定制芯片（尤其是谷歌的芯片）方面取得的成功，令英伟达深感担忧。超大规模厂商长期以来一直致力于设计组件供应商，在日益整合的市场环境下，这一点可能至关重要。许多最具竞争力的芯片项目都是在十多年前基于不同的需求启动的——远早于人工智能需求的大规模浪潮。虽然加速器设计周期很长，但这是一个完全可以解决的问题，只需要投入、资金和规模。 
+- 在讨论芯片竞争对手时，有些人会反驳说，就单芯片性能而言，NVIDIA 即将推出的B100 会更快（其性能相当于 3 个 Trillium TPU）。这或许没错，但它也说明了一个更重要的问题：单芯片性能并不重要；NVIDIA 可以制造出全球性能最高的 GPU，但最终还是会失败。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAOsFXnE5emruL0uQN7rEnaziaddxic451NFic8Br2n43zUGs9mpnxoKIew/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zA6PTiangBib2U0Rq1NpKfGwUtMEnDUjnDpzeMjA8ou7P0H88JQ8xavLJw/640?wx_fmt=jpeg&from=appmsg)
+- 微软的数据中心设计就是一个例子。他们正在规划自己的电信光纤网络，并推出新的 ColorZ 可插拔光纤收发器 + DSP，以支持长距离（<80 公里）数据传输——通过连接数据中心有效提高峰值集群性能。为了支持巨大的数据流，微软计划开发用于交换机和收发器的封装内、并最终开发芯片上光学器件。目前配备 Maia 芯片的机架具有更多的垂直整合。他们使用定制配电、高带宽以太网协议和专用的机架内“sidekicks”来实现闭环液体冷却；在提高芯片密度的同时降低互连要求和成本。重要的是，这些服务器集成到现有的 Azure 数据中心基础设施中，允许在现有空间内进行动态功率优化、简化管理并提高计算能力；这是在受限于扩建的世界中扩展训练运行的必要条件。 
+- 谷歌对此深有体会。他们有意放弃大型芯片，转而采用大量更小、更便宜、深度互连的 ASIC。在机架层面，所有 TPU 都具有相同的配置——无需支持不同的环境。此外，它们在机架中集成的服务器主板也更少。这提高了机架密度，并进一步降低了硬件部署的复杂性。谷歌还使用 ICI 而非 NVLink，这使得他们能够通过无源铜缆以非常低的成本连接 64 个 TPU 的切片。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zATuiavfn6yibTH9l8Wrx72yhibK1xicGic6DyjkvsRJSUlulic74MaqXmiap6g/640?wx_fmt=jpeg&from=appmsg)
+- 然而，与 Nvidia 不同的是，Google 还在数据中心层面及之外进行了大量定制。TPU 设计为在 4096 个芯片的 pod 中运行，使用定制的光交换机 (Apollo)代替普通的电子分组交换机，与 NVIDIA 相比，大大降低了功耗和停机时间。这是因为在整个数据中心，TPU 使用独特的环形网络拓扑（而非 Clos ），从而改善了延迟和局部性。结合专有的云网络硬件和软件(Jupiter) ，可以在数据中心之间组织大规模的 TPU 集群。这就是 Google 数据中心提供比竞争对手低近 30% 的性能/TCO （主要归功于芯片成本、停机时间和基础设施支出的降低）的方式。 
+- 更重要的是，结合更小的批量大小、数据验证技巧和高级分区，这意味着谷歌可以在多个连接的数据中心训练像 Gemini Pro 1.5 这样的前沿模型。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAbG6zPXQTXQLvM0FF7C1wEZ43D9D8dMZ0XXrLeFl6g9aUOwvibO0K00w/640?wx_fmt=jpeg&from=appmsg)
+- 这最大限度地降低了未来训练（以及可能的搜索+合成数据）基础设施的功耗/尺寸要求。它还极大地提高了硬件模块化，延长了旧芯片/设备的使用寿命，因为它们将来可以与尖端集群一起运行，用于训练前沿模型。其他超大规模计算平台也在朝着这个方向发展；Meta 在两个数据中心训练了 Llama 3 ，微软正在为 OpenAI 连接全国各地的集群。随着实验室逐渐放弃通过分层梯度下降进行同步训练，基础设施将变得越来越分散。Meta 、OpenAI和谷歌都在积极研究如何训练单独的模型副本并将分支重新合并，从而实现真正的异步分布式训练。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAvyjr1mvbosta2lyQiaxKhX2XgUiaicNSx3U2K2Qkibia17a4F8rAmvhib00A/640?wx_fmt=jpeg&from=appmsg)
+- 这是一个巨大的优势；分布式基础设施是我们继续扩展和计算新 OOM 的唯一途径。目前，计算是推动前沿模型的最大限制；马克·扎克伯格明确表示，建设超大型数据中心是一个约束性约束。多数据中心训练运行使得使用更小、互连的数据中心成为可能。这降低了成本并提高了吞吐量，同时也为快速进行和扩展基础设施建设带来了巨大的好处。有了较小的数据中心，创建设计、获得土地权/许可、EIA 批准、供应商/GC 以及建设输电 + 电压变压器就变得容易得多。互联集群还可以帮助克服电网满负荷运转时的电力限制。几乎没有公用事业公司拥有足够的过剩产能来继续扩展；在拥有清洁能源的黄金地段更是如此（鉴于净零承诺，超大规模企业需要清洁能源）。这个问题非常严重，以至于微软重新开放了三哩岛（835MW）并预先从 Helion 购买了聚变能；AWS 购买了一座960MW 的核电站。无论如何，单个数据中心很快就会达到规模极限（例如，10GW 集群将占美国安装电力的约 1% ）。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAwtTxGQbbjnVloKMNSb3AgnW4dxMfTHp70avLsiaKibIOq7lEAMFyL1Mg/640?wx_fmt=jpeg&from=appmsg)
+- 然而，互联的校园和联网的跨区域集群可能能够摆脱单一端点，从多个公用设施和电源获取电力。有趣的是，如果您查看超大规模数据中心的地图并将其与电力区域进行交叉引用，您会发现许多附近的数据中心已经由不同的公用设施提供服务。目前，我们仅限于使用以太网（<40km）的区域内数据中心，但正在制定计划利用电信光纤并连接远至约 500km 之外的数据中心。微软已经开始深入研究，并已与Lumen等光纤网络提供商合作超过 100 亿美元。虽然这需要几年的时间来部署，但它将提供1-5Pbit 的带宽和<1秒的权重交换；足以使多区域训练成为可能。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAeyj01oqmEEbK3FmPEInT6e2dzGzLngkDbjkUkNT412lBSztyOGaOEQ/640?wx_fmt=jpeg&from=appmsg)
+- 这些区域分布式训练系统将持续扩展，并成为常态，从而实现更经济、更快速的基础设施建设，同时推动单次运行（x-xxGW）的峰值功率/计算能力。虽然分布式系统为非传统但资金雄厚的参与者创造了一些机会，但基础设施专业知识至关重要，超大规模企业必须不断扩展以训练出更优的模型。关键的长期区别在于，训练将在 x00MW-xGW 数据中心的“小型”联网园区中进行，而不是在 xxGW 级的单体数据中心中进行。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAnhsk6hCiaLf7HnPcZqmJ1Y27e8qBaXBVBZmKliaZvxJTbAzUOicVDOOsA/640?wx_fmt=jpeg&from=appmsg)
+- 不幸的是，对于 NVIDIA 来说，盲点延伸到了基础设施软件堆栈。最紧迫的问题之一是容错——在处理训练运行中的许多故障点时，容错是确保可靠性和高利用率的关键。对于小规模客户来说，这不是问题，但对于非常大的集群，NVIDIA 的网络设计和硬件选择没有提供内置保护。尽管如此，NVIDIA 仍然没有一个令人信服的专有库来处理容错训练；小规模客户依赖于开源框架。主要的超大规模者现在依赖于更强大的内部解决方案。例如，谷歌使用名为Pathways的专有软件；它在覆盖比其他解决方案更多的边缘情况和故障类型方面做得非常出色（同时能够灵活地处理同步和异步数据流）。Pathways 还非常擅长检测和修复几乎看不见的绕过 ECC 的 GPU 内存问题；NVIDIA 的诊断工具（DCGM）的可靠性要低得多。NVIDIA 还在努力提供有竞争力的分区和集群管理软件。他们的BaseCommand系统（基于Kubernetes构建）旨在跨平台并与异构系统协同工作。然而，超大规模计算平台拥有更优的专有集成解决方案，例如Borg （谷歌，也是Kubernetes的基础）和Singularity （微软），它们能够更好地处理规模化的虚拟机/容器管理、透明迁移以及GPU工作负载调度/管理。谷歌甚至还有一个名为MegaScaler的定制分片器，用于在单个园区内外的TPU Pod之间同步划分工作负载。 
+- 超大规模企业的核心优势在于其在半导体、基础设施和模型层面的垂直整合，这能够提升系统级理解、可观察性、协同优化和故障分析能力。NVIDIA 已在 Blackwell 和 GB200 服务器方面取得了一些进展，以应对由此引发的结构性问题。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAYR8mj247xmcSZ62TQqg6u8Nb2qDm39LLEgpLaCrOEMEOmfpRz731HQ/640?wx_fmt=jpeg&from=appmsg)
+- 在硬件层面，他们安装了机架宽的铜线连接背板，并采用液体冷却技术来提高密度、能效和总体拥有成本 (TCO)。他们还推出了一款名为Spectrum-X 的全新基于以太网的数据中心级网络解决方案（博通的绝对成功和相对成功都值得密切关注）。在软件方面，他们正在积极更新其 DCGM 软件，并推出一款专用的可靠性、可用性和可维护性 (RAS)引擎。这旨在通过使用传感器级芯片数据预先向操作员发出故障警报，从而帮助缓解持续存在的 NIC/Infiniband 故障。 
+- *   百度——其芯片部门（“昆仑”）上一次生产昆仑二号是在 2021 年。它不仅用于数据中心，还用于自动驾驶汽车。 
+- 6 讨论 NVIDIA 时，CUDA 经常被提及为近乎神话般的护城河。实际上，其重要性因客户而异。对于在定制芯片和大规模工作负载上投入数十亿美元的超大规模计算企业来说，这并不是一个真正的障碍。他们拥有深厚的工程人才队伍，并且在创建能够更好地满足其需求的内部工具方面有着悠久的历史。我们已经看到超大规模计算企业创建并转向这些替代方案。到目前为止，Google JAX是最有效的（取代了所有内部 NVIDIA/CUDA 的使用）。然而，这种成功应该让 NVIDIA 看涨者感到担忧；尤其是考虑到亚马逊 Neuron、微软 Maia、华为 CANN 和 Facebook 的 MTIA 堆栈的积极开发。此外，三大研究实验室中的两个（Anthropic和Deepmind ）已经在其核心操作中绕过了 NVIDIA GPU 并进而绕过了 CUDA；OpenAI 也在尝试转向 Triton。超大规模计算企业的内部工作负载已经从 CUDA 过渡。另一方面是初创公司和需求的“长尾”。其中一些是专有的，但很多都通过主要的云平台进行。在这里 CUDA 可能有用，但如果相信整合的故事，主要的训练工作负载将发生在超大规模数据中心。因此，外部云需求应该主要是推理 / 微调，不需要开发人员离开 Torch。即使在今天，大多数外部基础设施团队都很小，只是在 Torch 中工作。超大规模数据中心意识到了这一点，尤其是微软一直在使用 Triton + Pytorch 2.0 来创建一个底层硬件（ASIC、GPU）可互换的框架。这对云计算有很大优势，可以取代 CUDA，同时让开发人员留在 Torch。它还将使开发人员受益，因为它使设计对某些 GPU 的特定内存架构不那么敏感。 
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAp30rSjYBbia96icyfRvZpkjRLanl6NubLUib76zr1hFiaciarcVvac8QasA/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAPTDeRlfZAPRskZn9qTiaCkMxhxDILzOibTseWrOtblpuMwLh8eQuIq9Q/640?wx_fmt=jpeg&from=appmsg)
+- 没有人像英伟达那样从规模化假设中获益良多。在人工智能蓬勃发展和 GPU垄断的推动下，英伟达成为历史上规模化速度最快的硬件公司——在 13 个月内市值增长 2 万亿美元，利润率堪比 SaaS 。 
+- 尽管 H100 一代可能代表着定价能力的巅峰（新款B200 的利润率较低，而 COGS 较高），但由于缺乏替代品，他们将继续印钞。 
+- 悬而未决的问题是长期（>6年）耐用性1。超大规模企业（谷歌、微软、亚马逊和 Meta）正在积极整合人工智能需求，成为人工智能加速器的主要消费者；同时开发具有竞争力、高可信度的芯片。 
+- 在这种模式下，NVIDIA 可能会失去性能最高的 GPU ；其影响将波及 AI 堆栈的各个层面——从晶圆厂和半导体到基础设施、云、模型开发人员和应用层。 
+- NVIDIA 的困境是由超大规模企业对 AI 工作负载和加速器需求的整合所致，这为更精密的定制芯片和不断发展的基础设施需求奠定了基础。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAqiasCyC7lvF9ro4K4LpbEibwOacXGvW8kkGNdt80zFZgEk349c1BeuKg/640?wx_fmt=jpeg&from=appmsg)
+- 目前，NVIDIA 数据中心需求的约 50% 来自超大规模企业，另一半来自大量初创企业、企业、风险投资公司和国家财团。 
+- 这一份额将会缩减——初创企业在 GPU 上的大举支出不过是昙花一现，只是为了在激烈的市场竞争中占据一席之地。如今，大多数初创企业对控制或基础设施的要求已经不高，云计算能更好地服务他们。 
+- 与此同时，规模较小的独立云平台（Coreweave、Lambda、Crusoe、Runpod 等）的未来充满不确定性。NVIDIA 通过直接投资和优先 GPU 分配来支撑这些业务，以推动碎片化并减少它们对超大规模云平台的依赖。然而，由于缺乏产品多样性、基础设施和人才来进行交叉销售和建立锁定，它们面临着长期的逆风；这迫使它们不得不出售商品化的 H100 小时。NVIDIA的产能提升已经侵蚀了最初假设中蕴含的稀缺性和诱人的利润率，同时也削弱了优惠分配的“护城河”。这些公司也高度依赖第三方需求，并且一直依靠GPU 担保债务+ 雄心勃勃的融资来快速扩张，最终达到具有竞争力的规模经济。这种做法能否奏效尚无定论，但情况看起来不容乐观。第三方需求低迷的影响已经从小型云平台的高可用性和GPU 小时成本的下降中显现出来。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAHQ9vrB26bXqY3m9suoxejsmOLUJ1CfGZG3dC5IG6nbfBHxhic4cDgsg/640?wx_fmt=jpeg&from=appmsg)
+- 自去年以来，降价已使成本降低了 40% 以上，且没有停止的迹象。这对独立云的耐用性和单位经济效益来说是灾难性的。目前，您可以以每小时 1.99 美元的价格租用 GPU 。按照这样的价格，供应商的净资产收益率 (ROE) 不到 10%；如果价格跌至每小时 1.65 美元以下，他们将承受损失。这种痛苦可能被掩盖了。2折旧周期较长（A100 的使用寿命超过 4 年？），但最终会造成影响。届时，NVIDIA 将几乎没有其他渠道来满足需求。
+- 相比之下，外部超大规模云需求增长迅速。需求如此之高，以至于开发人员（甚至OpenAI ！）都面临着长期短缺的问题，交货时间长达数月。内部需求进一步加剧了这一情况，50-70%的总计算量用于前沿训练运行和主要发布（例如 Copilot、Gemini、Meta AI）的推理。尽管每年的资本支出都在 200 亿美元以上，但所有主要云平台都已满负荷运转。凭借其规模和基础设施经验，“三大”云提供商最有能力摊销折旧和停机成本，同时提供卓越的灵活性、安全性和可靠性。因此，AI 服务利润率很高，客户信任度很高。 
+- 这些结构性优势正是最初推动从本地迁移到云端的优势。超大规模企业将继续发力，并准备提升 AI 工作负载的市场份额。因此，我们已经开始看到 NVIDIA 的收入大幅整合：在其第二季度财报中，一家云服务提供商占据了季度数据中心的 29%（39 亿美元的采购额或约 13 万台 H100 处理器）。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAXkCL3yARawkwC8rycTB61hgxFxWLFiaHQ1okcgLOgmicGWZ5dQnlSvyg/640?wx_fmt=jpeg&from=appmsg)
+- 超大规模客户面临极大风险3他们一心一意地专注于降低成本、替代产品和内部芯片研发。为此，他们（以及Marvell 、Broadcom 、Astera 、Arista和AIchip等主要设计合作伙伴）投入了大量资金和工程人才，积极削弱 NVIDIA 的核心业务。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAtkWFQOhm53X6NjQFAUSS5S3h2IEZ5B7SMQia2Q16Pib1ZiaCh0lbicPKog/640?wx_fmt=jpeg&from=appmsg)
+- 谷歌就是一个典型的例子。他们传统的工作负载（搜索、广告、翻译）使他们成为加速计算和 ML 推理的最大消费者之一。因此，他们自 2013 年以来一直在内部研发 AI 加速器 (TPU) 。虽然现在的开发需要多年的时间，但 TPU v1从启动到部署只用了15 个月——在有限的预算、人才和1978 年论文的架构下。因此，TPU 的性能令人惊讶。它们比 H100 更便宜，可用于推理，并且在大规模训练运行中具有竞争力——Gemini-Ultra（一种 GPT-4 级）前沿模型专门在TPU V4 集群上进行训练（这些集群已经有两代了！）。 
+- 大型企业也已转向。Midjourney专门在 TPU 上进行训练，而 Anthropic使用 v5e 进行推理。最近，苹果选择在 TPU V4 和 V5p 的混合架构上（而非 NVIDIA）训练其 SOTA 3B 参数本地模型。 
+- 至关重要的是，TPU + JAX 的效率如此之高，以至于它们几乎完全取代了 NVIDIA GPU，用于 Google 的内部 AI 工作负载。这包括 Deepmind（！）、Gemini 的训练 + 推理以及 YouTube 的 DLRM。员工们几乎记不清上次使用 NVIDIA 是什么时候了。几乎所有剩余的需求都来自外部 GCP 客户，但即便如此，TPU 也在积极增加，以服务于更多工作负载并进一步限制NVIDIA 的支出。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zALvrss00Gk69OjXc8RZsHbZ98gpjVwJSAqQG3bYBGFTPacQPvSbFEhA/640?wx_fmt=jpeg&from=appmsg)
+- 微软同样专注于加强内部芯片开发力度5300名员工凭借过往的芯片经验（例如Xbox）以及与AMD（最终在2025-2026年与Marvell达成合作）的密切合作，推出了第一代Maia 100加速器及其配套的Cobalt 100 CPU（基于ARM架构，用于替代Ampere）。Maia加速器令人印象深刻；其原始FLOPS性能可与H100相媲美，但受到HBM带宽的限制（这可能是由于其在LLM之前的设计和针对CNN的优化）。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAwoUav1Z15aIq9DUIqnT2hcYJ0icpiacQD0iakLVyF2DWRXyTUhxTc0t4g/640?wx_fmt=jpeg&from=appmsg)
+- 在软件方面，微软推出了Maia SDK——一款兼容 Pytorch 的编译器，依靠OpenAI 的 Triton框架来取代 CUDA6。Triton 既高效又高度抽象于底层硬件，这使其具有通用性，并且对 ML 工程师来说非常易懂。微软正在推动使用 Triton 来标准化和简化自定义内核开发。他们还推出了一种新的数据格式（MX v1.0）来标准化跨提供商的量化。这将使定制芯片和第三方芯片无缝互操作，并为开发人员提供完全的可移植性；实际上是将 NVIDIA 商品化。Maia 还处于早期阶段，但已经在生产中测试过；为 Bing Chat（现为 Copilot）和 Github Copilot 提供推理服务。未来的用例将包括第三方推理（OAI）、训练微软的GPT4 级内部模型（MAI-1）以及为 Azure 客户提供服务。 
+- 甚至 Meta 也正在涉足定制芯片领域，并提供有意义的生产工作负载。早期的 Meta 芯片经过优化，可为 Instagram 和 Reels 提供排名、广告和推荐工作负载 (DLRM)。随着第二代MTIA 芯片和支持它的定制软件堆栈的推出，这种情况发生了改变。这些 V2 芯片旨在为 Instagram 和 WhatsApp 上的 Meta AI 角色/聊天提供 AI 推理应用；它们已经部署到数据中心，并在生产中为用例提供服务。Meta 致力于扩展这些芯片的范围，特别是在合成数据生成方面。Llama 3.1 依靠它进行监督微调和提炼，以预训练较小的模型。在扎克伯格看来，巨大的推理能力是未来前沿模型训练的优先事项。虽然 Meta 仍在收购 NVIDIA ，但他们的发展方向很明确。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAgxS2tvQs64ILnrny6CRI90vHo03bohVuIq8Br9JiaVw3oiaw2sQEPvkA/640?wx_fmt=jpeg&from=appmsg)
+- 最终，超大规模厂商在开发和部署定制芯片（尤其是谷歌的芯片）方面取得的成功，令英伟达深感担忧。超大规模厂商长期以来一直致力于设计组件供应商，在日益整合的市场环境下，这一点可能至关重要。许多最具竞争力的芯片项目都是在十多年前基于不同的需求启动的——远早于人工智能需求的大规模浪潮。虽然加速器设计周期很长，但这是一个完全可以解决的问题，只需要投入、资金和规模。 
+- 在讨论芯片竞争对手时，有些人会反驳说，就单芯片性能而言，NVIDIA 即将推出的B100 会更快（其性能相当于 3 个 Trillium TPU）。这或许没错，但它也说明了一个更重要的问题：单芯片性能并不重要；NVIDIA 可以制造出全球性能最高的 GPU，但最终还是会失败。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAOsFXnE5emruL0uQN7rEnaziaddxic451NFic8Br2n43zUGs9mpnxoKIew/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zA6PTiangBib2U0Rq1NpKfGwUtMEnDUjnDpzeMjA8ou7P0H88JQ8xavLJw/640?wx_fmt=jpeg&from=appmsg)
+- 微软的数据中心设计就是一个例子。他们正在规划自己的电信光纤网络，并推出新的 ColorZ 可插拔光纤收发器 + DSP，以支持长距离（<80 公里）数据传输——通过连接数据中心有效提高峰值集群性能。为了支持巨大的数据流，微软计划开发用于交换机和收发器的封装内、并最终开发芯片上光学器件。目前配备 Maia 芯片的机架具有更多的垂直整合。他们使用定制配电、高带宽以太网协议和专用的机架内“sidekicks”来实现闭环液体冷却；在提高芯片密度的同时降低互连要求和成本。重要的是，这些服务器集成到现有的 Azure 数据中心基础设施中，允许在现有空间内进行动态功率优化、简化管理并提高计算能力；这是在受限于扩建的世界中扩展训练运行的必要条件。 
+- 谷歌对此深有体会。他们有意放弃大型芯片，转而采用大量更小、更便宜、深度互连的 ASIC。在机架层面，所有 TPU 都具有相同的配置——无需支持不同的环境。此外，它们在机架中集成的服务器主板也更少。这提高了机架密度，并进一步降低了硬件部署的复杂性。谷歌还使用 ICI 而非 NVLink，这使得他们能够通过无源铜缆以非常低的成本连接 64 个 TPU 的切片。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zATuiavfn6yibTH9l8Wrx72yhibK1xicGic6DyjkvsRJSUlulic74MaqXmiap6g/640?wx_fmt=jpeg&from=appmsg)
+- 然而，与 Nvidia 不同的是，Google 还在数据中心层面及之外进行了大量定制。TPU 设计为在 4096 个芯片的 pod 中运行，使用定制的光交换机 (Apollo)代替普通的电子分组交换机，与 NVIDIA 相比，大大降低了功耗和停机时间。这是因为在整个数据中心，TPU 使用独特的环形网络拓扑（而非 Clos ），从而改善了延迟和局部性。结合专有的云网络硬件和软件(Jupiter) ，可以在数据中心之间组织大规模的 TPU 集群。这就是 Google 数据中心提供比竞争对手低近 30% 的性能/TCO （主要归功于芯片成本、停机时间和基础设施支出的降低）的方式。 
+- 更重要的是，结合更小的批量大小、数据验证技巧和高级分区，这意味着谷歌可以在多个连接的数据中心训练像 Gemini Pro 1.5 这样的前沿模型。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAbG6zPXQTXQLvM0FF7C1wEZ43D9D8dMZ0XXrLeFl6g9aUOwvibO0K00w/640?wx_fmt=jpeg&from=appmsg)
+- 这最大限度地降低了未来训练（以及可能的搜索+合成数据）基础设施的功耗/尺寸要求。它还极大地提高了硬件模块化，延长了旧芯片/设备的使用寿命，因为它们将来可以与尖端集群一起运行，用于训练前沿模型。其他超大规模计算平台也在朝着这个方向发展；Meta 在两个数据中心训练了 Llama 3 ，微软正在为 OpenAI 连接全国各地的集群。随着实验室逐渐放弃通过分层梯度下降进行同步训练，基础设施将变得越来越分散。Meta 、OpenAI和谷歌都在积极研究如何训练单独的模型副本并将分支重新合并，从而实现真正的异步分布式训练。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAvyjr1mvbosta2lyQiaxKhX2XgUiaicNSx3U2K2Qkibia17a4F8rAmvhib00A/640?wx_fmt=jpeg&from=appmsg)
+- 这是一个巨大的优势；分布式基础设施是我们继续扩展和计算新 OOM 的唯一途径。目前，计算是推动前沿模型的最大限制；马克·扎克伯格明确表示，建设超大型数据中心是一个约束性约束。多数据中心训练运行使得使用更小、互连的数据中心成为可能。这降低了成本并提高了吞吐量，同时也为快速进行和扩展基础设施建设带来了巨大的好处。有了较小的数据中心，创建设计、获得土地权/许可、EIA 批准、供应商/GC 以及建设输电 + 电压变压器就变得容易得多。互联集群还可以帮助克服电网满负荷运转时的电力限制。几乎没有公用事业公司拥有足够的过剩产能来继续扩展；在拥有清洁能源的黄金地段更是如此（鉴于净零承诺，超大规模企业需要清洁能源）。这个问题非常严重，以至于微软重新开放了三哩岛（835MW）并预先从 Helion 购买了聚变能；AWS 购买了一座960MW 的核电站。无论如何，单个数据中心很快就会达到规模极限（例如，10GW 集群将占美国安装电力的约 1% ）。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAwtTxGQbbjnVloKMNSb3AgnW4dxMfTHp70avLsiaKibIOq7lEAMFyL1Mg/640?wx_fmt=jpeg&from=appmsg)
+- 然而，互联的校园和联网的跨区域集群可能能够摆脱单一端点，从多个公用设施和电源获取电力。有趣的是，如果您查看超大规模数据中心的地图并将其与电力区域进行交叉引用，您会发现许多附近的数据中心已经由不同的公用设施提供服务。目前，我们仅限于使用以太网（<40km）的区域内数据中心，但正在制定计划利用电信光纤并连接远至约 500km 之外的数据中心。微软已经开始深入研究，并已与Lumen等光纤网络提供商合作超过 100 亿美元。虽然这需要几年的时间来部署，但它将提供1-5Pbit 的带宽和<1秒的权重交换；足以使多区域训练成为可能。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAeyj01oqmEEbK3FmPEInT6e2dzGzLngkDbjkUkNT412lBSztyOGaOEQ/640?wx_fmt=jpeg&from=appmsg)
+- 这些区域分布式训练系统将持续扩展，并成为常态，从而实现更经济、更快速的基础设施建设，同时推动单次运行（x-xxGW）的峰值功率/计算能力。虽然分布式系统为非传统但资金雄厚的参与者创造了一些机会，但基础设施专业知识至关重要，超大规模企业必须不断扩展以训练出更优的模型。关键的长期区别在于，训练将在 x00MW-xGW 数据中心的“小型”联网园区中进行，而不是在 xxGW 级的单体数据中心中进行。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAnhsk6hCiaLf7HnPcZqmJ1Y27e8qBaXBVBZmKliaZvxJTbAzUOicVDOOsA/640?wx_fmt=jpeg&from=appmsg)
+- 不幸的是，对于 NVIDIA 来说，盲点延伸到了基础设施软件堆栈。最紧迫的问题之一是容错——在处理训练运行中的许多故障点时，容错是确保可靠性和高利用率的关键。对于小规模客户来说，这不是问题，但对于非常大的集群，NVIDIA 的网络设计和硬件选择没有提供内置保护。尽管如此，NVIDIA 仍然没有一个令人信服的专有库来处理容错训练；小规模客户依赖于开源框架。主要的超大规模者现在依赖于更强大的内部解决方案。例如，谷歌使用名为Pathways的专有软件；它在覆盖比其他解决方案更多的边缘情况和故障类型方面做得非常出色（同时能够灵活地处理同步和异步数据流）。Pathways 还非常擅长检测和修复几乎看不见的绕过 ECC 的 GPU 内存问题；NVIDIA 的诊断工具（DCGM）的可靠性要低得多。NVIDIA 还在努力提供有竞争力的分区和集群管理软件。他们的BaseCommand系统（基于Kubernetes构建）旨在跨平台并与异构系统协同工作。然而，超大规模计算平台拥有更优的专有集成解决方案，例如Borg （谷歌，也是Kubernetes的基础）和Singularity （微软），它们能够更好地处理规模化的虚拟机/容器管理、透明迁移以及GPU工作负载调度/管理。谷歌甚至还有一个名为MegaScaler的定制分片器，用于在单个园区内外的TPU Pod之间同步划分工作负载。 
+- 超大规模企业的核心优势在于其在半导体、基础设施和模型层面的垂直整合，这能够提升系统级理解、可观察性、协同优化和故障分析能力。NVIDIA 已在 Blackwell 和 GB200 服务器方面取得了一些进展，以应对由此引发的结构性问题。 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIZibRIOTIdpzz2iaQfVxA9zAYR8mj247xmcSZ62TQqg6u8Nb2qDm39LLEgpLaCrOEMEOmfpRz731HQ/640?wx_fmt=jpeg&from=appmsg)
+- 在硬件层面，他们安装了机架宽的铜线连接背板，并采用液体冷却技术来提高密度、能效和总体拥有成本 (TCO)。他们还推出了一款名为Spectrum-X 的全新基于以太网的数据中心级网络解决方案（博通的绝对成功和相对成功都值得密切关注）。在软件方面，他们正在积极更新其 DCGM 软件，并推出一款专用的可靠性、可用性和可维护性 (RAS)引擎。这旨在通过使用传感器级芯片数据预先向操作员发出故障警报，从而帮助缓解持续存在的 NIC/Infiniband 故障。 
+- *   百度——其芯片部门（“昆仑”）上一次生产昆仑二号是在 2021 年。它不仅用于数据中心，还用于自动驾驶汽车。 
+- 6 讨论 NVIDIA 时，CUDA 经常被提及为近乎神话般的护城河。实际上，其重要性因客户而异。对于在定制芯片和大规模工作负载上投入数十亿美元的超大规模计算企业来说，这并不是一个真正的障碍。他们拥有深厚的工程人才队伍，并且在创建能够更好地满足其需求的内部工具方面有着悠久的历史。我们已经看到超大规模计算企业创建并转向这些替代方案。到目前为止，Google JAX是最有效的（取代了所有内部 NVIDIA/CUDA 的使用）。然而，这种成功应该让 NVIDIA 看涨者感到担忧；尤其是考虑到亚马逊 Neuron、微软 Maia、华为 CANN 和 Facebook 的 MTIA 堆栈的积极开发。此外，三大研究实验室中的两个（Anthropic和Deepmind ）已经在其核心操作中绕过了 NVIDIA GPU 并进而绕过了 CUDA；OpenAI 也在尝试转向 Triton。超大规模计算企业的内部工作负载已经从 CUDA 过渡。另一方面是初创公司和需求的“长尾”。其中一些是专有的，但很多都通过主要的云平台进行。在这里 CUDA 可能有用，但如果相信整合的故事，主要的训练工作负载将发生在超大规模数据中心。因此，外部云需求应该主要是推理 / 微调，不需要开发人员离开 Torch。即使在今天，大多数外部基础设施团队都很小，只是在 Torch 中工作。超大规模数据中心意识到了这一点，尤其是微软一直在使用 Triton + Pytorch 2.0 来创建一个底层硬件（ASIC、GPU）可互换的框架。这对云计算有很大优势，可以取代 CUDA，同时让开发人员留在 Torch。它还将使开发人员受益，因为它使设计对某些 GPU 的特定内存架构不那么敏感。 

@@ -1,0 +1,117 @@
+{
+  "status": "ok",
+  "doc_id": "5b7a05ef25d0",
+  "content_hash": "5b7a05ef25d0ccafd4e2100ff2084dae33aa2a8b7a97195a1145f4a3d709d5fa",
+  "source_folder": "documents/研报/全球市场观点 - 交易 2025，布局 2026-Global Market Views_ Trading 2025, Thinking 2026",
+  "source_files": {
+    "md": "documents/研报/全球市场观点 - 交易 2025，布局 2026-Global Market Views_ Trading 2025, Thinking 2026/全球市场观点 - 交易 2025，布局 2026-Global Market Views_ Trading 2025, Thinking 2026.md",
+    "content_list": "documents/研报/全球市场观点 - 交易 2025，布局 2026-Global Market Views_ Trading 2025, Thinking 2026/全球市场观点 - 交易 2025，布局 2026-Global Market Views_ Trading 2025, Thinking 2026+内容列表.json",
+    "layout": "documents/研报/全球市场观点 - 交易 2025，布局 2026-Global Market Views_ Trading 2025, Thinking 2026/全球市场观点 - 交易 2025，布局 2026-Global Market Views_ Trading 2025, Thinking 2026+布局.json",
+    "model": "documents/研报/全球市场观点 - 交易 2025，布局 2026-Global Market Views_ Trading 2025, Thinking 2026/a0342f09-2456-4b59-9dc9-8167a9bfccb2_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Global Market Views: Trading 2025, Thinking 2026",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "18 November 2025",
+  "publish_date_iso": "2025-11-18T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1763424000,
+  "ingest_time": 1771156043,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 14,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 59,
+      "header": 43,
+      "footer": 14,
+      "image": 10,
+      "page_number": 13
+    },
+    "table_count": 0,
+    "image_count": 10,
+    "text_count": 59,
+    "list_count": 0
+  },
+  "tickers": [
+    "FDS",
+    "GS",
+    "TRI"
+  ],
+  "primary_ticker": "GS",
+  "causal_signals": [
+    "cost",
+    "yield",
+    "performance",
+    "better"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "COP",
+      "MSCI"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

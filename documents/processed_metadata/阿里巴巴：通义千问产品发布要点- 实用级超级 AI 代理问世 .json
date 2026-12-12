@@ -1,0 +1,207 @@
+{
+    "company_focus": "Alibaba Group Holding",
+    "entities": [
+        {
+            "name": "Alibaba Group Holding",
+            "type": "Company"
+        },
+        {
+            "name": "Qwen Task Assistant 1.0",
+            "type": "Product"
+        },
+        {
+            "name": "Citi Research",
+            "type": "Company"
+        },
+        {
+            "name": "Alicia Yap",
+            "type": "Person"
+        },
+        {
+            "name": "Qwen",
+            "type": "Product"
+        },
+        {
+            "name": "MAU",
+            "type": "Metric"
+        },
+        {
+            "name": "Target Price",
+            "type": "Metric"
+        },
+        {
+            "name": "Routine Tasks",
+            "type": "Macro"
+        },
+        {
+            "name": "Ecommerce Group",
+            "type": "Sector"
+        },
+        {
+            "name": "Cloud Intelligence Group",
+            "type": "Sector"
+        },
+        {
+            "name": "AIDC Group",
+            "type": "Sector"
+        },
+        {
+            "name": "Digital Tasks",
+            "type": "Metric"
+        },
+        {
+            "name": "Alipay",
+            "type": "Product"
+        },
+        {
+            "name": "Taobao",
+            "type": "Product"
+        },
+        {
+            "name": "Fliggy",
+            "type": "Product"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Alibaba Group Holding",
+            "target": "Qwen Task Assistant 1.0",
+            "type": "PRODUCT_RELEASE",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Universal AI Agent",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Alibaba Group Holding announced the release of Qwen Task Assistant 1.0 as a universal agent.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Qwen Task Assistant 1.0",
+            "target": "Digital Tasks",
+            "type": "CAPABILITY_SCOPE",
+            "properties": {
+                "year": "2026-Q1",
+                "value": ">400",
+                "numeric_value": 400.0,
+                "unit": "count",
+                "logic": "Task Assistant 1.0 is a general agent capable of executing >400 core digital tasks.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Qwen",
+            "target": "MAU",
+            "type": "METRIC_VALUE",
+            "properties": {
+                "year": "2026",
+                "value": ">100mn",
+                "numeric_value": 100000000.0,
+                "unit": "count",
+                "logic": "Qwen has achieved >100mn MAUs within two months of launch.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Citi Research",
+            "target": "Alibaba Group Holding",
+            "type": "INVESTMENT_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": 1.0,
+                "unit": "rating_rank",
+                "logic": "Citi Research maintains a Buy rating for Alibaba Group Holding.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Citi Research",
+            "target": "Alibaba Group Holding",
+            "type": "TARGET_PRICE",
+            "properties": {
+                "year": "2026",
+                "value": "US$197.00",
+                "numeric_value": 197.0,
+                "unit": "USD",
+                "logic": "Citi Research target price for Alibaba Group Holding N-shares is US$197.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI",
+            "target": "Routine Tasks",
+            "type": "AUTOMATION_FORECAST",
+            "properties": {
+                "year": "2028-E",
+                "value": "60-70%",
+                "numeric_value": 0.65,
+                "unit": "percentage",
+                "logic": "Within the next two years, AI should be able to directly perform 60-70% of routine tasks.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Alibaba Group Holding",
+            "target": "Qwen",
+            "type": "PROMOTIONAL_INVESTMENT",
+            "properties": {
+                "year": "2026-CY",
+                "value": "Higher promotional budget",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Alibaba Group Holding to allocate higher promotional budget to boost user adoption of Qwen in CY2026.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Qwen",
+            "target": "Alipay",
+            "type": "ECOSYSTEM_INTEGRATION",
+            "properties": {
+                "year": "2026",
+                "value": "Full integration",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "The Qwen app will be fully integrated with Alibaba's ecosystem, interacting with Alipay for government services.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Qwen",
+            "target": "Fliggy",
+            "type": "ECOSYSTEM_INTEGRATION",
+            "properties": {
+                "year": "2026",
+                "value": "Travel planning and booking",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Qwen integrates with Fliggy for itinerary planning and transaction execution.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Alibaba Group Holding",
+            "target": "Cloud Intelligence Group",
+            "type": "SOTP_VALUATION",
+            "properties": {
+                "year": "FY2027E",
+                "value": "6.5x P/S",
+                "numeric_value": 6.5,
+                "unit": "multiplier",
+                "logic": "Valuation based on 6.5x P/S on FY2027E Cloud Intelligence Group revenue.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        }
+    ]
+}

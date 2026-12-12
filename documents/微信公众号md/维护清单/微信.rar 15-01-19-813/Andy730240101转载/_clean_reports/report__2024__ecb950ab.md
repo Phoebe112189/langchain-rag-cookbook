@@ -1,0 +1,163 @@
+# 删除报告：2024年主存储平台魔力象限和厂商动态.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101转载/2024年主存储平台魔力象限和厂商动态.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101转载/_clean_reports/report__2024__ecb950ab.md
+
+## 统计
+- 原始行数: 426
+- 正则后行数: 404
+- 最终行数: 404
+- 正则删除行数(估算): 72
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 72
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibXKPVemicggfWEQfXfuysVeOpUia3O3ibPGnYvgzQ9miaSbe8menQcia5ojwXQFbC5jz7PajJ06Hwrejg/0?wx_fmt=jpeg)
+- 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibXKPVemicggfWEQfXfuysVekzjwicCicVQ0fgzcIP4QBgNwZKZE5L901DNmo0f1ycBUCicibiaoDM8XXQw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibXKPVemicggfWEQfXfuysVe50oMj0PFVOcKo8Bzb0oZ7Qa6KujGgib2n0nHQAcmicuR0T3WutldRIWw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibXKPVemicggfWEQfXfuysVeKMJ9jYG5wgY0TDJmzIBjKVVDOm8OrfVFlcUkQibxXU8FBzbUKEQMUicw/640?wx_fmt=png&from=appmsg)
+- 该市场的定义特征拥抱了基于消费的按需付费模型的核心要素，并将其扩展为混合多基础设施域的平台，专注于存储基础设施和数据服务。  
+- **优势**  
+- *   在其未来保障计划的支持下，Dell Technologies为PowerMax和PowerStore产品提供领先的5:1数据压缩服务水平协议（SLA）保证。  
+- *   该厂商通过将PowerMax和PowerStore产品与PowerProtect Data Domain整合，简化了平台的备份和恢复，为客户提供简化的平台部署和多域数据服务能力。  
+- **警示**  
+- *   Dell Technologies未提供在中端、高端和公有云之间通用的单一存储操作系统，这增加了数据管理和平台的复杂性，并限制了应对工作负载变化的灵活性。  
+- *   与其他被评估厂商相比，Dell Technologies缺乏IT运营模型平台的SLA保证，而其他厂商提供针对勒索病毒检测、功耗和能效的SLA。  
+- **优势**  
+- *   该厂商通过其“Hitachi Modern Storage Assurance”计划提供可持续性SLA保证，支持客户在安装后五年内升级到下一代Hitachi解决方案，以支持30%至40%的碳排放减少目标。  
+- *   Hitachi Vantara通过简化客户入驻管理订阅业务，增强了其EverFlex基于消费的服务组合。  
+- **警示**  
+- *   Hitachi Vantara在提供强大的勒索病毒检测SLA保证方面落后于主存储平台竞争对手。  
+- *   该厂商未提供分离计算和存储资源的本地SDS系统，这限制了计算和容量资源的独立、经济的扩展能力。  
+- **优势**  
+- *   HPE的四节点32核CPU Alletra MP SDS解耦架构使客户能够独立、经济地扩展平台的容量和性能，保证100%的数据可用性。  
+- *   基于HPE Alletra Storage MP的HPE GreenLake块存储客户可以在本地和AWS上运行相同的存储软件，享受存储标准化带来的数据管理简化和混合平台服务优势。  
+- **警示**  
+- *   该厂商在提供可持续性和网络勒索病毒SLA保证方面落后于竞争对手。  
+- *   HPE产品的闪存SSD支持仅扩展至30.6TB NVMe SSD，缺乏支持平台需求的卸载引擎功能，而竞争对手提供的60TB和75TB SSD在功耗、空间和散热效率及数据辅助能力方面表现更佳。  
+- **华为**  
+- **优势**  
+- **警示**  
+- *   华为在北美市场受到限制，因此未能为AWS、Azure和Google Cloud Platform提供SDS多云扩展混合平台解决方案。  
+- *   该厂商的客户集中度及其在两个主要垂直行业以外的有限业务曝光，可能在行业或地方经济衰退时对持续运营、支持和产品可用性构成潜在风险。  
+- **IBM**  
+- **优势**  
+- *   IBM Storage Assurance消费计划提供统一的订阅定价，涵盖生命周期管理技术升级以及性能保证。  
+- *   IBM的Flash Grid工作负载移动、分区和无中断迁移解决方案保证在平台需求上实现高效的资产管理和持续的工作负载优化。  
+- **警示**  
+- *   IBM未提供容量优化的QLC阵列，无法与混合HDD阵列竞争。  
+- *   该厂商的块存储产品不支持文件服务。  
+- **优势**  
+- *   IEIT SYSTEMS独特的机箱和四控制器框架设计具有自主负载均衡功能，在竞争对手中独树一帜，支持客户以高度韧性和性能保证的方式线性扩展至48个控制器。  
+- *   该厂商的在线I/O反勒索服务能够识别感染对象，并通过快照自动回滚，以最小化勒索病毒的影响。  
+- **警示**  
+- *   IEIT SYSTEMS在中国市场以外相对不知名，大部分客户均在该市场内，全球存储企业客户可能难以在选择该厂商与知名全球品牌之间做出合理判断。  
+- *   IEIT SYSTEMS在提供用于主要全球公有云的多域平台战略方面落后于竞争对手，限制了其作为扩展混合数据中心部署的可行选项的考虑。  
+- **Infinidat**  
+- **优势**  
+- *   Infinidat在服务提供商和超高端全球企业市场上是一家成熟的存储品牌，其多十PB的容量通常支持多个应用程序在单一系统上的整合。同时以其高质量的服务和支持而闻名。  
+- *   Infinidat SSA Express解决方案为客户提供额外能力，能够将多个较小的点产品闪存阵列需求整合为一个具成本效益的InfiniBox混合阵列，具备全闪存SSA能力。  
+- **警示**  
+- *   Infinidat缺乏中端产品，使得客户难以将其作为单一供应商来满足存储平台环境的需求。  
+- *   Infinidat的InfuzeOS基于本地三节点主动-主动-主动控制器架构，使得SDS InfuzeOS Cloud Edition版本在AWS和Azure公有云中只能使用单节点架构。  
+- **NetApp**  
+- **优势**  
+- *   NetApp提供勒索病毒恢复保证，以恢复其文件/统一（AFF）和块（ASA）产品的不可变备份快照。购买系统时需激活NetApp勒索病毒恢复保证服务以启用该保证。  
+- *   NetApp通过与Equinix Metal服务的合作扩展其Keystone战略，从而简化IT运营数据中心活动。该服务将空间、功率、冷却和全栈基础设施元素捆绑在一起，并提供性能保证。  
+- **警示**  
+- *   尽管提供了勒索病毒恢复保证，NetApp在块存储平台应用方面并未提供具有竞争力的勒索病毒检测SLA保证。  
+- *   NetApp对其ASA和AFF系列产品的闪存SSD支持仅限于30.6TB，相较于竞争对手提供的60TB和75TB，其功率、空间和冷却效率更佳。  
+- **Pure Storage**  
+- **优势**  
+- *   通过Pure1，Pure Storage以主动的SLA方式管理其STaaS Evergreen//One订阅，为客户提供有意义的平台保证，从而带来有利的IT运营收益。  
+- *   Pure Fusion的控制平面嵌入在其Purity操作系统中，消除了对外部云通信和AIOps的依赖，简化了车队管理和主动支持。  
+- **警示**  
+- *   Pure Storage在美国以外的客户多样化方面落后于竞争对手，使客户难以在这些地区选择其而非更成熟的供应商。  
+- *   基于资本支出的Evergreen//Forever计划显著增加了存储阵列资产平台和支持成本，以实现现代生命周期管理目标。  
+- **Zadara**  
+- **优势**  
+- *   Zadara的商业模式为客户提供全球范围内的高技能托管服务提供商渠道，能够有效管理和支持平台消费服务。  
+- *   Zadara的解决方案利用成本效益高的对象存储和解耦的键值架构进行存储容量分层。  
+- **警示**  
+- *   Zadara在本地提供的有利IT运营模型平台SLA数量有限，如勒索病毒保护和恢复等。  
+- *   与更大、更具知名度的竞争对手相比，Zadara是一家相对较小的厂商，使得客户难以在选择上偏向其而非更大的知名品牌。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibXKPVemicggfWEQfXfuysVeOpUia3O3ibPGnYvgzQ9miaSbe8menQcia5ojwXQFbC5jz7PajJ06Hwrejg/0?wx_fmt=jpeg)
+- 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibXKPVemicggfWEQfXfuysVekzjwicCicVQ0fgzcIP4QBgNwZKZE5L901DNmo0f1ycBUCicibiaoDM8XXQw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibXKPVemicggfWEQfXfuysVe50oMj0PFVOcKo8Bzb0oZ7Qa6KujGgib2n0nHQAcmicuR0T3WutldRIWw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibXKPVemicggfWEQfXfuysVeKMJ9jYG5wgY0TDJmzIBjKVVDOm8OrfVFlcUkQibxXU8FBzbUKEQMUicw/640?wx_fmt=png&from=appmsg)
+- 该市场的定义特征拥抱了基于消费的按需付费模型的核心要素，并将其扩展为混合多基础设施域的平台，专注于存储基础设施和数据服务。  
+- **优势**  
+- *   在其未来保障计划的支持下，Dell Technologies为PowerMax和PowerStore产品提供领先的5:1数据压缩服务水平协议（SLA）保证。  
+- *   该厂商通过将PowerMax和PowerStore产品与PowerProtect Data Domain整合，简化了平台的备份和恢复，为客户提供简化的平台部署和多域数据服务能力。  
+- **警示**  
+- *   Dell Technologies未提供在中端、高端和公有云之间通用的单一存储操作系统，这增加了数据管理和平台的复杂性，并限制了应对工作负载变化的灵活性。  
+- *   与其他被评估厂商相比，Dell Technologies缺乏IT运营模型平台的SLA保证，而其他厂商提供针对勒索病毒检测、功耗和能效的SLA。  
+- **优势**  
+- *   该厂商通过其“Hitachi Modern Storage Assurance”计划提供可持续性SLA保证，支持客户在安装后五年内升级到下一代Hitachi解决方案，以支持30%至40%的碳排放减少目标。  
+- *   Hitachi Vantara通过简化客户入驻管理订阅业务，增强了其EverFlex基于消费的服务组合。  
+- **警示**  
+- *   Hitachi Vantara在提供强大的勒索病毒检测SLA保证方面落后于主存储平台竞争对手。  
+- *   该厂商未提供分离计算和存储资源的本地SDS系统，这限制了计算和容量资源的独立、经济的扩展能力。  
+- **优势**  
+- *   HPE的四节点32核CPU Alletra MP SDS解耦架构使客户能够独立、经济地扩展平台的容量和性能，保证100%的数据可用性。  
+- *   基于HPE Alletra Storage MP的HPE GreenLake块存储客户可以在本地和AWS上运行相同的存储软件，享受存储标准化带来的数据管理简化和混合平台服务优势。  
+- **警示**  
+- *   该厂商在提供可持续性和网络勒索病毒SLA保证方面落后于竞争对手。  
+- *   HPE产品的闪存SSD支持仅扩展至30.6TB NVMe SSD，缺乏支持平台需求的卸载引擎功能，而竞争对手提供的60TB和75TB SSD在功耗、空间和散热效率及数据辅助能力方面表现更佳。  
+- **华为**  
+- **优势**  
+- **警示**  
+- *   华为在北美市场受到限制，因此未能为AWS、Azure和Google Cloud Platform提供SDS多云扩展混合平台解决方案。  
+- *   该厂商的客户集中度及其在两个主要垂直行业以外的有限业务曝光，可能在行业或地方经济衰退时对持续运营、支持和产品可用性构成潜在风险。  
+- **IBM**  
+- **优势**  
+- *   IBM Storage Assurance消费计划提供统一的订阅定价，涵盖生命周期管理技术升级以及性能保证。  
+- *   IBM的Flash Grid工作负载移动、分区和无中断迁移解决方案保证在平台需求上实现高效的资产管理和持续的工作负载优化。  
+- **警示**  
+- *   IBM未提供容量优化的QLC阵列，无法与混合HDD阵列竞争。  
+- *   该厂商的块存储产品不支持文件服务。  
+- **优势**  
+- *   IEIT SYSTEMS独特的机箱和四控制器框架设计具有自主负载均衡功能，在竞争对手中独树一帜，支持客户以高度韧性和性能保证的方式线性扩展至48个控制器。  
+- *   该厂商的在线I/O反勒索服务能够识别感染对象，并通过快照自动回滚，以最小化勒索病毒的影响。  
+- **警示**  
+- *   IEIT SYSTEMS在中国市场以外相对不知名，大部分客户均在该市场内，全球存储企业客户可能难以在选择该厂商与知名全球品牌之间做出合理判断。  
+- *   IEIT SYSTEMS在提供用于主要全球公有云的多域平台战略方面落后于竞争对手，限制了其作为扩展混合数据中心部署的可行选项的考虑。  
+- **Infinidat**  
+- **优势**  
+- *   Infinidat在服务提供商和超高端全球企业市场上是一家成熟的存储品牌，其多十PB的容量通常支持多个应用程序在单一系统上的整合。同时以其高质量的服务和支持而闻名。  
+- *   Infinidat SSA Express解决方案为客户提供额外能力，能够将多个较小的点产品闪存阵列需求整合为一个具成本效益的InfiniBox混合阵列，具备全闪存SSA能力。  
+- **警示**  
+- *   Infinidat缺乏中端产品，使得客户难以将其作为单一供应商来满足存储平台环境的需求。  
+- *   Infinidat的InfuzeOS基于本地三节点主动-主动-主动控制器架构，使得SDS InfuzeOS Cloud Edition版本在AWS和Azure公有云中只能使用单节点架构。  
+- **NetApp**  
+- **优势**  
+- *   NetApp提供勒索病毒恢复保证，以恢复其文件/统一（AFF）和块（ASA）产品的不可变备份快照。购买系统时需激活NetApp勒索病毒恢复保证服务以启用该保证。  
+- *   NetApp通过与Equinix Metal服务的合作扩展其Keystone战略，从而简化IT运营数据中心活动。该服务将空间、功率、冷却和全栈基础设施元素捆绑在一起，并提供性能保证。  
+- **警示**  
+- *   尽管提供了勒索病毒恢复保证，NetApp在块存储平台应用方面并未提供具有竞争力的勒索病毒检测SLA保证。  
+- *   NetApp对其ASA和AFF系列产品的闪存SSD支持仅限于30.6TB，相较于竞争对手提供的60TB和75TB，其功率、空间和冷却效率更佳。  
+- **Pure Storage**  
+- **优势**  
+- *   通过Pure1，Pure Storage以主动的SLA方式管理其STaaS Evergreen//One订阅，为客户提供有意义的平台保证，从而带来有利的IT运营收益。  
+- *   Pure Fusion的控制平面嵌入在其Purity操作系统中，消除了对外部云通信和AIOps的依赖，简化了车队管理和主动支持。  
+- **警示**  
+- *   Pure Storage在美国以外的客户多样化方面落后于竞争对手，使客户难以在这些地区选择其而非更成熟的供应商。  
+- *   基于资本支出的Evergreen//Forever计划显著增加了存储阵列资产平台和支持成本，以实现现代生命周期管理目标。  
+- **Zadara**  
+- **优势**  
+- *   Zadara的商业模式为客户提供全球范围内的高技能托管服务提供商渠道，能够有效管理和支持平台消费服务。  
+- *   Zadara的解决方案利用成本效益高的对象存储和解耦的键值架构进行存储容量分层。  
+- **警示**  
+- *   Zadara在本地提供的有利IT运营模型平台SLA数量有限，如勒索病毒保护和恢复等。  
+- *   与更大、更具知名度的竞争对手相比，Zadara是一家相对较小的厂商，使得客户难以在选择上偏向其而非更大的知名品牌。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)

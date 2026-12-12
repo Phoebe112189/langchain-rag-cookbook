@@ -1,0 +1,127 @@
+# 删除报告：DeepSeek入门宝典_技术解析篇.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/DeepSeek入门宝典_技术解析篇.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__DeepSeek__e7386588.md
+
+## 统计
+- 原始行数: 130
+- 正则后行数: 12
+- 最终行数: 12
+- 正则删除行数(估算): 54
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 54
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDNDbRXc4BU8bHCdgCt2J7hgNMkCFJciapxF2VnGibjHUvSppeByjtbiaOxPfPYibRNue5ZmYQgFKroIg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjCPQRkTD19AWkxIAQgd8DEleOOrOumWicerFVs3dia6fBUhRjhZicVq4ScDJOXTCYydXH9Lmrliacwg/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 下载链接：
+- 《DeepSeek入门宝典（技术全集）》
+- 1、DeepSeek入门宝典：技术解析篇
+- 2、DeepSeek入门宝典：开发实战篇
+- 3、DeepSeek入门宝典：行业应用篇
+- 4、DeepSeek入门宝典：个人应用篇
+- **《清华大学：DeepSeek六部曲合集》**
+- 1、清华大学第一弹：DeepSeek从入门到精通 
+- 2、清华大学第二弹：DeepSeek赋能职场 
+- 3、清华大学第三弹：普通人如何抓住DeepSeek红利 
+- 4、清华大学第四弹：DeepSeek + Deep Research应用
+- 5、清华大学第五弹：DeepSeek +DeepResearch 让科研像聊天一样简单
+- 6、清华大学第六弹：DeepSeek与AI幻觉
+-  》
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaic1A19iaUArHJnJm2P3EbaSiajyEC1vxEchvJ6ts8N4RPMpqzTEwJpFATg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicMEr5rVxxic4UXADuMJd3pxCzXjdATQ0lcv2xt8B5dKib3KibnWVJiac4MQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicdzb6Np9Rs7wuTgMMqDfibqbSZJVMDl8KZaM6MRtSPiaFHHCCQg1mVnQQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaichrZSj1osrxjt3DnN2ibCQPrxEntCKQnm9CnB38lbJKicNmky1P4ibgrpw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicOiahaiaekiaSCQeKOFCvJticqibxomLyV3xkcial3mR04anC4YjakWlsrSvA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicbzk2VMrN8YtcaOu3ca2oFpzsXxHMfP2h699RJjG3Rvy7azTGxq4ibHw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicdyicbtHNibiaAx5chVib3jqiaOichrkqLiaXanHpSBHDgtErdv9YYPA1LbVzw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicJe9R00H2be8Y0PvbdkwfOKFCYyqSPJ4PpZCmHE2p6djYznoScf9LnQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaic3aIe5pCHSU2RAByju4gajBtJFCRaM3T463XqiaeHpxOc5AE4P2RQZ1w/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaiceJ3BjjibMehcUg0HbCibQKoz3wCk9CIFwZXgPXvtY0OMD33W2Sl1FRbQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicyKBLxv7W1gS15eicLCU2CUVAzHAgSkicXRnR00ciay5ibjRdKbxUcQZDgA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicOtQ2R02uq2GoPzuVBew7xuOmj6icIM7NCDyfDulVxy8D3RzvDc13JMQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaiclZYUr1Nx8n9Y7VVibRtQ4TZS0ORSwYSd0MUj6d2KTtVLoayJbRV90icg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicndB3uWa8EjHfsqpN3UzCx9TG0E1mMvmRSIUrl5VhszEHYg5icxQTmtw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicSUl6CyqLEThp7EPAxD2qnoFU5j59TbUm0be3ofUZyCVLcCWPd3J8IA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- DeepSeek R1具有高性能、开源、低成本的特点，推理表现可媲美OpenAI o1正式版，开发成本仅为其2%左右，且开源并公开训练技术。R1基于V3基座模型开发，有Distill、R1-Zero等三种变体，训练技术路径涵盖多种奖励的强化学习、冷启动数据、监督微调及蒸馏等。通过这些技术，R1取得了多项关键技术贡献，验证了“纯RL”技术路线的可行性，推理时出现“啊哈时刻”，且蒸馏小模型性能超越OpenAI o1-mini 。
+- 与OpenAI o1相比，DeepSeek R1架构基于已有模型，训练方式仅通过强化学习激励，且开源免费使用，而OpenAI o1采用监督微调和强化学习结合的方式，并且闭源 。不过，R1在通用能力、提示工程、语言混合处理和软件工程任务等方面仍有提升空间，未来也将朝着这些方向进化。
+- **相关文章：**
+- *   [SSD闪存技术基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650752851&idx=1&sn=2c74c4fe210f17d6e43b93e727da7221&scene=21#wechat_redirect)  
+- *   [存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751595&idx=1&sn=74af7f297c71ebca43244f1d9121fa40&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751588&idx=1&sn=e1339235d6340498f2de6ee1110232f3&scene=21#wechat_redirect)
+- *   [深入浅出磁盘RAID关键技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754788&idx=1&sn=781ae8da864d2d5207f491b4f5ee201e&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+- 修改于
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDNDbRXc4BU8bHCdgCt2J7hgNMkCFJciapxF2VnGibjHUvSppeByjtbiaOxPfPYibRNue5ZmYQgFKroIg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZAjCPQRkTD19AWkxIAQgd8DEleOOrOumWicerFVs3dia6fBUhRjhZicVq4ScDJOXTCYydXH9Lmrliacwg/640?wx_fmt=png)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 下载链接：
+- 《DeepSeek入门宝典（技术全集）》
+- 1、DeepSeek入门宝典：技术解析篇
+- 2、DeepSeek入门宝典：开发实战篇
+- 3、DeepSeek入门宝典：行业应用篇
+- 4、DeepSeek入门宝典：个人应用篇
+- **《清华大学：DeepSeek六部曲合集》**
+- 1、清华大学第一弹：DeepSeek从入门到精通 
+- 2、清华大学第二弹：DeepSeek赋能职场 
+- 3、清华大学第三弹：普通人如何抓住DeepSeek红利 
+- 4、清华大学第四弹：DeepSeek + Deep Research应用
+- 5、清华大学第五弹：DeepSeek +DeepResearch 让科研像聊天一样简单
+- 6、清华大学第六弹：DeepSeek与AI幻觉
+-  》
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaic1A19iaUArHJnJm2P3EbaSiajyEC1vxEchvJ6ts8N4RPMpqzTEwJpFATg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicMEr5rVxxic4UXADuMJd3pxCzXjdATQ0lcv2xt8B5dKib3KibnWVJiac4MQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicdzb6Np9Rs7wuTgMMqDfibqbSZJVMDl8KZaM6MRtSPiaFHHCCQg1mVnQQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaichrZSj1osrxjt3DnN2ibCQPrxEntCKQnm9CnB38lbJKicNmky1P4ibgrpw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicOiahaiaekiaSCQeKOFCvJticqibxomLyV3xkcial3mR04anC4YjakWlsrSvA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicbzk2VMrN8YtcaOu3ca2oFpzsXxHMfP2h699RJjG3Rvy7azTGxq4ibHw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicdyicbtHNibiaAx5chVib3jqiaOichrkqLiaXanHpSBHDgtErdv9YYPA1LbVzw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicJe9R00H2be8Y0PvbdkwfOKFCYyqSPJ4PpZCmHE2p6djYznoScf9LnQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaic3aIe5pCHSU2RAByju4gajBtJFCRaM3T463XqiaeHpxOc5AE4P2RQZ1w/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaiceJ3BjjibMehcUg0HbCibQKoz3wCk9CIFwZXgPXvtY0OMD33W2Sl1FRbQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicyKBLxv7W1gS15eicLCU2CUVAzHAgSkicXRnR00ciay5ibjRdKbxUcQZDgA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicOtQ2R02uq2GoPzuVBew7xuOmj6icIM7NCDyfDulVxy8D3RzvDc13JMQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaiclZYUr1Nx8n9Y7VVibRtQ4TZS0ORSwYSd0MUj6d2KTtVLoayJbRV90icg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicndB3uWa8EjHfsqpN3UzCx9TG0E1mMvmRSIUrl5VhszEHYg5icxQTmtw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoST4DzBiapKcwkg7CU2eTyaicSUl6CyqLEThp7EPAxD2qnoFU5j59TbUm0be3ofUZyCVLcCWPd3J8IA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- DeepSeek R1具有高性能、开源、低成本的特点，推理表现可媲美OpenAI o1正式版，开发成本仅为其2%左右，且开源并公开训练技术。R1基于V3基座模型开发，有Distill、R1-Zero等三种变体，训练技术路径涵盖多种奖励的强化学习、冷启动数据、监督微调及蒸馏等。通过这些技术，R1取得了多项关键技术贡献，验证了“纯RL”技术路线的可行性，推理时出现“啊哈时刻”，且蒸馏小模型性能超越OpenAI o1-mini 。
+- 与OpenAI o1相比，DeepSeek R1架构基于已有模型，训练方式仅通过强化学习激励，且开源免费使用，而OpenAI o1采用监督微调和强化学习结合的方式，并且闭源 。不过，R1在通用能力、提示工程、语言混合处理和软件工程任务等方面仍有提升空间，未来也将朝着这些方向进化。
+- **相关文章：**
+- *   [SSD闪存技术基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650752851&idx=1&sn=2c74c4fe210f17d6e43b93e727da7221&scene=21#wechat_redirect)  
+- *   [存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751595&idx=1&sn=74af7f297c71ebca43244f1d9121fa40&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751588&idx=1&sn=e1339235d6340498f2de6ee1110232f3&scene=21#wechat_redirect)
+- *   [深入浅出磁盘RAID关键技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754788&idx=1&sn=781ae8da864d2d5207f491b4f5ee201e&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+- 修改于

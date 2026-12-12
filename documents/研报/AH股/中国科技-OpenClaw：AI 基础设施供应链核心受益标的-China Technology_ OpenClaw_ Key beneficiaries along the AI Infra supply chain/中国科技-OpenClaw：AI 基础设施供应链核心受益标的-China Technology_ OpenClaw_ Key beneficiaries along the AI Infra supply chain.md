@@ -1,0 +1,58 @@
+# China Technology: OpenClaw: Key beneficiaries along the AI Infra supply chain
+
+OpenClaw, an open-source AI agent, has attracted increasing attention recently. It is a personal-agent tool that can perform actual tasks, rather than simply generating Q&A content. With access and permissions on users' PCs or servers, the AI agent can reply emails, scrape data from the web, run shell commands and order deliveries. Chinese AI platforms have moved swiftly to offer OpenClaw services via their cloud infrastructures. For instance, Tencent recently introduced QClaw, which can be locally installed on a Mac or Windows PC, and has drawn considerable interest in its integration capabilities with personal WeChat accounts. Additionally, companies such as Bytedance, Alibaba, Baidu, Kimi, and Minimax have also introduced their own OpenClaw offerings.
+
+The rapid adoption of OpenClaw showcases the strong potential of AI applications, which can scale-up rapidly with killer features that practically address user needs. We reiterate our positive outlook on the AI infrastructure supply chain, and expect inherencing demand will bring exponential growth to semiconductor and hardware demand, once it ramps up. We identify the key beneficiary of AI infrastructure amid the growing popularity of solutions such as OpenClaw (Exhibit 2).
+
+Exhibit 1: OpenClaw vs. Mainstream Gen-AI products
+
+Among the AI infrastructure supply chain in China, we are Buy rated on:
+
+
+Domestic GPU and ASIC: Cambricon, MetaX, Biren
+Server and Switch ODM: Inspur, Ruijie
+Optical module: Innolight, Eoptolink, TFC Optical
+PCB/CCL: Victory Giant, Shennan, Shengyi Tech, WUS
+Cooling components: Envicool
+AI data center: GDS, VNET Group
+LLM and Cloud Service Providers: Alibaba, Tencent, Sensetime, Kingsoft Cloud
+
+Exhibit 2: Key beneficiaries under OpenClaw trend
+
+<table><tr><td>Company name</td><td>Ticket</td><td>Rating</td><td>Covering Analyst</td><td>Market cap (US$ m)</td><td>Share price movement YTD</td><td>Close price (LCY)</td><td>Related products</td></tr><tr><td colspan="8">Local AI server/ Switch</td></tr><tr><td>ZTE</td><td>0763.HK/ 000063.SZ</td><td>Neutral</td><td>Allen Chang</td><td>23,935</td><td>-7%</td><td>25.18</td><td>Server, Switch</td></tr><tr><td>Sugon</td><td>603019.SS</td><td>Not Covered</td><td>/</td><td>18,682</td><td>3%</td><td>88.19</td><td>Server</td></tr><tr><td>Inspur</td><td>000977.SZ</td><td>Buy</td><td>Allen Chang</td><td>13,180</td><td>-7%</td><td>61.99</td><td>Server</td></tr><tr><td>UNIS</td><td>000938.SZ</td><td>Neutral</td><td>Verena Jeng</td><td>10,320</td><td>1%</td><td>24.92</td><td>Server, Switch</td></tr><tr><td>Ruijie</td><td>301165.SZ</td><td>Buy</td><td>Allen Chang</td><td>10,171</td><td>-1%</td><td>88.31</td><td>Switch</td></tr><tr><td>Talkweb</td><td>002261.SZ</td><td>Not Covered</td><td>/</td><td>7,617</td><td>26%</td><td>41.76</td><td>Server</td></tr><tr><td colspan="8">Local GPU/ ASIC</td></tr><tr><td>Hygon</td><td>688041.SS</td><td>Not Covered</td><td>/</td><td>83,303</td><td>10%</td><td>247.53</td><td>GPU/ASIC, CPU</td></tr><tr><td>Cambricon</td><td>688256.SS</td><td>Buy</td><td>Verena Jeng</td><td>70,037</td><td>-15%</td><td>1,147.10</td><td>GPU/ASIC</td></tr><tr><td>Moore Threads</td><td>688795.SS</td><td>Not Covered</td><td>Allen Chang</td><td>39,462</td><td>-1%</td><td>579.86</td><td>GPU/ASIC</td></tr><tr><td>MetaX</td><td>688802.SS</td><td>Buy</td><td>Ting Song</td><td>30,645</td><td>-9%</td><td>529.00</td><td>GPU/ASIC</td></tr><tr><td>Iuvatar</td><td>9903.HK</td><td>Not Covered</td><td>/</td><td>10,998</td><td>NA</td><td>338.20</td><td>GPU/ASIC</td></tr><tr><td>Biren</td><td>6082.HK</td><td>Buy</td><td>Allen Chang</td><td>10,721</td><td>NA</td><td>34.38</td><td>GPU/ASIC</td></tr><tr><td>Loongson</td><td>688047.SS</td><td>Not Covered</td><td></td><td>9,115</td><td>19%</td><td>157.00</td><td>GPU/ASIC, CPU</td></tr><tr><td colspan="8">Components</td></tr><tr><td>Innolight</td><td>300308.SZ</td><td>Buy</td><td>Verena Jeng</td><td>88,000</td><td>-10%</td><td>547.00</td><td>Optical transceivers</td></tr><tr><td>Eoptolink</td><td>300502.SZ</td><td>Buy</td><td>Ting Song</td><td>57,184</td><td>-8%</td><td>397.33</td><td>Optical transceivers</td></tr><tr><td>TFC Optical</td><td>300394.SZ</td><td>Buy</td><td>Ting Song</td><td>38,325</td><td>68%</td><td>340.48</td><td>Optical transceivers</td></tr><tr><td>Victory Giant</td><td>300476.SZ</td><td>Buy*</td><td>Allen Chang</td><td>36,511</td><td>0%</td><td>289.00</td><td>PCB</td></tr><tr><td>Shennan</td><td>002916.SZ</td><td>Buy</td><td>Ting Song</td><td>26,004</td><td>14%</td><td>263.66</td><td>PCB</td></tr><tr><td>Shengyi Tech</td><td>600183.SS</td><td>Buy</td><td>Allen Chang</td><td>22,654</td><td>10%</td><td>64.41</td><td>CCL, PCB</td></tr><tr><td>WUS</td><td>002463.SZ</td><td>Buy</td><td>Verena Jeng</td><td>21,357</td><td>5%</td><td>76.65</td><td>PCB</td></tr><tr><td>Envicool</td><td>002837.SZ</td><td>Buy</td><td>Jacqueline Du</td><td>13,917</td><td>-7%</td><td>99.20</td><td>Cooling</td></tr><tr><td>Shenling</td><td>301018.SZ</td><td>Not Covered</td><td>/</td><td>4,010</td><td>84%</td><td>104.10</td><td>Cooling</td></tr><tr><td colspan="8">AI computing cluster</td></tr><tr><td>Range Intelligent</td><td>300442.SZ</td><td>Not Covered</td><td>/</td><td>22,601</td><td>81%</td><td>95.51</td><td>AI cluster</td></tr><tr><td>GDS</td><td>9698.HK</td><td>Buy</td><td>Timothy Zhao</td><td>8,006</td><td>19%</td><td>40.26</td><td>AI cluster</td></tr><tr><td>Shanghai AtHub</td><td>603881.SS</td><td>Not Covered</td><td>/</td><td>4,116</td><td>30%</td><td>39.57</td><td>AI cluster</td></tr><tr><td>INESA</td><td>600602.SS</td><td>Not Covered</td><td>/</td><td>3,851</td><td>25%</td><td>23.39</td><td>AI cluster</td></tr><tr><td>VNET Group</td><td>VNET</td><td>Buy*</td><td>Timothy Zhao</td><td>3,038</td><td>33%</td><td>11.23</td><td>AI cluster</td></tr><tr><td colspan="8">AI services/ products</td></tr><tr><td>Tencent</td><td>0700.HK</td><td>Buy</td><td>Ronald Keung, CFA</td><td>644,276</td><td>-8%</td><td>553.50</td><td>OpenClaw Product, LLM, Cloud service</td></tr><tr><td>Alibaba</td><td>9988.HK/BABA</td><td>Buy*</td><td>Ronald Keung, CFA</td><td>326,717</td><td>-7%</td><td>133.50</td><td>OpenClaw Product, LLM, Cloud service</td></tr><tr><td>Minimax</td><td>0100.HK</td><td>Neutral</td><td>Ronald Keung, CFA</td><td>48,910</td><td>NA</td><td>1,220.00</td><td>OpenClaw Product, LLM</td></tr><tr><td>Baidu</td><td>BIDU/9888.HK</td><td>Not rated</td><td>Lincoln Kong, CFA</td><td>43,143</td><td>-8%</td><td>120.80</td><td>OpenClaw Product, LLM, Cloud service</td></tr><tr><td>Zhipu</td><td>2513.HK</td><td>Not Covered</td><td>Ronald Keung, CFA</td><td>36,998</td><td>NA</td><td>649.00</td><td>OpenClaw Product, LLM</td></tr><tr><td>Sensetime</td><td>0020.HK</td><td>Buy</td><td>Allen Chang</td><td>12,147</td><td>7%</td><td>2.35</td><td>LLM</td></tr><tr><td>Kingsoft Cloud</td><td>KC</td><td>Buy</td><td>Timothy Zhao</td><td>4,257</td><td>36%</td><td>14.09</td><td>Cloud service</td></tr><tr><td>UCloud</td><td>688158.SS</td><td>Not Covered</td><td>/</td><td>3,408</td><td>84%</td><td>51.59</td><td>OpenClaw SaaS, AI cluster</td></tr><tr><td colspan="8">Cybersecurity</td></tr><tr><td>Sangfor</td><td>300454.SZ</td><td>Sell</td><td>Ting Song</td><td>7,925</td><td>13%</td><td>130.13</td><td>Security software</td></tr><tr><td>DAS Security</td><td>688023.SS</td><td>Not Covered</td><td>/</td><td>896</td><td>18%</td><td>60.80</td><td>Security software</td></tr></table>
+
+Price as of Mar 10 close. * indicates stock is on the APAC conviction list
+
+# Disclosure Appendix
+
+# Reg AC
+
+We, Allen Chang, Verena Jeng and Ting Song, hereby certify that all of the views expressed in this report accurately reflect our personal views about the subject company or companies and its or their securities. We also certify that no part of our compensation was, is or will be, directly or indirectly, related to the specific recommendations or views expressed in this report.
+
+Unless otherwise stated, the individuals listed on the cover page of this report are analysts in Goldman Sachs' Global Investment Research division.
+
+# GS Factor Profile
+
+The Goldman Sachs Factor Profile provides investment context for a stock by comparing key attributes to the market (i.e. our universe of rated stocks) and its sector peers. The four key attributes depicted are: Growth, Financial Returns, Multiple (e.g. valuation) and Integrated (a composite of Growth, Financial Returns and Multiple). Growth, Financial Returns and Multiple are calculated by using normalized ranks for specific metrics for each stock. The normalized ranks for the metrics are then averaged and converted into percentiles for the relevant attribute. The precise calculation of each metric may vary depending on the fiscal year, industry and region, but the standard approach is as follows:
+
+Growth is based on a stock's forward-looking sales growth, EBITDA growth and EPS growth (for financial stocks, only EPS and sales growth), with a higher percentile indicating a higher growth company. Financial Returns is based on a stock's forward-looking ROE, ROCE and CROCI (for financial stocks, only ROE), with a higher percentile indicating a company with higher financial returns. Multiple is based on a stock's forward-looking P/E, P/B, price/dividend (P/D), EV/EBITDA, EV/FCF and EV/Debt Adjusted Cash Flow (DACF) (for financial stocks, only P/E, P/B and P/D), with a higher percentile indicating a stock trading at a higher multiple. The Integrated percentile is calculated as the average of the Growth percentile, Financial Returns percentile and (100% - Multiple percentile).
+
+Financial Returns and Multiple use the Goldman Sachs analyst forecasts at the fiscal year-end at least three quarters in the future. Growth uses inputs for the fiscal year at least seven quarters in the future compared with the year at least three quarters in the future (on a per-share basis for all metrics).
+
+For a more detailed description of how we calculate the GS Factor Profile, please contact your GS representative.
+
+# M&A Rank
+
+Across our global coverage, we examine stocks using an M&A framework, considering both qualitative factors and quantitative factors (which may vary across sectors and regions) to incorporate the potential that certain companies could be acquired. We then assign a M&A rank as a means of scoring companies under our rated coverage from 1 to 3, with 1 representing high $(30\% -50\%)$ probability of the company becoming an acquisition target, 2 representing medium $(15\% -30\%)$ probability and 3 representing low $(0\% -15\%)$ probability. For companies ranked 1 or 2, in line with our standard departmental guidelines we incorporate an M&A component into our target price. M&A rank of 3 is considered immaterial and therefore does not factor into our price target, and may or may not be discussed in research.
+
+# Quantum
+
+Quantum is Goldman Sachs' proprietary database providing access to detailed financial statement histories, forecasts and ratios. It can be used for in-depth analysis of a single company, or to make comparisons between companies in different sectors and markets.
+
+# Disclosures
+
+# Distribution of ratings/investment banking relationships
+
+Goldman Sachs Investment Research global Equity coverage universe
+
+<table><tr><td></td><td colspan="3">Rating Distribution</td><td colspan="3">Investment Banking Relationships</td></tr><tr><td></td><td>Buy</td><td>Hold</td><td>Sell</td><td>Buy</td><td>Hold</td><td>Sell</td></tr><tr><td>Global</td><td>50%</td><td>34%</td><td>16%</td><td>65%</td><td>61%</td><td>46%</td></tr></table>

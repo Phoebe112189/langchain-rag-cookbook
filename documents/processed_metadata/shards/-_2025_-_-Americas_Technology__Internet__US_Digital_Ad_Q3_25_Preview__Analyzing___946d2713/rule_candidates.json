@@ -1,0 +1,260 @@
+{
+  "status": "ok",
+  "doc_id": "df38fb0decd5",
+  "content_hash": "df38fb0decd5dca12a877cd1f0113bbcba820fd898afd683fb53a9b030c8164d",
+  "source_folder": "documents/研报/互联网 - 美国数字广告 2025 年第三季度预览-分析行业争论与预期-Americas Technology_ Internet_ US Digital Ad Q3'25 Preview_ Analyzing the Industry Debates & Estimates",
+  "source_files": {
+    "md": "documents/研报/互联网 - 美国数字广告 2025 年第三季度预览-分析行业争论与预期-Americas Technology_ Internet_ US Digital Ad Q3'25 Preview_ Analyzing the Industry Debates & Estimates/互联网 - 美国数字广告 2025 年第三季度预览-分析行业争论与预期-Americas Technology_ Internet_ US Digital Ad Q3'25 Preview_ Analyzing the Industry Debates & Estimates.md",
+    "content_list": "documents/研报/互联网 - 美国数字广告 2025 年第三季度预览-分析行业争论与预期-Americas Technology_ Internet_ US Digital Ad Q3'25 Preview_ Analyzing the Industry Debates & Estimates/互联网 - 美国数字广告 2025 年第三季度预览-分析行业争论与预期-Americas Technology_ Internet_ US Digital Ad Q3'25 Preview_ Analyzing the Industry Debates & Estimates+内容列表.json",
+    "layout": "documents/研报/互联网 - 美国数字广告 2025 年第三季度预览-分析行业争论与预期-Americas Technology_ Internet_ US Digital Ad Q3'25 Preview_ Analyzing the Industry Debates & Estimates/互联网 - 美国数字广告 2025 年第三季度预览-分析行业争论与预期-Americas Technology_ Internet_ US Digital Ad Q3'25 Preview_ Analyzing the Industry Debates & Estimates+布局.json",
+    "model": "documents/研报/互联网 - 美国数字广告 2025 年第三季度预览-分析行业争论与预期-Americas Technology_ Internet_ US Digital Ad Q3'25 Preview_ Analyzing the Industry Debates & Estimates/04a51af2-7645-437d-911a-e009f3716608_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "US Digital Ad Q3'25 Preview: Analyzing the Industry Debates & Estimates",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "14 October 2025",
+  "publish_date_iso": "2025-10-14T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1760400000,
+  "ingest_time": 1771155815,
+  "doc_type": "Earnings Preview",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 48,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 263,
+      "header": 145,
+      "footer": 48,
+      "list": 19,
+      "page_number": 47,
+      "table": 51,
+      "image": 31
+    },
+    "table_count": 51,
+    "image_count": 31,
+    "text_count": 263,
+    "list_count": 19
+  },
+  "tickers": [
+    "AMP",
+    "APP",
+    "AXON",
+    "DIS",
+    "FDS",
+    "FOXA",
+    "GOOGL",
+    "GS",
+    "META",
+    "NFLX",
+    "SHOP",
+    "TAP",
+    "TTD"
+  ],
+  "primary_ticker": "META",
+  "causal_signals": [
+    "tco",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "APP",
+      "AXON",
+      "GOOGL",
+      "META"
+    ],
+    "candidate_count": 10,
+    "relation_type_counts": {
+      "RATING_ACTION": 5,
+      "USES_TECHNOLOGY": 3,
+      "FORECAST_METRIC": 2
+    },
+    "mapped_enum_counts": {
+      "RATING_ACTION": 5,
+      "USES_TECHNOLOGY": 3,
+      "FORECAST_METRIC": 2
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 10,
+        "accepted_candidate_count": 10,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "GOOGL",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 1: Summary of Ratings & 12-Month Price Targets | GOOGL Alphabet Buy $288 $244 18%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1760400000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "META",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 1: Summary of Ratings & 12-Month Price Targets | META Meta Platforms Buy $870 $716 22%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1760400000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "APP",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 1: Summary of Ratings & 12-Month Price Targets | APP AppLovin Neutral $630 $590 7%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1760400000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "META",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 16: Summary of Ratings & 12-Month Price Target Changes In market cap order | META Meta Platforms Buy Buy $234 $288 $244 18%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1760400000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "APP",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Exhibit 16: Summary of Ratings & 12-Month Price Target Changes In market cap order | APP AppLovin Neutral Neutral $445 $630 $590 7%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1760400000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "META",
+        "target_eid_candidate": "GOOGL",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "Stock Recommendations - We continue to be constructive across the digital advertising sub-sector on a longer-term basis and highlight Buy-rated large cap stocks, META and GOOGL. For both stocks, we expect investors to remain focused on the elevated level of AI",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1760400000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "MSFT",
+        "target_eid_candidate": "AMZN",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "Google Cloud EV/Sales multiple of 13.0x (or EV/Sales-to-growth multiple of 0.44x) on our 2026E revenue estimate of  $\\sim$ 72.62bn. We apply a multiple-to-growth of 0.44x to reflect a  $25\\%$  discount to MSFT & AMZN's current average EV/'26 Sales-to-growth mu",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1760400000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AXON",
+        "target_eid_candidate": "APP",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "APP has seen significant market share gains over the last two years, increasing its share of total global (ex-China) in-game advertising spend by  $\\sim 400$ bps+ from 2022 to 2024 and significantly outpacing total industry growth in 1H25. We largely attribute",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1760400000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "APP",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We remain confident that APP can drive sustained  $20 \\%$ + ad revenue growth from its core mobile gaming segment over the next 3 years driven by a combination of steady industry growth, positive secular tailwinds (toward mobile in- app advertising) and modest",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1760400000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "APP",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "APP scaling its advertising solutions (led by AXON 2.0) outside of core gaming remains a significant long-term opportunity, with the eCommerce vertical being the initial growth vector. APP disclosed that ad revenues from eCommerce advertisers had reached a  $\\",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1760400000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

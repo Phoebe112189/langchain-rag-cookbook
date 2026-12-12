@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "doc_id": "683611efa52a",
+  "content_hash": "683611efa52a00c59475c6798e57c9a093cc067bb4979c34a5953e1eb9de0f14",
+  "source_folder": "documents/研报/全球经济综述_2025 年 10 月 30 日-Global Economics Wrap-Up_ October 30, 2025",
+  "source_files": {
+    "md": "documents/研报/全球经济综述_2025 年 10 月 30 日-Global Economics Wrap-Up_ October 30, 2025/全球经济综述_2025 年 10 月 30 日-Global Economics Wrap-Up_ October 30, 2025.md",
+    "content_list": "documents/研报/全球经济综述_2025 年 10 月 30 日-Global Economics Wrap-Up_ October 30, 2025/全球经济综述_2025 年 10 月 30 日-Global Economics Wrap-Up_ October 30, 2025+内容列表.json",
+    "layout": "documents/研报/全球经济综述_2025 年 10 月 30 日-Global Economics Wrap-Up_ October 30, 2025/全球经济综述_2025 年 10 月 30 日-Global Economics Wrap-Up_ October 30, 2025+布局.json",
+    "model": "documents/研报/全球经济综述_2025 年 10 月 30 日-Global Economics Wrap-Up_ October 30, 2025/ede0f5a5-314c-4475-a33c-cff783c18eb8_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Global Economics Wrap-Up: October 30, 2025",
+  "subtitle": "Global Economics",
+  "language": "en",
+  "publish_date_raw": "30 October 2025",
+  "publish_date_iso": "2025-10-30T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1761782400,
+  "ingest_time": 1771156066,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 8,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 81,
+      "list": 18,
+      "header": 25,
+      "footer": 8,
+      "page_number": 7,
+      "table": 1
+    },
+    "table_count": 1,
+    "image_count": 0,
+    "text_count": 81,
+    "list_count": 18
+  },
+  "tickers": [
+    "GS",
+    "MPC",
+    "REG"
+  ],
+  "primary_ticker": "GS",
+  "causal_signals": [
+    "cost",
+    "performance",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "MPC"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

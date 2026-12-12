@@ -1,0 +1,124 @@
+{
+  "status": "ok",
+  "doc_id": "7f742d307eb0",
+  "content_hash": "7f742d307eb0f9a70e8236c7c8057d4c8d8083c405bf6b4c6ee58f4b9baeb061",
+  "source_folder": "documents/研报/全球策略报告 - 同时在所有领域、所有地方投资-Global Strategy Paper_ Investing in Everything, Everywhere, All at Once",
+  "source_files": {
+    "md": "documents/研报/全球策略报告 - 同时在所有领域、所有地方投资-Global Strategy Paper_ Investing in Everything, Everywhere, All at Once/全球策略报告 - 同时在所有领域、所有地方投资-Global Strategy Paper_ Investing in Everything, Everywhere, All at Once.md",
+    "content_list": "documents/研报/全球策略报告 - 同时在所有领域、所有地方投资-Global Strategy Paper_ Investing in Everything, Everywhere, All at Once/全球策略报告 - 同时在所有领域、所有地方投资-Global Strategy Paper_ Investing in Everything, Everywhere, All at Once+内容列表.json",
+    "layout": "documents/研报/全球策略报告 - 同时在所有领域、所有地方投资-Global Strategy Paper_ Investing in Everything, Everywhere, All at Once/全球策略报告 - 同时在所有领域、所有地方投资-Global Strategy Paper_ Investing in Everything, Everywhere, All at Once+布局.json",
+    "model": "documents/研报/全球策略报告 - 同时在所有领域、所有地方投资-Global Strategy Paper_ Investing in Everything, Everywhere, All at Once/2cdb4d09-336e-43c3-ab43-c1a2ffc2a907_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Goldman Research Sachs: GLOBAL STRATEGY PAPER NO.74",
+  "subtitle": "Investing in Everything, Everywhere, All at Once",
+  "language": "en",
+  "publish_date_raw": "15 October 2025",
+  "publish_date_iso": "2025-10-15T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1760486400,
+  "ingest_time": 1771156060,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 44,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 198,
+      "image": 76,
+      "list": 3,
+      "header": 132,
+      "footer": 45,
+      "page_number": 42,
+      "page_footnote": 10,
+      "table": 5
+    },
+    "table_count": 5,
+    "image_count": 76,
+    "text_count": 198,
+    "list_count": 3
+  },
+  "tickers": [
+    "AVGO",
+    "FIX",
+    "GS",
+    "MSCI"
+  ],
+  "primary_ticker": "GS",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "yield",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "CAT",
+      "MSCI"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

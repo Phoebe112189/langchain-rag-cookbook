@@ -1,0 +1,119 @@
+# 删除报告：中国交换机行业短报告（行业概况_分类_架构_市场规模_竞争格局__产业链等）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/中国交换机行业短报告（行业概况_分类_架构_市场规模_竞争格局__产业链等）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__doc__1dc0b7b0.md
+
+## 统计
+- 原始行数: 208
+- 正则后行数: 160
+- 最终行数: 160
+- 正则删除行数(估算): 50
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 50
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDxbZHiaDlHzGSib1OENxn9N4nSGJadRtqJw3sUN4YxNPNexZgu7PQo9gAgHYibicQKhPpLnc2bRhicHMA/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDxbZHiaDlHzGSib1OENxn9N48D6yYLB3MIjPhfqJ3ooEu1Vzyg4DCicBic83eULSbIFRMM5ItPhx7oSw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCJNlFBDHOcYu4Lxrom7BhLdpqp09Bo1LFkuHzAZXBjhpMmb6Fibhrhut4zzfxuTVMlCT8PJuJk02CA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCJNlFBDHOcYu4Lxrom7BhLdRGFJPiaZ2ytM3kYL3H1DK9kl58I2yXMsXxEBTYsH2whVFibReW3NHib8A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCJNlFBDHOcYu4Lxrom7BhLdPooS4fIib0IVCKn96abwvnM8f4YA17E6AJBxeqB2oibiazx2aick7JMl0A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCJNlFBDHOcYu4Lxrom7BhLdY0XCO7rX7hzSpPkulvxj4EzMib7FoxO9xrfftiaBkKdLwbq562aXt0iaw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCJNlFBDHOcYu4Lxrom7BhLd6pWLZUAicQG3Trharicibf95sG073uVDxhR8DIxy73VialdDliaglZDcaVg/640?wx_fmt=png&from=appmsg)白盒交换机的关键优势：购置成本较品牌交换机低50%、部署简便、更先进的网络管理、更高程度的自动化、个性化程度高等。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCJNlFBDHOcYu4Lxrom7BhLdaiaiagInXPYGsI2KDvUfMPt6xI3J2gicd8FCAYTWiaWjkaQQPuRuUDZWhA/640?wx_fmt=png&from=appmsg)
+- **解决方案（汇总）：**  
+- *   [智能制造数字化智能工厂（MES、WMS、ERP）解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512605&idx=1&sn=2b28cf5919c8bea10f7d5bf48ea62714&chksm=ebc7b8d5dcb031c3b8abf3e0b7f3e62e191e8b3de42be5ce6d7d198f633af013c39ddfdc3929&scene=21#wechat_redirect)  
+- *   [太阳电缆5G智慧工厂解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512355&idx=1&sn=d60e8141a3096bb259124c3e8cbb3870&chksm=ebc7bbebdcb032fd3f974b8a53de961f08b90609aa6ca6f75e9243b6017d38672878d4361987&scene=21#wechat_redirect)  
+- *   [医疗行业IT架构转型解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512127&idx=1&sn=9083cb2bd5ab4186a60fbcbaa7dc369a&chksm=ebc7baf7dcb033e14cfe88cd801594f4ac416245f2d747da41c80d4bcafd28d3781b2f542bc9&scene=21#wechat_redirect)  
+- *   [超融合信创云基础设施解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512092&idx=1&sn=0bcc72a0f03ac21bfd7d30f8ee818935&chksm=ebc7bad4dcb033c222339d5e4e89a6d2b3d8df64a2accf9b55377d1f464997ea66f04fe293bd&scene=21#wechat_redirect)  
+- *   [智慧城市大脑一网统管及领导驾驶舱建设解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510836&idx=1&sn=90e9da2e11770e987debd429d2c851dc&chksm=ebc7a1fcdcb028eab80af0cc9621c3b640af85ad84bdf11041cdcff43242648dd64d232c48ce&scene=21#wechat_redirect)  
+- *   [物联网智慧楼宇方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510564&idx=1&sn=97ef37b262ab39f050f4cd682d3a62ee&chksm=ebc7a0ecdcb029fa95010595e1d21d97f17081be40ae78aeac42c310f2a6970a8d0e8a50b9f7&scene=21#wechat_redirect)  
+- *   [智慧医院综合智能化设计方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247509898&idx=1&sn=066aea3ffeffe30d1a8540ee982b95e0&chksm=ebc7ad42dcb02454ba2c67f5b61ab57c0814faa270aa8689b77a7be653ee32e37c9d7595ed8b&scene=21#wechat_redirect)  
+- *   [新型智慧城市城市解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247509602&idx=1&sn=c1fffe9ae0c1d721e4c1f7672c33bf6f&chksm=ebc7acaadcb025bce5e5400bbefc3e6dbce308063137314c7ead3be3643966d4fd857d33c0c2&scene=21#wechat_redirect)  
+- *   [智慧医院综合智能化设计方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247509898&idx=1&sn=066aea3ffeffe30d1a8540ee982b95e0&chksm=ebc7ad42dcb02454ba2c67f5b61ab57c0814faa270aa8689b77a7be653ee32e37c9d7595ed8b&scene=21#wechat_redirect)  
+- *   [智慧畜牧物联网平台解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247509601&idx=1&sn=59ad8472f335bb3a7cb4a6547edb8fea&chksm=ebc7aca9dcb025bf2aea56dca5a08bd3a4e33060e32ce38ebb0f157e0998af51c58f613fb1c9&scene=21#wechat_redirect)  
+- *   [5G商用智慧园区建设方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508040&idx=1&sn=d622c390e4d5c8be088c22cd5737f0e7&chksm=ebc7aa80dcb0239635d232099b78440409672b8531f6aa2599a6d0faedf7ed268de7689880f7&scene=21#wechat_redirect)  
+- *   [全域一体一网统管平台解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247509429&idx=1&sn=0520ecff6427cd6c5dd7625fea097678&chksm=ebc7af7ddcb0266b1a7ffbbc1b779bd3a6113144b5436b39267a224e3c8ed9d71d2718f6a3cd&scene=21#wechat_redirect)  
+- *   [大数据指挥中心信息化解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508236&idx=1&sn=6451f0c5257629293b0f69c53938f03d&chksm=ebc7abc4dcb022d26630e16b88488d7baaebf271e9b6899264bd9d6ee8099c682bb96227f696&scene=21#wechat_redirect)  
+- *   [华为云园区网络解决方案简介](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508513&idx=1&sn=e87d1cc0196d3ad67523b3f5f3616379&chksm=ebc7a8e9dcb021ff8f2f15a3aa7fdf50ffa1a8303bfec4443f4dde64eec2b9799c00c6a25a80&scene=21#wechat_redirect)  
+- *   [企业云超融合灾备解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508227&idx=1&sn=530e32539ea99dad0ce792c5697bcedc&chksm=ebc7abcbdcb022dd09f9dc4fea544519cc250dd3e6f21fd8d2ec473008d49a78d0d979717d26&scene=21#wechat_redirect)  
+- *   [云计算数据中心机房规划设计方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508048&idx=1&sn=4b444e1bbc23d16739ccc98ec513f75e&chksm=ebc7aa98dcb0238ed7a5f5c75f61db4e9f8b2d0b1a33fd316231fa43387ffb0635887e2e1fc9&scene=21#wechat_redirect)  
+- *   [数字乡村云平台建设方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247507950&idx=1&sn=6602bbba77efff8226138c908850647d&chksm=ebc7d526dcb05c3061f618e1d859818ffcfc5d2288da9b89441ae20045ca61c8f22235029d78&scene=21#wechat_redirect)  
+- *   [华为智真远程医疗解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247507819&idx=1&sn=e680e5adb4e5e6571b0d8ef5085ff564&chksm=ebc7d5a3dcb05cb585466bd1a0094c4a9dabeaeaff464f34bedb42fef41ffed7ec99864a4326&scene=21#wechat_redirect)  
+- *   [石油石化智慧工厂整体解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247507816&idx=1&sn=c17302449cfd86357ff7838c6c104019&chksm=ebc7d5a0dcb05cb64fe4b3e53a3edc350e69c390aa68e234be32b54b62381eec5adae1bc3e91&scene=21#wechat_redirect)  
+- *   [AI 智慧厂区解决方案（智慧工厂）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247507619&idx=1&sn=a679a2ec43201e6b755adef1e8ec02b3&chksm=ebc7d46bdcb05d7d655ad3ecf2ca90191c424fff63289943702a0510319858ce2630dff5bde1&scene=21#wechat_redirect)  
+- *   [税务大数据解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247504330&idx=1&sn=cf4dfc4acb84096544497a8cbefcbbe2&chksm=ebc7db02dcb05214f17d7583eee61c22568f66462414142c456787e2cfec41631e9d7ac011ea&scene=21#wechat_redirect)  
+-     [超融合数据中心网络方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247504260&idx=1&sn=ba38620d643aef81d8d96a77dfddc167&chksm=ebc7db4cdcb0525a7e5bd1d164ea649b1475f0711818e9298281bb37565c4fbd4669198888a7&scene=21#wechat_redirect)  
+- *   [企业IT技术架构规划方案合集](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247504199&idx=1&sn=10c6c7671d15c56ccaa4eb299f76a8c1&chksm=ebc7db8fdcb0529955a54c3d443f1a4bddc16dc53d92bc9967cf026fd8ce091ed6176826b2ac&scene=21#wechat_redirect)  
+- *   [企业IT技术架构方案（合集）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247503716&idx=1&sn=c895b3b215000c533121756a2effd902&chksm=ebc7c5acdcb04cba7552d459ce802b7c19aac2ef21aab1620bede6f7fc1cc0175c4a0802280c&scene=21#wechat_redirect)  
+- *   [汽车行业数字化转型解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247503697&idx=1&sn=7a388ffb3cf6804645024ea003460b99&chksm=ebc7c599dcb04c8f53a4edf98c5ffc6ad7bb14223eaba03e56480e8e15aa4deb0c2e6512824f&scene=21#wechat_redirect)  
+- *   [京东数字化解决方案介绍](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247503693&idx=1&sn=b6716a6e4113e9154ab7ac2325cf16b9&chksm=ebc7c585dcb04c93e645679cea57cfac88e5af144f051bbd6ad61afa3fa1e9c398865f2c729b&scene=21#wechat_redirect)  
+- *   [新型智慧城市建设顶层规划与设计方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247503456&idx=1&sn=45c13d9dbd71d18308b8548c50884874&chksm=ebc7c4a8dcb04dbeb611d42d7dffabd099db7db2057c2e308e58729de2364cae623559b9472b&scene=21#wechat_redirect)  
+- *   [物联网：NB-IoT解决方案介绍](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247503676&idx=1&sn=88e0284d5f52f170328d77a7a50cfcd5&chksm=ebc7c5f4dcb04ce24973a5f23f9afbce87d09c4d743ebd1c5d5155912b98a49ca62b161516aa&scene=21#wechat_redirect)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDxbZHiaDlHzGSib1OENxn9N4nSGJadRtqJw3sUN4YxNPNexZgu7PQo9gAgHYibicQKhPpLnc2bRhicHMA/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDxbZHiaDlHzGSib1OENxn9N48D6yYLB3MIjPhfqJ3ooEu1Vzyg4DCicBic83eULSbIFRMM5ItPhx7oSw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCJNlFBDHOcYu4Lxrom7BhLdpqp09Bo1LFkuHzAZXBjhpMmb6Fibhrhut4zzfxuTVMlCT8PJuJk02CA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCJNlFBDHOcYu4Lxrom7BhLdRGFJPiaZ2ytM3kYL3H1DK9kl58I2yXMsXxEBTYsH2whVFibReW3NHib8A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCJNlFBDHOcYu4Lxrom7BhLdPooS4fIib0IVCKn96abwvnM8f4YA17E6AJBxeqB2oibiazx2aick7JMl0A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCJNlFBDHOcYu4Lxrom7BhLdY0XCO7rX7hzSpPkulvxj4EzMib7FoxO9xrfftiaBkKdLwbq562aXt0iaw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCJNlFBDHOcYu4Lxrom7BhLd6pWLZUAicQG3Trharicibf95sG073uVDxhR8DIxy73VialdDliaglZDcaVg/640?wx_fmt=png&from=appmsg)白盒交换机的关键优势：购置成本较品牌交换机低50%、部署简便、更先进的网络管理、更高程度的自动化、个性化程度高等。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jaB37dd7lCJNlFBDHOcYu4Lxrom7BhLdaiaiagInXPYGsI2KDvUfMPt6xI3J2gicd8FCAYTWiaWjkaQQPuRuUDZWhA/640?wx_fmt=png&from=appmsg)
+- **解决方案（汇总）：**  
+- *   [智能制造数字化智能工厂（MES、WMS、ERP）解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512605&idx=1&sn=2b28cf5919c8bea10f7d5bf48ea62714&chksm=ebc7b8d5dcb031c3b8abf3e0b7f3e62e191e8b3de42be5ce6d7d198f633af013c39ddfdc3929&scene=21#wechat_redirect)  
+- *   [太阳电缆5G智慧工厂解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512355&idx=1&sn=d60e8141a3096bb259124c3e8cbb3870&chksm=ebc7bbebdcb032fd3f974b8a53de961f08b90609aa6ca6f75e9243b6017d38672878d4361987&scene=21#wechat_redirect)  
+- *   [医疗行业IT架构转型解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512127&idx=1&sn=9083cb2bd5ab4186a60fbcbaa7dc369a&chksm=ebc7baf7dcb033e14cfe88cd801594f4ac416245f2d747da41c80d4bcafd28d3781b2f542bc9&scene=21#wechat_redirect)  
+- *   [超融合信创云基础设施解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512092&idx=1&sn=0bcc72a0f03ac21bfd7d30f8ee818935&chksm=ebc7bad4dcb033c222339d5e4e89a6d2b3d8df64a2accf9b55377d1f464997ea66f04fe293bd&scene=21#wechat_redirect)  
+- *   [智慧城市大脑一网统管及领导驾驶舱建设解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510836&idx=1&sn=90e9da2e11770e987debd429d2c851dc&chksm=ebc7a1fcdcb028eab80af0cc9621c3b640af85ad84bdf11041cdcff43242648dd64d232c48ce&scene=21#wechat_redirect)  
+- *   [物联网智慧楼宇方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510564&idx=1&sn=97ef37b262ab39f050f4cd682d3a62ee&chksm=ebc7a0ecdcb029fa95010595e1d21d97f17081be40ae78aeac42c310f2a6970a8d0e8a50b9f7&scene=21#wechat_redirect)  
+- *   [智慧医院综合智能化设计方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247509898&idx=1&sn=066aea3ffeffe30d1a8540ee982b95e0&chksm=ebc7ad42dcb02454ba2c67f5b61ab57c0814faa270aa8689b77a7be653ee32e37c9d7595ed8b&scene=21#wechat_redirect)  
+- *   [新型智慧城市城市解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247509602&idx=1&sn=c1fffe9ae0c1d721e4c1f7672c33bf6f&chksm=ebc7acaadcb025bce5e5400bbefc3e6dbce308063137314c7ead3be3643966d4fd857d33c0c2&scene=21#wechat_redirect)  
+- *   [智慧医院综合智能化设计方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247509898&idx=1&sn=066aea3ffeffe30d1a8540ee982b95e0&chksm=ebc7ad42dcb02454ba2c67f5b61ab57c0814faa270aa8689b77a7be653ee32e37c9d7595ed8b&scene=21#wechat_redirect)  
+- *   [智慧畜牧物联网平台解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247509601&idx=1&sn=59ad8472f335bb3a7cb4a6547edb8fea&chksm=ebc7aca9dcb025bf2aea56dca5a08bd3a4e33060e32ce38ebb0f157e0998af51c58f613fb1c9&scene=21#wechat_redirect)  
+- *   [5G商用智慧园区建设方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508040&idx=1&sn=d622c390e4d5c8be088c22cd5737f0e7&chksm=ebc7aa80dcb0239635d232099b78440409672b8531f6aa2599a6d0faedf7ed268de7689880f7&scene=21#wechat_redirect)  
+- *   [全域一体一网统管平台解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247509429&idx=1&sn=0520ecff6427cd6c5dd7625fea097678&chksm=ebc7af7ddcb0266b1a7ffbbc1b779bd3a6113144b5436b39267a224e3c8ed9d71d2718f6a3cd&scene=21#wechat_redirect)  
+- *   [大数据指挥中心信息化解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508236&idx=1&sn=6451f0c5257629293b0f69c53938f03d&chksm=ebc7abc4dcb022d26630e16b88488d7baaebf271e9b6899264bd9d6ee8099c682bb96227f696&scene=21#wechat_redirect)  
+- *   [华为云园区网络解决方案简介](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508513&idx=1&sn=e87d1cc0196d3ad67523b3f5f3616379&chksm=ebc7a8e9dcb021ff8f2f15a3aa7fdf50ffa1a8303bfec4443f4dde64eec2b9799c00c6a25a80&scene=21#wechat_redirect)  
+- *   [企业云超融合灾备解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508227&idx=1&sn=530e32539ea99dad0ce792c5697bcedc&chksm=ebc7abcbdcb022dd09f9dc4fea544519cc250dd3e6f21fd8d2ec473008d49a78d0d979717d26&scene=21#wechat_redirect)  
+- *   [云计算数据中心机房规划设计方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508048&idx=1&sn=4b444e1bbc23d16739ccc98ec513f75e&chksm=ebc7aa98dcb0238ed7a5f5c75f61db4e9f8b2d0b1a33fd316231fa43387ffb0635887e2e1fc9&scene=21#wechat_redirect)  
+- *   [数字乡村云平台建设方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247507950&idx=1&sn=6602bbba77efff8226138c908850647d&chksm=ebc7d526dcb05c3061f618e1d859818ffcfc5d2288da9b89441ae20045ca61c8f22235029d78&scene=21#wechat_redirect)  
+- *   [华为智真远程医疗解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247507819&idx=1&sn=e680e5adb4e5e6571b0d8ef5085ff564&chksm=ebc7d5a3dcb05cb585466bd1a0094c4a9dabeaeaff464f34bedb42fef41ffed7ec99864a4326&scene=21#wechat_redirect)  
+- *   [石油石化智慧工厂整体解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247507816&idx=1&sn=c17302449cfd86357ff7838c6c104019&chksm=ebc7d5a0dcb05cb64fe4b3e53a3edc350e69c390aa68e234be32b54b62381eec5adae1bc3e91&scene=21#wechat_redirect)  
+- *   [AI 智慧厂区解决方案（智慧工厂）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247507619&idx=1&sn=a679a2ec43201e6b755adef1e8ec02b3&chksm=ebc7d46bdcb05d7d655ad3ecf2ca90191c424fff63289943702a0510319858ce2630dff5bde1&scene=21#wechat_redirect)  
+- *   [税务大数据解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247504330&idx=1&sn=cf4dfc4acb84096544497a8cbefcbbe2&chksm=ebc7db02dcb05214f17d7583eee61c22568f66462414142c456787e2cfec41631e9d7ac011ea&scene=21#wechat_redirect)  
+-     [超融合数据中心网络方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247504260&idx=1&sn=ba38620d643aef81d8d96a77dfddc167&chksm=ebc7db4cdcb0525a7e5bd1d164ea649b1475f0711818e9298281bb37565c4fbd4669198888a7&scene=21#wechat_redirect)  
+- *   [企业IT技术架构规划方案合集](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247504199&idx=1&sn=10c6c7671d15c56ccaa4eb299f76a8c1&chksm=ebc7db8fdcb0529955a54c3d443f1a4bddc16dc53d92bc9967cf026fd8ce091ed6176826b2ac&scene=21#wechat_redirect)  
+- *   [企业IT技术架构方案（合集）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247503716&idx=1&sn=c895b3b215000c533121756a2effd902&chksm=ebc7c5acdcb04cba7552d459ce802b7c19aac2ef21aab1620bede6f7fc1cc0175c4a0802280c&scene=21#wechat_redirect)  
+- *   [汽车行业数字化转型解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247503697&idx=1&sn=7a388ffb3cf6804645024ea003460b99&chksm=ebc7c599dcb04c8f53a4edf98c5ffc6ad7bb14223eaba03e56480e8e15aa4deb0c2e6512824f&scene=21#wechat_redirect)  
+- *   [京东数字化解决方案介绍](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247503693&idx=1&sn=b6716a6e4113e9154ab7ac2325cf16b9&chksm=ebc7c585dcb04c93e645679cea57cfac88e5af144f051bbd6ad61afa3fa1e9c398865f2c729b&scene=21#wechat_redirect)  
+- *   [新型智慧城市建设顶层规划与设计方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247503456&idx=1&sn=45c13d9dbd71d18308b8548c50884874&chksm=ebc7c4a8dcb04dbeb611d42d7dffabd099db7db2057c2e308e58729de2364cae623559b9472b&scene=21#wechat_redirect)  
+- *   [物联网：NB-IoT解决方案介绍](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247503676&idx=1&sn=88e0284d5f52f170328d77a7a50cfcd5&chksm=ebc7c5f4dcb04ce24973a5f23f9afbce87d09c4d743ebd1c5d5155912b98a49ca62b161516aa&scene=21#wechat_redirect)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)

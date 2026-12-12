@@ -1,0 +1,109 @@
+{
+    "company_focus": "Citigroup (Citi Research)",
+    "entities": [
+        {
+            "name": "Citigroup",
+            "type": "Company"
+        },
+        {
+            "name": "Silver (白银)",
+            "type": "Product"
+        },
+        {
+            "name": "China",
+            "type": "Macro"
+        },
+        {
+            "name": "Solar Applications (光伏应用)",
+            "type": "Sector"
+        },
+        {
+            "name": "Export License Regime",
+            "type": "Macro"
+        },
+        {
+            "name": "Refined Silver Supply",
+            "type": "Metric"
+        },
+        {
+            "name": "Net Exports",
+            "type": "Metric"
+        },
+        {
+            "name": "Ephrem Ravi",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Citigroup",
+            "target": "Silver (白银)",
+            "type": "MARKET_ANALYSIS",
+            "properties": {
+                "year": "2026",
+                "value": "7% of world supply",
+                "numeric_value": 0.07,
+                "unit": "percentage",
+                "logic": "China's net exports of silver are annualizing at 7% of the world's mine supply and scrap.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "China",
+            "target": "Refined Silver Supply",
+            "type": "MARKET_DOMINANCE",
+            "properties": {
+                "year": "2026",
+                "value": ">60% of refined supply",
+                "numeric_value": 0.6,
+                "unit": "percentage",
+                "logic": "While China mines only ~14% of silver, it refines over 60% of it as a byproduct of zinc and copper smelting.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "China",
+            "target": "Net Exports",
+            "type": "TRADE_SHIFT",
+            "properties": {
+                "year": "2021-2025",
+                "value": "Flipped to net exporter",
+                "numeric_value": 70000000.0,
+                "unit": "oz",
+                "logic": "China flipped from a net importer (2010-2020) to a net exporter, annualizing ~70mn oz in 2025.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Solar Applications (光伏应用)",
+            "target": "Silver (白银)",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "~30% of world supply",
+                "numeric_value": 0.3,
+                "unit": "percentage",
+                "logic": "Solar applications now consume about 30% of the world's mined silver production and scrap every year.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Export License Regime",
+            "target": "Silver (白银)",
+            "type": "PRICE_CATALYST",
+            "properties": {
+                "year": "2026",
+                "value": "Price 'melt up'",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Tightened license regime restricting exports only to large players caused initial price fears and a 'melt up'.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        }
+    ]
+}

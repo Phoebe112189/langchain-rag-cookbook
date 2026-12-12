@@ -1,0 +1,1545 @@
+{
+  "status": "ok",
+  "doc_id": "e08be8933ab3",
+  "doc_id_v2": "8942b95071d132e460da",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "e08be8933ab3f5583e3bf632a604fb24f4798f90b823b0fa22e37c63547a413f",
+  "source_path_canonical": "documents/研报/ah股/中国消费板块:南向资金交易跟踪-chinahong kong consumer-southbound trading tracking/中国消费板块:南向资金交易跟踪-chinahong kong consumer-southbound trading tracking.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国消费板块：南向资金交易跟踪-ChinaHong Kong Consumer-Southbound Trading Tracking",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国消费板块：南向资金交易跟踪-ChinaHong Kong Consumer-Southbound Trading Tracking/中国消费板块：南向资金交易跟踪-ChinaHong Kong Consumer-Southbound Trading Tracking.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国消费板块：南向资金交易跟踪-ChinaHong Kong Consumer-Southbound Trading Tracking/中国消费板块：南向资金交易跟踪-ChinaHong Kong Consumer-Southbound Trading Tracking+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国消费板块：南向资金交易跟踪-ChinaHong Kong Consumer-Southbound Trading Tracking/中国消费板块：南向资金交易跟踪-ChinaHong Kong Consumer-Southbound Trading Tracking+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "China/Hong Kong Consumer | Asia Pacific: Southbound Trading Tracking",
+  "subtitle": "CHINA/HONG KONG CONSUMER",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "April 13, 2026 04:14 PM GMT",
+  "publish_date_iso": "2026-04-13T16:14:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1776096840,
+  "ingest_time": 1776855858,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 23,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 116,
+      "list": 3,
+      "header": 71,
+      "table": 6,
+      "page_number": 22,
+      "footer": 11,
+      "image": 70
+    },
+    "table_count": 6,
+    "image_count": 70,
+    "text_count": 116,
+    "list_count": 3
+  },
+  "tickers": [
+    "AMP",
+    "MAR",
+    "MS",
+    "YUM"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_f0b0645c",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "AMP",
+      "object": "flow",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "1Q26 saw outflows/inflows from the 47/27 major HK-listed consumer stocks in the Shanghai/Shenzhen-Hong Kong Stock Connect.",
+      "evidence_span": {
+        "start": 74,
+        "end": 197
+      },
+      "section_path": "Southbound Trading Tracking",
+      "section_heading": "Southbound Trading Tracking",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_cc73588a",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "ALL",
+      "object": "rating_recommendation",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Overall trends for 1Q26: Average Southbound holdings as a percentage of free float in 1Q26 remained largely flat vs. end of 4Q25 for the 74 major HK-listed consumer stocks eligible for Connect trading (34 under our coverage). In all, 27 stocks have shown inflows and 47 have shown outflows.",
+      "evidence_span": {
+        "start": 198,
+        "end": 489
+      },
+      "section_path": "Southbound Trading Tracking",
+      "section_heading": "Southbound Trading Tracking",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "all"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7336,
+        "calibrated": 0.7243,
+        "final": 0.7243
+      },
+      "industry_context": {
+        "ticker": "ALL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_80425504",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "8.7",
+      "numeric_value": 8.7,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- The top five stocks with inflows: Pop Mart (+8.7ppt increase as a percentage of free float), IFBH (+7.3ppt), China Modern Dairy (+6.3ppt), Vitasoy (+5.8ppt), and UPC (+5.2ppt).",
+      "evidence_span": {
+        "start": 490,
+        "end": 669
+      },
+      "section_path": "Southbound Trading Tracking",
+      "section_heading": "Southbound Trading Tracking",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_237f3c9a",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "AMP",
+      "object": "flow",
+      "value": "-7.0",
+      "numeric_value": -7.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- The top five stocks with outflows: Chervon (-7.0ppt), CTGDF (-6.0ppt), China Foods (-5.5ppt), H&H (-4.0ppt), and Cheerwin Group (-3.9ppt).",
+      "evidence_span": {
+        "start": 669,
+        "end": 810
+      },
+      "section_path": "Southbound Trading Tracking",
+      "section_heading": "Southbound Trading Tracking",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_226df182",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "AMP",
+      "object": "flow",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Alcoholic Beverages, Catering, OEM, Apparel & Sportswear, Agriculture, IMF, Home Appliances, Education and Duty Free recorded outflows, while other categories have had average inflows.",
+      "evidence_span": {
+        "start": 810,
+        "end": 995
+      },
+      "section_path": "Southbound Trading Tracking",
+      "section_heading": "Southbound Trading Tracking",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5382,
+        "calibrated": 0.5366,
+        "final": 0.5366
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_e4decd5d",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AMP",
+      "object": "rating_recommendation",
+      "value": "26",
+      "numeric_value": 26.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Over the last month (March 26), 27 stocks recorded inflows from Southbound, 44 recorded outflows and 3 showed zero net flows. Average southbound holdings as a percentage of free float was flat vs. end of Feb.",
+      "evidence_span": {
+        "start": 996,
+        "end": 1205
+      },
+      "section_path": "Southbound Trading Tracking",
+      "section_heading": "Southbound Trading Tracking",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7336,
+        "calibrated": 0.7243,
+        "final": 0.7243
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_9d6ff06c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "4.2",
+      "numeric_value": 4.2,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- The top five stocks with inflows: Pop Mart (+4.2ppt increase as a percentage of free float), UPC (+3.6ppt), Xtep (+3.0ppt), COFCO Joycome (+2.2ppt), and China Foods (+1.9ppt).",
+      "evidence_span": {
+        "start": 1206,
+        "end": 1384
+      },
+      "section_path": "Southbound Trading Tracking",
+      "section_heading": "Southbound Trading Tracking",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_12fb1365",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "AMP",
+      "object": "flow",
+      "value": "-4.0",
+      "numeric_value": -4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- The top five stocks with outflows: Chervon (-4.0ppt), H&H (-3.5ppt), Guoquan (-2.7ppt), Yihai (-2.6ppt) and Guming (-2.5ppt).",
+      "evidence_span": {
+        "start": 1384,
+        "end": 1512
+      },
+      "section_path": "Southbound Trading Tracking",
+      "section_heading": "Southbound Trading Tracking",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_7ac10205",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "AMP",
+      "object": "flow",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "- Catering, OEM, Gold, IMF, Home Appliances, Education, Luggage, and Freshly Brewed Tea recorded average outflows, while other categories had average inflows.",
+      "evidence_span": {
+        "start": 1512,
+        "end": 1671
+      },
+      "section_path": "Southbound Trading Tracking",
+      "section_heading": "Southbound Trading Tracking",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4933,
+        "calibrated": 0.4935,
+        "final": 0.4935
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_6aba70bf",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 1: Southbound (top five inflows/outflows as a percentage of free float)",
+      "evidence_span": {
+        "start": 2703,
+        "end": 2783
+      },
+      "section_path": "Key Charts on Southbound Inflows",
+      "section_heading": "Key Charts on Southbound Inflows",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7277,
+        "calibrated": 0.7186,
+        "final": 0.7186
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_46cebd45",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "MAR",
+      "object": "flow",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td colspan=\"3\">Monthly between Mar 1-31, 2026</td><td colspan=\"2\">YTD2026</td></tr><tr><td rowspan=\"5\">Inflow</td><td>Popmart</td><td>4.2%</td><td>Popmart</td><td>8.7%</td></tr><tr><td>UPC</td><td>3.6%</td><td>IFBH</td><td>7.3%</td></tr><tr><td>Xstep</td><td>3.0%</td><td>China Modern Dairy</td><td>6.3%</td>",
+      "evidence_span": {
+        "start": 2784,
+        "end": 3104
+      },
+      "section_path": "Key Charts on Southbound Inflows",
+      "section_heading": "Key Charts on Southbound Inflows",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mar"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_e2984090",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "AMP",
+      "object": "flow",
+      "value": "2.2%",
+      "numeric_value": 2.2,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "</tr><tr><td>COFCO Joycome</td><td>2.2%</td><td>Vitasoy</td><td>5.8%</td></tr><tr><td>China Foods</td><td>1.9%</td><td>UPC</td><td>5.2%</td></tr><tr><td rowspan=\"5\">Outflow</td><td>Chervon</td><td>-4.0%</td><td>Chervon</td><td>-7.0%</td></tr><tr><td>H&amp;",
+      "evidence_span": {
+        "start": 3104,
+        "end": 3360
+      },
+      "section_path": "Key Charts on Southbound Inflows",
+      "section_heading": "Key Charts on Southbound Inflows",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amp"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_7178cc73",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "-3.5%",
+      "numeric_value": -3.5,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "H</td><td>-3.5%</td><td>CTGDF</td><td>-6.0%</td></tr><tr><td>Guoquan</td><td>-2.7%</td><td>China Foods</td><td>-5.5%</td></tr><tr><td>Yihai</td><td>-2.6%</td><td>H&amp;",
+      "evidence_span": {
+        "start": 3360,
+        "end": 3528
+      },
+      "section_path": "Key Charts on Southbound Inflows",
+      "section_heading": "Key Charts on Southbound Inflows",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amp"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_95cce010",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "-4.0%",
+      "numeric_value": -4.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "H</td><td>-4.0%</td></tr><tr><td>Guming</td><td>-2.5%</td><td>Cheerwin Group</td><td>-3.9%</td></tr></table>",
+      "evidence_span": {
+        "start": 3528,
+        "end": 3637
+      },
+      "section_path": "Key Charts on Southbound Inflows",
+      "section_heading": "Key Charts on Southbound Inflows",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_91ffe6c5",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 2: Southbound ranking for 74 major HK-listed consumer companies (34 under our coverage)",
+      "evidence_span": {
+        "start": 3639,
+        "end": 3735
+      },
+      "section_path": "Key Charts on Southbound Inflows",
+      "section_heading": "Key Charts on Southbound Inflows",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_5e476c6e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td colspan=\"2\"></td><td colspan=\"2\">Average of monthly between Mar 1 - 31, 2026</td><td colspan=\"2\">2026YTD</td><td colspan=\"2\">2025 average</td></tr><tr><td colspan=\"2\">Company</td><td>Southbound as % of Free Float</td><td>Southbound as % of TSO</td><td>Southbound as % of Free Float</td><td>Southbound as %",
+      "evidence_span": {
+        "start": 3736,
+        "end": 4056
+      },
+      "section_path": "Key Charts on Southbound Inflows",
+      "section_heading": "Key Charts on Southbound Inflows",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mar"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.783,
+        "calibrated": 0.7716,
+        "final": 0.7716
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_9a1920b3",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "111",
+      "numeric_value": 111.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "of TSO</td><td>Southbound as % of Free Float</td><td>Southbound as % of TSO</td></tr><tr><td>China Modern Dairy*</td><td>1117.HK</td><td>63.7%</td><td>14.9%</td><td>57.8%</td><td>13.5%</td><td>41.3%</td><td>9.7%</td></tr><tr><td>COFCO Joycome*</td><td>1610.HK</td><td>59.7%</td><td>30.3%</td><td>55.7%</td><td>28.2%</td",
+      "evidence_span": {
+        "start": 4056,
+        "end": 4376
+      },
+      "section_path": "Key Charts on Southbound Inflows",
+      "section_heading": "Key Charts on Southbound Inflows",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_882825b5",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "58.4%",
+      "numeric_value": 58.4,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "><td>58.4%</td><td>30.7%</td></tr><tr><td>Koolearn*</td><td>1797.HK</td><td>53.4%</td><td>23.5%</td><td>50.6%</td><td>22.1%</td><td>58.9%</td><td>25.4%</td></tr><tr><td>Chervon</td><td>2285.HK</td><td>48.8%</td><td>6.3%</td><td>47.6%</td><td>6.0%</td><td>39.9%</td><td>5.9%</td></tr><tr><td>Hope Education*</td><td>1765.",
+      "evidence_span": {
+        "start": 4376,
+        "end": 4696
+      },
+      "section_path": "Key Charts on Southbound Inflows",
+      "section_heading": "Key Charts on Southbound Inflows",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_033_1abc4da2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "42.8%",
+      "numeric_value": 42.8,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "HK</td><td>42.8%</td><td>23.4%</td><td>40.0%</td><td>21.9%</td><td>51.8%</td><td>27.0%</td></tr><tr><td>Xiaocaluyuan*</td><td>0999.HK</td><td>32.8%</td><td>4.9%</td><td>39.1%</td><td>4.6%</td><td>30.8%</td><td>2.7%</td></tr><tr><td>Tsingtao Brewery</td><td>0168.HK</td><td>39.0%</td><td>18.7%</td><td>38.7%</td><td>17.7%",
+      "evidence_span": {
+        "start": 4696,
+        "end": 5016
+      },
+      "section_path": "Key Charts on Southbound Inflows",
+      "section_heading": "Key Charts on Southbound Inflows",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_034_ee89485a",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "41.9%",
+      "numeric_value": 41.9,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "</td><td>41.9%</td><td>17.9%</td></tr><tr><td>Giant Biogene</td><td>2367.HK</td><td>41.7%</td><td>19.0%</td><td>38.5%</td><td>17.5%</td><td>35.9%</td><td>15.8%</td></tr><tr><td>CR Beverage*</td><td>2460.HK</td><td>40.7%</td><td>6.7%</td><td>36.9%</td><td>6.1%</td><td>18.7%</td><td>3.1%</td></tr><tr><td>Yihai*</td><td>1",
+      "evidence_span": {
+        "start": 5016,
+        "end": 5336
+      },
+      "section_path": "Key Charts on Southbound Inflows",
+      "section_heading": "Key Charts on Southbound Inflows",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-13T16:14:00+00:00",
+        "observation_time": 1776096840
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "See Notes.",
+      "evidence_span": {
+        "start": 1672,
+        "end": 1683
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMP",
+      "section_path": "Southbound Trading Tracking",
+      "section_heading": "Southbound Trading Tracking",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "MORGAN STANLEY ASIA LIMITED+",
+      "evidence_span": {
+        "start": 1684,
+        "end": 1713
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMP",
+      "section_path": "Southbound Trading Tracking",
+      "section_heading": "Southbound Trading Tracking",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "MORGAN STANLEY TAIWAN LIMITED+",
+      "evidence_span": {
+        "start": 1720,
+        "end": 1751
+      },
+      "section_path": "Southbound Trading Tracking",
+      "section_heading": "Southbound Trading Tracking",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "MORGAN STANLEY ASIA LIMITED+",
+      "evidence_span": {
+        "start": 1755,
+        "end": 1784
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMP",
+      "section_path": "Southbound Trading Tracking",
+      "section_heading": "Southbound Trading Tracking",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "MORGAN STANLEY TAIWAN LIMITED+",
+      "evidence_span": {
+        "start": 1791,
+        "end": 1822
+      },
+      "section_path": "Southbound Trading Tracking",
+      "section_heading": "Southbound Trading Tracking",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "MORGAN STANLEY ASIA LIMITED+",
+      "evidence_span": {
+        "start": 1826,
+        "end": 1855
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMP",
+      "section_path": "Southbound Trading Tracking",
+      "section_heading": "Southbound Trading Tracking",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+      "evidence_span": {
+        "start": 1898,
+        "end": 2218
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMP",
+      "section_path": "CHINA/HONG KONG CONSUMER",
+      "section_heading": "CHINA/HONG KONG CONSUMER",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "making their investment decision.",
+      "evidence_span": {
+        "start": 2218,
+        "end": 2252
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMP",
+      "section_path": "CHINA/HONG KONG CONSUMER",
+      "section_heading": "CHINA/HONG KONG CONSUMER",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "evidence_span": {
+        "start": 2253,
+        "end": 2380
+      },
+      "reflow_candidate": true,
+      "subject_hint": "AMP",
+      "section_path": "CHINA/HONG KONG CONSUMER",
+      "section_heading": "CHINA/HONG KONG CONSUMER",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_022",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "+ = Analysts employed by non-U.S. affiliates are not registered with FINRA, may not be associated persons of the member and may not be subject to FINRA restrictions on communications with a subject company, public appearances and trading securities held by a research analyst account.",
+      "evidence_span": {
+        "start": 2381,
+        "end": 2666
+      },
+      "section_path": "CHINA/HONG KONG CONSUMER",
+      "section_heading": "CHINA/HONG KONG CONSUMER",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "POSITIONING_FLOW_FACT": 7,
+      "RATING_RECOMMENDATION_FACT": 2,
+      "VALUATION_FACT": 4,
+      "OBSERVED_METRIC_FACT": 7
+    },
+    "avg_fact_confidence": 0.7179,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 17,
+    "low_confidence_count": 3,
+    "observation_count": 10,
+    "sentinel_block_count": 7,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 127,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 4,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 42,
+      "pattern_counts": {
+        "analyst_identity": 34,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 8,
+        "email": 8,
+        "phone": 7,
+        "disclaimer": 1
+      }
+    },
+    "noise_pattern_suggestions": [
+      {
+        "pattern": "(important disclosures?|analyst certification|investment ratings|for important disclosures|免责声明|风险提示|评级说明)",
+        "tag": "disclaimer",
+        "trigger_reason": "evidence_only_no_structure",
+        "example_text": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+        "run_id": "ahgu_full_20260422_relax_model",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国消费板块：南向资金交易跟踪-ChinaHong Kong Consumer-Southbound Trading Tracking",
+        "doc_type": "Equity Research"
+      }
+    ]
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China/Hong Kong Consumer | Asia Pacific: Southbound Trading Tracking",
+    "subtitle": "CHINA/HONG KONG CONSUMER",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-04-13T16:14:00+00:00",
+    "publish_timezone": "GMT",
+    "observation_time": 1776096840,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

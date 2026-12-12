@@ -1,0 +1,163 @@
+{
+    "company_focus": "Nomura",
+    "entities": [
+        {
+            "name": "Nomura",
+            "type": "Company"
+        },
+        {
+            "name": "Samsung Electronics (SEC)",
+            "type": "Company"
+        },
+        {
+            "name": "SK Hynix",
+            "type": "Company"
+        },
+        {
+            "name": "Nvidia",
+            "type": "Company"
+        },
+        {
+            "name": "Commodity DRAM",
+            "type": "Product"
+        },
+        {
+            "name": "HBM",
+            "type": "Product"
+        },
+        {
+            "name": "Enterprise SSD",
+            "type": "Product"
+        },
+        {
+            "name": "AI Servers",
+            "type": "Sector"
+        },
+        {
+            "name": "Genesis Mission for AI",
+            "type": "Macro"
+        },
+        {
+            "name": "Operating Profit (OP)",
+            "type": "Metric"
+        },
+        {
+            "name": "Memory Supercycle",
+            "type": "Macro"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Nomura",
+            "target": "Samsung Electronics (SEC)",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Beneficiary of stronger-than-expected commodity memory prices and AI server demand.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Nomura",
+            "target": "Samsung Electronics (SEC)",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "KRW 160,000",
+                "numeric_value": 160000.0,
+                "unit": "KRW",
+                "logic": "Target price revised to reflect significantly higher earnings forecasts for 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Nomura",
+            "target": "SK Hynix",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Strong demand for HBM and commodity DRAM from AI servers drives significant earnings upside.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Nomura",
+            "target": "SK Hynix",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "KRW 880,000",
+                "numeric_value": 880000.0,
+                "unit": "KRW",
+                "logic": "Target price reflects a significant lead in the memory supercycle.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Commodity DRAM",
+            "target": "AI Servers",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026-F",
+                "value": "Surprisingly strong demand",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Strong demand from AI servers for commodity DRAM in addition to HBM demand.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Enterprise SSD",
+            "target": "Operating Profit (OP)",
+            "type": "PROFIT_IMPACT",
+            "properties": {
+                "year": "2025-4Q",
+                "value": "30-40% price increase",
+                "numeric_value": 0.35,
+                "unit": "percentage",
+                "logic": "Enterprise SSD price hikes contribute to a significant OP beat in 4Q25.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Memory Supercycle",
+            "target": "Nomura",
+            "type": "DURATION_FORECAST",
+            "properties": {
+                "year": "2027-F",
+                "value": "Continuing until 2027",
+                "numeric_value": 2027.0,
+                "unit": "year",
+                "logic": "Supply shortages and strong demand ensure the supercycle lasts at least until 2027.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Genesis Mission for AI",
+            "target": "Memory Supercycle",
+            "type": "POLICY_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "US Investment",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Government-led AI investments, including the US Genesis Mission, fuel ongoing memory demand.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        }
+    ]
+}

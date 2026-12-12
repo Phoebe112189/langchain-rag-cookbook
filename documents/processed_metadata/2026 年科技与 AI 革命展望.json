@@ -1,0 +1,138 @@
+{
+    "company_focus": "Wedbush Tech & AI Revolution Outlook 2026",
+    "entities": [
+        {
+            "name": "NVIDIA",
+            "type": "Company"
+        },
+        {
+            "name": "Microsoft",
+            "type": "Company"
+        },
+        {
+            "name": "Palantir",
+            "type": "Company"
+        },
+        {
+            "name": "Apple",
+            "type": "Company"
+        },
+        {
+            "name": "CoreWeave",
+            "type": "Company"
+        },
+        {
+            "name": "IREN Limited",
+            "type": "Company"
+        },
+        {
+            "name": "Shopify",
+            "type": "Company"
+        },
+        {
+            "name": "Dan Ives",
+            "type": "Person"
+        },
+        {
+            "name": "AI Revolution",
+            "type": "Sector"
+        },
+        {
+            "name": "Semiconductors",
+            "type": "Sector"
+        },
+        {
+            "name": "Cloud Computing",
+            "type": "Sector"
+        },
+        {
+            "name": "Cybersecurity",
+            "type": "Sector"
+        },
+        {
+            "name": "Revenue",
+            "type": "Metric"
+        },
+        {
+            "name": "PE Ratio",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "CoreWeave",
+            "target": "IVES AI 30 List",
+            "type": "Added_To",
+            "properties": {
+                "reason": "Provides AI infrastructure for data center buildouts",
+                "year": "2026"
+            }
+        },
+        {
+            "source": "SoundHound",
+            "target": "IVES AI 30 List",
+            "type": "Removed_From",
+            "properties": {
+                "reason": "Difficult competitive landscape",
+                "year": "2026"
+            }
+        },
+        {
+            "source": "NVIDIA",
+            "target": "Revenue",
+            "type": "Financial_Forecast",
+            "properties": {
+                "year": "2026E",
+                "value": "$212,782M",
+                "growth_rate": "64%"
+            }
+        },
+        {
+            "source": "Microsoft",
+            "target": "Revenue",
+            "type": "Financial_Forecast",
+            "properties": {
+                "year": "2026E",
+                "value": "$326,745M",
+                "PE_Ratio": "29.9"
+            }
+        },
+        {
+            "source": "Palantir",
+            "target": "Revenue",
+            "type": "Financial_Forecast",
+            "properties": {
+                "year": "2026E",
+                "value": "$6,275M",
+                "growth_rate": "43%"
+            }
+        },
+        {
+            "source": "Apple",
+            "target": "AI Revolution",
+            "type": "Market_Position",
+            "properties": {
+                "status": "Strategic Build-up",
+                "key_product": "Apple Intelligence"
+            }
+        },
+        {
+            "source": "Big Tech",
+            "target": "Capital Expenditure",
+            "type": "Spending_Forecast",
+            "properties": {
+                "year": "2026",
+                "value": "$550 billion to $600 billion"
+            }
+        },
+        {
+            "source": "Tesla",
+            "target": "Autonomous Driving",
+            "type": "Product_Launch",
+            "properties": {
+                "event": "Cybercab/robotaxi volume production",
+                "year": "2026"
+            }
+        }
+    ]
+}

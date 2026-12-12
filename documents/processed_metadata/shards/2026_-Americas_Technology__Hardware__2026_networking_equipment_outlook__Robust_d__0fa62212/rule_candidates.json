@@ -1,0 +1,276 @@
+{
+  "status": "ok",
+  "doc_id": "01c9aebd8d66",
+  "content_hash": "01c9aebd8d66a2e596804cacf7750efa1817627df5b0aa3dd5e4ec79c15513d0",
+  "source_folder": "documents/研报/2026 网络设备展望：数据中心需求强劲，园区设备更新持续-Americas Technology_ Hardware_ 2026 networking equipment outlook_ Robust data center demand, ongoing campus refresh",
+  "source_files": {
+    "md": "documents/研报/2026 网络设备展望：数据中心需求强劲，园区设备更新持续-Americas Technology_ Hardware_ 2026 networking equipment outlook_ Robust data center demand, ongoing campus refresh/2026 网络设备展望：数据中心需求强劲，园区设备更新持续-Americas Technology_ Hardware_ 2026 networking equipment outlook_ Robust data center demand, ongoing campus refresh.md",
+    "content_list": "documents/研报/2026 网络设备展望：数据中心需求强劲，园区设备更新持续-Americas Technology_ Hardware_ 2026 networking equipment outlook_ Robust data center demand, ongoing campus refresh/2026 网络设备展望：数据中心需求强劲，园区设备更新持续-Americas Technology_ Hardware_ 2026 networking equipment outlook_ Robust data center demand, ongoing campus refresh+内容列表.json",
+    "layout": "documents/研报/2026 网络设备展望：数据中心需求强劲，园区设备更新持续-Americas Technology_ Hardware_ 2026 networking equipment outlook_ Robust data center demand, ongoing campus refresh/2026 网络设备展望：数据中心需求强劲，园区设备更新持续-Americas Technology_ Hardware_ 2026 networking equipment outlook_ Robust data center demand, ongoing campus refresh+布局.json",
+    "model": "documents/研报/2026 网络设备展望：数据中心需求强劲，园区设备更新持续-Americas Technology_ Hardware_ 2026 networking equipment outlook_ Robust data center demand, ongoing campus refresh/91d8ed17-8da3-4fb6-9ece-441e9e1394f1_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "2026 networking equipment outlook: Robust data center demand, ongoing campus refresh",
+  "subtitle": "Executive Summary",
+  "language": "en",
+  "publish_date_raw": "18 December 2025",
+  "publish_date_iso": "2025-12-18T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1766016000,
+  "ingest_time": 1771155602,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 29,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 178,
+      "header": 90,
+      "footer": 29,
+      "list": 1,
+      "page_number": 28,
+      "image": 36,
+      "table": 28
+    },
+    "table_count": 28,
+    "image_count": 36,
+    "text_count": 178,
+    "list_count": 1
+  },
+  "tickers": [
+    "AAPL",
+    "AMD",
+    "AMP",
+    "AMZN",
+    "ANET",
+    "AVGO",
+    "CSCO",
+    "DELL",
+    "FDS",
+    "FFIV",
+    "GOOGL",
+    "GS",
+    "HPE",
+    "MAR",
+    "META",
+    "MSFT",
+    "NVDA",
+    "ORCL",
+    "TSLA"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "capacity",
+    "performance",
+    "latency",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AAPL",
+      "AMD",
+      "AMZN",
+      "ANET",
+      "AVGO",
+      "CSCO",
+      "FFIV",
+      "GOOGL",
+      "META",
+      "MSFT",
+      "NVDA",
+      "ORCL"
+    ],
+    "candidate_count": 10,
+    "relation_type_counts": {
+      "RATING_ACTION": 1,
+      "FORECAST_METRIC": 7,
+      "USES_TECHNOLOGY": 2
+    },
+    "mapped_enum_counts": {
+      "RATING_ACTION": 1,
+      "FORECAST_METRIC": 7,
+      "USES_TECHNOLOGY": 2
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 10,
+        "accepted_candidate_count": 10,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "HPE",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": " | Operating Income (Non-GAAP) attributable to HPE -7% -4% -3% -2% -8% -4% -12% 3% 30% 5% 34% 54% 48% 48% 48% 13% 16% 8% -1%",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1766016000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "ANET",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Valuation. We are Buy-rated on ANET with a 12-month target price of  $165 (v.$ 170 prior) reflecting 38X (40X prior) our NTM+1Y EPS. We lower our multiple on growing competitive intensity across the hyperscale data center infrastructure market.",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1766016000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "CSCO",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Valuation. We are Neutral-rated on CSCO with a 12-month target price of \\(75 (unchanged) based on 16x (unchanged) our NTM+1Y (Q5-Q8) EPS.",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1766016000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "FFIV",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Valuation. We are Neutral rated on FFIV with a 12-month target price of $285 (unchanged) based on 18X (unchanged) NTM+1Y EPS forecast.",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1766016000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "HPE",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We are rated Neutral on HPE with a 12-month price target of \\(28 (unchanged), reflecting 10X (unchanged) NTM+1 EPS.",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1766016000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "ANET",
+        "target_eid_candidate": "CSCO",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "on CL) and ANET (Buy) as key beneficiaries in the AI infrastructure TAM expansion because of customer mix (hyperscaler partners of choice) and engineering expertise, with CSCO (Neutral) also participating in AI infrastructure projects through their differentia",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1766016000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "HPQ",
+        "target_eid_candidate": "HPE",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "Hewlett Packard Enterprise (HPE) sells servers, storage, networking solutions, as well as services to SMBs, large global enterprises, and government entities. HPE was spun-off from HP Inc (HPQ, formerly Hewlett-Packard Company) on November 1, 2015 with HPE ret",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1766016000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "ANET",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "recognize that CLS has seen substantial stock price appreciation (+213%) and NTM P/E multiple expansion (+16x) year-to-date and ANET is valued at a premium P/E (NTM) valuation of ~39X, we believe that these two companies are well-positioned to continue being \"",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1766016000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "ANET",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "In 2026, we expect growing focus on scale up and scale across networks in addition to scale-out networks. First, spending on Ethernet-based scale out networks, which connect server racks, should grow  $\\sim 126\\%$  yoy in 2026 to  $\\sim$ 17 bn, driven by  $\\si",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1766016000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "FFIV",
+        "target_eid_candidate": "METRIC_EPS",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Valuation. We are Neutral rated on FFIV with a 12-month target price of $285 (unchanged) based on 18X (unchanged) NTM+1Y EPS forecast.",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1766016000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

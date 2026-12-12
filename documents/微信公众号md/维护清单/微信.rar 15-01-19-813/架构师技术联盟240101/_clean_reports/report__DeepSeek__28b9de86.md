@@ -1,0 +1,111 @@
+# 删除报告：DeepSeek模型蒸馏与本地部署.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/DeepSeek模型蒸馏与本地部署.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__DeepSeek__28b9de86.md
+
+## 统计
+- 原始行数: 214
+- 正则后行数: 121
+- 最终行数: 121
+- 正则删除行数(估算): 46
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 46
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCAibqmAkHf51vUIGwziatjq7Fje8ABW4SagQw7CBR5ibYwiaicA3dgudwy6x7RJoJkA1AM2DW3AGZYzTA/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCAibqmAkHf51vUIGwziatjq7apj3LJf1lHRFfAicicT6rAFEPdfohV4EWvInYBfdXE464j0OpjQ1hRHA/640?wx_fmt=png)
+- **![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)**
+- **提醒：**请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取更新**（发送更新打包链接），后续所有更新均免费发放（**目前44本资料**）。
+- **获取内容：**  
+- 人工智能芯片技术深度分析
+- InfiniBand架构和技术实战总结(第二版)
+- Infiniband技术规范和协议解析
+- 人工智能芯片技术深度分析
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- 服务器基础知识全解(PPT版)
+- 服务器基础知识全解(PDF版)
+- SSD闪存技术基础知识全解（PPT版）
+- SSD闪存技术基础知识全解（PDF版）
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- ......
+- 更多DeepSeek技术报告，下载请参考链接：“[DeepSeek研究框架（2025）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247526464&idx=1&sn=cceb83089f9971b41949d28ec14971fb&scene=21#wechat_redirect)”，“[DeepSeek蓝皮书：从入门到进阶完整指南](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247526647&idx=1&sn=521d3d4940e881c3c4a366c069766d11&scene=21#wechat_redirect)”，“[全面解析DeepSeek的蒸馏技术](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247526509&idx=1&sn=4f65f1ec5a3553bc2aba69e3ce0caf7a&scene=21#wechat_redirect)”等。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDSC0ErasmPg7gwOxFnKZJ1F8U7j9rESF6c7lQP08PNbW3qibaicfNvibmh0dIaYHwgeKJh656NpjHRg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDSC0ErasmPg7gwOxFnKZJ15fdDS3yGq3FZ6YQVTgdXhys5XVzXtqq08FAGjBk1AhtmGem0rF6kUA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDSC0ErasmPg7gwOxFnKZJ13pzvEvRB7FAv6eiae0arNdeDw6cLAIkibiaEPtic3FVN6bbg3p9fricwpibQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDSC0ErasmPg7gwOxFnKZJ1pDMuWufEiaBs1uGh68DqN8dBzpE0nGGJLYay6L58IvK8vQG5eiahnJvg/640?wx_fmt=png&from=appmsg)
+- 本文深入探讨了DeepSeek小模型蒸馏的原理和本地部署的详细步骤。通过知识蒸馏技术，DeepSeek成功地将大型模型的知识转移到小型模型中，实现了模型的轻量化。本地部署不仅降低了计算和存储成本，还提高了模型的性能和推理速度。同时，本地部署还增强了数据隐私保护，并为用户提供了定制化服务的机会。未来，随着技术的不断发展，DeepSeek小模型蒸馏和本地部署将在更多领域得到广泛应用，为人工智能技术的发展注入新的活力。                
+- **相关文章：**
+- *   [SSD闪存技术基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650752851&idx=1&sn=2c74c4fe210f17d6e43b93e727da7221&scene=21#wechat_redirect)  
+- *   [存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751595&idx=1&sn=74af7f297c71ebca43244f1d9121fa40&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751588&idx=1&sn=e1339235d6340498f2de6ee1110232f3&scene=21#wechat_redirect)
+- *   [深入浅出磁盘RAID关键技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754788&idx=1&sn=781ae8da864d2d5207f491b4f5ee201e&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCAibqmAkHf51vUIGwziatjq7Fje8ABW4SagQw7CBR5ibYwiaicA3dgudwy6x7RJoJkA1AM2DW3AGZYzTA/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCAibqmAkHf51vUIGwziatjq7apj3LJf1lHRFfAicicT6rAFEPdfohV4EWvInYBfdXE464j0OpjQ1hRHA/640?wx_fmt=png)
+- **![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)**
+- **提醒：**请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取更新**（发送更新打包链接），后续所有更新均免费发放（**目前44本资料**）。
+- **获取内容：**  
+- 人工智能芯片技术深度分析
+- InfiniBand架构和技术实战总结(第二版)
+- Infiniband技术规范和协议解析
+- 人工智能芯片技术深度分析
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- 服务器基础知识全解(PPT版)
+- 服务器基础知识全解(PDF版)
+- SSD闪存技术基础知识全解（PPT版）
+- SSD闪存技术基础知识全解（PDF版）
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- ......
+- 更多DeepSeek技术报告，下载请参考链接：“[DeepSeek研究框架（2025）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247526464&idx=1&sn=cceb83089f9971b41949d28ec14971fb&scene=21#wechat_redirect)”，“[DeepSeek蓝皮书：从入门到进阶完整指南](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247526647&idx=1&sn=521d3d4940e881c3c4a366c069766d11&scene=21#wechat_redirect)”，“[全面解析DeepSeek的蒸馏技术](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247526509&idx=1&sn=4f65f1ec5a3553bc2aba69e3ce0caf7a&scene=21#wechat_redirect)”等。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDSC0ErasmPg7gwOxFnKZJ1F8U7j9rESF6c7lQP08PNbW3qibaicfNvibmh0dIaYHwgeKJh656NpjHRg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDSC0ErasmPg7gwOxFnKZJ15fdDS3yGq3FZ6YQVTgdXhys5XVzXtqq08FAGjBk1AhtmGem0rF6kUA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDSC0ErasmPg7gwOxFnKZJ13pzvEvRB7FAv6eiae0arNdeDw6cLAIkibiaEPtic3FVN6bbg3p9fricwpibQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDSC0ErasmPg7gwOxFnKZJ1pDMuWufEiaBs1uGh68DqN8dBzpE0nGGJLYay6L58IvK8vQG5eiahnJvg/640?wx_fmt=png&from=appmsg)
+- 本文深入探讨了DeepSeek小模型蒸馏的原理和本地部署的详细步骤。通过知识蒸馏技术，DeepSeek成功地将大型模型的知识转移到小型模型中，实现了模型的轻量化。本地部署不仅降低了计算和存储成本，还提高了模型的性能和推理速度。同时，本地部署还增强了数据隐私保护，并为用户提供了定制化服务的机会。未来，随着技术的不断发展，DeepSeek小模型蒸馏和本地部署将在更多领域得到广泛应用，为人工智能技术的发展注入新的活力。                
+- **相关文章：**
+- *   [SSD闪存技术基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650752851&idx=1&sn=2c74c4fe210f17d6e43b93e727da7221&scene=21#wechat_redirect)  
+- *   [存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751595&idx=1&sn=74af7f297c71ebca43244f1d9121fa40&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751588&idx=1&sn=e1339235d6340498f2de6ee1110232f3&scene=21#wechat_redirect)
+- *   [深入浅出磁盘RAID关键技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754788&idx=1&sn=781ae8da864d2d5207f491b4f5ee201e&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

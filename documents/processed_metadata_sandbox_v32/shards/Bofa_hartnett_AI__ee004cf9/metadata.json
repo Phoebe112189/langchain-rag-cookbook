@@ -1,0 +1,1938 @@
+{
+  "status": "ok",
+  "doc_id": "8376fa2fe1e1",
+  "content_hash": "8376fa2fe1e13bd125e3dd95e8ff33fa57cf53e572dfb9f81d11bed01c6bd6ad",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bofa hartnett AI 泡沫 “警惕信号” 已触发",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bofa hartnett AI 泡沫 “警惕信号” 已触发/Bofa hartnett AI 泡沫 “警惕信号” 已触发.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bofa hartnett AI 泡沫 “警惕信号” 已触发/Bofa hartnett AI 泡沫 “警惕信号” 已触发+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bofa hartnett AI 泡沫 “警惕信号” 已触发/Bofa hartnett AI 泡沫 “警惕信号” 已触发+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/Bofa hartnett AI 泡沫 “警惕信号” 已触发/852b8de4-a662-4b22-93e3-a748ea025995_model.json"
+  },
+  "source": "BOFA",
+  "source_full_name": "BofA Securities",
+  "source_account": "BOFA",
+  "title": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "zh",
+  "publish_date_raw": "fallback_mtime:2026-01-25",
+  "publish_date_iso": "2026-01-25T04:12:55+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1769314375,
+  "ingest_time": 1772561509,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 12,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 90,
+      "image": 13,
+      "header": 12,
+      "list": 3,
+      "table": 1
+    },
+    "table_count": 1,
+    "image_count": 13,
+    "text_count": 90,
+    "list_count": 3
+  },
+  "tickers": [
+    "ADP",
+    "AMZN",
+    "GOOGL",
+    "ICE",
+    "MAR",
+    "META",
+    "MS",
+    "MSFT",
+    "ORCL"
+  ],
+  "primary_ticker": "META",
+  "causal_signals": [
+    "better",
+    "vs",
+    "成本"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_002_08b0ba8c",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "1.2万",
+      "numeric_value": 1.2,
+      "unit": "万",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "一个月前，AI相关企业的债券规模已达1.2万亿美元，在整体投资级债券指数中占比  $14\\%$  即超大规模计算很快就会耗尽其有机现金流来为其大规模资本支出扩张计划提供资金，并将需要发行超过一万亿美元的新债务（包括8000亿美元的私人信贷）。",
+      "evidence_span": {
+        "start": 32,
+        "end": 153
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "AI相关企业的债券规模已达1.2万亿美元",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6599,
+        "calibrated": 0.7235,
+        "final": 0.7235
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_8f1f51b9",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2028年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "到2028年全球数据中心支出将达到约2.9万亿美元，其中包括1.6万亿美元用于硬件（芯片/服务器），1.3万亿美元用于建设数据中心基础设施，包括房地产、建设成本和维护。",
+      "evidence_span": {
+        "start": 237,
+        "end": 321
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6599,
+        "calibrated": 0.7235,
+        "final": 0.7235
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_7adec797",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2028年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "这意味着到2028年，投资需求将超过9000亿美元。",
+      "evidence_span": {
+        "start": 323,
+        "end": 349
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6047,
+        "calibrated": 0.6705,
+        "final": 0.6705
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_8b7e871f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2024年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "作为参考，2024年标准普尔500指数所有公司的总资本支出约为9500亿美元。",
+      "evidence_span": {
+        "start": 349,
+        "end": 388
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6599,
+        "calibrated": 0.7235,
+        "final": 0.7235
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_22c51cbb",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "META",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 1: Estimated financing breakdown for total capex, 2025-28",
+      "evidence_span": {
+        "start": 390,
+        "end": 458
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.1633,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "Exhibit 1: Estimated financing breakdown for total capex, 2025-28",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_1ac2e51c",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "11",
+      "numeric_value": 11.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "尽管股市在过去几周里基本忽略了金融领域最基本的问题——即资金来源和用途——但这一切在11月的第一周戛然而止。",
+      "evidence_span": {
+        "start": 584,
+        "end": 638
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6599,
+        "calibrated": 0.7235,
+        "final": 0.7235
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_18660a4e",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": "META",
+      "object": "causal_claim",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as causal claim based on explicit driver/causality wording.",
+      "evidence_text": "当时，Meta和Oracle等公司（以及其他公司）大量发行新债，促使人们认真重新评估人工智能泡沫的可信度，因为如果其数万亿美元的循环计划即将耗尽资金……",
+      "evidence_span": {
+        "start": 638,
+        "end": 715
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "meta",
+        "oracle"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.03,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7237,
+        "calibrated": 0.7448,
+        "final": 0.7448
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "AI_ROI"
+        ],
+        "confidence_bonus": 0.03
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_11992ba7",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "META",
+      "object": "supply",
+      "value": "$30b",
+      "numeric_value": 30.0,
+      "unit": "b",
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "IG bond market supply from META ($30bn), ORCL ($18bn) and RPLDCI ($27bn) totaled $75bn, and that's not counting the $38bn loan tied to Oracle.",
+      "evidence_span": {
+        "start": 716,
+        "end": 859
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "meta",
+        "orcl",
+        "oracle"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.0556,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "IG bond market supply from META ($30bn), ORCL ($18bn)",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.04,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.8129,
+        "final": 0.8129
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "SUPPLY_CHAIN_CONSTRAINT"
+        ],
+        "confidence_bonus": 0.04
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_c8533174",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "META",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 1: Borrowing to fund Al datacenter spending exploded in September and so far in October",
+      "evidence_span": {
+        "start": 860,
+        "end": 958
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_cad29b18",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "META",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Note: \"AI big tech firms\" include the following: AMZN, GOOGL, META, MSFT, ORCL.",
+      "evidence_span": {
+        "start": 1041,
+        "end": 1123
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "googl",
+        "amzn",
+        "tech",
+        "meta",
+        "msft",
+        "orcl"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1425,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "Note: \"AI big tech firms\" include the following: AMZN, GOOGL, META, MSFT, ORCL.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_017_37753058",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "META",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "BofA GLOBAL RESEARCH",
+      "evidence_span": {
+        "start": 1153,
+        "end": 1174
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_018_25f4cdf7",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "META",
+      "object": "风险",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "最终惊扰了市场，不仅是股票，还包括市场的核心：债券以及那些看似坚不可摧的公司（如甲骨文）的违约风险，其信用违约互换（CDS）在最近几天暴涨。",
+      "evidence_span": {
+        "start": 1175,
+        "end": 1245
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.04,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7237,
+        "calibrated": 0.7548,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "SUPPLY_CHAIN_CONSTRAINT"
+        ],
+        "confidence_bonus": 0.04
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_021_d573fb2c",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "预测",
+      "value": "8",
+      "numeric_value": 8.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Hartnett 早在 8 月份，他就正确预测要密切关注信用利差，以确定人工智能泡沫何时开始破裂",
+      "evidence_span": {
+        "start": 1410,
+        "end": 1459
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6599,
+        "calibrated": 0.7335,
+        "final": 0.7335
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_0291098c",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "META",
+      "object": "flow",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "在最新一期的Flow Shows报告中，Hartnett以“高血压”为题写道，在他发出警告三个月后，人工智能超大规模企业债券利差扩大的现象开始引起关注……但房地产、零售、包装、房地产投资信托基金（REITs）和小盘股的走势却已接近衰退边缘。",
+      "evidence_span": {
+        "start": 1460,
+        "end": 1580
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6526,
+        "calibrated": 0.6465,
+        "final": 0.6465
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_53134b32",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": null,
+      "object": "macro_policy",
+      "value": "7",
+      "numeric_value": 7.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "正如哈特内特在7月份所讨论的那样，如果美联储正在抑制经济的再次加速增长，那么这些传统周期性股票现在正是入场良机。",
+      "evidence_span": {
+        "start": 1580,
+        "end": 1636
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6599,
+        "calibrated": 0.6535,
+        "final": 0.6535
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_90a999fe",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": null,
+      "object": "positioning_flow",
+      "value": "75",
+      "numeric_value": 75.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Hartnett将注意力转向信贷利差的扩大，只要信贷利差、银行、经纪交易商没有出现问题（投资级信用违约互换指数IGCDX>75个基点，银行指数BKX<140，券商指数XBD<950），资产配置者可能就会忽视近期加密货币、黄金、次级科技股所释放的“宽松金融环境见顶”信号；不过，私募股权和BDC股票的持续抛售仍无法消除“信贷紧缩”的担忧，而且多头绝不想看到IPO破发（即IPO价格<44美元）。",
+      "evidence_span": {
+        "start": 1784,
+        "end": 1980
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6599,
+        "calibrated": 0.6535,
+        "final": 0.6535
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_8923135c",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "40%",
+      "numeric_value": 40.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 市值集中度（七大科技巨头/人工智能板块占比>40%市值）",
+      "evidence_span": {
+        "start": 2060,
+        "end": 2093
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6185,
+        "calibrated": 0.6837,
+        "final": 0.6837
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_80efec1b",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "199",
+      "numeric_value": 199.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "市场广度（参见1999年泡沫的最后6个月）",
+      "evidence_span": {
+        "start": 2093,
+        "end": 2115
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6047,
+        "calibrated": 0.6705,
+        "final": 0.6705
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_8c597043",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "500",
+      "numeric_value": 500.0,
+      "unit": null,
+      "currency": null,
+      "period": "2000",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "S&P 500 GICS sector returns: Sep 10, 1999 to Mar 10, 2000",
+      "evidence_span": {
+        "start": 2182,
+        "end": 2240
+      },
+      "section_path": "Chart 10: Narrow market breadth a \"watch-out\" tell for bubbles",
+      "section_heading": "Chart 10: Narrow market breadth a \"watch-out\" tell for bubbles",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mar"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_035_37753058",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "META",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "BofA GLOBAL RESEARCH",
+      "evidence_span": {
+        "start": 2376,
+        "end": 2397
+      },
+      "section_path": "Chart 10: Narrow market breadth a \"watch-out\" tell for bubbles",
+      "section_heading": "Chart 10: Narrow market breadth a \"watch-out\" tell for bubbles",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-25T04:12:55+00:00",
+        "observation_time": 1769314375
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/734643f632e4ffdac9e82ec3e67e3b5cd2ef52c2c03613ef5bb4ab7e100430ce.jpg)",
+      "evidence_span": {
+        "start": 156,
+        "end": 236
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_008",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/49ede71d5abbbfbee454d0e562f0bf08c1534ca96cc36b0b4de23bd036c8ab66.jpg)",
+      "evidence_span": {
+        "start": 459,
+        "end": 541
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/a5845804c912df87c653fb2e0165be50ca7203d555b99c5e7285ea79527e8d42.jpg)",
+      "evidence_span": {
+        "start": 959,
+        "end": 1041
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/a049e9f20ee7af39e62736a9d20b3b52e0b729fd467904b2dce780ab8a43c5dc.jpg)",
+      "evidence_span": {
+        "start": 1248,
+        "end": 1328
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "人工智能泡沫的始作俑者、OpenAI 的 Sam Altman 明确表示，他的公司需要政府补贴（如果不是救助）才能履行其义务，这可能是迄今为止最大的危险信号。",
+      "evidence_span": {
+        "start": 1329,
+        "end": 1408
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "人工智能泡沫的始作俑者、OpenAI 的 Sam Altman 明确表示",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_024",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/06329fa2ad0d7c013a2ce76cd0ff440800fada1230256c84d566aa3868cf3ad1.jpg)",
+      "evidence_span": {
+        "start": 1639,
+        "end": 1719
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_025",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "但如果他们无法反弹，这就清楚地表明美联储行动滞后，其中“就业优先于利率，而且美国减税政策更有可能被储蓄起来，而非用于消费。",
+      "evidence_span": {
+        "start": 1720,
+        "end": 1781
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "随Hartnett着眼于超大规模数据中心运营商日益加剧的震荡：繁荣和泡沫总是以“小心”和“赶紧撤离”的警告告终。",
+      "evidence_span": {
+        "start": 1982,
+        "end": 2038
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "确实有很多“需要警惕”的信号，比如：",
+      "evidence_span": {
+        "start": 2040,
+        "end": 2059
+      },
+      "section_path": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_heading": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_033",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/0c66c7e02e33a693b565b580a795c070fb43e9340c41a977baa9047d42d18a37.jpg)",
+      "evidence_span": {
+        "start": 2242,
+        "end": 2324
+      },
+      "section_path": "Chart 10: Narrow market breadth a \"watch-out\" tell for bubbles",
+      "section_heading": "Chart 10: Narrow market breadth a \"watch-out\" tell for bubbles",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 8,
+      "VALUATION_FACT": 2,
+      "CAUSAL_CLAIM_FACT": 1,
+      "SUPPLY_CHAIN_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 3,
+      "RISK_SCENARIO_FACT": 1,
+      "FORECAST_FACT": 1,
+      "POSITIONING_FLOW_FACT": 2,
+      "MACRO_POLICY_FACT": 1
+    },
+    "avg_fact_confidence": 0.6771,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 15,
+    "low_confidence_count": 5,
+    "observation_count": 10,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 4,
+    "fact_candidate_count": 221,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 3,
+    "shadow_scored_observation_count": 4,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 3,
+      "CAPEX_ALLOCATION": 1,
+      "SUPPLY_CHAIN_CONSTRAINT": 1
+    },
+    "section_index_count": 6,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 3,
+      "pattern_counts": {
+        "phone": 3
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+    "subtitle": null,
+    "source": "BOFA",
+    "source_full_name": "BofA Securities",
+    "publish_date_iso": "2026-01-25T04:12:55+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1769314375,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

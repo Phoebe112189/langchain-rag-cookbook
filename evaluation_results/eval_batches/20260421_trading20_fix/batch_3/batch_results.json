@@ -1,0 +1,563 @@
+{
+  "run_id": "20260421_trading20_fix",
+  "batch_id": 3,
+  "generated_at": "2026-04-21T11:10:36.664128",
+  "runtime_config": {
+    "collection_name": "research-kb",
+    "scnet_model": "MiniMax-M2.5",
+    "scnet_primary_attempts": 1,
+    "scnet_request_timeout_sec": 20.0,
+    "ragas_timeout_sec": 240,
+    "ragas_max_workers": 1,
+    "ragas_max_retries": 2,
+    "ragas_retry_base_delay_sec": 2.0
+  },
+  "detailed_results": [
+    {
+      "id": 11,
+      "question": "TMTB早盘综述中关于Anthropic有哪些重要新闻？包括估值、IPO计划和法律事件。",
+      "question_en": "What major Anthropic news was covered in the TMTB Morning Wrap, including valuation, IPO plans, and legal events?",
+      "semantic_intent": "single_stock",
+      "doc_type": "tmtb_wrap",
+      "source_doc": "TMTB 早盘综述 - TMT Breakout 260327",
+      "context": "Anthropic new model 'Claude Mythos' with 'step change' in capabilities; 3,000 unpublished assets exposed. Anthropic IPO consideration as soon as October; valued at $380B; could raise >$60B. Court order blocking Pentagon's national security threat designation of Anthropic.",
+      "ticker": null,
+      "tests_phase_a": [
+        "A-1_single_stock_prompt",
+        "A-2_scope_boost"
+      ],
+      "ground_truth": "TMTB 报道 Anthropic 三条重要新闻：1) 发布新模型 'Claude Mythos'，被描述为性能上的'step change'，但有3000个未发布资产被泄露；2) 考虑最早10月IPO，估值 $3800亿，可能融资超 $600亿；3) 法院下令阻止五角大楼对 Anthropic 的国家安全威胁认定。",
+      "ground_truth_en": "TMTB highlighted three major Anthropic items: first, a new model called 'Claude Mythos' was described as a step change in performance, but 3,000 unreleased assets were leaked; second, Anthropic was considering an IPO as early as October at a $380bn valuation and could raise more than $60bn; third, a court ordered a halt to the Pentagon's national security threat designation on Anthropic.",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 10,
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: Connection error.",
+      "legacy_answer": "",
+      "aligned_answer": "",
+      "eval_context_text": "",
+      "contexts_n": 0,
+      "context_dates": [],
+      "context_sources_topk": [],
+      "evidence_gate_triggered": null,
+      "serialized_context_has_source": null,
+      "serialized_context_has_time": null,
+      "serialized_context_has_number": null,
+      "faithfulness": 0.0,
+      "context_recall": 0.0,
+      "context_precision": 0.0,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 1.0,
+      "failure_reason_auto": "missing_time_in_serialized_context"
+    },
+    {
+      "id": 12,
+      "question": "OpenAI的ChatGPT广告业务在TMTB报告中表现如何？SoftBank对OpenAI的总投资额是多少？",
+      "question_en": "How did OpenAI's ChatGPT advertising business perform per TMTB, and what is SoftBank's total OpenAI investment?",
+      "semantic_intent": "single_stock",
+      "doc_type": "tmtb_wrap",
+      "source_doc": "TMTB 早盘综述 - TMT Breakout 260327",
+      "context": "OpenAI: ChatGPT advertising pilot exceeded $100M annualized revenue in 6 weeks (showing to <20% of US free users); 600+ advertisers secured; self-serve ad platform planned for April. SoftBank: $40B bridge loan for OpenAI stake ($30B follow-on investment); total OpenAI investment now >$60B.",
+      "ticker": null,
+      "tests_phase_a": [
+        "A-1_single_stock_prompt",
+        "A-2_scope_boost"
+      ],
+      "ground_truth": "ChatGPT 广告试点6周内年化收入超过 $1亿（仅向不到20%的美国免费用户展示），已获600+广告商，计划4月推出自助广告平台。SoftBank 为 OpenAI 股权提供 $400亿过桥贷款（含 $300亿跟投），对 OpenAI 的总投资额已超 $600亿。",
+      "ground_truth_en": "ChatGPT's advertising pilot annualized to more than $100M of revenue within six weeks while being shown to fewer than 20% of US free users. It had already attracted more than 600 advertisers and planned to launch a self-serve ad platform in April. SoftBank provided a $40bn bridge loan for OpenAI equity, including $30bn of co-investment, bringing its total OpenAI investment to more than $60bn.",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 11,
+      "contexts": [],
+      "context_metadata": [],
+      "eval_context_text": "",
+      "legacy_answer": "根据提供的上下文，无法回答您的问题。上下文中没有提及OpenAI的ChatGPT广告业务表现（TMTB可能是一个特定报告或来源的缩写，但未在上下文中说明），也没有提及软银（SoftBank）对OpenAI的投资总额。\n\n如果您有包含相关信息的其他上下文，请提供以便进一步协助。",
+      "aligned_answer": "证据不足，暂不输出总结性结论。缺失字段：来源、时间锚点、关键数值。",
+      "answer": "证据不足，暂不输出总结性结论。缺失字段：来源、时间锚点、关键数值。",
+      "semantic_intent_eval": "single_stock",
+      "evidence_gate_triggered": true,
+      "serialized_context_has_source": false,
+      "serialized_context_has_time": false,
+      "serialized_context_has_number": false,
+      "contexts_n": 0,
+      "context_dates": [],
+      "context_sources_topk": [],
+      "faithfulness": 0.0,
+      "context_recall": 0.0,
+      "context_precision": null,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 1.0,
+      "failure_reason_auto": "missing_time_in_serialized_context"
+    },
+    {
+      "id": 13,
+      "question": "3月底和1月初的Flow Show对比，各大资产类别的YTD表现发生了什么逆转？原油和美股的排名变化最突出吗？",
+      "question_en": "Comparing Flow Show YTD performance between late March and early January, which asset classes saw the biggest rank reversals? Were oil and US equities the most dramatic?",
+      "semantic_intent": "compare",
+      "doc_type": "flow_show",
+      "source_doc": "The Flow Show - Long Boom short Bubble 260108 + The Lame Buck 260327",
+      "context": "January 8 YTD: Bitcoin +4.1%, Gold +2.9%, US stocks +1.5%, Oil -1.7%. March 27 YTD: Oil +63.4%, Commodities +44.7%, Gold +1.0%, US stocks -5.4%, Bitcoin -21.6%. Biggest reversal: Oil from worst (-1.7%) to best (+63.4%); US stocks from positive (+1.5%) to deep negative (-5.4%); Bitcoin from best (+4.1%) to worst (-21.6%).",
+      "ticker": null,
+      "tests_phase_a": [
+        "A-1_compare_prompt"
+      ],
+      "ground_truth": "最大逆转：原油从1月初 YTD 最差（-1.7%）跃升至3月底 YTD 最佳（+63.4%）；美股从正收益（+1.5%）转为深度负收益（-5.4%）；比特币从1月最佳（+4.1%）降至3月最差（-21.6%）。黄金两期都为正但从 +2.9% 降至 +1.0%。大宗商品 YTD +44.7% 成为仅次于原油的强势品种。",
+      "ground_truth_en": "The biggest reversal was oil, which moved from the worst year-to-date performer in early January at -1.7% to the best by late March at +63.4%. US equities went from a positive +1.5% to a deep -5.4%. Bitcoin fell from the best performer in January at +4.1% to the worst in March at -21.6%. Gold stayed positive in both periods but slowed from +2.9% to +1.0%. Commodities overall were up 44.7% year to date, making them the second-strongest group after oil.",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 12,
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: Connection error.",
+      "legacy_answer": "",
+      "aligned_answer": "",
+      "eval_context_text": "",
+      "contexts_n": 0,
+      "context_dates": [],
+      "context_sources_topk": [],
+      "evidence_gate_triggered": null,
+      "serialized_context_has_source": null,
+      "serialized_context_has_time": null,
+      "serialized_context_has_number": null,
+      "faithfulness": 0.0,
+      "context_recall": 0.0,
+      "context_precision": null,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 1.0,
+      "failure_reason_auto": "missing_time_in_serialized_context"
+    },
+    {
+      "id": 14,
+      "question": "最近交易台和研报中，NVIDIA的竞争格局怎么看？护城河是否在缩小？ASIC和AMD份额分别是多少？",
+      "question_en": "Based on recent trading desk and research notes, how is NVIDIA's competitive landscape viewed? Are moats shrinking? What are ASIC and AMD market shares?",
+      "semantic_intent": "single_stock",
+      "doc_type": "research",
+      "source_doc": "NVDA research compilation",
+      "context": "NVIDIA's revenue share is about 85%, with ASIC just above 10% and AMD just below 5%. Moats have eroded a little bit, mostly because of the scale of frontier model developers taking an architecturally agnostic approach to compute. But from checks, preference for NVIDIA persists. The two biggest users of ASICs and potential AMD users are each likely to grow their NVIDIA business by 80%+ in CY26. The product every customer is most focused on is Rubin, shipping H2.",
+      "ticker": "NVDA",
+      "tests_phase_a": [
+        "A-1_single_stock_prompt",
+        "A-2_scope_boost"
+      ],
+      "ground_truth": "NVIDIA 收入份额约 85%，ASIC 略高于 10%，AMD 略低于 5%。护城河确实有所削弱，主要因前沿模型开发商规模增大并采取架构无关策略。但调研显示客户仍偏好 NVIDIA，最大的两家 ASIC/AMD 潜在用户在 CY26 对 NVIDIA 的采购仍将增长 80%+。所有客户最关注的是下半年出货的 Rubin。",
+      "ground_truth_en": "NVIDIA's revenue share was about 85%, ASICs were a bit above 10%, and AMD was a bit below 5%. The moat had weakened somewhat because frontier model developers had become larger and more architecture-agnostic. However, channel work still showed customer preference for NVIDIA, and the two largest potential ASIC and AMD users were still expected to grow NVIDIA purchases by more than 80% in CY26. Across customers, Rubin shipments in the second half were the key focus.",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 13,
+      "contexts": [],
+      "context_metadata": [],
+      "answer": "错误: Connection error.",
+      "legacy_answer": "",
+      "aligned_answer": "",
+      "eval_context_text": "",
+      "contexts_n": 0,
+      "context_dates": [],
+      "context_sources_topk": [],
+      "evidence_gate_triggered": null,
+      "serialized_context_has_source": null,
+      "serialized_context_has_time": null,
+      "serialized_context_has_number": null,
+      "faithfulness": 0.0,
+      "context_recall": 0.0,
+      "context_precision": null,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 0.0,
+      "failure_reason_auto": "missing_time_in_serialized_context"
+    },
+    {
+      "id": 15,
+      "question": "CRWD盘前为什么大跌？交易台和TMTB Wrap分别提供了什么信息？",
+      "question_en": "Why did CRWD drop heavily pre-market? What context did the trading desk and TMTB Wrap each provide?",
+      "semantic_intent": "compound",
+      "doc_type": "tmtb_wrap",
+      "source_doc": "TMTB 早盘综述 260327 + TMT 交易台 260325",
+      "context": "TMTB Morning Wrap: CRWD -6.5% pre-market (largest loser among TMT). TMT Trading Desk (March 25): RSA Security Software Conference upcoming with CRWD keynote. Software pockets weak: MDB, INTU, NOW, WDAY. Security sector broadly under pressure alongside PANW -5.0%, ZS -4.1%, OKTA -4.0%, NET -3.6%.",
+      "ticker": "CRWD",
+      "tests_phase_a": [
+        "A-1_fallback_hard_template",
+        "A-2_scope_boost"
+      ],
+      "ground_truth": "CRWD 盘前跌 -6.5%，是 TMT 板块最大跌幅。背景是安全软件板块整体承压（PANW -5.0%, ZS -4.1%, OKTA -4.0%, NET -3.6%）。交易台前两天提到 RSA 安全软件大会即将举行且 CRWD 有主题演讲，但软件板块多个子领域（MDB, INTU, NOW, WDAY）普遍疲软。",
+      "ground_truth_en": "CRWD was down 6.5% pre-market, the largest decline in TMT. The backdrop was broad pressure across security software, with PANW down 5.0%, ZS down 4.1%, OKTA down 4.0%, and NET down 3.6%. The desk had noted two days earlier that the RSA security conference was approaching and that CRWD had a keynote, but multiple software subsectors, including MDB, INTU, NOW, and WDAY, were broadly weak.",
+      "ground_truth_mode": "answer_file",
+      "_eval_idx": 14,
+      "contexts": [
+        "S&P -123bps closing @ 6,798 w/ a MOC of $160m to BUY. NDX -138bps @ 24,549. R2K -179bps @ 2,578 and Dow -120bps @ 48,909. 23.39b shares traded across all US equity exchanges vs ytd daily avg of 19.53b shares. VIX +17.76% @ 21.88, WTI Crude -298bps @ $63.20, US 10YR -8bps @ 4.19%, gold -315bps @ 4,810, dxy +32bps @ 97.93 and Bitcoin -12.5% @ $63,430.\n\n标普下跌 123 个基点，收于 6,798，盘后买盘 MOC 为 1.6 亿美元。纳指下跌 138 个基点，报 24,549。罗素 2000 下跌 179 个基点，报 2,578，道指下跌 120 个基点，报48,909。美国所有股票交易所成交量为233.9 亿股，⽽年初⾄今⽇均成交为 195.3亿股。VIX +17.76%，报 21.88；WTI 原油-298 个基点，报 63.20 美元；美国 10 年期国债收益率 -8 个基点，报 4.19%；⻩⾦-315 个基点，报 4,810；美元指数 +32 个基点，报 97.93；⽐特币 -12.5%，报 63,430美元。\n\nAnother ugly session with mkt breadth also deteriorating (Equal Weight -92bps) and SPX through 50dma and 100dma (6,794 AH). Momentum traded -140bps following one of its worst sessions in 10+ years driven by continued weakness in tech as mkt digested GOOGL’s massive capex number (despite rev growth well above cons) and weaker Jobs data (Challenger jobs cuts were the highest start the year since 2009 and Jobless claims touch higher). Eyes remained on Bitcoin in free fall mode, trading -13% at $63k.  POST BELL: AMZN -14% on higher capex ~$200bn in CY26 and moving pieces on OI. We are seeing long supply in the post mkt. In Hcare, MOH -27% AH on earnings miss and guide below.\n\n⼜⼀个糟糕的交易⽇，市场⼴度也在恶化（等权重下跌 92 个基点），标普穿过 50 ⽇均线和 100 ⽇均线（盘后报 6,794）。在经历了过去 10 多年中最糟糕的交易⽇之⼀后，动能板块下跌 140 个基点，受科技股持续⾛弱影响，市场消化了 GOOGL 巨额资本⽀出数据（尽管收⼊增⻓远⾼于共识）以及疲弱的就业数据（Challenger Challenger 裁员是⾃ 2009 年以来年初最⾼，失业救济申请有所上升）。市场关注仍集中在暴跌中的⽐特币，跌约13%，报 63 千美元。收盘后：AMZN 因2026 年⽇历年资本⽀出约 2,000 亿美元且公开持仓变动，盘后跌 14%。我们在盘后看到⼤量卖出持仓。在医疗保健板块，MOH 因盈利不及预期且指引低于预期，盘后下跌27%。",
+        "#\n\n3 March 2026 | 5:23 AM China Standard Time\n\n\n\nare\n\n\n\nP\n\nS&P +4bps closing @ 6,882 w/ a MOC of $2.8bn to BUY. NDX +13bps @ 24,993. R2K +90bps @ 2,656 and Dow -15bps @ 48,905. 20.96b shares traded across all US equity exchanges vs ytd daily avg of 19.34b shares. VIX +8.01% @ 21.47, WTI Crude +6.48% @ $71.36, US 10YR +10bps @ 4.04%, gold +113bps @ 5,339, dxy +96bps @ 98.55 and Bitcoin +5.40% @ $69,210.\n\n标普指数上涨 4 个基点，收于 6,882，收盘买⼊委托量（MOC）为 28 亿美元。纳指上涨 13 个基点，报 24,993。罗素 2000 上涨 90 个基点，报 2,656，道指下跌 15 个基点，报 48,905。全美股票交易所成交量为 209.6 亿股，年初⾄今⽇均为 193.4 亿股。VIX 上涨 8.01%，报 21.47；WTI 原油上涨 6.48%，报 71.36 美元；美国 10年期国债收益率上⾏ 10 个基点，报 4.04%；⻩⾦上涨 113 个基点，报 5,339；美元指数上涨96 个基点，报 98.55；⽐特币上涨 5.40%，报69,210 美元。\n\nMkt clearly looking past US/Israel weekend events and fading geopolitical risk moves. Lots of head-scratching ‘wrong way’ moves out there as we rebounded >1% from early session lows. The feedback we consistently heard was the 'subsectors I thought would o/p or u/p to start the day have done the complete opposite’. Defensives traded DOWN while RTY and Non-Proftable tech pockets out-performed.\n\n市场明显在回避美国/以⾊列周末事件并逐步消化地缘政治⻛险的影响。出现了许多令⼈费解的“逆向”⾛势，我们从盘中早盘低点反弹超过 1%。我们持续听到的反馈是“我以为会超额表现或跑赢的⼤类/⼦板块，结果完全相反”。防御性板块下跌，⽽ RTY 和⽆盈利科技板块表现优于⼤盘。\n\nBitcoin traded well og the weekend lows (+6% at $69k) causing a squeeze in crypto-adjacent equities (think CRCL COIN GLXY etc). Plenty of positioning / momentum unwinds (SW up, Semi leadership down).\n\n⽐特币从周末低点⼤幅回升（上涨约 6%，⾄69,000 美元），导致与加密相关的股票被挤压（如 CRCL、COIN、GLXY 等）。⼤量仓位平仓/势头回撤（短仓上涨，半导体领涨位置回落）。\n\nOil names underwhelmed despite the commodity +7%. Eerily quiet with Volumes DOWN (NDX constituent volumes tracking down 10%+) as investors understandably a bit reluctant to make wholesale changes after the intra-day bounce.\n\n尽管⼤宗商品上涨约 7%，⽯油类个股表现平淡。市场出奇地安静，成交量下降（纳指成分股成交量跟踪下滑逾 10%），因为投资者在盘中反弹后对⼤幅调整仓位持谨慎态度。\n\nFew questions on the backup in rates with US 10yr +11bps at 4.04%. Felt like combination of 1) inpationary readthrough from a higher Crude environment; 2) rates saw large month end buying on Friday (10YR closed < 4% frst time since Nov) with credit worries + layog headlines also feeding into Fed cut expectations (June still a coin toss with frst cut being price in by Sept).\n\n关于利率回升有⼏个问题，美国 10 年期国债上涨11 个基点⾄ 4.04%。感觉是以下因素的组合：1）更⾼的原油环境带来的通胀外溢；2）周五出现⼤量⽉末买盘（10 年期收益率收于 4%以下，为⾃ 11 ⽉以来⾸次），加上信⽤担忧和裁员头条也推动了对美联储降息预期的调整（6 ⽉仍然悬⽽未决，⾸次降息被定价在 9 ⽉之前）。\n\nISM Manufacturing this AM came in 52.4 vs. 51.5, staying relatively similar to last month. New orders stepped back but remain strong 56 vs. 57 last month. Prices paid the outlier jumping 70.5 vs. 60, rising to the highest level since 2022 (frst ISM above 50 for two months in a row since 2022). Qualitative commentary in the report suggested that tarigs continue to apply upward pressure on costs.\n\n今晨 ISM 制造业指数为 52.4，前值 51.5，与上⽉相对接近。新订单有所回落但仍强劲，为 56，前⽉为 57。⽀付价格是异常值，跃升⾄ 70.5，前值 60，上升到⾃ 2022 年以来的最⾼⽔平（⾃2022 年以来⾸次连续两个⽉ ISM ⾼于 50）。报告中的定性评论表明关税持续对成本施加上⾏压⼒。\n\nOur poor was a 3 on a 1-10 scale in terms of overall activity level",
+        "#\n\n3 March 2026 | 5:23 AM China Standard Time\n\n\n\nare\n\n\n\nP\n\nS&P +4bps closing @ 6,882 w/ a MOC of $2.8bn to BUY. NDX +13bps @ 24,993. R2K +90bps @ 2,656 and Dow -15bps @ 48,905. 20.96b shares traded across all US equity exchanges vs ytd daily avg of 19.34b shares. VIX +8.01% @ 21.47, WTI Crude +6.48% @ $71.36, US 10YR +10bps @ 4.04%, gold +113bps @ 5,339, dxy +96bps @ 98.55 and Bitcoin +5.40% @ $69,210.\n\n标普指数上涨 4 个基点，收于 6,882，收盘买⼊委托量（MOC）为 28 亿美元。纳指上涨 13 个基点，报 24,993。罗素 2000 上涨 90 个基点，报 2,656，道指下跌 15 个基点，报 48,905。全美股票交易所成交量为 209.6 亿股，年初⾄今⽇均为 193.4 亿股。VIX 上涨 8.01%，报 21.47；WTI 原油上涨 6.48%，报 71.36 美元；美国 10年期国债收益率上⾏ 10 个基点，报 4.04%；⻩⾦上涨 113 个基点，报 5,339；美元指数上涨96 个基点，报 98.55；⽐特币上涨 5.40%，报69,210 美元。\n\nMkt clearly looking past US/Israel weekend events and fading geopolitical risk moves. Lots of head-scratching ‘wrong way’ moves out there as we rebounded >1% from early session lows. The feedback we consistently heard was the 'subsectors I thought would o/p or u/p to start the day have done the complete opposite’. Defensives traded DOWN while RTY and Non-Proftable tech pockets out-performed.\n\n市场明显在回避美国/以⾊列周末事件并逐步消化地缘政治⻛险的影响。出现了许多令⼈费解的“逆向”⾛势，我们从盘中早盘低点反弹超过 1%。我们持续听到的反馈是“我以为会超额表现或跑赢的⼤类/⼦板块，结果完全相反”。防御性板块下跌，⽽ RTY 和⽆盈利科技板块表现优于⼤盘。\n\nBitcoin traded well og the weekend lows (+6% at $69k) causing a squeeze in crypto-adjacent equities (think CRCL COIN GLXY etc). Plenty of positioning / momentum unwinds (SW up, Semi leadership down)."
+      ],
+      "context_metadata": [
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dow",
+              "type": "Company",
+              "ticker": "DOW"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "molina healthcare",
+              "type": "Company",
+              "ticker": "MOH"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "昨夜美股：丑陋",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md",
+          "load_time": "2026-04-05T07:10:24.074803+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "4b64991bf86095dd4a63c4eb37f5a11b75ea49da05aac4383e516648c4f401ec",
+          "section_path": "preamble",
+          "quality_score": 0.672,
+          "scope_entities": [
+            "S",
+            "P",
+            "MOC",
+            "BUY",
+            "NDX",
+            "VIX",
+            "WTI",
+            "SPX",
+            "AH",
+            "GOOGL",
+            "POST",
+            "BELL",
+            "AMZN",
+            "OI",
+            "MOH"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.01703830760434534,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01840137221269297,
+          "scope_weight": 1.0,
+          "quality_weight": 0.6,
+          "score_before_scope_quality": 0.01840137221269297,
+          "score_after_scope_quality": 0.011040823327615782,
+          "decay_factor": 0.16430683140955127,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": false
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md",
+          "company": "昨夜美股",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dow",
+              "type": "Company",
+              "ticker": "DOW"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "realty income",
+              "type": "Company",
+              "ticker": "O"
+            },
+            {
+              "name": "smurfit westrock",
+              "type": "Company",
+              "ticker": "SW"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "昨夜美股_260303073724",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md",
+          "load_time": "2026-04-05T03:11:41.137424+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "ca0c99cac116e3159fb46a8675dffcf6485721352610014c96093ae92f5a4c8b",
+          "section_path": "# 3 March 2026 | 5:23 AM China Standard Time",
+          "quality_score": 0.672,
+          "scope_entities": [
+            "AM",
+            "P",
+            "S",
+            "MOC",
+            "BUY",
+            "NDX",
+            "VIX",
+            "WTI",
+            "I",
+            "DOWN",
+            "RTY",
+            "CRCL",
+            "COIN",
+            "GLXY",
+            "SW",
+            "ISM"
+          ],
+          "total_siblings": 4,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "",
+          "retrieval_role": "parent",
+          "entity_aligned": false
+        },
+        {
+          "doc_id": "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md",
+          "source": "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md",
+          "company": "昨夜美股",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dow",
+              "type": "Company",
+              "ticker": "DOW"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "realty income",
+              "type": "Company",
+              "ticker": "O"
+            },
+            {
+              "name": "smurfit westrock",
+              "type": "Company",
+              "ticker": "SW"
+            },
+            {
+              "name": "welltower",
+              "type": "Company",
+              "ticker": "WELL"
+            }
+          ],
+          "file_name": "昨夜美股_260303073724",
+          "file_path": "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md",
+          "load_time": "2026-04-05T07:10:23.809325+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "aaf6d9c4eda09bd5465540f0f7ad5d287c398dca70384bf4c2ba37782be9f71f",
+          "section_path": "# 3 March 2026 | 5:23 AM China Standard Time",
+          "quality_score": 0.672,
+          "scope_entities": [
+            "AM",
+            "P",
+            "S",
+            "MOC",
+            "BUY",
+            "NDX",
+            "VIX",
+            "WTI",
+            "I",
+            "DOWN",
+            "RTY",
+            "CRCL",
+            "COIN",
+            "GLXY",
+            "SW"
+          ],
+          "total_siblings": 4,
+          "observation_time": 1773619200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-16",
+          "parent_content_hash": "ca0c99cac116e3159fb46a8675dffcf6485721352610014c96093ae92f5a4c8b",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.016592674805771365,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.016260821309655938,
+          "scope_weight": 1.0,
+          "quality_weight": 0.6,
+          "score_before_scope_quality": 0.016260821309655938,
+          "score_after_scope_quality": 0.009756492785793562,
+          "decay_factor": 0.16430683140955127,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": false
+        }
+      ],
+      "eval_context_text": "[来源: output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\nS&P -123bps closing @ 6,798 w/ a MOC of $160m to BUY. NDX -138bps @ 24,549. R2K -179bps @ 2,578 and Dow -120bps @ 48,909. 23.39b shares traded across all US equity exchanges vs ytd daily avg of 19.53b shares. VIX +17.76% @ 21.88, WTI Crude -298bps @ $63.20, US 10YR -8bps @ 4.19%, gold -315bps @ 4,810, dxy +32bps @ 97.93 and Bitcoin -12.5% @ $63,430.\n\n标普下跌 123 个基点，收于 6,798，盘后买盘 MOC 为 1.6 亿美元。纳指下跌 138 个基点，报 24,549。罗素 2000 下跌 179 个基点，报 2,578，道指下跌 120 个基点，报48,909。美国所有股票交易所成交量为233.9 亿股，⽽年初⾄今⽇均成交为 195.3亿股。VIX +17.76%，报 21.88；WTI 原油-298 个基点，报 63.20 美元；美国 10 年期国债收益率 -8 个基点，报 4.19%；⻩⾦-315 个基点，报 4,810；美元指数 +32 个基点，报 97.93；⽐特币 -12.5%，报 63,430美元。\n\nAnother ugly session with mkt breadth also deteriorating (Equal Weight -92bps) and SPX through 50dma and 100dma (6,794 AH). Momentum traded -140bps following one of its worst sessions in 10+ years driven by continued weakness in tech as mkt digested GOOGL’s massive capex number (despite rev growth well above cons) and weaker Jobs data (Challenger jobs cuts were the highest start the year since 2009 and Jobless claims touch higher). Eyes remained on Bitcoin in free fall mode, trading -13% at $63k.  POST BELL: AMZN -14% on higher capex ~$200bn in CY26 and moving pieces on OI. We are seeing long supply in the post mkt. In Hcare, MOH -27% AH on earnings miss and guide below.\n\n⼜⼀个糟糕的交易⽇，市场⼴度也在恶化（等权重下跌 92 个基点），标普穿过 50 ⽇均线和 100 ⽇均线（盘后报 6,794）。在经历了过去 10 多年中最糟糕的交易⽇之⼀后，动能板块下跌 140 个基点，受科技股持续⾛弱影响，市场消化了 GOOGL 巨额资本⽀出数据（尽管收⼊增⻓远⾼于共识）以及疲弱的就业数据（Challenger Challenger 裁员是⾃ 2009 年以来年初最⾼，失业救济申请有所上升）。市场关注仍集中在暴跌中的⽐特币，跌约13%，报 63 千美元。收盘后：AMZN 因2026 年⽇历年资本⽀出约 2,000 亿美元且公开持仓变动，盘后跌 14%。我们在盘后看到⼤量卖出持仓。在医疗保健板块，MOH 因盈利不及预期且指引低于预期，盘后下跌27%。\n\n[来源: output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\n#\n\n3 March 2026 | 5:23 AM China Standard Time\n\n\n\nare\n\n\n\nP\n\nS&P +4bps closing @ 6,882 w/ a MOC of $2.8bn to BUY. NDX +13bps @ 24,993. R2K +90bps @ 2,656 and Dow -15bps @ 48,905. 20.96b shares traded across all US equity exchanges vs ytd daily avg of 19.34b shares. VIX +8.01% @ 21.47, WTI Crude +6.48% @ $71.36, US 10YR +10bps @ 4.04%, gold +113bps @ 5,339, dxy +96bps @ 98.55 and Bitcoin +5.40% @ $69,210.\n\n标普指数上涨 4 个基点，收于 6,882，收盘买⼊委托量（MOC）为 28 亿美元。纳指上涨 13 个基点，报 24,993。罗素 2000 上涨 90 个基点，报 2,656，道指下跌 15 个基点，报 48,905。全美股票交易所成交量为 209.6 亿股，年初⾄今⽇均为 193.4 亿股。VIX 上涨 8.01%，报 21.47；WTI 原油上涨 6.48%，报 71.36 美元；美国 10年期国债收益率上⾏ 10 个基点，报 4.04%；⻩⾦上涨 113 个基点，报 5,339；美元指数上涨96 个基点，报 98.55；⽐特币上涨 5.40%，报69,210 美元。\n\nMkt clearly looking past US/Israel weekend events and fading geopolitical risk moves. Lots of head-scratching ‘wrong way’ moves out there as we rebounded >1% from early session lows. The feedback we consistently heard was the 'subsectors I thought would o/p or u/p to start the day have done the complete opposite’. Defensives traded DOWN while RTY and Non-Proftable tech pockets out-performed.\n\n市场明显在回避美国/以⾊列周末事件并逐步消化地缘政治⻛险的影响。出现了许多令⼈费解的“逆向”⾛势，我们从盘中早盘低点反弹超过 1%。我们持续听到的反馈是“我以为会超额表现或跑赢的⼤类/⼦板块，结果完全相反”。防御性板块下跌，⽽ RTY 和⽆盈利科技板块表现优于⼤盘。\n\nBitcoin traded well og the weekend lows (+6% at $69k) causing a squeeze in crypto-adjacent equities (think CRCL COIN GLXY etc). Plenty of positioning / momentum unwinds (SW up, Semi leadership down).\n\n⽐特币从周末低点⼤幅回升（上涨约 6%，⾄69,000 美元），导致与加密相关的股票被挤压（如 CRCL、COIN、GLXY 等）。⼤量仓位平仓/势头回撤（短仓上涨，半导体领涨位置回落）。\n\nOil names underwhelmed despite the commodity +7%. Eerily quiet with Volumes DOWN (NDX constituent volumes tracking down 10%+) as investors understandably a bit reluctant to make wholesale changes after the intra-day bounce.\n\n尽管⼤宗商品上涨约 7%，⽯油类个股表现平淡。市场出奇地安静，成交量下降（纳指成分股成交量跟踪下滑逾 10%），因为投资者在盘中反弹后对⼤幅调整仓位持谨慎态度。\n\nFew questions on the backup in rates with US 10yr +11bps at 4.04%. Felt like combination of 1) inpationary readthrough from a higher Crude environment; 2) rates saw large month end buying on Friday (10YR closed < 4% frst time since Nov) with credit worries + layog headlines also feeding into Fed cut expectations (June still a coin toss with frst cut being price in by Sept).\n\n关于利率回升有⼏个问题，美国 10 年期国债上涨11 个基点⾄ 4.04%。感觉是以下因素的组合：1）更⾼的原油环境带来的通胀外溢；2）周五出现⼤量⽉末买盘（10 年期收益率收于 4%以下，为⾃ 11 ⽉以来⾸次），加上信⽤担忧和裁员头条也推动了对美联储降息预期的调整（6 ⽉仍然悬⽽未决，⾸次降息被定价在 9 ⽉之前）。\n\nISM Manufacturing this AM came in 52.4 vs. 51.5, staying relatively similar to last month. New orders stepped back but remain strong 56 vs. 57 last month. Prices paid the outlier jumping 70.5 vs. 60, rising to the highest level since 2022 (frst ISM above 50 for two months in a row since 2022). Qualitative commentary in the report suggested that tarigs continue to apply upward pressure on costs.\n\n今晨 ISM 制造业指数为 52.4，前值 51.5，与上⽉相对接近。新订单有所回落但仍强劲，为 56，前⽉为 57。⽀付价格是异常值，跃升⾄ 70.5，前值 60，上升到⾃ 2022 年以来的最⾼⽔平（⾃2022 年以来⾸次连续两个⽉ ISM ⾼于 50）。报告中的定性评论表明关税持续对成本施加上⾏压⼒。\n\nOur poor was a 3 on a 1-10 scale in terms of overall activity level\n\n[来源: output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md]\npublish_date_iso: 2026-03-16\nobservation_time: 1773619200\ndoc_type: trading_desk\ntemporal_untrusted: false\n#\n\n3 March 2026 | 5:23 AM China Standard Time\n\n\n\nare\n\n\n\nP\n\nS&P +4bps closing @ 6,882 w/ a MOC of $2.8bn to BUY. NDX +13bps @ 24,993. R2K +90bps @ 2,656 and Dow -15bps @ 48,905. 20.96b shares traded across all US equity exchanges vs ytd daily avg of 19.34b shares. VIX +8.01% @ 21.47, WTI Crude +6.48% @ $71.36, US 10YR +10bps @ 4.04%, gold +113bps @ 5,339, dxy +96bps @ 98.55 and Bitcoin +5.40% @ $69,210.\n\n标普指数上涨 4 个基点，收于 6,882，收盘买⼊委托量（MOC）为 28 亿美元。纳指上涨 13 个基点，报 24,993。罗素 2000 上涨 90 个基点，报 2,656，道指下跌 15 个基点，报 48,905。全美股票交易所成交量为 209.6 亿股，年初⾄今⽇均为 193.4 亿股。VIX 上涨 8.01%，报 21.47；WTI 原油上涨 6.48%，报 71.36 美元；美国 10年期国债收益率上⾏ 10 个基点，报 4.04%；⻩⾦上涨 113 个基点，报 5,339；美元指数上涨96 个基点，报 98.55；⽐特币上涨 5.40%，报69,210 美元。\n\nMkt clearly looking past US/Israel weekend events and fading geopolitical risk moves. Lots of head-scratching ‘wrong way’ moves out there as we rebounded >1% from early session lows. The feedback we consistently heard was the 'subsectors I thought would o/p or u/p to start the day have done the complete opposite’. Defensives traded DOWN while RTY and Non-Proftable tech pockets out-performed.\n\n市场明显在回避美国/以⾊列周末事件并逐步消化地缘政治⻛险的影响。出现了许多令⼈费解的“逆向”⾛势，我们从盘中早盘低点反弹超过 1%。我们持续听到的反馈是“我以为会超额表现或跑赢的⼤类/⼦板块，结果完全相反”。防御性板块下跌，⽽ RTY 和⽆盈利科技板块表现优于⼤盘。\n\nBitcoin traded well og the weekend lows (+6% at $69k) causing a squeeze in crypto-adjacent equities (think CRCL COIN GLXY etc). Plenty of positioning / momentum unwinds (SW up, Semi leadership down).",
+      "legacy_answer": "根据提供的上下文，无法回答“Why did CRWD drop heavily pre-market?”这个问题。上下文中没有提及CRWD（CrowdStrike）这只股票，也没有任何关于其盘前大幅下跌的原因或具体信息。\n\n同时，上下文也没有包含“trading desk”和“TMTB Wrap”对CRWD提供的任何具体评论或背景信息。\n\n因此，上下文提供的信息不足以回答该问题。",
+      "aligned_answer": "根据提供的上下文，没有证据表明CRWD（CrowdStrike）在盘前出现大幅下跌，也未提及交易台（trading desk）或TMTB Wrap对CRWD的具体评论。上下文主要讨论了整体市场表现、科技股疲软、比特币波动以及其他个股（如AMZN、MOH）的盘后走势。\n\n证据不足\n\n来源: output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md | publish_date_iso: 2026-03-16/observation_time: 1773619200\n\n引用锚点: output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md | 2026-03-16 ; output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md | 2026-03-16",
+      "answer": "根据提供的上下文，没有证据表明CRWD（CrowdStrike）在盘前出现大幅下跌，也未提及交易台（trading desk）或TMTB Wrap对CRWD的具体评论。上下文主要讨论了整体市场表现、科技股疲软、比特币波动以及其他个股（如AMZN、MOH）的盘后走势。\n\n证据不足\n\n来源: output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md | publish_date_iso: 2026-03-16/observation_time: 1773619200\n\n引用锚点: output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md | 2026-03-16 ; output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md | 2026-03-16",
+      "semantic_intent_eval": "single_stock",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 3,
+      "context_dates": [
+        "2026-03-16"
+      ],
+      "context_sources_topk": [
+        "output/testset_tradingdesk_weekly_20260316/昨夜美股：丑陋.md",
+        "output/testset_tradingdesk_weekly_20260316/昨夜美股_260303073724.md"
+      ],
+      "faithfulness": 0.0,
+      "context_recall": 0.0,
+      "context_precision": 0.0,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 1.0,
+      "failure_reason_auto": "wrong_cluster_retrieved"
+    }
+  ]
+}

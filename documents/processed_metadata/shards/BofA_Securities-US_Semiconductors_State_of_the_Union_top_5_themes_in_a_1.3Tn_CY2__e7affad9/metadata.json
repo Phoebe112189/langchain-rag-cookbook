@@ -1,0 +1,1636 @@
+{
+  "status": "ok",
+  "doc_id": "03be4e893ccb",
+  "doc_id_v2": "ea27e2d8df88584772af",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "03be4e893ccbaaa9d634fb80cc0a0aa5ab385ad29c84c7c0e3d46293659b706b",
+  "source_path_canonical": "documents/研报/ah股/bofa securities-us semiconductors:state of the union: top 5 themes in a $1.3tn cy26 semis tam-260407/bofa securities-us semiconductors:state of the union: top 5 themes in a $1.3tn cy26 semis tam-260407.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/BofA Securities-US Semiconductors：State of the Union： top 5 themes in a $1.3Tn CY26 semis TAM-260407",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/BofA Securities-US Semiconductors：State of the Union： top 5 themes in a $1.3Tn CY26 semis TAM-260407/BofA Securities-US Semiconductors：State of the Union： top 5 themes in a $1.3Tn CY26 semis TAM-260407.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/BofA Securities-US Semiconductors：State of the Union： top 5 themes in a $1.3Tn CY26 semis TAM-260407/BofA Securities-US Semiconductors：State of the Union： top 5 themes in a $1.3Tn CY26 semis TAM-260407+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/BofA Securities-US Semiconductors：State of the Union： top 5 themes in a $1.3Tn CY26 semis TAM-260407/BofA Securities-US Semiconductors：State of the Union： top 5 themes in a $1.3Tn CY26 semis TAM-260407+布局.json",
+    "model": ""
+  },
+  "source": "BOFA",
+  "source_full_name": "BofA Securities",
+  "source_account": "BOFA",
+  "title": "US Semiconductors: State of the Union: top 5 themes in a",
+  "subtitle": "\\$ 1.3",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "07 April 2026",
+  "publish_date_iso": "2026-04-07T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1775520000,
+  "ingest_time": 1776855741,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 14,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 211,
+      "table": 11,
+      "header": 17,
+      "page_number": 13,
+      "footer": 26
+    },
+    "table_count": 11,
+    "image_count": 0,
+    "text_count": 211,
+    "list_count": 0
+  },
+  "tickers": [
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AMP",
+    "AVGO",
+    "CDNS",
+    "INTC",
+    "KLAC",
+    "LRCX",
+    "MAR",
+    "MCHP",
+    "MRVL",
+    "MU",
+    "NVDA",
+    "NXPI",
+    "QCOM",
+    "SNPS",
+    "SWKS",
+    "TER",
+    "TXN"
+  ],
+  "primary_ticker": "AMD",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "yield",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_004_b2ce34e0",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMD",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We update our global semis industry model ahead of Q1 earnings, reflect our latest outlook and extend the model out to CY30. We also address key points of debate in AI capex/CPUs today and highlight top 5 themes in semis. With total semis TAM now reaching $\\sim$ 1.3Tn in CY26 (vs. $\\sim$ 1Tn est. in December), we highl",
+      "evidence_span": {
+        "start": 148,
+        "end": 468
+      },
+      "section_path": "Top 5 themes: compute, semicaps, analog, consumer, EDA",
+      "section_heading": "Top 5 themes: compute, semicaps, analog, consumer, EDA",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "key",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.1356,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "extend the model out to CY30. We also address key points of debate in AI capex/CPUs today",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_88bedfd4",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMD",
+      "object": "valuation",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ight: 1) Compelling 15x-20x fwd valuation for AI compute, networking stocks (top picks NVDA, AVGO, MRVL, AMD, CRDO);",
+      "evidence_span": {
+        "start": 468,
+        "end": 584
+      },
+      "section_path": "Top 5 themes: compute, semicaps, analog, consumer, EDA",
+      "section_heading": "Top 5 themes: compute, semicaps, analog, consumer, EDA",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amd",
+        "avgo",
+        "nvda",
+        "mrvl"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1276,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "ight: 1) Compelling 15x-20x fwd valuation for AI compute, networking stocks (top picks NVDA, AVGO, MRVL, AMD, CRDO)",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.812,
+        "calibrated": 0.7995,
+        "final": 0.7995
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_4a2166c8",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMD",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2) Accelerating outlook for semicaps (WFE $\\sim$ 20% CAGR) as memory investments/cleanroom space and leading logic intensity grows (LRCX, AMAT, MKSI);",
+      "evidence_span": {
+        "start": 584,
+        "end": 735
+      },
+      "section_path": "Top 5 themes: compute, semicaps, analog, consumer, EDA",
+      "section_heading": "Top 5 themes: compute, semicaps, analog, consumer, EDA",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "amat",
+        "lrcx"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7699,
+        "calibrated": 0.7591,
+        "final": 0.7591
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_b606a5fc",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMD",
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "3) Analog stocks selectively benefit from industrial restocking coupled with AI, aerospace, defense, power exposure offset by sluggish autos and consumer (ADI, MCHP, NXPI, ALGM);",
+      "evidence_span": {
+        "start": 735,
+        "end": 914
+      },
+      "section_path": "Top 5 themes: compute, semicaps, analog, consumer, EDA",
+      "section_heading": "Top 5 themes: compute, semicaps, analog, consumer, EDA",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "adi",
+        "mchp",
+        "nxpi"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1326,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "3) Analog stocks selectively benefit from industrial restocking coupled with AI, aerospace, defense, power exposure offset by sluggish autos",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7699,
+        "calibrated": 0.7591,
+        "final": 0.7591
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_c27c268d",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMD",
+      "object": "pe",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "4) Consumer, especially phones remain sluggish and could stay weaker into CY27 unless memory prices stabilize (QCOM, SWKS);",
+      "evidence_span": {
+        "start": 914,
+        "end": 1038
+      },
+      "section_path": "Top 5 themes: compute, semicaps, analog, consumer, EDA",
+      "section_heading": "Top 5 themes: compute, semicaps, analog, consumer, EDA",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "qcom",
+        "swks"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "4) Consumer, especially phones remain sluggish",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7699,
+        "calibrated": 0.7591,
+        "final": 0.7591
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_2ca5b9c7",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMD",
+      "object": "observed_metric",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "and 5) EDA software stocks likely rebound as software sector stabilizes (CDNS, SNPS).",
+      "evidence_span": {
+        "start": 1038,
+        "end": 1125
+      },
+      "section_path": "Top 5 themes: compute, semicaps, analog, consumer, EDA",
+      "section_heading": "Top 5 themes: compute, semicaps, analog, consumer, EDA",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "cdns",
+        "snps"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_5c7b2637",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "AMD",
+      "object": "forecast",
+      "value": "65",
+      "numeric_value": 65.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "We now see semis/core semis (ex-memory) growth of $+65\\% / + 25\\%$ YoY in CY26, up from $+29\\% / + 22\\%$ YoY in December. Key changes are: 1) memory much stronger and pricing generally sustainable;",
+      "evidence_span": {
+        "start": 1186,
+        "end": 1383
+      },
+      "section_path": "Semis now $1.3Tn by CY26, \\sim$ 2Tn by CY30 at +20% CAGR",
+      "section_heading": "Semis now $1.3Tn by CY26, \\sim$ 2Tn by CY30 at +20% CAGR",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "key",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "pricing generally sustainable",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_a882b460",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2) server continued outgrowth through CY26/27E;",
+      "evidence_span": {
+        "start": 1383,
+        "end": 1431
+      },
+      "section_path": "Semis now $1.3Tn by CY26, \\sim$ 2Tn by CY30 at +20% CAGR",
+      "section_heading": "Semis now $1.3Tn by CY26, \\sim$ 2Tn by CY30 at +20% CAGR",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6185,
+        "calibrated": 0.6137,
+        "final": 0.6137
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_d9ad2f22",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "and 3) industrial recovery;",
+      "evidence_span": {
+        "start": 1431,
+        "end": 1459
+      },
+      "section_path": "Semis now $1.3Tn by CY26, \\sim$ 2Tn by CY30 at +20% CAGR",
+      "section_heading": "Semis now $1.3Tn by CY26, \\sim$ 2Tn by CY30 at +20% CAGR",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6047,
+        "calibrated": 0.6005,
+        "final": 0.6005
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_af31960b",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "AMD",
+      "object": "comparative",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "4) modestly offset by autos, PC, smartphone, and consumer unit headwinds. By CY30E, we expect total semis to reach $\\sim$ 2.0Tn, growing at $+20\\%$ CAGR (CY25-30), versus $+9\\%$ CAGR over the last decade (CY15-25), with core semis alone reaching $\\sim$ 1.1Tn at $+13\\%$ CAGR growth (vs. $+8\\%$ CAGR historical). Importa",
+      "evidence_span": {
+        "start": 1459,
+        "end": 1779
+      },
+      "section_path": "Semis now $1.3Tn by CY26, \\sim$ 2Tn by CY30 at +20% CAGR",
+      "section_heading": "Semis now $1.3Tn by CY26, \\sim$ 2Tn by CY30 at +20% CAGR",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8243,
+        "calibrated": 0.8113,
+        "final": 0.8113
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_7a2613df",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMD",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "ntly, we continue to view AI/data center to drive the majority of gains (via compute, networking, memory), with industrial contributing to growths on inventory replenishment and robotics ramp.",
+      "evidence_span": {
+        "start": 1779,
+        "end": 1972
+      },
+      "section_path": "Semis now $1.3Tn by CY26, \\sim$ 2Tn by CY30 at +20% CAGR",
+      "section_heading": "Semis now $1.3Tn by CY26, \\sim$ 2Tn by CY30 at +20% CAGR",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1255,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "ntly, we continue to view AI/data center to drive the majority of gains (via compute, networking, memory), with industrial contributing to growths on inventory replenishment",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_017_a0e89aae",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "AMD",
+      "object": "forecast",
+      "value": "$ 50b",
+      "numeric_value": 50.0,
+      "unit": "b",
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Per ARM (see 'Arm Everywhere' event takeaway here), server CPU TAM is expected to reach $\\sim$ 50bn in CY26 given increasing roles of CPUs in agentic AI, up from $\\sim$ 25-30bn in CY25. However with unit growth limited to low-teens YoY (per MU) due to memory constraints, this would require an ASP increase of a whopping",
+      "evidence_span": {
+        "start": 2027,
+        "end": 2347
+      },
+      "section_path": "Server CPU TAM likely ~$35-40bn in CY26, not $50bn",
+      "section_heading": "Server CPU TAM likely ~$35-40bn in CY26, not $50bn",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "low",
+        "arm"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1022,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Per ARM (see 'Arm Everywhere' event takeaway here), server CPU TAM is expected to reach $\\sim$ 50bn in CY26 given increasing roles of CPUs in agentic AI, up from $\\sim$ 25-30bn in CY25. However with u",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8459,
+        "calibrated": 0.8321,
+        "final": 0.8321
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_1719fa44",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "AMD",
+      "object": "forecast",
+      "value": "$ 60",
+      "numeric_value": 60.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "$\\sim$ 60-70% YoY across all servers (AI and non-AI). Realistically, we see an ASP growth of 20-25% (from rising core counts) which would lead to overall server CPU TAM growth of 35-40% YoY to $\\sim$ 35-40bn in CY26. Moreover, we point out INTC/AMD/ARM bottom-up server unit outlook of $+20\\%$ YoY in CY26 which may be",
+      "evidence_span": {
+        "start": 2347,
+        "end": 2667
+      },
+      "section_path": "Server CPU TAM likely ~$35-40bn in CY26, not $50bn",
+      "section_heading": "Server CPU TAM likely ~$35-40bn in CY26, not $50bn",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amd",
+        "all",
+        "intc",
+        "arm"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1633,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "$\\sim$ 60-70% YoY across all servers (AI",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_1034fa8d",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMD",
+      "object": "observed_metric",
+      "value": "13",
+      "numeric_value": 13.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "revised down toward 13-15% throughout the year.",
+      "evidence_span": {
+        "start": 2667,
+        "end": 2715
+      },
+      "section_path": "Server CPU TAM likely ~$35-40bn in CY26, not $50bn",
+      "section_heading": "Server CPU TAM likely ~$35-40bn in CY26, not $50bn",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_c87ee613",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMD",
+      "object": "pe",
+      "value": "$180",
+      "numeric_value": 180.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We highlight AI compute bottom-up view (combined DC sales at NVDA, AVGO, AMD) points to $180-200bn incremental sales YoY in CY27 (>50% YoY), well above the current hyperscale cloud capex growth outlook of $120bn YoY (+16% YoY). However, as we saw throughout CY25, there could be further capex revisions. We just flag tha",
+      "evidence_span": {
+        "start": 2775,
+        "end": 3095
+      },
+      "section_path": "CY27 vendor view requires faster capex - potential risk",
+      "section_heading": "CY27 vendor view requires faster capex - potential risk",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amd",
+        "avgo",
+        "nvda",
+        "well"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.1017,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "We highlight AI compute bottom-up view (combined DC sales at NVDA, AVGO, AMD) points to $180-200bn incremental sales YoY in CY27 (>50% YoY), well above the current hyperscale cloud capex growth outloo",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_540bd225",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMD",
+      "object": "pe",
+      "value": "27",
+      "numeric_value": 27.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "t for every vendor's CY27 expectations to be realized, we could require cloud capex of >$1.0Tn (assuming hyperscalers comprise ~60% of global AI capex), vs. current $872bn consensus, though capex from large private programs (Stargate, etc.), sovereigns, and enterprises could also pick up pace throughout the year.",
+      "evidence_span": {
+        "start": 3095,
+        "end": 3410
+      },
+      "section_path": "CY27 vendor view requires faster capex - potential risk",
+      "section_heading": "CY27 vendor view requires faster capex - potential risk",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.1103,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "t for every vendor's CY27 expectations to be realized, we could require cloud capex of >$1.0Tn (assuming hyperscalers comprise ~60% of global AI capex), vs. current $872bn consensus, though capex from",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_e5a411c8",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMD",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "BofA Securities does and seeks to do business with issuers covered in its research reports. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of this report. Investors should consider this report as only a single factor in making their investment deci",
+      "evidence_span": {
+        "start": 3411,
+        "end": 3731
+      },
+      "section_path": "CY27 vendor view requires faster capex - potential risk",
+      "section_heading": "CY27 vendor view requires faster capex - potential risk",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_024_077635ad",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "AMD",
+      "object": "risk",
+      "value": "11",
+      "numeric_value": 11.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "sion. Refer to important disclosures on page 11 to 14. Analyst Certification on page 9. Price Objective Basis/Risk on page 5. 12956063",
+      "evidence_span": {
+        "start": 3731,
+        "end": 3866
+      },
+      "section_path": "CY27 vendor view requires faster capex - potential risk",
+      "section_heading": "CY27 vendor view requires faster capex - potential risk",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_028_9698a4d5",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMD",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "BofA Top Pick",
+      "evidence_span": {
+        "start": 4000,
+        "end": 4014
+      },
+      "section_path": "Exhibit 1: Top picks by market cap and category",
+      "section_heading": "Exhibit 1: Top picks by market cap and category",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3058,
+        "calibrated": 0.3135,
+        "final": 0.3135
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_031_6f954118",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMD",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "<table><tr><td>NVDA</td><td>Al/Compute/Optics</td></tr><tr><td>AVGO</td><td>Al/Compute</td></tr><tr><td>MRVL</td><td>Al/Compute</td></tr><tr><td>AMD</td><td>Al/Compute</td></tr><tr><td>ADI</td><td>Analog</td></tr><tr><td>MCHP</td><td>Analog</td></tr><tr><td>LRCX</td><td>Semicaps</td></tr><tr><td>AMAT</td><td>Semicaps</",
+      "evidence_span": {
+        "start": 4056,
+        "end": 4376
+      },
+      "section_path": "Category",
+      "section_heading": "Category",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-04-07T00:00:00+00:00",
+        "observation_time": 1775520000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amd",
+        "adi",
+        "amat",
+        "avgo",
+        "lrcx",
+        "mchp",
+        "nvda",
+        "mrvl"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Semiconductors",
+      "evidence_span": {
+        "start": 3893,
+        "end": 3908
+      },
+      "section_path": "07 April 2026",
+      "section_heading": "07 April 2026",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 5,
+      "OBSERVED_METRIC_FACT": 6,
+      "FORECAST_FACT": 3,
+      "COMPARATIVE_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 4,
+      "RISK_SCENARIO_FACT": 1
+    },
+    "avg_fact_confidence": 0.6976,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 13,
+    "low_confidence_count": 7,
+    "observation_count": 1,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 5,
+    "fact_candidate_count": 284,
+    "shadow_scored_fact_count": 19,
+    "shadow_high_alignment_fact_count": 5,
+    "shadow_scored_observation_count": 1,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 7,
+      "CAPEX_ALLOCATION": 3
+    },
+    "section_index_count": 13,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 27,
+      "pattern_counts": {
+        "analyst_identity": 23,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 4,
+        "email": 4,
+        "disclaimer": 1,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "US Semiconductors: State of the Union: top 5 themes in a",
+    "subtitle": "\\$ 1.3",
+    "source": "BOFA",
+    "source_full_name": "BofA Securities",
+    "publish_date_iso": "2026-04-07T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1775520000,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

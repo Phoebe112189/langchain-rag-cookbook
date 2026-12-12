@@ -1,0 +1,1586 @@
+{
+  "status": "ok",
+  "doc_id": "57b3d29800e6",
+  "doc_id_v2": "bfaa000e2c3f2c9c2f09",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "57b3d29800e67b2e0c0b719926bfc0ab92a4424fa306a356cbd9ab40dc017eb0",
+  "source_path_canonical": "documents/研报/ah股/中国银行业-2025 财年:盈利动能逐步改善-banks - china (h_a) fy25_ gradual improvement in earnings momentum/中国银行业-2025 财年:盈利动能逐步改善-banks - china (h_a) fy25_ gradual improvement in earnings momentum.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国银行业-2025 财年：盈利动能逐步改善-Banks - China (H_A) FY25_ gradual improvement in earnings momentum",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国银行业-2025 财年：盈利动能逐步改善-Banks - China (H_A) FY25_ gradual improvement in earnings momentum/中国银行业-2025 财年：盈利动能逐步改善-Banks - China (H_A) FY25_ gradual improvement in earnings momentum.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国银行业-2025 财年：盈利动能逐步改善-Banks - China (H_A) FY25_ gradual improvement in earnings momentum/中国银行业-2025 财年：盈利动能逐步改善-Banks - China (H_A) FY25_ gradual improvement in earnings momentum+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国银行业-2025 财年：盈利动能逐步改善-Banks - China (H_A) FY25_ gradual improvement in earnings momentum/中国银行业-2025 财年：盈利动能逐步改善-Banks - China (H_A) FY25_ gradual improvement in earnings momentum+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Banks - China (H/A): FY25: gradual improvement in earnings momentum",
+  "subtitle": "FY25 earnings in line, better revenue outlook in 2026",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "01 April 2026",
+  "publish_date_iso": "2026-04-01T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1775001600,
+  "ingest_time": 1776855919,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 39,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 251,
+      "table": 40,
+      "header": 79,
+      "image": 18,
+      "page_number": 38,
+      "footer": 77,
+      "list": 1
+    },
+    "table_count": 40,
+    "image_count": 18,
+    "text_count": 251,
+    "list_count": 1
+  },
+  "tickers": [
+    "AMP",
+    "MAR",
+    "MSCI"
+  ],
+  "primary_ticker": "MSCI",
+  "causal_signals": [
+    "cost",
+    "yield",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_004_29cc0050",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "MSCI",
+      "object": "forecast",
+      "value": "25",
+      "numeric_value": 25.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "H-share banks' FY25 net profit growth improved from $+0.4\\% / + 0.5\\%$ YoY in 1H/9M25 to $+0.7\\%$ on average, in line with expectations. Core earnings growth was better at $1.5\\%$ YoY. For 2026, revenue pressure should ease, amid limited rate cuts and potentially stronger fee income. However, scope to boost bottom line",
+      "evidence_span": {
+        "start": 131,
+        "end": 451
+      },
+      "section_path": "FY25 earnings in line, better revenue outlook in 2026",
+      "section_heading": "FY25 earnings in line, better revenue outlook in 2026",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1185,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "H-share banks' FY25 net profit growth improved from $+0.4\\% / + 0.5\\%$ YoY in 1H/9M25 to $+0.7\\%$ on average, in line with expectations. Core earnings growth was better at $1.5\\%$ YoY. For 2026, reven",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8239,
+        "calibrated": 0.8109,
+        "final": 0.8109
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_2fb76382",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MSCI",
+      "object": "observed_metric",
+      "value": "100",
+      "numeric_value": 100.0,
+      "unit": null,
+      "currency": null,
+      "period": "2018",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "via lower provisions is limited, as credit costs at SOE banks already declined from $\\sim 100$ bp on average in 2018-20 to $\\sim 50$ bp in 2024-25, and ICBC/CCB/ABC also booked sizeable one-off non-loan write-backs in 2025. H-share banks rose by $2.3\\%$ YTD. As discussed in our Year Ahead report, we see limited absolu",
+      "evidence_span": {
+        "start": 451,
+        "end": 771
+      },
+      "section_path": "FY25 earnings in line, better revenue outlook in 2026",
+      "section_heading": "FY25 earnings in line, better revenue outlook in 2026",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_ac7a3a17",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "ARE",
+      "object": "rating_recommendation",
+      "value": "$5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "te upside for the sector, but dividend yields at $5 - 6\\%$ is attractive in an RMB appreciation environment, especially amid the macro uncertainties. We upgraded CCB-H from Neutral to Buy on results. CCB/ICBC-H are our top picks in the sector.",
+      "evidence_span": {
+        "start": 771,
+        "end": 1015
+      },
+      "section_path": "FY25 earnings in line, better revenue outlook in 2026",
+      "section_heading": "FY25 earnings in line, better revenue outlook in 2026",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "6\\%$ is attractive in an RMB appreciation environment, especially amid the macro uncertainties. We upgraded CCB-H from Neutral to Buy on results. CCB/ICBC-H are our top picks in the sector.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7926,
+        "calibrated": 0.7809,
+        "final": 0.7809
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_32cd5515",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "MSCI",
+      "object": "forecast",
+      "value": "12bp",
+      "numeric_value": 12.0,
+      "unit": "bp",
+      "currency": null,
+      "period": "2024",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Net interest margin (NIM) fell by 12bp YoY on average (vs -14bp in 2024) to $1.43\\%$ in 2025, and slipped 2bp QoQ to $1.40\\%$ in 4Q. By 4Q25, NIM of big five state banks declined to 1.20-1.27%, some of the lowest in the region. Banks expect margin pressure to further ease in 2026. Loans grew $6\\%$ YoY in 2025 (down fro",
+      "evidence_span": {
+        "start": 1064,
+        "end": 1384
+      },
+      "section_path": "NIM decline narrowed YoY, loan growth slower",
+      "section_heading": "NIM decline narrowed YoY, loan growth slower",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8579,
+        "calibrated": 0.8436,
+        "final": 0.8436
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_59e4cede",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "MSCI",
+      "object": "forecast",
+      "value": "7",
+      "numeric_value": 7.0,
+      "unit": null,
+      "currency": null,
+      "period": "2024",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "m $+7\\%$ YoY in 2024), led by large banks' at $7 - 9\\%$ , while the growth at MSB/PAB/CEB/CNCB was only $0 - 3\\%$ . Deposit growth accelerated from $5\\%$ YoY in 2024 to $6\\%$ in 2025, with deposit maturity further lengthening YoY but showing signs of stabilization in 2H25 at some banks.",
+      "evidence_span": {
+        "start": 1384,
+        "end": 1672
+      },
+      "section_path": "NIM decline narrowed YoY, loan growth slower",
+      "section_heading": "NIM decline narrowed YoY, loan growth slower",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "3\\%$ . Deposit growth accelerated from $5\\%$ YoY in 2024 to $6\\%$ in 2025, with deposit maturity further lengthening YoY",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_24384a5c",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "MSCI",
+      "object": "forecast",
+      "value": "$-9.4",
+      "numeric_value": -9.4,
+      "unit": null,
+      "currency": "$",
+      "period": "2024",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Fee income recovered from $-9.4\\%$ YoY in 2024 to $+6.7\\%$ in 2025. Impact of commission rate cuts was absorbed in 2023-24, while agency and wealth management fees posted double-digit growth at many banks in 2025. The positive momentum is expected to continue into 1Q26. Bond trading and FX gains were also strong, parti",
+      "evidence_span": {
+        "start": 1714,
+        "end": 2034
+      },
+      "section_path": "Stronger fee income and trading gains",
+      "section_heading": "Stronger fee income and trading gains",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1388,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "Fee income recovered from $-9.4\\%$ YoY in 2024 to $+6.7\\%$ in 2025. Impact of commission rate cuts was absorbed in 2023-24, while agency",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8239,
+        "calibrated": 0.8109,
+        "final": 0.8109
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_5ba41c0c",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "COST",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "cularly at large banks. With the better revenue growth, cost-income ratio edged down in 2025.",
+      "evidence_span": {
+        "start": 2034,
+        "end": 2128
+      },
+      "section_path": "Stronger fee income and trading gains",
+      "section_heading": "Stronger fee income and trading gains",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_da3322cb",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "COST",
+      "object": "observed_metric",
+      "value": "$4.6",
+      "numeric_value": 4.6,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Asset quality was stable overall, with average NPL ratio edged down YoY. NPL ratio in developer loans eased from $4.6\\%$ in 2H23 to $4.2\\%$ in 2H24, but rebounded to $4.5\\%$ in 2H25. Mortgage NPL ratio rose further to $0.8\\%$ in 2H25, while non-mortgage retail NPL ratio reached $2.0\\%$ in 2H25. Average credit cost was",
+      "evidence_span": {
+        "start": 2187,
+        "end": 2507
+      },
+      "section_path": "Credit risk concentrated in developer and retail loans",
+      "section_heading": "Credit risk concentrated in developer and retail loans",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "rebounded to $4.5\\%$ in 2H25. Mortgage NPL ratio rose further to $0.8\\%$ in 2H25, while non-mortgage retail NPL ratio reached $2.0\\%$ in 2H25. Average credit cost was",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8058,
+        "calibrated": 0.7936,
+        "final": 0.7936
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_1b51396b",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MSCI",
+      "object": "pe",
+      "value": "65bp",
+      "numeric_value": 65.0,
+      "unit": "bp",
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "stable YoY at 65bp in 2025. With the write-back of non-loan provisions, total provisions only rose $3.5\\%$ YoY. Average NPL and loan reserve coverage declined 9ppt/11bp YoY to $229\\% / 2.7\\%$ respectively.",
+      "evidence_span": {
+        "start": 2507,
+        "end": 2713
+      },
+      "section_path": "Credit risk concentrated in developer and retail loans",
+      "section_heading": "Credit risk concentrated in developer and retail loans",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_ad048087",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "MSCI",
+      "object": "forecast",
+      "value": "$10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Payout ratio was largely stable at most banks. With the strong share prices rally, average dividend yield of the sector fell from $10\\%$ in Jan-24 to $5 - 6\\%$ currently. Average CET1 ratio was largely stable YoY at $11.6\\%$ , with the boost from capital injection offset by the decline at CQRB/CMB/ICBC/ABC (-157bp/-70b",
+      "evidence_span": {
+        "start": 2765,
+        "end": 3085
+      },
+      "section_path": "Stable payout, sharp CET1 decline at some banks",
+      "section_heading": "Stable payout, sharp CET1 decline at some banks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_cbfc1b7e",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "MSCI",
+      "object": "forecast",
+      "value": "-52bp",
+      "numeric_value": -52.0,
+      "unit": "bp",
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "p/-52bp/-35bp YoY). Details of capital injection to ABC/ICBC have not been announced.",
+      "evidence_span": {
+        "start": 3085,
+        "end": 3171
+      },
+      "section_path": "Stable payout, sharp CET1 decline at some banks",
+      "section_heading": "Stable payout, sharp CET1 decline at some banks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "p/-52bp/-35bp YoY). Details of capital injection to ABC/ICBC have not been announced.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_4221d38e",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MSCI",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": ">> Employed by a non-US affiliate of BofAS and is not registered/qualified as a research analyst under the FINRA rules.",
+      "evidence_span": {
+        "start": 3172,
+        "end": 3292
+      },
+      "section_path": "Stable payout, sharp CET1 decline at some banks",
+      "section_heading": "Stable payout, sharp CET1 decline at some banks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_020_ce800d83",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MSCI",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Refer to \"Other Important Disclosures\" for information on certain BofA Securities entities that take responsibility for the information herein in particular jurisdictions.",
+      "evidence_span": {
+        "start": 3293,
+        "end": 3465
+      },
+      "section_path": "Stable payout, sharp CET1 decline at some banks",
+      "section_heading": "Stable payout, sharp CET1 decline at some banks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Refer to \"Other Important Disclosures\" for information on certain BofA Securities entities that take responsibility for the information herein in particular jurisdictions.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_021_e5a411c8",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MSCI",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "BofA Securities does and seeks to do business with issuers covered in its research reports. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of this report. Investors should consider this report as only a single factor in making their investment deci",
+      "evidence_span": {
+        "start": 3466,
+        "end": 3786
+      },
+      "section_path": "Stable payout, sharp CET1 decline at some banks",
+      "section_heading": "Stable payout, sharp CET1 decline at some banks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_022_abcee86e",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "MSCI",
+      "object": "risk",
+      "value": "36",
+      "numeric_value": 36.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Refer to important disclosures on page 36 to 39. Analyst Certification on page 34. Price Objective Basis/Risk on page 31. 12953",
+      "evidence_span": {
+        "start": 3793,
+        "end": 3921
+      },
+      "section_path": "Stable payout, sharp CET1 decline at some banks",
+      "section_heading": "Stable payout, sharp CET1 decline at some banks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.736,
+        "calibrated": 0.7266,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_024_3b087778",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MSCI",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Banks-Multinational",
+      "evidence_span": {
+        "start": 3954,
+        "end": 3974
+      },
+      "section_path": "01 April 2026",
+      "section_heading": "01 April 2026",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_026_cc3a2b2c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MSCI",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Merrill Lynch (Hong Kong)",
+      "evidence_span": {
+        "start": 3990,
+        "end": 4016
+      },
+      "section_path": "01 April 2026",
+      "section_heading": "01 April 2026",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_027_31e2844a",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MSCI",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Emma Xu >>",
+      "evidence_span": {
+        "start": 4018,
+        "end": 4029
+      },
+      "section_path": "01 April 2026",
+      "section_heading": "01 April 2026",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.2953,
+        "calibrated": 0.3034,
+        "final": 0.3034
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_028_cc3a2b2c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MSCI",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Merrill Lynch (Hong Kong)",
+      "evidence_span": {
+        "start": 4031,
+        "end": 4057
+      },
+      "section_path": "01 April 2026",
+      "section_heading": "01 April 2026",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_029_cc3a2b2c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MSCI",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Merrill Lynch (Hong Kong)",
+      "evidence_span": {
+        "start": 4059,
+        "end": 4085
+      },
+      "section_path": "01 April 2026",
+      "section_heading": "01 April 2026",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-01T00:00:00+00:00",
+        "observation_time": 1775001600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "MSCI",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_025",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Winnie Wu >>",
+      "evidence_span": {
+        "start": 3975,
+        "end": 3988
+      },
+      "section_path": "01 April 2026",
+      "section_heading": "01 April 2026",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "FORECAST_FACT": 6,
+      "OBSERVED_METRIC_FACT": 3,
+      "RATING_RECOMMENDATION_FACT": 1,
+      "VALUATION_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 8,
+      "RISK_SCENARIO_FACT": 1
+    },
+    "avg_fact_confidence": 0.6266,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 11,
+    "low_confidence_count": 9,
+    "observation_count": 1,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 9,
+    "fact_candidate_count": 354,
+    "shadow_scored_fact_count": 19,
+    "shadow_high_alignment_fact_count": 1,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 4,
+      "RATE_PATH": 3
+    },
+    "section_index_count": 10,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 14,
+      "pattern_counts": {
+        "analyst_identity": 5,
+        "phone": 6,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 3,
+        "email": 3
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Banks - China (H/A): FY25: gradual improvement in earnings momentum",
+    "subtitle": "FY25 earnings in line, better revenue outlook in 2026",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-04-01T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1775001600,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

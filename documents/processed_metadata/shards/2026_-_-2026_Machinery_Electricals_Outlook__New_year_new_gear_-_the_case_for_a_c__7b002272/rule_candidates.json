@@ -1,0 +1,206 @@
+{
+  "status": "ok",
+  "doc_id": "6420dfe80677",
+  "content_hash": "6420dfe806779e69541914ddbdca8a8f0d423de7e9ddab6603ff0eedf5f6b026",
+  "source_folder": "documents/研报/美国2026 年机械与电气行业展望：新年新布局- 周期复苏可期-2026 Machinery & Electricals Outlook_ New year, new gear - the case for a cyclical recovery",
+  "source_files": {
+    "md": "documents/研报/美国2026 年机械与电气行业展望：新年新布局- 周期复苏可期-2026 Machinery & Electricals Outlook_ New year, new gear - the case for a cyclical recovery/美国2026 年机械与电气行业展望：新年新布局- 周期复苏可期-2026 Machinery & Electricals Outlook_ New year, new gear - the case for a cyclical recovery.md",
+    "content_list": "documents/研报/美国2026 年机械与电气行业展望：新年新布局- 周期复苏可期-2026 Machinery & Electricals Outlook_ New year, new gear - the case for a cyclical recovery/美国2026 年机械与电气行业展望：新年新布局- 周期复苏可期-2026 Machinery & Electricals Outlook_ New year, new gear - the case for a cyclical recovery+内容列表.json",
+    "layout": "documents/研报/美国2026 年机械与电气行业展望：新年新布局- 周期复苏可期-2026 Machinery & Electricals Outlook_ New year, new gear - the case for a cyclical recovery/美国2026 年机械与电气行业展望：新年新布局- 周期复苏可期-2026 Machinery & Electricals Outlook_ New year, new gear - the case for a cyclical recovery+布局.json",
+    "model": "documents/研报/美国2026 年机械与电气行业展望：新年新布局- 周期复苏可期-2026 Machinery & Electricals Outlook_ New year, new gear - the case for a cyclical recovery/49ebb09f-917b-4c25-af5e-bbbfef63ac25_model.json"
+  },
+  "source": "BERNSTEIN",
+  "source_full_name": "Bernstein",
+  "source_account": "BERNSTEIN",
+  "title": "U.S. Machinery: 2026 Machinery & Electricals Outlook: New year, new gear - the case for a cyclical recovery",
+  "subtitle": "Specialist Sales",
+  "language": "en",
+  "publish_date_raw": "18 December 2025",
+  "publish_date_iso": "2025-12-18T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1766016000,
+  "ingest_time": 1771156209,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 135,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 267,
+      "image": 167,
+      "header": 406,
+      "footer": 272,
+      "table": 68,
+      "page_number": 134,
+      "list": 20
+    },
+    "table_count": 68,
+    "image_count": 167,
+    "text_count": 267,
+    "list_count": 20
+  },
+  "tickers": [
+    "AMD",
+    "AMP",
+    "CAT",
+    "CMI",
+    "EME",
+    "ETN",
+    "HUBB",
+    "J",
+    "MAR",
+    "META",
+    "MSFT",
+    "NVDA",
+    "PCAR",
+    "PWR",
+    "RTX",
+    "TRMB",
+    "URI"
+  ],
+  "primary_ticker": "J",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "capacity",
+    "performance",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "CAT",
+      "CMI",
+      "ETN",
+      "HUBB",
+      "PCAR",
+      "PWR",
+      "TRMB",
+      "URI"
+    ],
+    "candidate_count": 5,
+    "relation_type_counts": {
+      "FORECAST_METRIC": 4,
+      "USES_TECHNOLOGY": 1
+    },
+    "mapped_enum_counts": {
+      "FORECAST_METRIC": 4,
+      "USES_TECHNOLOGY": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 5,
+        "accepted_candidate_count": 5,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "URI",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We maintain our Outperform rating(s) on: United Rentals (URI, $1,128), Trimble (TRMB, $99), Hubbell (HUBB, $530), PACCAR (PCAR, $117), Eaton (ETN, $395), Legence (LGN, $53) and Jacobs (J, $163). URI's target price is based on an EV/ EBITDA multiple of 11x to o",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1766016000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "HUBB",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "and (4) idiosyncratic factors. HUBB's price target reflects a 26x P/E on our '26 EPS. We believe this is appropriate given the long-term secular factors favoring the strength and long-term HUBB's earnings algorithm. PCAR's price target assumes a 23x P/E multip",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1766016000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "CMI",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "cycle, (c) the company's position in the market, and (d) some idiosyncratic factors. CMI's target price is based on a forward P/E multiple of 22x to our 26 EPS, which is appropriate given: (a) where we are in the trucking cycle, (b) relative valuation vs. the ",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1766016000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "ETN",
+        "target_eid_candidate": "CAT",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "That said, we continue to believe investors will favor stocks exposed to the greatest bottlenecks. While generation equipment lead times are still getting longer, distribution-focused equipment players (e.g., ETN) are adding incremental capacity in '26. This p",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1766016000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "CMI",
+        "target_eid_candidate": "METRIC_EPS",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "cycle, (c) the company's position in the market, and (d) some idiosyncratic factors. CMI's target price is based on a forward P/E multiple of 22x to our 26 EPS, which is appropriate given: (a) where we are in the trucking cycle, (b) relative valuation vs. the ",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1766016000,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+    "nodes": [
+      { "id": "begin", "type": "begin", "data": { "name": "开始", "inputs": ["markdown_content", "page_index"] } },
+      {
+        "id": "denoiser",
+        "type": "llm",
+        "data": {
+          "name": "语义降噪与截断",
+          "prompt": "作为金融文档清洗专家，请剔除{{markdown_content}}中的合规性废话。若剩余内容具有实质性分析，请按逻辑段落保留，并标注来源页码{{page_index}}。"
+        }
+      },
+      {
+        "id": "extractor",
+        "type": "llm",
+        "data": {
+          "name": "三元组与逻辑抽取",
+          "prompt": "基于降噪后的内容，提取以下 JSON 结构：{ 'entities': [], 'triplets': [], 'investment_logic': '' }。"
+        }
+      },
+      { "id": "indexer", "type": "indexer", "data": { "name": "入库", "kb_id": "your_kb_id" } }
+    ],
+    "edges": [
+      { "source": "begin", "target": "denoiser" },
+      { "source": "denoiser", "target": "extractor" },
+      { "source": "extractor", "target": "indexer" }
+    ]
+  }

@@ -1,0 +1,21 @@
+# 删除报告：媲美英伟达下一代GPU_Scale_up_字节版NVLink重塑MegaScale万卡集群网络_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/AGI小咖/媲美英伟达下一代GPU_Scale_up_字节版NVLink重塑MegaScale万卡集群网络_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/AGI小咖/_clean_reports/report__GPU_Scale_up__NVLink_MegaScale__9292715e.md
+
+## 统计
+- 原始行数: 90
+- 正则后行数: 90
+- 最终行数: 90
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

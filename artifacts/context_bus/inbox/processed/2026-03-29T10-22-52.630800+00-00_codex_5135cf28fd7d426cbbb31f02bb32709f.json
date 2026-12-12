@@ -1,0 +1,25 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "legacy-session-transcript:transcript_019c9422_structured",
+  "thread_id": null,
+  "task_id": "legacy_migration",
+  "run_id": null,
+  "source_app": "codex",
+  "ts": "2026-03-29T10:22:52.630800+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "legacy",
+    "transcript",
+    "codex",
+    "turn_304"
+  ],
+  "excerpt": "user: publish_date_iso / observation_time这个目前能修复吗？回填口径统一审计（线上最终版）什么时候固化比较好。先生成plan不具体落库和代码\nassistant: 可以修复。先给你一个不落库、不改代码的执行计划。\n\n**目标**\n1. 把 `publish_date_iso / observation_time` 覆盖率从当前约 14% 提升到可用水平。  \n2. 固化“回填口径统一审计（线上最终版）”，避免后续再出现口径漂移。\n\n**计划（仅方案）**\n\n1. **定义统一口径（先做）**\n- `publish_date_iso`：文档发布日期（UTC 日期，`YYYY-MM-DD`）。\n- `observation_time`：用于时效排序的 Unix 秒级时间戳。\n- 统一优先级：  \n  `metadata_layer 结构化字段 > 文件名日期 > source_path日期 > LLM推断（最后兜底）`\n- 明确禁止：仅凭单个 chunk 文本猜测日期直接入库。\n\n2. **分层修复策略（按置信度分批）**\n- **A层（高置信、规则可解）**：文件名/路径可直接解析日期，直接回填。\n- **B层（中置信、跨文件勾稽）**：通过 `doc_id_v2` 关联同文档其他 chunk 或对应 metadata JSON 回填。\n- **C层（低置信、需LLM）**：仅对 A/B 失败样本调用 DeepSeek，输出 `date + reason + confidence`。\n- **D层（不可判定）**：保留空值并记录原因，不强填。\n\n3. **DeepSeek 使用边界（降低幻觉）**\n- 只处理 C层样本，不全量调用。\n- Prompt 强制要求：  \n  - 返回证据片段位置  \n  - 返回置信度  \n  - 不确定则输出 `null`\n- 设阈值：如 `confidence < 0.75` 不入主表，仅入候选审计表。\n\n4. **审计模型（双轨）**\n- **Raw指标**：原始覆盖率、解析来源分布（规则/勾稽/LL",
+  "summary": "user: publish_date_iso / observation_time这个目前能修复吗？回填口径统一审计（线上最终版）什么时候固化比较好。先生成plan不具体落库和代码\nassistant: 可以修复。先给你一个不落库、不改代码的执行计划。\n\n**目标**\n1. 把 `publish_date_iso / observation_time` 覆盖率从当前约 14% 提升到可用水平。  \n2. 固化“回填口径统一审计（线上最终版）”，避免后续再出现口径漂移。\n\n**计划（仅方案）**\n\n1. **定义统一口径（先做）**\n- `publish_date_iso`：文档发布日期（UTC 日期，`YYYY-MM-DD`）。\n- `observation_time`：用于时效排序的 Unix 秒级时间戳。\n- 统一优先级：  \n  `metadata_layer 结构化字段 > 文件名日期 > source_path日期 > LLM推断（最后兜底）`\n- 明确禁止：仅凭单个 chunk 文本猜测日期直接入库。\n\n2. **分层修复策略（按置信度分批）**\n- **A层（高置信、规则可解）**：文件名/路径可直接解析日期，直接回填。\n- **B层（中置信、跨文件勾稽）**：通过 `doc_id_v2` 关联同文档其他 chunk 或对应 metadata JSON 回填。\n- **C层（低置信、需LLM）**：仅对 A/B 失败样本调用 DeepSeek，输出 `date + reason + confidence`。\n- **D层（不可判定）**：保留空值并记录原因，不强填。\n\n3. **DeepSeek 使用边界（降低幻觉）**\n- 只处理 C层样本，不全量调用。\n- Prompt 强制要求：  \n  - 返回证据片段位置  \n  - 返回置信度  \n  - 不确定则输出 `null`\n- 设阈值：如 `confidence < 0.75` 不入主表，仅入候选审计表。\n\n4. **审计模型（双轨）**\n- **Raw指标**：原始覆盖率、解析来源分布（规则/勾稽/LL",
+  "payload": {
+    "user_text_excerpt": "publish_date_iso / observation_time这个目前能修复吗？回填口径统一审计（线上最终版）什么时候固化比较好。先生成plan不具体落库和代码",
+    "assistant_text_excerpt": "可以修复。先给你一个不落库、不改代码的执行计划。\n\n**目标**\n1. 把 `publish_date_iso / observation_time` 覆盖率从当前约 14% 提升到可用水平。  \n2. 固化“回填口径统一审计（线上最终版）”，避免后续再出现口径漂移。\n\n**计划（仅方案）**\n\n1. **定义统一口径（先做）**\n- `publish_date_iso`：文档发布日期（UTC 日期，`YYYY-MM-DD`）。\n- `observation_time`：用于时效排序的 Unix 秒级时间戳。\n- 统一优先级：  \n  `metadata_layer 结构化字段 > 文件名日期 > source_path日期 > LLM推断（最后兜底）`\n- 明确禁止：仅凭单个 chunk 文本猜测日期直接入库。\n\n2. **分层修复策略（按置信度分批）**\n- **A层（高置信、规则可解）**：文件名/路径可直接解析日期，直接回填。\n- **B层（中置信、跨文件勾稽）**：通过 `doc_id_v2` 关联同文档其他 chunk 或对应 metadata JSON 回填。\n- **C层（低置信、需LLM）**：仅对 A/B 失败样本调用 DeepSeek，输出 `date + reason + confidence`。\n- **D层（不可判定）**：保留空值并记录原因，不强填。\n\n3. **DeepSeek 使用边界（降低幻觉）**\n- 只处理 C层样本，不全量调用。\n- Prompt 强制要求：  \n  - 返回证据片段位置  \n  - 返回置信度  \n  - 不确定则输出 `null`\n- 设阈值：如 `confidence < 0.75` 不入主表，仅入候选审计表。\n\n4. **审计模型（双轨）**\n- **Raw指标**：原始覆盖率、解析来源分布（规则/勾稽/LLM）。\n- **Adjusted指标**：剔除“不可判定文档”后的有效覆盖率。\n- 新增关键审计字段：`fill_method`, `fill_confidence`, `evidence_source`, `filled_at`.\n\n5. **验收门槛**\n- 覆盖率目标（建议）：\n  - `publish_date_iso >= 85%`\n  - `observation_time >= 85%`\n- 一致性目标：\n  - `observation_time` 与 `publish_date_iso` 同步率 >= 98%\n- 风险目标：\n  - LLM回填占比 <= 20%\n  - 人工抽检错误率 <= 3%\n\n6. **“线上最终版审计”固化时机**\n- 不建议现在立刻固化。  \n- 建议在**连续 2-3 轮批处理**都满足上述门槛后固化（包含一次随机新增文档回测）。  \n- 固化内容包括：固定 SQL 审计模板、固定阈值、固定输出报表结构、固定回滚规则。\n\n7. **上线节奏**\n- 第1轮：仅 A/B 规则修复 + 审计。  \n- 第2轮：引入 DeepSeek 处理 C层 + 审计。  \n- 第3轮：冻结口径并发布“线上最终版审计规范”。\n\n如果你同意，我下一步可以把这个计划细化成“可执行任务清单（按天/按步骤）”，但仍不写代码。"
+  },
+  "need_raw": false,
+  "importance": 40
+}

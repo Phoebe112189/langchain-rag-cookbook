@@ -1,0 +1,109 @@
+# 删除报告：AIGC时代智算中心网络协议演进与思考.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/AIGC时代智算中心网络协议演进与思考.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__AIGC__9442bf7a.md
+
+## 统计
+- 原始行数: 147
+- 正则后行数: 54
+- 最终行数: 54
+- 正则删除行数(估算): 45
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 45
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCZujctbVL0AspPHZpsON3l8dtDtqqlErWo7I16B7x8sENcXm6AXvnHricC015fxOF5QNFSMUrJMdw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q16OF1Qcd9NtlN92kicvXcDjOk5yverCZztibENiaiaibs7nyUvNF8EzwvbhA/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- Infiniband：1999年IBTA提出，第一代RDMA技术，交换机、网卡、光模块、光纤都是专用产品，专用无损网络，全球独家，和以太网不能互通，采购及维护成本高。  
+- \-------《更新下载提醒》\------
+- 更新下载！《服务器基础知识全解终极版（第二版)》（含PPT和PDF）近日完成更新，请购买过“[服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754944&idx=1&sn=43255a8f03334140df2c2c5f1d819fb8&scene=21#wechat_redirect)”和“架构师技术全店资料打包汇总(全)（46份）”的读者，请在微店留言获免费取更新。
+- 本次主要更新内容：
+- *   1、CPU更新（Intel/AMD架构演进，国产CPU架构）
+- *   2、GPU更新（英伟达GPU架构，从Fermi到Hopper，Rubin Ultra）
+- *   3、内存技术、操作系统、存储技术等更新
+- *   4、已知问题修正
+- *   5、更新内容40+页PPT
+- （持续更新中...）
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q183Z7ruyjPuspuNTWwL3l962P2frqpW1MfEPD7jukZ5C98pVIpicBr8w/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1FQwZrrM1j9XJ3RQMhIkXYCZb0NvR8w5WyrBhtoPp38RI1eH21EA1iag/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1UwaEia64DuPl2ncCDnype41nMGG4TKtCZlINwgPrHtswBrfM7Qexp5A/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1CyH82QHCicuicEV74M1tia9k2XS4YTnHsJW35NKHiah1khfgrIobKuREBQ/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1Hl7oKsN167dSibpvibBpkn5BI2rn8uQlaAmo4e4IVVB08bTyaavPibMaw/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1Kgw5EblfY39NEXfjicibMoCFI6yMwbELFkTQnicS1hFG38jaWJ4vwRPCA/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q15vofAUuyNWtfXXXe8yPpcx7avtfIhTXoVItq83K2XJjGjSIicPzAHfA/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1SLmibZibKk3QswkA1OjHMKPapKOhYBVa5Hwz2u6ZaCNiayfSjfxfQXu3g/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1tmicZ8JcQysVZm6UymPNEwEBxrjkwYsZDMoK27WZdkicz71ZBR7rPicFw/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1jga6nRw79j9LdicjEe0U013m1cEy9A4a0BV7DWiaS1g5sJuiblSHGXXvg/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1oy4ibIDfw8gU5vUfVkxhNAgUftxuWXkHzAavrQiav512kqtAXA9bFhKA/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1ibeU9au16S2BgYYicicXiatsSVVSEluGhpOKHJVnCHClabkTnicPnqoFuYQ/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1LhRRtOY5WT2GPwNw5ZYle3V2kbqY8cT2sVHMlZWyT7DPwuBAv6d1Kg/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1Kxx1XMJmAIMvQcnMlPOWrKuOyz7c6TTlkIOjQzSM9Ee6wpIe4ibcIWg/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1OT9yuMqibVtUhYXNeDEdlexcNSkuicZUOSiaANNvmMskYV8SSADe0j97g/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1XfEfMWXrmSyVjzIrXz7WehC8b7LbfQVsAU2PepOHn1mAq7Z3gQA9Uw/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1evZDM3osDLU0rhQxoyT9LUc8h9fFjJGqTMzBmF52Jt5WmQiaH9gHiaSA/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前46本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**46本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**259**元(原总价**499**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&tp=webp&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCZujctbVL0AspPHZpsON3l8dtDtqqlErWo7I16B7x8sENcXm6AXvnHricC015fxOF5QNFSMUrJMdw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q16OF1Qcd9NtlN92kicvXcDjOk5yverCZztibENiaiaibs7nyUvNF8EzwvbhA/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- Infiniband：1999年IBTA提出，第一代RDMA技术，交换机、网卡、光模块、光纤都是专用产品，专用无损网络，全球独家，和以太网不能互通，采购及维护成本高。  
+- \-------《更新下载提醒》\------
+- 更新下载！《服务器基础知识全解终极版（第二版)》（含PPT和PDF）近日完成更新，请购买过“[服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754944&idx=1&sn=43255a8f03334140df2c2c5f1d819fb8&scene=21#wechat_redirect)”和“架构师技术全店资料打包汇总(全)（46份）”的读者，请在微店留言获免费取更新。
+- 本次主要更新内容：
+- *   1、CPU更新（Intel/AMD架构演进，国产CPU架构）
+- *   2、GPU更新（英伟达GPU架构，从Fermi到Hopper，Rubin Ultra）
+- *   3、内存技术、操作系统、存储技术等更新
+- *   4、已知问题修正
+- *   5、更新内容40+页PPT
+- （持续更新中...）
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q183Z7ruyjPuspuNTWwL3l962P2frqpW1MfEPD7jukZ5C98pVIpicBr8w/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1FQwZrrM1j9XJ3RQMhIkXYCZb0NvR8w5WyrBhtoPp38RI1eH21EA1iag/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1UwaEia64DuPl2ncCDnype41nMGG4TKtCZlINwgPrHtswBrfM7Qexp5A/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1CyH82QHCicuicEV74M1tia9k2XS4YTnHsJW35NKHiah1khfgrIobKuREBQ/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1Hl7oKsN167dSibpvibBpkn5BI2rn8uQlaAmo4e4IVVB08bTyaavPibMaw/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1Kgw5EblfY39NEXfjicibMoCFI6yMwbELFkTQnicS1hFG38jaWJ4vwRPCA/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q15vofAUuyNWtfXXXe8yPpcx7avtfIhTXoVItq83K2XJjGjSIicPzAHfA/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1SLmibZibKk3QswkA1OjHMKPapKOhYBVa5Hwz2u6ZaCNiayfSjfxfQXu3g/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1tmicZ8JcQysVZm6UymPNEwEBxrjkwYsZDMoK27WZdkicz71ZBR7rPicFw/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1jga6nRw79j9LdicjEe0U013m1cEy9A4a0BV7DWiaS1g5sJuiblSHGXXvg/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1oy4ibIDfw8gU5vUfVkxhNAgUftxuWXkHzAavrQiav512kqtAXA9bFhKA/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1ibeU9au16S2BgYYicicXiatsSVVSEluGhpOKHJVnCHClabkTnicPnqoFuYQ/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1LhRRtOY5WT2GPwNw5ZYle3V2kbqY8cT2sVHMlZWyT7DPwuBAv6d1Kg/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1Kxx1XMJmAIMvQcnMlPOWrKuOyz7c6TTlkIOjQzSM9Ee6wpIe4ibcIWg/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1OT9yuMqibVtUhYXNeDEdlexcNSkuicZUOSiaANNvmMskYV8SSADe0j97g/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1XfEfMWXrmSyVjzIrXz7WehC8b7LbfQVsAU2PepOHn1mAq7Z3gQA9Uw/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoQYncpqo4nm1eng5VibGz0Q1evZDM3osDLU0rhQxoyT9LUc8h9fFjJGqTMzBmF52Jt5WmQiaH9gHiaSA/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前46本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**46本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**259**元(原总价**499**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&tp=webp&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)

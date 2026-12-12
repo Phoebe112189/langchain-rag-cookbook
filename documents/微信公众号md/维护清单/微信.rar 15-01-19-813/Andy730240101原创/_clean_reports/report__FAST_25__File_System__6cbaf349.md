@@ -1,0 +1,179 @@
+# 删除报告：FAST_25_论文集总结（File_System）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/FAST_25_论文集总结（File_System）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__FAST_25__File_System__6cbaf349.md
+
+## 统计
+- 原始行数: 350
+- 正则后行数: 322
+- 最终行数: 322
+- 正则删除行数(估算): 80
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 80
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0piczqN7BINImMoo2RWWH31RCRiatH0suwiblZVwTtvYXP2U3N4PITcoCT57YQV69moDmnFvdicB2UxkibA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 作者： Jing Liu（刘璟）(微软研究院), Yifan Dai, Andrea C. Arpaci-Dusseau, Remzi H. Arpaci-Dusseau (威斯康星大学麦迪逊分校)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piczqN7BINImMoo2RWWH31RCE9HLaSLXricR4OkicE2n2QTrOic9e0c33l1CyANErkTEYmLeLflYgq2LA/640?wx_fmt=png&from=appmsg)
+- Ananke利用微内核架构的模块化和隔离性，优化文件系统恢复流程，其核心机制包括：  
+- \- 微内核隔离性：文件系统运行在用户态独立进程中，崩溃时不影响内核或其他应用，主机OS接管协调恢复。  
+- \- 关键状态捕获：通过轻量级进程崩溃日志(P-Log)实时记录文件系统关键状态（如内存缓冲区操作序列），捕获传统全系统崩溃中丢失的信息。  
+- \- 日志驱动的智能修复(AIM算法)：崩溃后使用AIM(Act/Ignore/Modify)算法分析P-Log，精确重放必要操作，丢弃损坏或冗余状态，确保一致性。  
+- \- 内核协调的预先重启：在现有文件系统进程旁预启动备用进程，崩溃时OS快速切换控制权至新进程，缩短恢复时间。  
+- \- 轻量级错误检测：使用校验和检测内存损坏区域，确保恢复可靠且开销极小。  
+- 论文通过大规模实验验证Ananke有效性：  
+- \- 可靠性：超过30,000次故障注入实验，针对SQLite、LevelDB和标准文件系统实用程序等五个流行应用程序，实现无数据丢失恢复。  
+- \- 恢复速度：典型恢复时间在400毫秒以内，远低于传统全系统重启或日志重放方法（可能数秒或更长）。  
+- \- 性能开销：正常运行时，故障检测和恢复准备（如P-Log记录）的性能开销低于2%，对常规文件操作影响微乎其微。  
+- Ananke适用于对高可用性和低恢复时间要求苛刻的微内核架构场景，如：  
+- \- 嵌入式系统：如移动设备（参考鸿蒙OS的微内核部署）。  
+- \- 云服务和虚拟化：模块化OS设计中需快速恢复的文件系统组件。  
+- \- 安全关键系统：如医疗或航空领域，要求无损和快速恢复。  
+- 限制：  
+- \- 架构依赖：强依赖微内核架构，无法直接应用于宏内核系统（如Linux的ext4或Windows的NTFS）。  
+- \- 关注点局限：聚焦单节点进程级恢复，未涉及分布式文件系统或跨节点故障场景。  
+- 相较传统恢复技术，Ananke提供独特优化路径：  
+- \- 对比传统日志/检查点：如fsck或NTFS日志恢复，耗时长且可能丢失数据；Ananke通过P-Log和AIM实现快速、无损恢复。  
+- \- 对比分布式容错：如副本或纠删码，适用于跨节点故障但开销大；Ananke专注进程级恢复，适合单节点高可用性场景。  
+- \- 对比应用级恢复：传统方法依赖应用处理崩溃，复杂且易出错；Ananke对应用透明，降低开发负担。  
+- 意义：  
+- \- 增强微内核文件系统韧性，推动其在云服务、移动设备和安全关键系统中的应用。  
+- \- 为开发人员简化故障处理，为用户提供可靠、无中断体验，是高可用技术栈的重要补充。  
+- Boosting File Systems Elegantly: A Transparent NVM Write-ahead Log for Disk File Systems  
+- 作者：Guoyu Wang, Xilong Che, Haoyang Wei, Shuo Chen, Puyi He, Juncheng Hu (吉林大学)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piczqN7BINImMoo2RWWH31RCKkfOxUgUCmYWLAvOibibB8Yy2rczaAkg3mW7X8Jic6WCT1cSGxBiapI74g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piczqN7BINImMoo2RWWH31RCBL1ar2iakHbDpp35GaYQtEYichiahRfh3KfhWdc7wwxrTXLlJlOJXOPNg/640?wx_fmt=png&from=appmsg)
+- 1\. 研究背景与目标  
+- 2\. NVLog的核心机制  
+- NVLog在VFS和块设备层间引入基于NVM的透明WAL层：  
+- 3\. 实验验证与性能表现  
+- 通过基准测试和应用负载实验，NVLog：  
+- 4\. 适用范围与潜在限制  
+- 适用场景：  
+- 限制：  
+- 5\. 与现有技术的对比及意义  
+- DJFS: Directory-Granularity Filesystem Journaling for CMM-H SSDs  
+- 作者：Seung Won Yoo等(韩国科学技术院KAIST), Joontaek Oh(威斯康星大学麦迪逊分校), Donghun Lee等(三星电子)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piczqN7BINImMoo2RWWH31RCcoIB5nIIeFRibqSKxy3kMuO9W3AxJIriaLkQsjUneOFm3wCfJfUbaJCw/640?wx_fmt=png&from=appmsg)
+- 1\. 背景：传统日志机制在CMM-H SSD上的挑战  
+- CMM-H SSD将计算置于存储介质附近，为优化文件系统提供新可能。但传统日志机制（如ext4的JBD2、XFS日志）采用全局或粗粒度设计，在高并发、元数据密集负载下暴露瓶颈：  
+- 2\. DJFS的核心思想：目录粒度日志  
+- DJFS将日志粒度从全局下沉至目录级别，基于文件访问的目录局部性观察：  
+- 3\. 主要技术实现与优化  
+- 4\. 性能验证  
+- 5\. 适用场景与局限性  
+- 适用：  
+- 限制：  
+- 6\. 贡献与展望  
+- ScaleLFS: A Log-Structured File System with Scalable Garbage Collection for Commodity SSDs 
+- 作者：Jin Yong Ha(首尔国立大学), Sangjin Lee(中央大学), Hyeonsang Eom(首尔国立大学), Yongseok Son(中央大学)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piczqN7BINImMoo2RWWH31RCmnGhiaSeP1k6tSaBBGHRxATjWLTf5bf2ONW2joA8mYV37t2icY3triaDg/640?wx_fmt=png&from=appmsg)
+- 1\. 背景：LFS的GC瓶颈  
+- 2\. ScaleLFS的核心目标：可扩展GC  
+- 3\. ScaleLFS的关键技术与机制  
+- 4\. 性能验证结果  
+- 5\. 适用场景与局限性  
+- 适用：  
+- 限制：  
+- 6\. 贡献与意义  
+- Rethinking the Request-to-IO Transformation Process of File Systems for Full Utilization of High-Bandwidth SSDs  
+- 作者：Yekang Zhan, Haichuan Hu, Xiangrui Yang, Qiang Cao等(华中科技大学), Hong Jiang(德克萨斯大学阿灵顿分校)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piczqN7BINImMoo2RWWH31RCNkIMiagemv4c57mibH2SwB4ZnricWjMria87ibEtxhouKJf4W4dBgJPHjBA/640?wx_fmt=png&from=appmsg)
+- 1\. 背景：文件系统成高带宽SSD瓶颈  
+- SSD带宽增长，但文件系统处理请求至IO转换时成瓶颈：  
+- 2\. OrchFS的核心理念：异构IO编排  
+- 3\. OrchFS的关键技术实现  
+- 4\. 性能表现  
+- 5\. 适用环境与依赖  
+- 适用：  
+- 限制：  
+- 6\. 主要贡献与意义  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0piczqN7BINImMoo2RWWH31RCRiatH0suwiblZVwTtvYXP2U3N4PITcoCT57YQV69moDmnFvdicB2UxkibA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 作者： Jing Liu（刘璟）(微软研究院), Yifan Dai, Andrea C. Arpaci-Dusseau, Remzi H. Arpaci-Dusseau (威斯康星大学麦迪逊分校)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piczqN7BINImMoo2RWWH31RCE9HLaSLXricR4OkicE2n2QTrOic9e0c33l1CyANErkTEYmLeLflYgq2LA/640?wx_fmt=png&from=appmsg)
+- Ananke利用微内核架构的模块化和隔离性，优化文件系统恢复流程，其核心机制包括：  
+- \- 微内核隔离性：文件系统运行在用户态独立进程中，崩溃时不影响内核或其他应用，主机OS接管协调恢复。  
+- \- 关键状态捕获：通过轻量级进程崩溃日志(P-Log)实时记录文件系统关键状态（如内存缓冲区操作序列），捕获传统全系统崩溃中丢失的信息。  
+- \- 日志驱动的智能修复(AIM算法)：崩溃后使用AIM(Act/Ignore/Modify)算法分析P-Log，精确重放必要操作，丢弃损坏或冗余状态，确保一致性。  
+- \- 内核协调的预先重启：在现有文件系统进程旁预启动备用进程，崩溃时OS快速切换控制权至新进程，缩短恢复时间。  
+- \- 轻量级错误检测：使用校验和检测内存损坏区域，确保恢复可靠且开销极小。  
+- 论文通过大规模实验验证Ananke有效性：  
+- \- 可靠性：超过30,000次故障注入实验，针对SQLite、LevelDB和标准文件系统实用程序等五个流行应用程序，实现无数据丢失恢复。  
+- \- 恢复速度：典型恢复时间在400毫秒以内，远低于传统全系统重启或日志重放方法（可能数秒或更长）。  
+- \- 性能开销：正常运行时，故障检测和恢复准备（如P-Log记录）的性能开销低于2%，对常规文件操作影响微乎其微。  
+- Ananke适用于对高可用性和低恢复时间要求苛刻的微内核架构场景，如：  
+- \- 嵌入式系统：如移动设备（参考鸿蒙OS的微内核部署）。  
+- \- 云服务和虚拟化：模块化OS设计中需快速恢复的文件系统组件。  
+- \- 安全关键系统：如医疗或航空领域，要求无损和快速恢复。  
+- 限制：  
+- \- 架构依赖：强依赖微内核架构，无法直接应用于宏内核系统（如Linux的ext4或Windows的NTFS）。  
+- \- 关注点局限：聚焦单节点进程级恢复，未涉及分布式文件系统或跨节点故障场景。  
+- 相较传统恢复技术，Ananke提供独特优化路径：  
+- \- 对比传统日志/检查点：如fsck或NTFS日志恢复，耗时长且可能丢失数据；Ananke通过P-Log和AIM实现快速、无损恢复。  
+- \- 对比分布式容错：如副本或纠删码，适用于跨节点故障但开销大；Ananke专注进程级恢复，适合单节点高可用性场景。  
+- \- 对比应用级恢复：传统方法依赖应用处理崩溃，复杂且易出错；Ananke对应用透明，降低开发负担。  
+- 意义：  
+- \- 增强微内核文件系统韧性，推动其在云服务、移动设备和安全关键系统中的应用。  
+- \- 为开发人员简化故障处理，为用户提供可靠、无中断体验，是高可用技术栈的重要补充。  
+- Boosting File Systems Elegantly: A Transparent NVM Write-ahead Log for Disk File Systems  
+- 作者：Guoyu Wang, Xilong Che, Haoyang Wei, Shuo Chen, Puyi He, Juncheng Hu (吉林大学)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piczqN7BINImMoo2RWWH31RCKkfOxUgUCmYWLAvOibibB8Yy2rczaAkg3mW7X8Jic6WCT1cSGxBiapI74g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piczqN7BINImMoo2RWWH31RCBL1ar2iakHbDpp35GaYQtEYichiahRfh3KfhWdc7wwxrTXLlJlOJXOPNg/640?wx_fmt=png&from=appmsg)
+- 1\. 研究背景与目标  
+- 2\. NVLog的核心机制  
+- NVLog在VFS和块设备层间引入基于NVM的透明WAL层：  
+- 3\. 实验验证与性能表现  
+- 通过基准测试和应用负载实验，NVLog：  
+- 4\. 适用范围与潜在限制  
+- 适用场景：  
+- 限制：  
+- 5\. 与现有技术的对比及意义  
+- DJFS: Directory-Granularity Filesystem Journaling for CMM-H SSDs  
+- 作者：Seung Won Yoo等(韩国科学技术院KAIST), Joontaek Oh(威斯康星大学麦迪逊分校), Donghun Lee等(三星电子)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piczqN7BINImMoo2RWWH31RCcoIB5nIIeFRibqSKxy3kMuO9W3AxJIriaLkQsjUneOFm3wCfJfUbaJCw/640?wx_fmt=png&from=appmsg)
+- 1\. 背景：传统日志机制在CMM-H SSD上的挑战  
+- CMM-H SSD将计算置于存储介质附近，为优化文件系统提供新可能。但传统日志机制（如ext4的JBD2、XFS日志）采用全局或粗粒度设计，在高并发、元数据密集负载下暴露瓶颈：  
+- 2\. DJFS的核心思想：目录粒度日志  
+- DJFS将日志粒度从全局下沉至目录级别，基于文件访问的目录局部性观察：  
+- 3\. 主要技术实现与优化  
+- 4\. 性能验证  
+- 5\. 适用场景与局限性  
+- 适用：  
+- 限制：  
+- 6\. 贡献与展望  
+- ScaleLFS: A Log-Structured File System with Scalable Garbage Collection for Commodity SSDs 
+- 作者：Jin Yong Ha(首尔国立大学), Sangjin Lee(中央大学), Hyeonsang Eom(首尔国立大学), Yongseok Son(中央大学)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piczqN7BINImMoo2RWWH31RCmnGhiaSeP1k6tSaBBGHRxATjWLTf5bf2ONW2joA8mYV37t2icY3triaDg/640?wx_fmt=png&from=appmsg)
+- 1\. 背景：LFS的GC瓶颈  
+- 2\. ScaleLFS的核心目标：可扩展GC  
+- 3\. ScaleLFS的关键技术与机制  
+- 4\. 性能验证结果  
+- 5\. 适用场景与局限性  
+- 适用：  
+- 限制：  
+- 6\. 贡献与意义  
+- Rethinking the Request-to-IO Transformation Process of File Systems for Full Utilization of High-Bandwidth SSDs  
+- 作者：Yekang Zhan, Haichuan Hu, Xiangrui Yang, Qiang Cao等(华中科技大学), Hong Jiang(德克萨斯大学阿灵顿分校)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0piczqN7BINImMoo2RWWH31RCNkIMiagemv4c57mibH2SwB4ZnricWjMria87ibEtxhouKJf4W4dBgJPHjBA/640?wx_fmt=png&from=appmsg)
+- 1\. 背景：文件系统成高带宽SSD瓶颈  
+- SSD带宽增长，但文件系统处理请求至IO转换时成瓶颈：  
+- 2\. OrchFS的核心理念：异构IO编排  
+- 3\. OrchFS的关键技术实现  
+- 4\. 性能表现  
+- 5\. 适用环境与依赖  
+- 适用：  
+- 限制：  
+- 6\. 主要贡献与意义  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

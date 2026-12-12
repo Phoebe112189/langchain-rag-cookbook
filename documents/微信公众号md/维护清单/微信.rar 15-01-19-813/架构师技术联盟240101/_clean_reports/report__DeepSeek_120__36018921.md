@@ -1,0 +1,161 @@
+# 删除报告：DeepSeek完全实用手册（120页）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/DeepSeek完全实用手册（120页）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__DeepSeek_120__36018921.md
+
+## 统计
+- 原始行数: 201
+- 正则后行数: 52
+- 最终行数: 52
+- 正则删除行数(估算): 71
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 71
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb19LibAN0CYq3aYDxCK3VXYyX3HqVXL9Wg9r4sZ9ZuFbg8ysBKIaRuBA/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybcamEot2Hp6TrAz1WTF9oZOh7vojp9QZMGKDFCIWPrRAB8xmQ2IuOBg/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybyPDfjf0TeSO8DaWgfovc3EwOuSne26goL5A8W32icAcbM1Vduu9u0mw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybPO5eibicZ00AiaLlqZicKsHliclhmQ48RDyEYE9ib7sPw9Z6ykemKz5pQAXg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybAYUt7hiaq4L2r8HicFAoJtOCtND8CntB3bPDmgmUCALH9p1hiacicuu3ng/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybe7CHXlWHO1DLJtBF2XBwhuzkrNKDjNHckIYjOiaE8WDUfVscVaXZjLQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybqWTl9bFBlHORicgibsth0vkyW9sW1Ejw3ic3RkdjjFE6kzB6NZibhN91oQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb1VBk1XdrsEl5a4vf6VdxRKCeqhLRpFvZzib1IfPKcVRFjR7nO1b95kA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb9GSxFlCm7K1zicZ21rXfpGvSTosXE3UBD4tmA7ic24wl3ljlFahrkAaA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybic8yYmeJDmuQG3mRp2MrCbHvrOhNAibn2S4CMVl7rZnptXxS5K4VLPeA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyboWg2jtQjBmCtpXkX8xRibqepjQFvUI9Yrbb9G4ibeIZFw8Gjx41MrXmA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybg5bDX94E3sibfSnqedw0zZYW7RFXJicDfea1cffgdsvRbKlicicOQEUuhg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybpn2ItH1yMzuzh0HoPicYLicDtuPfZQEQvUQ1Wck5p2kHgiaZibcibGp1Xyg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybpHuT5CRFfQAvicgrZdAJVAG6dNrvhibnj1PlgaWw9oLsAQib6EA8SiaibpA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybFT0GlxHHIdTuRQaB9UwKnyubLb0iaf4gHiaGbMys66L11kFAKC7qgcDQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb7OnZOeibQCXo0n2db2DbNDNmgEmGRLcKu1ttQjsIibTB6rmkIBO9Gw8Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybxs4LTf4TEPBhIB1Fo62V5zNbvmZiajeCR9z3jXeZYb5saSgSMAE9ymQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybmCqicGfLIklQUbmzdo4XyEK5RiaSibliaq1VQ8AMgIN3HW85KaADP8kxew/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb0zlRMUdLZYfoRicMqbhy1o2lWjywRngibxsHvGiawJdktVj2Jn16C7LPA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybGsOsTlFzeIHk3DMqT8JolNeLhpmDvugSkgHGdpdL0icphXEUEjwvu6w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb2EYy5DqhS4icWibk5X1H27BRbVEicRmZibib5liaSf8cEia19zOGu5qJJOmIQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybYKfOTyJWM9kUDVJsKqjLhBbibN8wDCdFAXWxLg7AHwibwbARlEtEylOA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybDZ1WRQ3iaqL89ZOX2QnzxlwOKlkYGfBDq4T1tf3qYjpukYTmIibZ3iaEw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyba44tHdRleVesGm7R1s6K5BwPK3duosnHcM0micfsyffn2w1Qjv6ADEg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybcX2vXVEiby9OKm7Nc1OzCCHZibKzu935DKlNFfOC9OwL9Ol5hm9fNppA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybzcsZr1VQhAVwZCqgJzU3JNsiblQRoFj3eosicClXGksJ8o0iciaDrWQ9gw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybE1gNyTYjic2B54jYdeeugGIMiamJrNP3Ght7oU5fqNQjpgFpb4HicBz2g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb5SicOjDzFAY0P91GVowuRTPXCciaUUDc80kxEJbGsu6T2vTJfq2lRwlQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybXSu5rAfcdlLynu4GhpBoVf1NM6McAgBkShMyy8Dle6wUMqdCKxicw8Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybHuDHRh6MGk67hLAGo4QlFqLe64QTzqg6EzTfzojW4ZdEbRaDcClcBg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybOgLic70IibL3OGkUibcjLKbqdtMibf3g4GmyTJb5ticI4alDiblvFjcXmtlg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybgmTpwOGNoA5lyySjwLic5kFcsUDP7ZSyl4uRjMeT1Eqlic3KNBJFYEgg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybgEyDnKytl8jNUK28DysqohcNQicIbtKBw2kw9u8GAc7P1fPt4axk83A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybKsMaNosIKjf1aYQIUuzBaLcJftw5sY6fibc8bfOWtPunEyINoia0oCdg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybQ7iaeseagZNTbFS5Fxda7gibWFCRljn3t28W818Gmt1k5se3c9l0J5ew/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybibmqknA8cHqWdicGib73BPsDCNMWtkWpEKcxc7ickMjiaBCsEtGAqVKtPqg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybLr2ia04zWvSEEEtKZgrDs1vguNeMLMBNsQJGxJ8qV1eibAbT2QpB3RGQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybSbUOricXGHdavVRCFaUJuV00ic3bSXe6qw52yknsSaEJyb0YafkQAqicQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybH4OL0ibNwbXNyZiaXJQTthmsFeg3kaKdQMV27EaFXYLAVsuBmdTyzfKQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb8OTJQhmBg8j8J5nxt2iavHbUBsbulVsPX2zq8wabXxHiadlo3HdG9M9g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb1Ey0ZwgEBvMyU0kpk05eqlPMaKypvqm86R9DjGsQlODBq2XtVUzzLg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybFpll8xgxrcBRqLxnOda7iaUWj9dv8N1yNQnY1O1KP6BiaJScFANS7iciag/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybc0ibZEiaHZlIgRAYicOoSMfYekYFKR1ffQwtEzxCIib5NIzibxa3G4W9dQw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybKoC7EuZKc6EqRVyRARHZyMEEyWlWtfFiciaQficZSJk28pDv39UAEcnSw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybicJmjqm1v2gHhjm8Iv8ichLWNuqwibW43nUxJ031SDS6tUPuTkIv9aibHw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybEqO90G370dLQC4WXjKBc2qr9emtj1r5UIL5jd0Lu4krlUvrzJicvtZA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybjopzBHd7aibe5g8ib3aXElDNQHcxu6BGl5CcicRKNWkaBbUz8uZhqazCA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybnIlsL12w9ia9SVFJ7Ty3oTaKjLA6lGQ8X6BBic5n1keZiaQjPPe80mYGw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybp89dcGedvYLaM8icuqZauq1RoPzx3Gq45GgYx5NIl6EfKmVeicbobcEw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybnrvFtiaZv0xj497R5jEiaATD2LvUCQhmzShP4j05SkZOGuNviaCqqKiaow/640?wx_fmt=jpeg&from=appmsg)
+- 未完待续，请参考完整版报告“**DeepSeek完全实用手册（120页）**”，“北京大学：DeepSeek与AIGC应用（研讨版）**”，“北京大学：DeepSeek提示词工程和落地场景（研讨版）”，获取更多内容......**
+- **相关文章：**
+- *   [SSD闪存技术基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650752851&idx=1&sn=2c74c4fe210f17d6e43b93e727da7221&scene=21#wechat_redirect)  
+- *   [存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751595&idx=1&sn=74af7f297c71ebca43244f1d9121fa40&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751588&idx=1&sn=e1339235d6340498f2de6ee1110232f3&scene=21#wechat_redirect)
+- *   [深入浅出磁盘RAID关键技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754788&idx=1&sn=781ae8da864d2d5207f491b4f5ee201e&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续微店原创资料所有更新均免费发放（**目前44本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb19LibAN0CYq3aYDxCK3VXYyX3HqVXL9Wg9r4sZ9ZuFbg8ysBKIaRuBA/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybcamEot2Hp6TrAz1WTF9oZOh7vojp9QZMGKDFCIWPrRAB8xmQ2IuOBg/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybyPDfjf0TeSO8DaWgfovc3EwOuSne26goL5A8W32icAcbM1Vduu9u0mw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybPO5eibicZ00AiaLlqZicKsHliclhmQ48RDyEYE9ib7sPw9Z6ykemKz5pQAXg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybAYUt7hiaq4L2r8HicFAoJtOCtND8CntB3bPDmgmUCALH9p1hiacicuu3ng/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybe7CHXlWHO1DLJtBF2XBwhuzkrNKDjNHckIYjOiaE8WDUfVscVaXZjLQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybqWTl9bFBlHORicgibsth0vkyW9sW1Ejw3ic3RkdjjFE6kzB6NZibhN91oQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb1VBk1XdrsEl5a4vf6VdxRKCeqhLRpFvZzib1IfPKcVRFjR7nO1b95kA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb9GSxFlCm7K1zicZ21rXfpGvSTosXE3UBD4tmA7ic24wl3ljlFahrkAaA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybic8yYmeJDmuQG3mRp2MrCbHvrOhNAibn2S4CMVl7rZnptXxS5K4VLPeA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyboWg2jtQjBmCtpXkX8xRibqepjQFvUI9Yrbb9G4ibeIZFw8Gjx41MrXmA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybg5bDX94E3sibfSnqedw0zZYW7RFXJicDfea1cffgdsvRbKlicicOQEUuhg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybpn2ItH1yMzuzh0HoPicYLicDtuPfZQEQvUQ1Wck5p2kHgiaZibcibGp1Xyg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybpHuT5CRFfQAvicgrZdAJVAG6dNrvhibnj1PlgaWw9oLsAQib6EA8SiaibpA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybFT0GlxHHIdTuRQaB9UwKnyubLb0iaf4gHiaGbMys66L11kFAKC7qgcDQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb7OnZOeibQCXo0n2db2DbNDNmgEmGRLcKu1ttQjsIibTB6rmkIBO9Gw8Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybxs4LTf4TEPBhIB1Fo62V5zNbvmZiajeCR9z3jXeZYb5saSgSMAE9ymQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybmCqicGfLIklQUbmzdo4XyEK5RiaSibliaq1VQ8AMgIN3HW85KaADP8kxew/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb0zlRMUdLZYfoRicMqbhy1o2lWjywRngibxsHvGiawJdktVj2Jn16C7LPA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybGsOsTlFzeIHk3DMqT8JolNeLhpmDvugSkgHGdpdL0icphXEUEjwvu6w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb2EYy5DqhS4icWibk5X1H27BRbVEicRmZibib5liaSf8cEia19zOGu5qJJOmIQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybYKfOTyJWM9kUDVJsKqjLhBbibN8wDCdFAXWxLg7AHwibwbARlEtEylOA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybDZ1WRQ3iaqL89ZOX2QnzxlwOKlkYGfBDq4T1tf3qYjpukYTmIibZ3iaEw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyba44tHdRleVesGm7R1s6K5BwPK3duosnHcM0micfsyffn2w1Qjv6ADEg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybcX2vXVEiby9OKm7Nc1OzCCHZibKzu935DKlNFfOC9OwL9Ol5hm9fNppA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybzcsZr1VQhAVwZCqgJzU3JNsiblQRoFj3eosicClXGksJ8o0iciaDrWQ9gw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybE1gNyTYjic2B54jYdeeugGIMiamJrNP3Ght7oU5fqNQjpgFpb4HicBz2g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb5SicOjDzFAY0P91GVowuRTPXCciaUUDc80kxEJbGsu6T2vTJfq2lRwlQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybXSu5rAfcdlLynu4GhpBoVf1NM6McAgBkShMyy8Dle6wUMqdCKxicw8Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybHuDHRh6MGk67hLAGo4QlFqLe64QTzqg6EzTfzojW4ZdEbRaDcClcBg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybOgLic70IibL3OGkUibcjLKbqdtMibf3g4GmyTJb5ticI4alDiblvFjcXmtlg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybgmTpwOGNoA5lyySjwLic5kFcsUDP7ZSyl4uRjMeT1Eqlic3KNBJFYEgg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybgEyDnKytl8jNUK28DysqohcNQicIbtKBw2kw9u8GAc7P1fPt4axk83A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybKsMaNosIKjf1aYQIUuzBaLcJftw5sY6fibc8bfOWtPunEyINoia0oCdg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybQ7iaeseagZNTbFS5Fxda7gibWFCRljn3t28W818Gmt1k5se3c9l0J5ew/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybibmqknA8cHqWdicGib73BPsDCNMWtkWpEKcxc7ickMjiaBCsEtGAqVKtPqg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybLr2ia04zWvSEEEtKZgrDs1vguNeMLMBNsQJGxJ8qV1eibAbT2QpB3RGQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybSbUOricXGHdavVRCFaUJuV00ic3bSXe6qw52yknsSaEJyb0YafkQAqicQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybH4OL0ibNwbXNyZiaXJQTthmsFeg3kaKdQMV27EaFXYLAVsuBmdTyzfKQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb8OTJQhmBg8j8J5nxt2iavHbUBsbulVsPX2zq8wabXxHiadlo3HdG9M9g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpyb1Ey0ZwgEBvMyU0kpk05eqlPMaKypvqm86R9DjGsQlODBq2XtVUzzLg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybFpll8xgxrcBRqLxnOda7iaUWj9dv8N1yNQnY1O1KP6BiaJScFANS7iciag/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybc0ibZEiaHZlIgRAYicOoSMfYekYFKR1ffQwtEzxCIib5NIzibxa3G4W9dQw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybKoC7EuZKc6EqRVyRARHZyMEEyWlWtfFiciaQficZSJk28pDv39UAEcnSw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybicJmjqm1v2gHhjm8Iv8ichLWNuqwibW43nUxJ031SDS6tUPuTkIv9aibHw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybEqO90G370dLQC4WXjKBc2qr9emtj1r5UIL5jd0Lu4krlUvrzJicvtZA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybjopzBHd7aibe5g8ib3aXElDNQHcxu6BGl5CcicRKNWkaBbUz8uZhqazCA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybnIlsL12w9ia9SVFJ7Ty3oTaKjLA6lGQ8X6BBic5n1keZiaQjPPe80mYGw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybp89dcGedvYLaM8icuqZauq1RoPzx3Gq45GgYx5NIl6EfKmVeicbobcEw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBtH3FPLUaP8IenZmEgcpybnrvFtiaZv0xj497R5jEiaATD2LvUCQhmzShP4j05SkZOGuNviaCqqKiaow/640?wx_fmt=jpeg&from=appmsg)
+- 未完待续，请参考完整版报告“**DeepSeek完全实用手册（120页）**”，“北京大学：DeepSeek与AIGC应用（研讨版）**”，“北京大学：DeepSeek提示词工程和落地场景（研讨版）”，获取更多内容......**
+- **相关文章：**
+- *   [SSD闪存技术基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650752851&idx=1&sn=2c74c4fe210f17d6e43b93e727da7221&scene=21#wechat_redirect)  
+- *   [存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751595&idx=1&sn=74af7f297c71ebca43244f1d9121fa40&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650751588&idx=1&sn=e1339235d6340498f2de6ee1110232f3&scene=21#wechat_redirect)
+- *   [深入浅出磁盘RAID关键技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754788&idx=1&sn=781ae8da864d2d5207f491b4f5ee201e&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续微店原创资料所有更新均免费发放（**目前44本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

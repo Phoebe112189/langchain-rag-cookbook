@@ -1,0 +1,87 @@
+{
+  "version": "v1",
+  "global_defaults": {
+    "market_cap_floor_billion_usd": 2,
+    "size_axis": "marketCap",
+    "color_axis": "sector",
+    "source_site": "finviz",
+    "use_as_overlay_only": true
+  },
+  "profiles": [
+    {
+      "profile_id": "ndx_last_change_cap2b",
+      "index_scope": "ndx",
+      "y_axis": "lastChange",
+      "x_axis": "sector",
+      "query_params": {
+        "idx": "ndx",
+        "x": "sector",
+        "y": "lastChange",
+        "size": "marketCap",
+        "color": "sector",
+        "cap": "smallover"
+      },
+      "purpose": "leadership_and_overnight_plus_intraday_state"
+    },
+    {
+      "profile_id": "spx_last_change_cap2b",
+      "index_scope": "spx",
+      "y_axis": "lastChange",
+      "x_axis": "sector",
+      "query_params": {
+        "idx": "spx",
+        "x": "sector",
+        "y": "lastChange",
+        "size": "marketCap",
+        "color": "sector",
+        "cap": "smallover"
+      },
+      "purpose": "broad_market_state_vs_previous_close"
+    },
+    {
+      "profile_id": "ndx_change_from_open_cap2b",
+      "index_scope": "ndx",
+      "y_axis": "changeOpen",
+      "x_axis": "sector",
+      "query_params": {
+        "idx": "ndx",
+        "x": "sector",
+        "y": "changeOpen",
+        "size": "marketCap",
+        "color": "sector",
+        "cap": "smallover"
+      },
+      "purpose": "intraday_leadership_continuation_or_reversal"
+    },
+    {
+      "profile_id": "spx_change_from_open_cap2b",
+      "index_scope": "spx",
+      "y_axis": "changeOpen",
+      "x_axis": "sector",
+      "query_params": {
+        "idx": "spx",
+        "x": "sector",
+        "y": "changeOpen",
+        "size": "marketCap",
+        "color": "sector",
+        "cap": "smallover"
+      },
+      "purpose": "intraday_breadth_and_sector_rotation"
+    },
+    {
+      "profile_id": "spx_volume_usd_cap2b",
+      "index_scope": "spx",
+      "y_axis": "volumeUsd",
+      "x_axis": "sector",
+      "query_params": {
+        "idx": "spx",
+        "x": "sector",
+        "y": "volume",
+        "size": "marketCap",
+        "color": "sector",
+        "cap": "smallover"
+      },
+      "purpose": "price_move_confirmation_by_traded_value"
+    }
+  ]
+}

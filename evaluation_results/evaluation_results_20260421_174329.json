@@ -1,0 +1,2179 @@
+{
+  "timestamp": "20260421_174329",
+  "summary": {
+    "total_tests": 4,
+    "average_scores": {
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "context_precision": 0.0,
+      "context_entities_recall": 0.0,
+      "answer_relevancy": 0.5,
+      "entity_match": 1.0
+    },
+    "timeout_count": 0,
+    "timeout_rate": 0.0,
+    "top_3_failed_cases": []
+  },
+  "runtime_config": {
+    "collection_name": "research-kb",
+    "scnet_model": "MiniMax-M2.5",
+    "scnet_primary_attempts": 1,
+    "scnet_request_timeout_sec": 20.0,
+    "ragas_timeout_sec": 240,
+    "ragas_max_workers": 1,
+    "ragas_max_retries": 2,
+    "ragas_retry_base_delay_sec": 2.0,
+    "run_id": "20260421_fix4q_afterpatch4"
+  },
+  "detailed_results": [
+    {
+      "id": 2,
+      "question": "TMTB Wrap 里盘前涨幅最大的5只股票是什么？跌幅最大的呢？",
+      "question_en": "What are the top 5 pre-market winners and losers in the TMTB Wrap?",
+      "semantic_intent": "doc_parse",
+      "doc_type": "tmtb_wrap",
+      "source_doc": "TMTB 早盘综述 - TMT Breakout 260327",
+      "context": "TMT Pre-market Movers/Shakers: Winners: U +13.3%, NTES +1.9%, TER +1.4%, AMC +1.2%, LITE +1.0%. Losers: CRWD -6.5%, PANW -5.0%, ZS -4.1%, OKTA -4.0%, NET -3.6%.",
+      "ticker": null,
+      "tests_phase_a": [
+        "A-1_fallback_hard_template"
+      ],
+      "ground_truth": "盘前涨幅前5：U +13.3%、NTES +1.9%、TER +1.4%、AMC +1.2%、LITE +1.0%。跌幅前5：CRWD -6.5%、PANW -5.0%、ZS -4.1%、OKTA -4.0%、NET -3.6%。",
+      "ground_truth_en": "Top five pre-market gainers were U +13.3%, NTES +1.9%, TER +1.4%, AMC +1.2%, and LITE +1.0%. Top five pre-market losers were CRWD -6.5%, PANW -5.0%, ZS -4.1%, OKTA -4.0%, and NET -3.6%.",
+      "ground_truth_mode": "answer_file",
+      "contexts": [
+        "# TMTB Morning Wrap  TMTB 早报\n\n![](images/096a17fc5572b0fcd96ef42d566229ba2ed7e47e561893593a1f4d789fc7f778.jpg)\n\nTMT BREAKOUT\n\nMAR 27, 2026 ∙ PAID\n\nListen\n\nGood morning. Futures -55bps following through on weakness yesterday. Iran war fears still top of mind as Trump pushed back his Iran deadline from 3/27 to 4/6. Reports indicate Trump could send an additional 10K troops to the Middle East. Situation continues to remain very fluid. Lots of good discussion over in TMTB Chat… Oil $+ 2 \\%$ . 10 Year up another 5bps. BTC $- 3 \\%$ .\n\n早安。期货跌 55 个基点，延续昨⽇疲弱。伊朗战争担忧仍是头等⼤事，特朗普将对伊朗的最后期限从 3/27 推迟到 4/6。报道称特朗普可能向中东增派 1 万名部队。局势仍然⾮常不稳定。TMTB 聊天⾥有许多很好的讨论……⽯油上涨$2 \\%$ 。10 年期国债收益率再涨 5 个基点。BTC 下跌 $3 \\%$ 。\n\nAsia mixed overnight: TPX $+ 0 . 1 9 \\%$ , NKY -0.43%, Hang Seng $+ 0 . 3 8 \\%$ , HSCEI $+ 0 . 7 6 \\%$ , SHCOMP $+ 0 . 6 3 \\%$ , Shenzhen $+ 1 . 2 9 \\% ,$ , Taiwan TAIEX $- 0 . 6 8 \\%$ , Korea KOSPI $- 0 . 4 \\%$\n\n亚太地区隔夜⾛势分化： $T P X + 0 . 1 9 \\%$ ，NKY -0.43%，恒⽣指数 $+ 0 . 3 8 \\%$ ，国企指数 HSCEI $+ 0 . 7 6 \\%$ ，上证综指 SHCOMP $+ 0 . 6 3 \\%$ ，深证 $+ 1 . 2 9 \\%$ ，台湾加权 TAIEX - $- 0 . 6 8 \\%$ ，韩国 KOSPI -0.4%\n\nWe’ll start with some Anthropic/OpenAI deluge then onto the usual…\n\n我们先从一些关于Anthropic/OpenAl的大量信息开始，然后进入常规内空\n\nLet’s get straight to it…\n\n我们直接切⼊正题……\n\nTMTPre-mktMovers/Shakers   \n\n<table><tr><td colspan=\"2\">Winners</td><td colspan=\"2\">Losers</td></tr><tr><td>U</td><td>13.3%</td><td>CRWD</td><td>-6.5%</td></tr><tr><td>NTES</td><td>1.9%</td><td>PANW</td><td>-5.0%</td></tr><tr><td>TER</td><td>1.4%</td><td>ZS</td><td>-4.1%</td></tr><tr><td>AMC</td><td>1.2%</td><td>OKTA</td><td>-4.0%</td></tr><tr><td>LITE</td><td>1.0%</td><td>NET</td><td>-3.6%</td></tr><tr><td>QRVO</td><td>0.8%</td><td>CART</td><td>-3.6%</td></tr><tr><td>ROKU</td><td>0.7%</td><td>COIN</td><td>-3.3%</td></tr><tr><td>NFLX</td><td>0.6%</td><td>FTNT</td><td>-3.2%</td></tr><tr><td>WYNN</td><td>0.5%</td><td>STX</td><td>-3.0%</td></tr><tr><td>PLUG</td><td>0.4%</td><td>HOOD</td><td>-2.9%</td></tr><tr><td>NIO</td><td>0.4%</td><td>WDC</td><td>-2.7%</td></tr><tr><td>DT</td><td>0.3%</td><td>S</td><td>-2.6%</td></tr><tr><td>IOT</td><td>0.3%</td><td>ON</td><td>-2.5%</td></tr><tr><td>SWKS</td><td>0.3%</td><td>RDDT</td><td>-2.5%</td></tr><tr><td>TTWO</td><td>0.3%</td><td>BE</td><td>-2.3%</td></tr><tr><td>SPOT</td><td>0.3%</td><td>WDAY</td><td>-2.3%</td></tr><tr><td>NVDA</td><td>0.3%</td><td>MNDY</td><td>-2.3%</td></tr><tr><td>PSTG</td><td>0.2%</td><td>NBIS</td><td>-2.1%</td></tr></table>\n\n<table><tr><td>Futures</td><td>%</td></tr><tr><td>SP500</td><td>-0.38%</td></tr><tr><td>Nasdaq</td><td>-0.59%</td></tr><tr><td>Russell</td><td>-0.57%</td></tr><tr><td>ARKK</td><td>-0.93%</td></tr><tr><td>FXI</td><td>0.11%</td></tr><tr><td>UST 2 year</td><td>1.6bps</td></tr><tr><td>UST 10 year</td><td>5.2bps</td></tr><tr><td>BTC</td><td>-2.28%</td></tr><tr><td>Crude</td><td>4.88%</td></tr></table>\n\n<table><tr><td>Mega-Cap</td><td>%</td></tr><tr><td>AAPL</td><td>0.0%</td></tr><tr><td>AVGO</td><td>-1.1%</td></tr><tr><td>AMZN</td><td>-0.5%</td></tr><tr"
+      ],
+      "context_metadata": [
+        {
+          "doc_id": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "source": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "doc_type": "tmtb_wrap",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "apple",
+              "type": "Company",
+              "ticker": "AAPL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "fortinet",
+              "type": "Company",
+              "ticker": "FTNT"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "meta platforms",
+              "type": "Company",
+              "ticker": "META"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "nasdaq",
+              "type": "Company",
+              "ticker": "NDAQ"
+            },
+            {
+              "name": "netflix",
+              "type": "Company",
+              "ticker": "NFLX"
+            },
+            {
+              "name": "nvidia",
+              "type": "Company",
+              "ticker": "NVDA"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "palo alto networks",
+              "type": "Company",
+              "ticker": "PANW"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "seagate technology",
+              "type": "Company",
+              "ticker": "STX"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "skyworks solutions",
+              "type": "Company",
+              "ticker": "SWKS"
+            },
+            {
+              "name": "take-two interactive",
+              "type": "Company",
+              "ticker": "TTWO"
+            },
+            {
+              "name": "teradyne",
+              "type": "Company",
+              "ticker": "TER"
+            },
+            {
+              "name": "tesla",
+              "type": "Company",
+              "ticker": "TSLA"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "wynn resorts",
+              "type": "Company",
+              "ticker": "WYNN"
+            },
+            {
+              "name": "arm holdings",
+              "type": "Company",
+              "ticker": "ARM"
+            },
+            {
+              "name": "zscaler",
+              "type": "Company",
+              "ticker": "ZS"
+            }
+          ],
+          "file_name": "(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327",
+          "file_path": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "load_time": "2026-04-06T08:09:22.358970+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "1ba2be26b615eed59c1a2c05aa44a6b9e05a228eb78855564fa6126599b8bf46",
+          "section_path": "# TMTB Morning Wrap  TMTB 早报",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "TMTB",
+            "TMT",
+            "MAR",
+            "PAID",
+            "BTC",
+            "TPX",
+            "NKY",
+            "HSCEI",
+            "TAIEX",
+            "KOSPI",
+            "T",
+            "P",
+            "X",
+            "U",
+            "CRWD",
+            "NTES",
+            "PANW",
+            "TER",
+            "ZS",
+            "AMC",
+            "OKTA",
+            "LITE",
+            "NET",
+            "QRVO",
+            "CART",
+            "ROKU",
+            "COIN",
+            "NFLX",
+            "FTNT",
+            "WYNN",
+            "STX",
+            "PLUG",
+            "HOOD",
+            "NIO",
+            "WDC",
+            "DT",
+            "S",
+            "IOT",
+            "ON",
+            "SWKS",
+            "RDDT",
+            "TTWO",
+            "BE",
+            "SPOT",
+            "WDAY",
+            "NVDA",
+            "MNDY",
+            "PSTG",
+            "NBIS",
+            "ARKK",
+            "FXI",
+            "UST",
+            "AAPL",
+            "AVGO",
+            "AMZN"
+          ],
+          "total_siblings": 5,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "filename",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.01828023507578101,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01974265388184349,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01974265388184349,
+          "score_after_scope_quality": 0.01974265388184349,
+          "decay_factor": 0.28089712429100705,
+          "entity_density": 0.0,
+          "entity_aligned": true
+        }
+      ],
+      "eval_context_text": "[来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: tmtb_wrap\ntemporal_untrusted: false\n# TMTB Morning Wrap  TMTB 早报\n\n![](images/096a17fc5572b0fcd96ef42d566229ba2ed7e47e561893593a1f4d789fc7f778.jpg)\n\nTMT BREAKOUT\n\nMAR 27, 2026 ∙ PAID\n\nListen\n\nGood morning. Futures -55bps following through on weakness yesterday. Iran war fears still top of mind as Trump pushed back his Iran deadline from 3/27 to 4/6. Reports indicate Trump could send an additional 10K troops to the Middle East. Situation continues to remain very fluid. Lots of good discussion over in TMTB Chat… Oil $+ 2 \\%$ . 10 Year up another 5bps. BTC $- 3 \\%$ .\n\n早安。期货跌 55 个基点，延续昨⽇疲弱。伊朗战争担忧仍是头等⼤事，特朗普将对伊朗的最后期限从 3/27 推迟到 4/6。报道称特朗普可能向中东增派 1 万名部队。局势仍然⾮常不稳定。TMTB 聊天⾥有许多很好的讨论……⽯油上涨$2 \\%$ 。10 年期国债收益率再涨 5 个基点。BTC 下跌 $3 \\%$ 。\n\nAsia mixed overnight: TPX $+ 0 . 1 9 \\%$ , NKY -0.43%, Hang Seng $+ 0 . 3 8 \\%$ , HSCEI $+ 0 . 7 6 \\%$ , SHCOMP $+ 0 . 6 3 \\%$ , Shenzhen $+ 1 . 2 9 \\% ,$ , Taiwan TAIEX $- 0 . 6 8 \\%$ , Korea KOSPI $- 0 . 4 \\%$\n\n亚太地区隔夜⾛势分化： $T P X + 0 . 1 9 \\%$ ，NKY -0.43%，恒⽣指数 $+ 0 . 3 8 \\%$ ，国企指数 HSCEI $+ 0 . 7 6 \\%$ ，上证综指 SHCOMP $+ 0 . 6 3 \\%$ ，深证 $+ 1 . 2 9 \\%$ ，台湾加权 TAIEX - $- 0 . 6 8 \\%$ ，韩国 KOSPI -0.4%\n\nWe’ll start with some Anthropic/OpenAI deluge then onto the usual…\n\n我们先从一些关于Anthropic/OpenAl的大量信息开始，然后进入常规内空\n\nLet’s get straight to it…\n\n我们直接切⼊正题……\n\nTMTPre-mktMovers/Shakers   \n\n<table><tr><td colspan=\"2\">Winners</td><td colspan=\"2\">Losers</td></tr><tr><td>U</td><td>13.3%</td><td>CRWD</td><td>-6.5%</td></tr><tr><td>NTES</td><td>1.9%</td><td>PANW</td><td>-5.0%</td></tr><tr><td>TER</td><td>1.4%</td><td>ZS</td><td>-4.1%</td></tr><tr><td>AMC</td><td>1.2%</td><td>OKTA</td><td>-4.0%</td></tr><tr><td>LITE</td><td>1.0%</td><td>NET</td><td>-3.6%</td></tr><tr><td>QRVO</td><td>0.8%</td><td>CART</td><td>-3.6%</td></tr><tr><td>ROKU</td><td>0.7%</td><td>COIN</td><td>-3.3%</td></tr><tr><td>NFLX</td><td>0.6%</td><td>FTNT</td><td>-3.2%</td></tr><tr><td>WYNN</td><td>0.5%</td><td>STX</td><td>-3.0%</td></tr><tr><td>PLUG</td><td>0.4%</td><td>HOOD</td><td>-2.9%</td></tr><tr><td>NIO</td><td>0.4%</td><td>WDC</td><td>-2.7%</td></tr><tr><td>DT</td><td>0.3%</td><td>S</td><td>-2.6%</td></tr><tr><td>IOT</td><td>0.3%</td><td>ON</td><td>-2.5%</td></tr><tr><td>SWKS</td><td>0.3%</td><td>RDDT</td><td>-2.5%</td></tr><tr><td>TTWO</td><td>0.3%</td><td>BE</td><td>-2.3%</td></tr><tr><td>SPOT</td><td>0.3%</td><td>WDAY</td><td>-2.3%</td></tr><tr><td>NVDA</td><td>0.3%</td><td>MNDY</td><td>-2.3%</td></tr><tr><td>PSTG</td><td>0.2%</td><td>NBIS</td><td>-2.1%</td></tr></table>\n\n<table><tr><td>Futures</td><td>%</td></tr><tr><td>SP500</td><td>-0.38%</td></tr><tr><td>Nasdaq</td><td>-0.59%</td></tr><tr><td>Russell</td><td>-0.57%</td></tr><tr><td>ARKK</td><td>-0.93%</td></tr><tr><td>FXI</td><td>0.11%</td></tr><tr><td>UST 2 year</td><td>1.6bps</td></tr><tr><td>UST 10 year</td><td>5.2bps</td></tr><tr><td>BTC</td><td>-2.28%</td></tr><tr><td>Crude</td><td>4.88%</td></tr></table>\n\n<table><tr><td>Mega-Cap</td><td>%</td></tr><tr><td>AAPL</td><td>0.0%</td></tr><tr><td>AVGO</td><td>-1.1%</td></tr><tr><td>AMZN</td><td>-0.5%</td></tr><tr",
+      "legacy_answer": "根据提供的上下文，在“TMTPre-mkt Movers/Shakers”表格中，列出了盘前涨幅最大和跌幅最大的股票。\n\n**盘前涨幅最大的5只股票是：**\n1. U (涨幅 13.3%)\n2. NTES (涨幅 1.9%)\n3. TER (涨幅 1.4%)\n4. AMC (涨幅 1.2%)\n5. LITE (涨幅 1.0%)\n\n**盘前跌幅最大的5只股票是：**\n1. CRWD (跌幅 -6.5%)\n2. PANW (跌幅 -5.0%)\n3. ZS (跌幅 -4.1%)\n4. OKTA (跌幅 -4.0%)\n5. NET (跌幅 -3.6%)\n\n答案完全基于上下文中的表格数据。",
+      "aligned_answer": "根据上下文，TMTB Wrap中盘前涨幅最大的5只股票是：  \n1. U (+13.3%)  \n2. NTES (+1.9%)  \n3. TER (+1.4%)  \n4. AMC (+1.2%)  \n5. LITE (+1.0%)  \n\n盘前跌幅最大的5只股票是：  \n1. CRWD (-6.5%)  \n2. PANW (-5.0%)  \n3. ZS (-4.1%)  \n4. OKTA (-4.0%)  \n5. NET (-3.6%)  \n\n来源：documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md + 2026-03-27 / 1774569600\n\n引用锚点: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md | 2026-03-27",
+      "answer": "根据上下文，TMTB Wrap中盘前涨幅最大的5只股票是：  \n1. U (+13.3%)  \n2. NTES (+1.9%)  \n3. TER (+1.4%)  \n4. AMC (+1.2%)  \n5. LITE (+1.0%)  \n\n盘前跌幅最大的5只股票是：  \n1. CRWD (-6.5%)  \n2. PANW (-5.0%)  \n3. ZS (-4.1%)  \n4. OKTA (-4.0%)  \n5. NET (-3.6%)  \n\n来源：documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md + 2026-03-27 / 1774569600\n\n引用锚点: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md | 2026-03-27",
+      "semantic_intent_eval": "single_stock",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 1,
+      "context_dates": [
+        "2026-03-27"
+      ],
+      "context_sources_topk": [
+        "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md"
+      ],
+      "retrieval_query_used": "TMTB Wrap 里盘前涨幅最大的5只股票是什么？跌幅最大的呢？",
+      "retrieval_attempts": 2,
+      "retrieval_filters_used": {
+        "doc_type_in": [
+          "tmtb_wrap"
+        ]
+      },
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "context_precision": null,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.5,
+      "entity_match": 1.0,
+      "failure_reason_auto": "ragas_timeout_fallback"
+    },
+    {
+      "id": 13,
+      "question": "3月底和1月初的Flow Show对比，各大资产类别的YTD表现发生了什么逆转？原油和美股的排名变化最突出吗？",
+      "question_en": "Comparing Flow Show YTD performance between late March and early January, which asset classes saw the biggest rank reversals? Were oil and US equities the most dramatic?",
+      "semantic_intent": "compare",
+      "doc_type": "flow_show",
+      "source_doc": "The Flow Show - Long Boom short Bubble 260108 + The Lame Buck 260327",
+      "context": "January 8 YTD: Bitcoin +4.1%, Gold +2.9%, US stocks +1.5%, Oil -1.7%. March 27 YTD: Oil +63.4%, Commodities +44.7%, Gold +1.0%, US stocks -5.4%, Bitcoin -21.6%. Biggest reversal: Oil from worst (-1.7%) to best (+63.4%); US stocks from positive (+1.5%) to deep negative (-5.4%); Bitcoin from best (+4.1%) to worst (-21.6%).",
+      "ticker": null,
+      "tests_phase_a": [
+        "A-1_compare_prompt"
+      ],
+      "ground_truth": "最大逆转：原油从1月初 YTD 最差（-1.7%）跃升至3月底 YTD 最佳（+63.4%）；美股从正收益（+1.5%）转为深度负收益（-5.4%）；比特币从1月最佳（+4.1%）降至3月最差（-21.6%）。黄金两期都为正但从 +2.9% 降至 +1.0%。大宗商品 YTD +44.7% 成为仅次于原油的强势品种。",
+      "ground_truth_en": "The biggest reversal was oil, which moved from the worst year-to-date performer in early January at -1.7% to the best by late March at +63.4%. US equities went from a positive +1.5% to a deep -5.4%. Bitcoin fell from the best performer in January at +4.1% to the worst in March at -21.6%. Gold stayed positive in both periods but slowed from +2.9% to +1.0%. Commodities overall were up 44.7% year to date, making them the second-strongest group after oil.",
+      "ground_truth_mode": "answer_file",
+      "contexts": [
+        "# 2026 Cross-Asset Winners & Losers\n\nTable 10: 2026 YTD ranked returns\n\nYear-to-date cross asset returns in US dollar terms\n\nRanked Returns, USD-terms (YTD 2026)   \n\n<table><tr><td colspan=\"2\">Assets</td><td colspan=\"2\">Equities</td><td colspan=\"2\">Sectors</td><td colspan=\"3\">Fixed Income</td><td colspan=\"2\">FX vs. USD</td><td colspan=\"2\">Commodities</td></tr><tr><td>1 Oil</td><td>57.3%</td><td>1</td><td>Korea Equities</td><td>34.7%</td><td>1 ACWI Energy</td><td>31.0%</td><td>1 3-Month T-Bills</td><td>0.8%</td><td>1 Brazilian real</td><td>4.7%</td><td>1 Brent Crude Oil</td><td>68.0%</td></tr><tr><td>2 EM Equities</td><td>5.2%</td><td>2</td><td>Brazil Equities</td><td>17.6%</td><td>2 ACWI Utilities</td><td>7.1%</td><td>2 30-year Treasury</td><td>0.5%</td><td>2 Australian dollar</td><td>4.1%</td><td>2 WTI Crude Oil</td><td>57.3%</td></tr><tr><td>3 Japan Equities</td><td>5.2%</td><td>3</td><td>Turkiye Equities</td><td>16.3%</td><td>3 ACWI Industrials</td><td>5.4%</td><td>3 US Mortgage Master</td><td>0.3%</td><td>3 Norwegian krone</td><td>4.0%</td><td>3 Commodities</td><td>39.8%</td></tr><tr><td>4 Pacific Rim xJapan</td><td>5.0%</td><td>4</td><td>Taiwan Equities</td><td>15.2%</td><td>4 ACWI Materials</td><td>4.9%</td><td>4 TIPS</td><td>0.2%</td><td>4 Mexican peso</td><td>1.3%</td><td>4 Gold</td><td>4.9%</td></tr><tr><td>5 Gold</td><td>4.9%</td><td>5</td><td>Portugal Equities</td><td>10.3%</td><td>5 ACWI Consumer Staples</td><td>2.6%</td><td>5 2-year Treasury</td><td>0.0%</td><td>5 Chinese renminbi</td><td>1.2%</td><td>5 Iron Ore</td><td>3.2%</td></tr><tr><td>6 Industrial Metals</td><td>3.4%</td><td>6</td><td>Mexico Equities</td><td>8.5%</td><td>6 ACWI Real Estate</td><td>-0.5%</td><td>6 Treasury Master</td><td>0.0%</td><td>6 NZ dollar</td><td>0.8%</td><td>6 Silver</td><td>2.5%</td></tr><tr><td>7 UK Equities</td><td>2.4%</td><td>7</td><td>Hong Kong Equities</td><td>8.1%</td><td>7 ACWI Banks</td><td>-3.0%</td><td>7 US Corp IG</td><td>-0.4%</td><td>7 Singapore dollar</td><td>0.3%</td><td>7 Copper</td><td>-1.4%</td></tr><tr><td>8 US Dollar</td><td>1.3%</td><td>8</td><td>Australia Equities</td><td>5.5%</td><td>8 ACWI BioTechnology</td><td>-3.2%</td><td>8 BBB IG</td><td>-0.4%</td><td>8 Swiss franc</td><td>0.1%</td><td>8 Platinum</td><td>-5.3%</td></tr><tr><td>9 High Yield Bonds</td><td>-0.7%</td><td>9</td><td>Japan Equities</td><td>5.2%</td><td>9 ACWI Info Tech</td><td>-3.5%</td><td>9 US Corp HY</td><td>-0.4%</td><td>9 Canadian dollar</td><td>-0.6%</td><td></td><td></td></tr><tr><td>10 IG bonds</td><td>-0.9%</td><td>10</td><td>UK Equities</td><td>2.4%</td><td>10 ACWI Healthcare</td><td>-5.3%</td><td>10 EM Corporate</td><td>-0.5%</td><td>10 British pound</td><td>-0.8%</td><td></td><td></td></tr><tr><td>11 Government Bonds</td><td>-0.9%</td><td>11</td><td>Canada Equities</td><td>1.5%</td><td>11 ACWI Financials</td><td>-6.0%</td><td>11 EM Sovereign</td><td>-1.4%</td><td>11 Indonesian rupiah</td><td>-1.3%</td><td></td><td></td></tr><tr><td>12 EM Sovereign Bond",
+        "# Table 10: 2026 YTD ranked returns\n\nYear-to-date cross asset returns in US dollar terms\n\nRanked Returns, USD-terms (YTD 2026)   \n\n<table><tr><td colspan=\"2\">Assets</td><td colspan=\"2\">Equities</td><td colspan=\"2\">Sectors</td><td colspan=\"3\">Fixed Income</td><td colspan=\"2\">FX vs. USD</td><td colspan=\"2\">Commodities</td></tr><tr><td>1 Oil</td><td>57.3%</td><td>1</td><td>Korea Equities</td><td>34.7%</td><td>1</td><td>ACWI Energy</td><td>31.0%</td><td>1 3-Month T-Bills</td><td>0.8%</td><td>1 Brazilian real</td><td>4.7%</td><td>1 Brent Crude Oil</td></tr><tr><td>2 EM Equities</td><td>5.2%</td><td>2</td><td>Brazil Equities</td><td>17.6%</td><td>2</td><td>ACWI Utilities</td><td>7.1%</td><td>2 30-year Treasury</td><td>0.5%</td><td>2 Australian dollar</td><td>4.1%</td><td>2 WTI Crude Oil</td></tr><tr><td>3 Japan Equities</td><td>5.2%</td><td>3</td><td>Turkiye Equities</td><td>16.3%</td><td>3</td><td>ACWI Industrials</td><td>5.4%</td><td>3 US Mortgage Master</td><td>0.3%</td><td>3 Norwegian krone</td><td>4.0%</td><td>3 Commodities</td></tr><tr><td>4 Pacific Rim xJapan</td><td>5.0%</td><td>4</td><td>Taiwan Equities</td><td>15.2%</td><td>4</td><td>ACWI Materials</td><td>4.9%</td><td>4 TIPS</td><td>0.2%</td><td>4 Mexican peso</td><td>1.3%</td><td>4 Gold</td></tr><tr><td>5 Gold</td><td>4.9%</td><td>5</td><td>Portugal Equities</td><td>10.3%</td><td>5</td><td>ACWI Consumer Staples</td><td>2.6%</td><td>5 2-year Treasury</td><td>0.0%</td><td>5 Chinese renminbi</td><td>1.2%</td><td>5 Iron Ore</td></tr><tr><td>6 Industrial Metals</td><td>3.4%</td><td>6</td><td>Mexico Equities</td><td>8.5%</td><td>6</td><td>ACWI Real Estate</td><td>-0.5%</td><td>6 Treasury Master</td><td>0.0%</td><td>6 NZ dollar</td><td>0.8%</td><td>6 Silver</td></tr><tr><td>7 UK Equities</td><td>2.4%</td><td>7</td><td>Hong Kong Equities</td><td>8.1%</td><td>7</td><td>ACWI Banks</td><td>-3.0%</td><td>7 US Corp IG</td><td>-0.4%</td><td>7 Singapore dollar</td><td>0.3%</td><td>7 Copper</td></tr><tr><td>8 US Dollar</td><td>1.3%</td><td>8</td><td>Australia Equities</td><td>5.5%</td><td>8</td><td>ACWI BioTechnology</td><td>-3.2%</td><td>8 BBB IG</td><td>-0.4%</td><td>8 Swiss franc</td><td>0.1%</td><td>8 Platinum</td></tr><tr><td>9 High Yield Bonds</td><td>-0.7%</td><td>9</td><td>Japan Equities</td><td>5.2%</td><td>9</td><td>ACWI Info Tech</td><td>-3.5%</td><td>9 US Corp HY</td><td>-0.4%</td><td>9 Canadian dollar</td><td>-0.6%</td><td></td></tr><tr><td>10 IG bonds</td><td>-0.9%</td><td>10</td><td>UK Equities</td><td>2.4%</td><td>10</td><td>ACWI Healthcare</td><td>-5.3%</td><td>10 EM Corporate</td><td>-0.5%</td><td>10 British pound</td><td>-0.8%</td><td></td></tr><tr><td>11 Government Bonds</td><td>-0.9%</td><td>11</td><td>Canada Equities</td><td>1.5%</td><td>11</td><td>ACWI Financials</td><td>-6.0%</td><td>11 EM Sovereign</td><td>-1.4%</td><td>11 Indonesian rupiah</td><td>-1.3%</td><td></td></tr><tr><td>12 EM Sovereign Bonds</td><td>-1.4%</td><td>12</td><td>Singapore Equities</td><td>-0.3%</td><td>12</td>",
+        "# 2026 Cross-Asset Winners & Losers\n\nTable 10: 2026 YTD ranked returns\n\nYear-to-date cross asset returns in US dollar terms\n\nRanked Returns, USD-terms (YTD 2026)   \n\n<table><tr><td colspan=\"2\">Assets</td><td colspan=\"2\">Equities</td><td colspan=\"2\">Sectors</td><td colspan=\"3\">Fixed Income</td><td colspan=\"2\">FX vs. USD</td><td colspan=\"2\">Commodities</td></tr><tr><td>1 Oil</td><td>57.3%</td><td>1</td><td>Korea Equities</td><td>34.7%</td><td>1 ACWI Energy</td><td>31.0%</td><td>1 3-Month T-Bills</td><td>0.8%</td><td>1 Brazilian real</td><td>4.7%</td><td>1 Brent Crude Oil</td><td>68.0%</td></tr><tr><td>2 EM Equities</td><td>5.2%</td><td>2</td><td>Brazil Equities</td><td>17.6%</td><td>2 ACWI Utilities</td><td>7.1%</td><td>2 30-year Treasury</td><td>0.5%</td><td>2 Australian dollar</td><td>4.1%</td><td>2 WTI Crude Oil</td><td>57.3%</td></tr><tr><td>3 Japan Equities</td><td>5.2%</td><td>3</td><td>Turkiye Equities</td><td>16.3%</td><td>3 ACWI Industrials</td><td>5.4%</td><td>3 US Mortgage Master</td><td>0.3%</td><td>3 Norwegian krone</td><td>4.0%</td><td>3 Commodities</td><td>39.8%</td></tr><tr><td>4 Pacific Rim xJapan</td><td>5.0%</td><td>4</td><td>Taiwan Equities</td><td>15.2%</td><td>4 ACWI Materials</td><td>4.9%</td><td>4 TIPS</td><td>0.2%</td><td>4 Mexican peso</td><td>1.3%</td><td>4 Gold</td><td>4.9%</td></tr><tr><td>5 Gold</td><td>4.9%</td><td>5</td><td>Portugal Equities</td><td>10.3%</td><td>5 ACWI Consumer Staples</td><td>2.6%</td><td>5 2-year Treasury</td><td>0.0%</td><td>5 Chinese renminbi</td><td>1.2%</td><td>5 Iron Ore</td><td>3.2%</td></tr><tr><td>6 Industrial Metals</td><td>3.4%</td><td>6</td><td>Mexico Equities</td><td>8.5%</td><td>6 ACWI Real Estate</td><td>-0.5%</td><td>6 Treasury Master</td><td>0.0%</td><td>6 NZ dollar</td><td>0.8%</td><td>6 Silver</td><td>2.5%</td></tr><tr><td>7 UK Equities</td><td>2.4%</td><td>7</td><td>Hong Kong Equities</td><td>8.1%</td><td>7 ACWI Banks</td><td>-3.0%</td><td>7 US Corp IG</td><td>-0.4%</td><td>7 Singapore dollar</td><td>0.3%</td><td>7 Copper</td><td>-1.4%</td></tr><tr><td>8 US Dollar</td><td>1.3%</td><td>8</td><td>Australia Equities</td><td>5.5%</td><td>8 ACWI BioTechnology</td><td>-3.2%</td><td>8 BBB IG</td><td>-0.4%</td><td>8 Swiss franc</td><td>0.1%</td><td>8 Platinum</td><td>-5.3%</td></tr><tr><td>9 High Yield Bonds</td><td>-0.7%</td><td>9</td><td>Japan Equities</td><td>5.2%</td><td>9 ACWI Info Tech</td><td>-3.5%</td><td>9 US Corp HY</td><td>-0.4%</td><td>9 Canadian dollar</td><td>-0.6%</td><td></td><td></td></tr><tr><td>10 IG bonds</td><td>-0.9%</td><td>10</td><td>UK Equities</td><td>2.4%</td><td>10 ACWI Healthcare</td><td>-5.3%</td><td>10 EM Corporate</td><td>-0.5%</td><td>10 British pound</td><td>-0.8%</td><td></td><td></td></tr><tr><td>11 Government Bonds</td><td>-0.9%</td><td>11</td><td>Canada Equities</td><td>1.5%</td><td>11 ACWI Financials</td><td>-6.0%</td><td>11 EM Sovereign</td><td>-1.4%</td><td>11 Indonesian rupiah</td><td>-1.3%</td><td></td><td></td></tr><tr><td>12 EM Sovereign Bond",
+        "Table 10: 2026 YTD ranked returns\n\nYear-to-date cross asset returns in US dollar terms\n\nRanked Returns, USD-terms (YTD 2026)\n\n<table><tr><td colspan=\"2\">Assets</td><td colspan=\"2\">Equities</td><td colspan=\"2\">Sectors</td><td colspan=\"3\">Fixed Income</td><td colspan=\"2\">FX vs. USD</td><td colspan=\"2\">Commodities</td></tr><tr><td>1 Oil</td><td>57.3%</td><td>1</td><td>Korea Equities</td><td>34.7%</td><td>1 ACWI Energy</td><td>31.0%</td><td>1 3-Month T-Bills</td><td>0.8%</td><td>1 Brazilian real</td><td>4.7%</td><td>1 Brent Crude Oil</td><td>68.0%</td></tr><tr><td>2 EM Equities</td><td>5.2%</td><td>2</td><td>Brazil Equities</td><td>17.6%</td><td>2 ACWI Utilities</td><td>7.1%</td><td>2 30-year Treasury</td><td>0.5%</td><td>2 Australian dollar</td><td>4.1%</td><td>2 WTI Crude Oil</td><td>57.3%</td></tr><tr><td>3 Japan Equities</td><td>5.2%</td><td>3</td><td>Turkiye Equities</td><td>16.3%</td><td>3 ACWI Industrials</td><td>5.4%</td><td>3 US Mortgage Master</td><td>0.3%</td><td>3 Norwegian krone</td><td>4.0%</td><td>3 Commodities</td><td>39.8%</td></tr><tr><td>4 Pacific Rim xJapan</td><td>5.0%</td><td>4</td><td>Taiwan Equities</td><td>15.2%</td><td>4 ACWI Materials</td><td>4.9%</td><td>4 TIPS</td><td>0.2%</td><td>4 Mexican peso</td><td>1.3%</td><td>4 Gold</td><td>4.9%</td></tr><tr><td>5 Gold</td><td>4.9%</td><td>5</td><td>Portugal Equities</td><td>10.3%</td><td>5 ACWI Consumer Staples</td><td>2.6%</td><td>5 2-year Treasury</td><td>0.0%</td><td>5 Chinese renminbi</td><td>1.2%</td><td>5 Iron Ore</td><td>3.2%</td></tr><tr><td>6 Industrial Metals</td><td>3.4%</td><td>6</td><td>Mexico Equities</td><td>8.5%</td><td>6 ACWI Real Estate</td><td>-0.5%</td><td>6 Treasury Master</td><td>0.0%</td><td>6 NZ dollar</td><td>0.8%</td><td>6 Silver</td><td>2.5%</td></tr><tr><td>7 UK Equities</td><td>2.4%</td><td>7</td><td>Hong Kong Equities</td><td>8.1%</td><td>7 ACWI Banks</td><td>-3.0%</td><td>7 US Corp IG</td><td>-0.4%</td><td>7 Singapore dollar</td><td>0.3%</td><td>7 Copper</td><td>-1.4%</td></tr><tr><td>8 US Dollar</td><td>1.3%</td><td>8</td><td>Australia Equities</td><td>5.5%</td><td>8 ACWI BioTechnology</td><td>-3.2%</td><td>8 BBB IG</td><td>-0.4%</td><td>8 Swiss franc</td><td>0.1%</td><td>8 Platinum</td><td>-5.3%</td></tr><tr><td>9 High Yield Bonds</td><td>-0.7%</td><td>9</td><td>Japan Equities</td><td>5.2%</td><td>9 ACWI Info Tech</td><td>-3.5%</td><td>9 US Corp HY</td><td>-0.4%</td><td>9 Canadian dollar</td><td>-0.6%</td><td></td><td></td></tr><tr><td>10 IG bonds</td><td>-0.9%</td><td>10</td><td>UK Equities</td><td>2.4%</td><td>10 ACWI Healthcare</td><td>-5.3%</td><td>10 EM Corporate</td><td>-0.5%</td><td>10 British pound</td><td>-0.8%</td><td></td><td></td></tr><tr><td>11 Government Bonds</td><td>-0.9%</td><td>11</td><td>Canada Equities</td><td>1.5%</td><td>11 ACWI Financials</td><td>-6.0%</td><td>11 EM Sovereign</td><td>-1.4%</td><td>11 Indonesian rupiah</td><td>-1.3%</td><td></td><td></td></tr><tr><td>12 EM Sovereign Bonds</td><td>-1.4%</td><td>12</td><td>Singapore Equities</td><td>-0.3%</td><td>12 ACWI Telecoms</td><td>-6.6%</td><td>12 German Govt</td><td>-1.5%</td><td>12 Swedish krona</td><td>-1.5%</td><td></td><td></td></tr><tr><td>13 Europe Equities</td><td>-1.7%</td><td>13</td><td>Spain Equities</td><td>-2.2%</td><td>13 ACWI Cons. Discretionary</td><td>-9.0%</td><td>13 Non-US IG Govt</td><td>-1.8%</td><td>13 Euro</td><td>-1.6%</td><td></td><td></td></tr><tr><td>14 US Equities</td><td>-3.6%</td><td>14</td><td>S. Africa Equities</td><td>-2.5%</td><td></td><td></td><td>14 CCC HY</td><td>-1.8%</td><td>14 Taiwanese dollar</td><td>-1.6%</td><td></td><td></td></tr><tr><td></td><td></td><td>15</td><td>Switzerland Equities</td><td>-3.0%</td><td></td><td></td><td>15 UK Govt</td><td>-2.0%</td><td>15 Japanese yen</td><td>-1.7%</td><td></td><td></td></tr><tr><td></td><td></td><td>16</td><td>US Equities</td><td>-3.6%</td><td></td><td></td><td>16 Japan Govt</td><td>-2.3%</td><td>16 South African rand</td><td>-2.4%</td><td></td><td></td></tr><tr><td></td><td></td><td>17</td><td>Italy Equities</td><td>-3.6%</td><td></td><td></td><td>17 European HY</td><td>-2.6%</td><td>17 Turkish lira</td><td>-3.1%</td><td></td><td></td></tr><tr><td></td><td></td><td>18</td><td>France Equities</td><td>-4.7%</td><td></td><td></td><td></td><td></td><td>18 Korean won</td><td>-4.1%</td><td></td><td></td></tr><tr><td></td><td></td><td>19</td><td>China Equities</td><td>-5.9%</td><td></td><td></td><td></td><td></td><td>19 Indian rupee</td><td>-4.4%</td><td></td><td></td></tr><tr><td></td><td></td><td>20</td><td>Germany Equities</td><td>-7.0%</td><td></td><td></td><td></td><td></td><td>20 Bitcoin</td><td>-19.0%</td><td></td><td></td></tr><tr><td></td><td></td><td>21</td><td>Greece Equities</td><td>-7.8%</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>22</td><td>India Equities</td><td>-13.6%</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+        "# Table 10: 2026 YTD ranked returns\n\nYear-to-date cross asset returns in US dollar terms\n\nRanked Returns, USD-terms (YTD 2026)   \n\n<table><tr><td colspan=\"2\">Assets</td><td colspan=\"2\">Equities</td><td colspan=\"2\">Sectors</td><td colspan=\"3\">Fixed Income</td><td colspan=\"2\">FX vs. USD</td><td colspan=\"2\">Commodities</td></tr><tr><td>1 Oil</td><td>57.3%</td><td>1</td><td>Korea Equities</td><td>34.7%</td><td>1</td><td>ACWI Energy</td><td>31.0%</td><td>1 3-Month T-Bills</td><td>0.8%</td><td>1 Brazilian real</td><td>4.7%</td><td>1 Brent Crude Oil</td></tr><tr><td>2 EM Equities</td><td>5.2%</td><td>2</td><td>Brazil Equities</td><td>17.6%</td><td>2</td><td>ACWI Utilities</td><td>7.1%</td><td>2 30-year Treasury</td><td>0.5%</td><td>2 Australian dollar</td><td>4.1%</td><td>2 WTI Crude Oil</td></tr><tr><td>3 Japan Equities</td><td>5.2%</td><td>3</td><td>Turkiye Equities</td><td>16.3%</td><td>3</td><td>ACWI Industrials</td><td>5.4%</td><td>3 US Mortgage Master</td><td>0.3%</td><td>3 Norwegian krone</td><td>4.0%</td><td>3 Commodities</td></tr><tr><td>4 Pacific Rim xJapan</td><td>5.0%</td><td>4</td><td>Taiwan Equities</td><td>15.2%</td><td>4</td><td>ACWI Materials</td><td>4.9%</td><td>4 TIPS</td><td>0.2%</td><td>4 Mexican peso</td><td>1.3%</td><td>4 Gold</td></tr><tr><td>5 Gold</td><td>4.9%</td><td>5</td><td>Portugal Equities</td><td>10.3%</td><td>5</td><td>ACWI Consumer Staples</td><td>2.6%</td><td>5 2-year Treasury</td><td>0.0%</td><td>5 Chinese renminbi</td><td>1.2%</td><td>5 Iron Ore</td></tr><tr><td>6 Industrial Metals</td><td>3.4%</td><td>6</td><td>Mexico Equities</td><td>8.5%</td><td>6</td><td>ACWI Real Estate</td><td>-0.5%</td><td>6 Treasury Master</td><td>0.0%</td><td>6 NZ dollar</td><td>0.8%</td><td>6 Silver</td></tr><tr><td>7 UK Equities</td><td>2.4%</td><td>7</td><td>Hong Kong Equities</td><td>8.1%</td><td>7</td><td>ACWI Banks</td><td>-3.0%</td><td>7 US Corp IG</td><td>-0.4%</td><td>7 Singapore dollar</td><td>0.3%</td><td>7 Copper</td></tr><tr><td>8 US Dollar</td><td>1.3%</td><td>8</td><td>Australia Equities</td><td>5.5%</td><td>8</td><td>ACWI BioTechnology</td><td>-3.2%</td><td>8 BBB IG</td><td>-0.4%</td><td>8 Swiss franc</td><td>0.1%</td><td>8 Platinum</td></tr><tr><td>9 High Yield Bonds</td><td>-0.7%</td><td>9</td><td>Japan Equities</td><td>5.2%</td><td>9</td><td>ACWI Info Tech</td><td>-3.5%</td><td>9 US Corp HY</td><td>-0.4%</td><td>9 Canadian dollar</td><td>-0.6%</td><td></td></tr><tr><td>10 IG bonds</td><td>-0.9%</td><td>10</td><td>UK Equities</td><td>2.4%</td><td>10</td><td>ACWI Healthcare</td><td>-5.3%</td><td>10 EM Corporate</td><td>-0.5%</td><td>10 British pound</td><td>-0.8%</td><td></td></tr><tr><td>11 Government Bonds</td><td>-0.9%</td><td>11</td><td>Canada Equities</td><td>1.5%</td><td>11</td><td>ACWI Financials</td><td>-6.0%</td><td>11 EM Sovereign</td><td>-1.4%</td><td>11 Indonesian rupiah</td><td>-1.3%</td><td></td></tr><tr><td>12 EM Sovereign Bonds</td><td>-1.4%</td><td>12</td><td>Singapore Equities</td><td>-0.3%</td><td>12</td>",
+        "Year-to-date cross asset returns in US dollar terms\n\nRanked Returns, USD-terms (YTD 2026)\n\n<table><tr><td colspan=\"2\">Assets</td><td colspan=\"2\">Equities</td><td colspan=\"2\">Sectors</td><td colspan=\"3\">Fixed Income</td><td colspan=\"2\">FX vs. USD</td><td colspan=\"2\">Commodities</td></tr><tr><td>1 Oil</td><td>57.3%</td><td>1</td><td>Korea Equities</td><td>34.7%</td><td>1</td><td>ACWI Energy</td><td>31.0%</td><td>1 3-Month T-Bills</td><td>0.8%</td><td>1 Brazilian real</td><td>4.7%</td><td>1 Brent Crude Oil</td></tr><tr><td>2 EM Equities</td><td>5.2%</td><td>2</td><td>Brazil Equities</td><td>17.6%</td><td>2</td><td>ACWI Utilities</td><td>7.1%</td><td>2 30-year Treasury</td><td>0.5%</td><td>2 Australian dollar</td><td>4.1%</td><td>2 WTI Crude Oil</td></tr><tr><td>3 Japan Equities</td><td>5.2%</td><td>3</td><td>Turkiye Equities</td><td>16.3%</td><td>3</td><td>ACWI Industrials</td><td>5.4%</td><td>3 US Mortgage Master</td><td>0.3%</td><td>3 Norwegian krone</td><td>4.0%</td><td>3 Commodities</td></tr><tr><td>4 Pacific Rim xJapan</td><td>5.0%</td><td>4</td><td>Taiwan Equities</td><td>15.2%</td><td>4</td><td>ACWI Materials</td><td>4.9%</td><td>4 TIPS</td><td>0.2%</td><td>4 Mexican peso</td><td>1.3%</td><td>4 Gold</td></tr><tr><td>5 Gold</td><td>4.9%</td><td>5</td><td>Portugal Equities</td><td>10.3%</td><td>5</td><td>ACWI Consumer Staples</td><td>2.6%</td><td>5 2-year Treasury</td><td>0.0%</td><td>5 Chinese renminbi</td><td>1.2%</td><td>5 Iron Ore</td></tr><tr><td>6 Industrial Metals</td><td>3.4%</td><td>6</td><td>Mexico Equities</td><td>8.5%</td><td>6</td><td>ACWI Real Estate</td><td>-0.5%</td><td>6 Treasury Master</td><td>0.0%</td><td>6 NZ dollar</td><td>0.8%</td><td>6 Silver</td></tr><tr><td>7 UK Equities</td><td>2.4%</td><td>7</td><td>Hong Kong Equities</td><td>8.1%</td><td>7</td><td>ACWI Banks</td><td>-3.0%</td><td>7 US Corp IG</td><td>-0.4%</td><td>7 Singapore dollar</td><td>0.3%</td><td>7 Copper</td></tr><tr><td>8 US Dollar</td><td>1.3%</td><td>8</td><td>Australia Equities</td><td>5.5%</td><td>8</td><td>ACWI BioTechnology</td><td>-3.2%</td><td>8 BBB IG</td><td>-0.4%</td><td>8 Swiss franc</td><td>0.1%</td><td>8 Platinum</td></tr><tr><td>9 High Yield Bonds</td><td>-0.7%</td><td>9</td><td>Japan Equities</td><td>5.2%</td><td>9</td><td>ACWI Info Tech</td><td>-3.5%</td><td>9 US Corp HY</td><td>-0.4%</td><td>9 Canadian dollar</td><td>-0.6%</td><td></td></tr><tr><td>10 IG bonds</td><td>-0.9%</td><td>10</td><td>UK Equities</td><td>2.4%</td><td>10</td><td>ACWI Healthcare</td><td>-5.3%</td><td>10 EM Corporate</td><td>-0.5%</td><td>10 British pound</td><td>-0.8%</td><td></td></tr><tr><td>11 Government Bonds</td><td>-0.9%</td><td>11</td><td>Canada Equities</td><td>1.5%</td><td>11</td><td>ACWI Financials</td><td>-6.0%</td><td>11 EM Sovereign</td><td>-1.4%</td><td>11 Indonesian rupiah</td><td>-1.3%</td><td></td></tr><tr><td>12 EM Sovereign Bonds</td><td>-1.4%</td><td>12</td><td>Singapore Equities</td><td>-0.3%</td><td>12</td><td>ACWI Telecoms</td><td>-6.6%</td><td>12 German Govt</td><td>-1.5%</td><td>12 Swedish krona</td><td>-1.5%</td><td></td></tr><tr><td>13 Europe Equities</td><td>-1.7%</td><td>13</td><td>Spain Equities</td><td>-2.2%</td><td>13</td><td>ACWI Cons. Discretionary</td><td>-9.0%</td><td>13 Non-US IG Govt</td><td>-1.8%</td><td>13 Euro</td><td>-1.6%</td><td></td></tr><tr><td>14 US Equities</td><td>-3.6%</td><td>14</td><td>S. Africa Equities</td><td>-2.5%</td><td></td><td></td><td></td><td>14 CCC HY</td><td>-1.8%</td><td>14 Taiwanese dollar</td><td>-1.6%</td><td></td></tr><tr><td></td><td></td><td>15</td><td>Switzerland Equities</td><td>-3.0%</td><td></td><td></td><td></td><td>15 UK Govt</td><td>-2.0%</td><td>15 Japanese yen</td><td>-1.7%</td><td></td></tr><tr><td></td><td></td><td>16</td><td>US Equities</td><td>-3.6%</td><td></td><td></td><td></td><td>16 Japan Govt</td><td>-2.3%</td><td>16 South African rand</td><td>-2.4%</td><td></td></tr><tr><td></td><td></td><td>17</td><td>Italy Equities</td><td>-3.6%</td><td></td><td></td><td></td><td>17 European HY</td><td>-2.6%</td><td>17 Turkish lira</td><td>-3.1%</td><td></td></tr><tr><td></td><td></td><td>18</td><td>France Equities</td><td>-4.7%</td><td></td><td></td><td></td><td></td><td></td><td>18 Korean won</td><td>-4.1%</td><td></td></tr><tr><td></td><td></td><td>19</td><td>China Equities</td><td>-5.9%</td><td></td><td></td><td></td><td></td><td></td><td>19 Indian rupee</td><td>-4.4%</td><td></td></tr><tr><td></td><td></td><td>20</td><td>Germany Equities</td><td>-7.0%</td><td></td><td></td><td></td><td></td><td></td><td>20 Bitcoin</td><td>-19.0%</td><td></td></tr><tr><td></td><td></td><td>21</td><td>Greece Equities</td><td>-7.8%</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>22</td><td>India Equities</td><td>-13.6%</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+        "# Table 8: 2026 YTD ranked returns\n\nYear-to-date cross asset returns in US dollar terms\n\nRanked Returns, USD-terms (YTD 2025)  \n\n<table><tr><td colspan=\"2\">Assets</td><td colspan=\"2\">Equities</td><td colspan=\"2\">Sectors</td><td colspan=\"2\">Fixed Income</td><td colspan=\"2\">FX vs. USD</td><td colspan=\"2\">Commodities</td></tr><tr><td>1 EM Equities</td><td>4.2%</td><td>1 Korea Equities</td><td>10.2%</td><td>1 ACWI BioTechnology</td><td>3.9%</td><td>1 UK Govt</td><td>0.8%</td><td>1 Bitcoin</td><td>3.8%</td><td>1 Platinum</td><td>10.8%</td></tr><tr><td>2 Industrial Metals</td><td>3.7%</td><td>2 Türkiye Equities</td><td>7.4%</td><td>2 ACWI Industrials</td><td>3.6%</td><td>2 30-year Treasury</td><td>0.7%</td><td>2 Brazilian real</td><td>1.6%</td><td>2 Silver</td><td>9.9%</td></tr><tr><td>3 Japan Equities</td><td>3.1%</td><td>3 Taiwan Equities</td><td>5.6%</td><td>3 ACWI Materials</td><td>3.4%</td><td>3 CCC HY</td><td>0.6%</td><td>3 Australian dollar</td><td>0.7%</td><td>3 Copper</td><td>3.6%</td></tr><tr><td>4 Gold</td><td>2.8%</td><td>4 Hong Kong Equities</td><td>4.2%</td><td>4 ACWI Healthcare</td><td>3.3%</td><td>4 BBB IG</td><td>0.3%</td><td>4 South African rand</td><td>0.7%</td><td>4 Iron Ore</td><td>3.3%</td></tr><tr><td>5 Europe Equities</td><td>1.7%</td><td>5 China Equities</td><td>3.7%</td><td>5 ACWI Info Tech</td><td>1.9%</td><td>5 US Corp IG</td><td>0.3%</td><td>5 NZ dollar</td><td>0.3%</td><td>5 Gold</td><td>2.8%</td></tr><tr><td>6 Pacific Rim xJapan</td><td>1.4%</td><td>6 Greece Equities</td><td>3.6%</td><td>6 ACWI Cons. Discretionary</td><td>1.4%</td><td>6 US Corp HY</td><td>0.3%</td><td>6 Singapore dollar</td><td>0.2%</td><td>6 Commodities</td><td>0.3%</td></tr><tr><td>7 UK Equities</td><td>1.4%</td><td>7 Singapore Equities</td><td>3.4%</td><td>7 ACWI Financials</td><td>1.2%</td><td>7 TIPS</td><td>0.3%</td><td>7 Swedish krona</td><td>0.2%</td><td>7 Brent Crude Oil</td><td>-1.5%</td></tr><tr><td>8 US Equities</td><td>1.2%</td><td>8 Japan Equities</td><td>3.1%</td><td>8 ACWI Banks</td><td>1.0%</td><td>8 Treasury Master</td><td>0.3%</td><td>8 Mexican peso</td><td>0.2%</td><td>8 WTI Crude Oil</td><td>-2.5%</td></tr><tr><td>9 US Dollar</td><td>0.4%</td><td>9 S. Africa Equities</td><td>3.0%</td><td>9 ACWI Telecoms</td><td>0.9%</td><td>9 US Mortgage Master</td><td>0.2%</td><td>9 Norwegian krone</td><td>0.0%</td><td></td><td></td></tr><tr><td>10 High Yield Bonds</td><td>0.2%</td><td>10 Brazil Equities</td><td>2.4%</td><td>10 ACWI Real Estate</td><td>0.4%</td><td>10 EM Corporate</td><td>0.2%</td><td>10 Indian rupee</td><td>0.0%</td><td></td><td></td></tr><tr><td>11 Investment Grade Bonds</td><td>0.2%</td><td>11 Portugal Equities</td><td>1.8%</td><td>11 ACWI Utilities</td><td>0.0%</td><td>11 2-year Treasury</td><td>0.1%</td><td>11 Japanese yen</td><td>0.0%</td><td></td><td></td></tr><tr><td>12 Government Bonds</td><td>0.1%</td><td>12 Germany Equities</td><td>1.8%</td><td>12 ACWI Energy</td><td>-0.7%</td><td>12 3-Month Treasury Bills</td><td>0.1%</td>"
+      ],
+      "context_metadata": [
+        {
+          "doc_id": "documents/研报/Flow show-bofa/Flow show-bofa.md",
+          "source": "documents/研报/Flow show-bofa/Flow show-bofa.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "citigroup",
+              "type": "Company",
+              "ticker": "C"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dominion energy",
+              "type": "Company",
+              "ticker": "D"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            }
+          ],
+          "file_name": "Flow show-bofa",
+          "file_path": "documents/研报/Flow show-bofa/Flow show-bofa.md",
+          "load_time": "2026-04-06T08:09:22.653751+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "02a4c34764449c53480502ff605aefb83719de9198b2eaca334641abc84a8d6f",
+          "section_path": "# 2026 Cross-Asset Winners & Losers",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "YTD",
+            "FX",
+            "ACWI",
+            "T",
+            "EM",
+            "WTI",
+            "TIPS",
+            "NZ",
+            "UK",
+            "IG",
+            "BBB",
+            "HY"
+          ],
+          "total_siblings": 4,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.01828023507578101,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01974265388184349,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01974265388184349,
+          "score_after_scope_quality": 0.01974265388184349,
+          "decay_factor": 0.2808863957862846,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "source": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            }
+          ],
+          "file_name": "美银：The Flow Show-The Lame Buck",
+          "file_path": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "load_time": "2026-04-05T09:57:55.307052+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "ae4b0a5ea4c1cf47049e8ba2c29f6bff362e5814225f96c722f4506b89562427",
+          "section_path": "# Table 10: 2026 YTD ranked returns",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "YTD",
+            "FX",
+            "ACWI",
+            "T",
+            "EM",
+            "WTI",
+            "TIPS",
+            "NZ",
+            "UK",
+            "IG",
+            "BBB",
+            "HY"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.018015824710894704,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01945709068776628,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01945709068776628,
+          "score_after_scope_quality": 0.01945709068776628,
+          "decay_factor": 0.2808863957862846,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "documents/研报/Flow show-bofa/Flow show-bofa.md",
+          "source": "documents/研报/Flow show-bofa/Flow show-bofa.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "citigroup",
+              "type": "Company",
+              "ticker": "C"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dominion energy",
+              "type": "Company",
+              "ticker": "D"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            }
+          ],
+          "file_name": "Flow show-bofa",
+          "file_path": "documents/研报/Flow show-bofa/Flow show-bofa.md",
+          "load_time": "2026-04-06T08:09:22.653751+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "02a4c34764449c53480502ff605aefb83719de9198b2eaca334641abc84a8d6f",
+          "section_path": "# 2026 Cross-Asset Winners & Losers",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "YTD",
+            "FX",
+            "ACWI",
+            "T",
+            "EM",
+            "WTI",
+            "TIPS",
+            "NZ",
+            "UK",
+            "IG",
+            "BBB",
+            "HY"
+          ],
+          "total_siblings": 4,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "retrieval_role": "parent",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "documents/研报/Flow show-bofa/Flow show-bofa.md",
+          "source": "documents/研报/Flow show-bofa/Flow show-bofa.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "citigroup",
+              "type": "Company",
+              "ticker": "C"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dominion energy",
+              "type": "Company",
+              "ticker": "D"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            }
+          ],
+          "file_name": "Flow show-bofa",
+          "file_path": "documents/研报/Flow show-bofa/Flow show-bofa.md",
+          "load_time": "2026-04-06T08:09:22.653751+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "7c21af852bb347b892bfc8a6fabcd81bf12c7fecf37fca40fc0e9cb740c38e02",
+          "section_path": "# 2026 Cross-Asset Winners & Losers",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "YTD",
+            "FX",
+            "ACWI",
+            "T",
+            "EM",
+            "WTI",
+            "TIPS",
+            "NZ",
+            "UK",
+            "IG",
+            "BBB",
+            "HY",
+            "S",
+            "CCC"
+          ],
+          "total_siblings": 4,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "header",
+          "parent_content_hash": "02a4c34764449c53480502ff605aefb83719de9198b2eaca334641abc84a8d6f",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.01775980832584606,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.01740461215932914,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01740461215932914,
+          "score_after_scope_quality": 0.01740461215932914,
+          "decay_factor": 0.2808863957862846,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "source": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            }
+          ],
+          "file_name": "美银：The Flow Show-The Lame Buck",
+          "file_path": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "load_time": "2026-04-05T09:57:55.307052+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "ae4b0a5ea4c1cf47049e8ba2c29f6bff362e5814225f96c722f4506b89562427",
+          "section_path": "# Table 10: 2026 YTD ranked returns",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "YTD",
+            "FX",
+            "ACWI",
+            "T",
+            "EM",
+            "WTI",
+            "TIPS",
+            "NZ",
+            "UK",
+            "IG",
+            "BBB",
+            "HY"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "retrieval_role": "parent",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "source": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "loews",
+              "type": "Company",
+              "ticker": "L"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "southern company",
+              "type": "Company",
+              "ticker": "SO"
+            }
+          ],
+          "file_name": "美银：The Flow Show-The Lame Buck",
+          "file_path": "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+          "load_time": "2026-04-05T09:57:55.307052+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "d633b5835f487a9be3ead2d2942821b90dd32f7bb66f90dfe6cd524681da8b72",
+          "section_path": "# Table 10: 2026 YTD ranked returns",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "YTD",
+            "FX",
+            "ACWI",
+            "T",
+            "EM",
+            "WTI",
+            "TIPS",
+            "NZ",
+            "UK",
+            "IG",
+            "BBB",
+            "HY",
+            "S",
+            "CCC"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "header",
+          "parent_content_hash": "ae4b0a5ea4c1cf47049e8ba2c29f6bff362e5814225f96c722f4506b89562427",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.017511792452830188,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.017161556603773585,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.017161556603773585,
+          "score_after_scope_quality": 0.017161556603773585,
+          "decay_factor": 0.2808863957862846,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "documents/研报/美银：The Flow Show-Long Boom, short Bubble/美银：The Flow Show-Long Boom, short Bubble.md",
+          "source": "documents/研报/美银：The Flow Show-Long Boom, short Bubble/美银：The Flow Show-Long Boom, short Bubble.md",
+          "doc_type": "flow_show",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "gen digital",
+              "type": "Company",
+              "ticker": "GEN"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "lowe's",
+              "type": "Company",
+              "ticker": "LOW"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            }
+          ],
+          "file_name": "美银：The Flow Show-Long Boom, short Bubble",
+          "file_path": "documents/研报/美银：The Flow Show-Long Boom, short Bubble/美银：The Flow Show-Long Boom, short Bubble.md",
+          "load_time": "2026-04-06T08:09:22.757660+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "dded97a65248dcc9d1a7827ff9137a3d652be7d98386a75cb67166011a0ec46f",
+          "section_path": "# Table 8: 2026 YTD ranked returns",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "YTD",
+            "FX",
+            "EM",
+            "ACWI",
+            "UK",
+            "T",
+            "CCC",
+            "HY",
+            "BBB",
+            "IG",
+            "NZ",
+            "TIPS",
+            "WTI",
+            "S"
+          ],
+          "total_siblings": 2,
+          "observation_time": 1767830400,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-01-08",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.017271407837445574,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01865312046444122,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01865312046444122,
+          "score_after_scope_quality": 0.01865312046444122,
+          "decay_factor": 0.005685677549837137,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": true
+        }
+      ],
+      "eval_context_text": "[来源: documents/研报/Flow show-bofa/Flow show-bofa.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: flow_show\ntemporal_untrusted: false\n# 2026 Cross-Asset Winners & Losers\n\nTable 10: 2026 YTD ranked returns\n\nYear-to-date cross asset returns in US dollar terms\n\nRanked Returns, USD-terms (YTD 2026)   \n\n<table><tr><td colspan=\"2\">Assets</td><td colspan=\"2\">Equities</td><td colspan=\"2\">Sectors</td><td colspan=\"3\">Fixed Income</td><td colspan=\"2\">FX vs. USD</td><td colspan=\"2\">Commodities</td></tr><tr><td>1 Oil</td><td>57.3%</td><td>1</td><td>Korea Equities</td><td>34.7%</td><td>1 ACWI Energy</td><td>31.0%</td><td>1 3-Month T-Bills</td><td>0.8%</td><td>1 Brazilian real</td><td>4.7%</td><td>1 Brent Crude Oil</td><td>68.0%</td></tr><tr><td>2 EM Equities</td><td>5.2%</td><td>2</td><td>Brazil Equities</td><td>17.6%</td><td>2 ACWI Utilities</td><td>7.1%</td><td>2 30-year Treasury</td><td>0.5%</td><td>2 Australian dollar</td><td>4.1%</td><td>2 WTI Crude Oil</td><td>57.3%</td></tr><tr><td>3 Japan Equities</td><td>5.2%</td><td>3</td><td>Turkiye Equities</td><td>16.3%</td><td>3 ACWI Industrials</td><td>5.4%</td><td>3 US Mortgage Master</td><td>0.3%</td><td>3 Norwegian krone</td><td>4.0%</td><td>3 Commodities</td><td>39.8%</td></tr><tr><td>4 Pacific Rim xJapan</td><td>5.0%</td><td>4</td><td>Taiwan Equities</td><td>15.2%</td><td>4 ACWI Materials</td><td>4.9%</td><td>4 TIPS</td><td>0.2%</td><td>4 Mexican peso</td><td>1.3%</td><td>4 Gold</td><td>4.9%</td></tr><tr><td>5 Gold</td><td>4.9%</td><td>5</td><td>Portugal Equities</td><td>10.3%</td><td>5 ACWI Consumer Staples</td><td>2.6%</td><td>5 2-year Treasury</td><td>0.0%</td><td>5 Chinese renminbi</td><td>1.2%</td><td>5 Iron Ore</td><td>3.2%</td></tr><tr><td>6 Industrial Metals</td><td>3.4%</td><td>6</td><td>Mexico Equities</td><td>8.5%</td><td>6 ACWI Real Estate</td><td>-0.5%</td><td>6 Treasury Master</td><td>0.0%</td><td>6 NZ dollar</td><td>0.8%</td><td>6 Silver</td><td>2.5%</td></tr><tr><td>7 UK Equities</td><td>2.4%</td><td>7</td><td>Hong Kong Equities</td><td>8.1%</td><td>7 ACWI Banks</td><td>-3.0%</td><td>7 US Corp IG</td><td>-0.4%</td><td>7 Singapore dollar</td><td>0.3%</td><td>7 Copper</td><td>-1.4%</td></tr><tr><td>8 US Dollar</td><td>1.3%</td><td>8</td><td>Australia Equities</td><td>5.5%</td><td>8 ACWI BioTechnology</td><td>-3.2%</td><td>8 BBB IG</td><td>-0.4%</td><td>8 Swiss franc</td><td>0.1%</td><td>8 Platinum</td><td>-5.3%</td></tr><tr><td>9 High Yield Bonds</td><td>-0.7%</td><td>9</td><td>Japan Equities</td><td>5.2%</td><td>9 ACWI Info Tech</td><td>-3.5%</td><td>9 US Corp HY</td><td>-0.4%</td><td>9 Canadian dollar</td><td>-0.6%</td><td></td><td></td></tr><tr><td>10 IG bonds</td><td>-0.9%</td><td>10</td><td>UK Equities</td><td>2.4%</td><td>10 ACWI Healthcare</td><td>-5.3%</td><td>10 EM Corporate</td><td>-0.5%</td><td>10 British pound</td><td>-0.8%</td><td></td><td></td></tr><tr><td>11 Government Bonds</td><td>-0.9%</td><td>11</td><td>Canada Equities</td><td>1.5%</td><td>11 ACWI Financials</td><td>-6.0%</td><td>11 EM Sovereign</td><td>-1.4%</td><td>11 Indonesian rupiah</td><td>-1.3%</td><td></td><td></td></tr><tr><td>12 EM Sovereign Bond\n\n[来源: documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: flow_show\ntemporal_untrusted: false\n# Table 10: 2026 YTD ranked returns\n\nYear-to-date cross asset returns in US dollar terms\n\nRanked Returns, USD-terms (YTD 2026)   \n\n<table><tr><td colspan=\"2\">Assets</td><td colspan=\"2\">Equities</td><td colspan=\"2\">Sectors</td><td colspan=\"3\">Fixed Income</td><td colspan=\"2\">FX vs. USD</td><td colspan=\"2\">Commodities</td></tr><tr><td>1 Oil</td><td>57.3%</td><td>1</td><td>Korea Equities</td><td>34.7%</td><td>1</td><td>ACWI Energy</td><td>31.0%</td><td>1 3-Month T-Bills</td><td>0.8%</td><td>1 Brazilian real</td><td>4.7%</td><td>1 Brent Crude Oil</td></tr><tr><td>2 EM Equities</td><td>5.2%</td><td>2</td><td>Brazil Equities</td><td>17.6%</td><td>2</td><td>ACWI Utilities</td><td>7.1%</td><td>2 30-year Treasury</td><td>0.5%</td><td>2 Australian dollar</td><td>4.1%</td><td>2 WTI Crude Oil</td></tr><tr><td>3 Japan Equities</td><td>5.2%</td><td>3</td><td>Turkiye Equities</td><td>16.3%</td><td>3</td><td>ACWI Industrials</td><td>5.4%</td><td>3 US Mortgage Master</td><td>0.3%</td><td>3 Norwegian krone</td><td>4.0%</td><td>3 Commodities</td></tr><tr><td>4 Pacific Rim xJapan</td><td>5.0%</td><td>4</td><td>Taiwan Equities</td><td>15.2%</td><td>4</td><td>ACWI Materials</td><td>4.9%</td><td>4 TIPS</td><td>0.2%</td><td>4 Mexican peso</td><td>1.3%</td><td>4 Gold</td></tr><tr><td>5 Gold</td><td>4.9%</td><td>5</td><td>Portugal Equities</td><td>10.3%</td><td>5</td><td>ACWI Consumer Staples</td><td>2.6%</td><td>5 2-year Treasury</td><td>0.0%</td><td>5 Chinese renminbi</td><td>1.2%</td><td>5 Iron Ore</td></tr><tr><td>6 Industrial Metals</td><td>3.4%</td><td>6</td><td>Mexico Equities</td><td>8.5%</td><td>6</td><td>ACWI Real Estate</td><td>-0.5%</td><td>6 Treasury Master</td><td>0.0%</td><td>6 NZ dollar</td><td>0.8%</td><td>6 Silver</td></tr><tr><td>7 UK Equities</td><td>2.4%</td><td>7</td><td>Hong Kong Equities</td><td>8.1%</td><td>7</td><td>ACWI Banks</td><td>-3.0%</td><td>7 US Corp IG</td><td>-0.4%</td><td>7 Singapore dollar</td><td>0.3%</td><td>7 Copper</td></tr><tr><td>8 US Dollar</td><td>1.3%</td><td>8</td><td>Australia Equities</td><td>5.5%</td><td>8</td><td>ACWI BioTechnology</td><td>-3.2%</td><td>8 BBB IG</td><td>-0.4%</td><td>8 Swiss franc</td><td>0.1%</td><td>8 Platinum</td></tr><tr><td>9 High Yield Bonds</td><td>-0.7%</td><td>9</td><td>Japan Equities</td><td>5.2%</td><td>9</td><td>ACWI Info Tech</td><td>-3.5%</td><td>9 US Corp HY</td><td>-0.4%</td><td>9 Canadian dollar</td><td>-0.6%</td><td></td></tr><tr><td>10 IG bonds</td><td>-0.9%</td><td>10</td><td>UK Equities</td><td>2.4%</td><td>10</td><td>ACWI Healthcare</td><td>-5.3%</td><td>10 EM Corporate</td><td>-0.5%</td><td>10 British pound</td><td>-0.8%</td><td></td></tr><tr><td>11 Government Bonds</td><td>-0.9%</td><td>11</td><td>Canada Equities</td><td>1.5%</td><td>11</td><td>ACWI Financials</td><td>-6.0%</td><td>11 EM Sovereign</td><td>-1.4%</td><td>11 Indonesian rupiah</td><td>-1.3%</td><td></td></tr><tr><td>12 EM Sovereign Bonds</td><td>-1.4%</td><td>12</td><td>Singapore Equities</td><td>-0.3%</td><td>12</td>\n\n[来源: documents/研报/Flow show-bofa/Flow show-bofa.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: flow_show\ntemporal_untrusted: false\n# 2026 Cross-Asset Winners & Losers\n\nTable 10: 2026 YTD ranked returns\n\nYear-to-date cross asset returns in US dollar terms\n\nRanked Returns, USD-terms (YTD 2026)   \n\n<table><tr><td colspan=\"2\">Assets</td><td colspan=\"2\">Equities</td><td colspan=\"2\">Sectors</td><td colspan=\"3\">Fixed Income</td><td colspan=\"2\">FX vs. USD</td><td colspan=\"2\">Commodities</td></tr><tr><td>1 Oil</td><td>57.3%</td><td>1</td><td>Korea Equities</td><td>34.7%</td><td>1 ACWI Energy</td><td>31.0%</td><td>1 3-Month T-Bills</td><td>0.8%</td><td>1 Brazilian real</td><td>4.7%</td><td>1 Brent Crude Oil</td><td>68.0%</td></tr><tr><td>2 EM Equities</td><td>5.2%</td><td>2</td><td>Brazil Equities</td><td>17.6%</td><td>2 ACWI Utilities</td><td>7.1%</td><td>2 30-year Treasury</td><td>0.5%</td><td>2 Australian dollar</td><td>4.1%</td><td>2 WTI Crude Oil</td><td>57.3%</td></tr><tr><td>3 Japan Equities</td><td>5.2%</td><td>3</td><td>Turkiye Equities</td><td>16.3%</td><td>3 ACWI Industrials</td><td>5.4%</td><td>3 US Mortgage Master</td><td>0.3%</td><td>3 Norwegian krone</td><td>4.0%</td><td>3 Commodities</td><td>39.8%</td></tr><tr><td>4 Pacific Rim xJapan</td><td>5.0%</td><td>4</td><td>Taiwan Equities</td><td>15.2%</td><td>4 ACWI Materials</td><td>4.9%</td><td>4 TIPS</td><td>0.2%</td><td>4 Mexican peso</td><td>1.3%</td><td>4 Gold</td><td>4.9%</td></tr><tr><td>5 Gold</td><td>4.9%</td><td>5</td><td>Portugal Equities</td><td>10.3%</td><td>5 ACWI Consumer Staples</td><td>2.6%</td><td>5 2-year Treasury</td><td>0.0%</td><td>5 Chinese renminbi</td><td>1.2%</td><td>5 Iron Ore</td><td>3.2%</td></tr><tr><td>6 Industrial Metals</td><td>3.4%</td><td>6</td><td>Mexico Equities</td><td>8.5%</td><td>6 ACWI Real Estate</td><td>-0.5%</td><td>6 Treasury Master</td><td>0.0%</td><td>6 NZ dollar</td><td>0.8%</td><td>6 Silver</td><td>2.5%</td></tr><tr><td>7 UK Equities</td><td>2.4%</td><td>7</td><td>Hong Kong Equities</td><td>8.1%</td><td>7 ACWI Banks</td><td>-3.0%</td><td>7 US Corp IG</td><td>-0.4%</td><td>7 Singapore dollar</td><td>0.3%</td><td>7 Copper</td><td>-1.4%</td></tr><tr><td>8 US Dollar</td><td>1.3%</td><td>8</td><td>Australia Equities</td><td>5.5%</td><td>8 ACWI BioTechnology</td><td>-3.2%</td><td>8 BBB IG</td><td>-0.4%</td><td>8 Swiss franc</td><td>0.1%</td><td>8 Platinum</td><td>-5.3%</td></tr><tr><td>9 High Yield Bonds</td><td>-0.7%</td><td>9</td><td>Japan Equities</td><td>5.2%</td><td>9 ACWI Info Tech</td><td>-3.5%</td><td>9 US Corp HY</td><td>-0.4%</td><td>9 Canadian dollar</td><td>-0.6%</td><td></td><td></td></tr><tr><td>10 IG bonds</td><td>-0.9%</td><td>10</td><td>UK Equities</td><td>2.4%</td><td>10 ACWI Healthcare</td><td>-5.3%</td><td>10 EM Corporate</td><td>-0.5%</td><td>10 British pound</td><td>-0.8%</td><td></td><td></td></tr><tr><td>11 Government Bonds</td><td>-0.9%</td><td>11</td><td>Canada Equities</td><td>1.5%</td><td>11 ACWI Financials</td><td>-6.0%</td><td>11 EM Sovereign</td><td>-1.4%</td><td>11 Indonesian rupiah</td><td>-1.3%</td><td></td><td></td></tr><tr><td>12 EM Sovereign Bond\n\n[来源: documents/研报/Flow show-bofa/Flow show-bofa.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: flow_show\ntemporal_untrusted: false\nTable 10: 2026 YTD ranked returns\n\nYear-to-date cross asset returns in US dollar terms\n\nRanked Returns, USD-terms (YTD 2026)\n\n<table><tr><td colspan=\"2\">Assets</td><td colspan=\"2\">Equities</td><td colspan=\"2\">Sectors</td><td colspan=\"3\">Fixed Income</td><td colspan=\"2\">FX vs. USD</td><td colspan=\"2\">Commodities</td></tr><tr><td>1 Oil</td><td>57.3%</td><td>1</td><td>Korea Equities</td><td>34.7%</td><td>1 ACWI Energy</td><td>31.0%</td><td>1 3-Month T-Bills</td><td>0.8%</td><td>1 Brazilian real</td><td>4.7%</td><td>1 Brent Crude Oil</td><td>68.0%</td></tr><tr><td>2 EM Equities</td><td>5.2%</td><td>2</td><td>Brazil Equities</td><td>17.6%</td><td>2 ACWI Utilities</td><td>7.1%</td><td>2 30-year Treasury</td><td>0.5%</td><td>2 Australian dollar</td><td>4.1%</td><td>2 WTI Crude Oil</td><td>57.3%</td></tr><tr><td>3 Japan Equities</td><td>5.2%</td><td>3</td><td>Turkiye Equities</td><td>16.3%</td><td>3 ACWI Industrials</td><td>5.4%</td><td>3 US Mortgage Master</td><td>0.3%</td><td>3 Norwegian krone</td><td>4.0%</td><td>3 Commodities</td><td>39.8%</td></tr><tr><td>4 Pacific Rim xJapan</td><td>5.0%</td><td>4</td><td>Taiwan Equities</td><td>15.2%</td><td>4 ACWI Materials</td><td>4.9%</td><td>4 TIPS</td><td>0.2%</td><td>4 Mexican peso</td><td>1.3%</td><td>4 Gold</td><td>4.9%</td></tr><tr><td>5 Gold</td><td>4.9%</td><td>5</td><td>Portugal Equities</td><td>10.3%</td><td>5 ACWI Consumer Staples</td><td>2.6%</td><td>5 2-year Treasury</td><td>0.0%</td><td>5 Chinese renminbi</td><td>1.2%</td><td>5 Iron Ore</td><td>3.2%</td></tr><tr><td>6 Industrial Metals</td><td>3.4%</td><td>6</td><td>Mexico Equities</td><td>8.5%</td><td>6 ACWI Real Estate</td><td>-0.5%</td><td>6 Treasury Master</td><td>0.0%</td><td>6 NZ dollar</td><td>0.8%</td><td>6 Silver</td><td>2.5%</td></tr><tr><td>7 UK Equities</td><td>2.4%</td><td>7</td><td>Hong Kong Equities</td><td>8.1%</td><td>7 ACWI Banks</td><td>-3.0%</td><td>7 US Corp IG</td><td>-0.4%</td><td>7 Singapore dollar</td><td>0.3%</td><td>7 Copper</td><td>-1.4%</td></tr><tr><td>8 US Dollar</td><td>1.3%</td><td>8</td><td>Australia Equities</td><td>5.5%</td><td>8 ACWI BioTechnology</td><td>-3.2%</td><td>8 BBB IG</td><td>-0.4%</td><td>8 Swiss franc</td><td>0.1%</td><td>8 Platinum</td><td>-5.3%</td></tr><tr><td>9 High Yield Bonds</td><td>-0.7%</td><td>9</td><td>Japan Equities</td><td>5.2%</td><td>9 ACWI Info Tech</td><td>-3.5%</td><td>9 US Corp HY</td><td>-0.4%</td><td>9 Canadian dollar</td><td>-0.6%</td><td></td><td></td></tr><tr><td>10 IG bonds</td><td>-0.9%</td><td>10</td><td>UK Equities</td><td>2.4%</td><td>10 ACWI Healthcare</td><td>-5.3%</td><td>10 EM Corporate</td><td>-0.5%</td><td>10 British pound</td><td>-0.8%</td><td></td><td></td></tr><tr><td>11 Government Bonds</td><td>-0.9%</td><td>11</td><td>Canada Equities</td><td>1.5%</td><td>11 ACWI Financials</td><td>-6.0%</td><td>11 EM Sovereign</td><td>-1.4%</td><td>11 Indonesian rupiah</td><td>-1.3%</td><td></td><td></td></tr><tr><td>12 EM Sovereign Bonds</td><td>-1.4%</td><td>12</td><td>Singapore Equities</td><td>-0.3%</td><td>12 ACWI Telecoms</td><td>-6.6%</td><td>12 German Govt</td><td>-1.5%</td><td>12 Swedish krona</td><td>-1.5%</td><td></td><td></td></tr><tr><td>13 Europe Equities</td><td>-1.7%</td><td>13</td><td>Spain Equities</td><td>-2.2%</td><td>13 ACWI Cons. Discretionary</td><td>-9.0%</td><td>13 Non-US IG Govt</td><td>-1.8%</td><td>13 Euro</td><td>-1.6%</td><td></td><td></td></tr><tr><td>14 US Equities</td><td>-3.6%</td><td>14</td><td>S. Africa Equities</td><td>-2.5%</td><td></td><td></td><td>14 CCC HY</td><td>-1.8%</td><td>14 Taiwanese dollar</td><td>-1.6%</td><td></td><td></td></tr><tr><td></td><td></td><td>15</td><td>Switzerland Equities</td><td>-3.0%</td><td></td><td></td><td>15 UK Govt</td><td>-2.0%</td><td>15 Japanese yen</td><td>-1.7%</td><td></td><td></td></tr><tr><td></td><td></td><td>16</td><td>US Equities</td><td>-3.6%</td><td></td><td></td><td>16 Japan Govt</td><td>-2.3%</td><td>16 South African rand</td><td>-2.4%</td><td></td><td></td></tr><tr><td></td><td></td><td>17</td><td>Italy Equities</td><td>-3.6%</td><td></td><td></td><td>17 European HY</td><td>-2.6%</td><td>17 Turkish lira</td><td>-3.1%</td><td></td><td></td></tr><tr><td></td><td></td><td>18</td><td>France Equities</td><td>-4.7%</td><td></td><td></td><td></td><td></td><td>18 Korean won</td><td>-4.1%</td><td></td><td></td></tr><tr><td></td><td></td><td>19</td><td>China Equities</td><td>-5.9%</td><td></td><td></td><td></td><td></td><td>19 Indian rupee</td><td>-4.4%</td><td></td><td></td></tr><tr><td></td><td></td><td>20</td><td>Germany Equities</td><td>-7.0%</td><td></td><td></td><td></td><td></td><td>20 Bitcoin</td><td>-19.0%</td><td></td><td></td></tr><tr><td></td><td></td><td>21</td><td>Greece Equities</td><td>-7.8%</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>22</td><td>India Equities</td><td>-13.6%</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>\n\n[来源: documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: flow_show\ntemporal_untrusted: false\n# Table 10: 2026 YTD ranked returns\n\nYear-to-date cross asset returns in US dollar terms\n\nRanked Returns, USD-terms (YTD 2026)   \n\n<table><tr><td colspan=\"2\">Assets</td><td colspan=\"2\">Equities</td><td colspan=\"2\">Sectors</td><td colspan=\"3\">Fixed Income</td><td colspan=\"2\">FX vs. USD</td><td colspan=\"2\">Commodities</td></tr><tr><td>1 Oil</td><td>57.3%</td><td>1</td><td>Korea Equities</td><td>34.7%</td><td>1</td><td>ACWI Energy</td><td>31.0%</td><td>1 3-Month T-Bills</td><td>0.8%</td><td>1 Brazilian real</td><td>4.7%</td><td>1 Brent Crude Oil</td></tr><tr><td>2 EM Equities</td><td>5.2%</td><td>2</td><td>Brazil Equities</td><td>17.6%</td><td>2</td><td>ACWI Utilities</td><td>7.1%</td><td>2 30-year Treasury</td><td>0.5%</td><td>2 Australian dollar</td><td>4.1%</td><td>2 WTI Crude Oil</td></tr><tr><td>3 Japan Equities</td><td>5.2%</td><td>3</td><td>Turkiye Equities</td><td>16.3%</td><td>3</td><td>ACWI Industrials</td><td>5.4%</td><td>3 US Mortgage Master</td><td>0.3%</td><td>3 Norwegian krone</td><td>4.0%</td><td>3 Commodities</td></tr><tr><td>4 Pacific Rim xJapan</td><td>5.0%</td><td>4</td><td>Taiwan Equities</td><td>15.2%</td><td>4</td><td>ACWI Materials</td><td>4.9%</td><td>4 TIPS</td><td>0.2%</td><td>4 Mexican peso</td><td>1.3%</td><td>4 Gold</td></tr><tr><td>5 Gold</td><td>4.9%</td><td>5</td><td>Portugal Equities</td><td>10.3%</td><td>5</td><td>ACWI Consumer Staples</td><td>2.6%</td><td>5 2-year Treasury</td><td>0.0%</td><td>5 Chinese renminbi</td><td>1.2%</td><td>5 Iron Ore</td></tr><tr><td>6 Industrial Metals</td><td>3.4%</td><td>6</td><td>Mexico Equities</td><td>8.5%</td><td>6</td><td>ACWI Real Estate</td><td>-0.5%</td><td>6 Treasury Master</td><td>0.0%</td><td>6 NZ dollar</td><td>0.8%</td><td>6 Silver</td></tr><tr><td>7 UK Equities</td><td>2.4%</td><td>7</td><td>Hong Kong Equities</td><td>8.1%</td><td>7</td><td>ACWI Banks</td><td>-3.0%</td><td>7 US Corp IG</td><td>-0.4%</td><td>7 Singapore dollar</td><td>0.3%</td><td>7 Copper</td></tr><tr><td>8 US Dollar</td><td>1.3%</td><td>8</td><td>Australia Equities</td><td>5.5%</td><td>8</td><td>ACWI BioTechnology</td><td>-3.2%</td><td>8 BBB IG</td><td>-0.4%</td><td>8 Swiss franc</td><td>0.1%</td><td>8 Platinum</td></tr><tr><td>9 High Yield Bonds</td><td>-0.7%</td><td>9</td><td>Japan Equities</td><td>5.2%</td><td>9</td><td>ACWI Info Tech</td><td>-3.5%</td><td>9 US Corp HY</td><td>-0.4%</td><td>9 Canadian dollar</td><td>-0.6%</td><td></td></tr><tr><td>10 IG bonds</td><td>-0.9%</td><td>10</td><td>UK Equities</td><td>2.4%</td><td>10</td><td>ACWI Healthcare</td><td>-5.3%</td><td>10 EM Corporate</td><td>-0.5%</td><td>10 British pound</td><td>-0.8%</td><td></td></tr><tr><td>11 Government Bonds</td><td>-0.9%</td><td>11</td><td>Canada Equities</td><td>1.5%</td><td>11</td><td>ACWI Financials</td><td>-6.0%</td><td>11 EM Sovereign</td><td>-1.4%</td><td>11 Indonesian rupiah</td><td>-1.3%</td><td></td></tr><tr><td>12 EM Sovereign Bonds</td><td>-1.4%</td><td>12</td><td>Singapore Equities</td><td>-0.3%</td><td>12</td>\n\n[来源: documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: flow_show\ntemporal_untrusted: false\nYear-to-date cross asset returns in US dollar terms\n\nRanked Returns, USD-terms (YTD 2026)\n\n<table><tr><td colspan=\"2\">Assets</td><td colspan=\"2\">Equities</td><td colspan=\"2\">Sectors</td><td colspan=\"3\">Fixed Income</td><td colspan=\"2\">FX vs. USD</td><td colspan=\"2\">Commodities</td></tr><tr><td>1 Oil</td><td>57.3%</td><td>1</td><td>Korea Equities</td><td>34.7%</td><td>1</td><td>ACWI Energy</td><td>31.0%</td><td>1 3-Month T-Bills</td><td>0.8%</td><td>1 Brazilian real</td><td>4.7%</td><td>1 Brent Crude Oil</td></tr><tr><td>2 EM Equities</td><td>5.2%</td><td>2</td><td>Brazil Equities</td><td>17.6%</td><td>2</td><td>ACWI Utilities</td><td>7.1%</td><td>2 30-year Treasury</td><td>0.5%</td><td>2 Australian dollar</td><td>4.1%</td><td>2 WTI Crude Oil</td></tr><tr><td>3 Japan Equities</td><td>5.2%</td><td>3</td><td>Turkiye Equities</td><td>16.3%</td><td>3</td><td>ACWI Industrials</td><td>5.4%</td><td>3 US Mortgage Master</td><td>0.3%</td><td>3 Norwegian krone</td><td>4.0%</td><td>3 Commodities</td></tr><tr><td>4 Pacific Rim xJapan</td><td>5.0%</td><td>4</td><td>Taiwan Equities</td><td>15.2%</td><td>4</td><td>ACWI Materials</td><td>4.9%</td><td>4 TIPS</td><td>0.2%</td><td>4 Mexican peso</td><td>1.3%</td><td>4 Gold</td></tr><tr><td>5 Gold</td><td>4.9%</td><td>5</td><td>Portugal Equities</td><td>10.3%</td><td>5</td><td>ACWI Consumer Staples</td><td>2.6%</td><td>5 2-year Treasury</td><td>0.0%</td><td>5 Chinese renminbi</td><td>1.2%</td><td>5 Iron Ore</td></tr><tr><td>6 Industrial Metals</td><td>3.4%</td><td>6</td><td>Mexico Equities</td><td>8.5%</td><td>6</td><td>ACWI Real Estate</td><td>-0.5%</td><td>6 Treasury Master</td><td>0.0%</td><td>6 NZ dollar</td><td>0.8%</td><td>6 Silver</td></tr><tr><td>7 UK Equities</td><td>2.4%</td><td>7</td><td>Hong Kong Equities</td><td>8.1%</td><td>7</td><td>ACWI Banks</td><td>-3.0%</td><td>7 US Corp IG</td><td>-0.4%</td><td>7 Singapore dollar</td><td>0.3%</td><td>7 Copper</td></tr><tr><td>8 US Dollar</td><td>1.3%</td><td>8</td><td>Australia Equities</td><td>5.5%</td><td>8</td><td>ACWI BioTechnology</td><td>-3.2%</td><td>8 BBB IG</td><td>-0.4%</td><td>8 Swiss franc</td><td>0.1%</td><td>8 Platinum</td></tr><tr><td>9 High Yield Bonds</td><td>-0.7%</td><td>9</td><td>Japan Equities</td><td>5.2%</td><td>9</td><td>ACWI Info Tech</td><td>-3.5%</td><td>9 US Corp HY</td><td>-0.4%</td><td>9 Canadian dollar</td><td>-0.6%</td><td></td></tr><tr><td>10 IG bonds</td><td>-0.9%</td><td>10</td><td>UK Equities</td><td>2.4%</td><td>10</td><td>ACWI Healthcare</td><td>-5.3%</td><td>10 EM Corporate</td><td>-0.5%</td><td>10 British pound</td><td>-0.8%</td><td></td></tr><tr><td>11 Government Bonds</td><td>-0.9%</td><td>11</td><td>Canada Equities</td><td>1.5%</td><td>11</td><td>ACWI Financials</td><td>-6.0%</td><td>11 EM Sovereign</td><td>-1.4%</td><td>11 Indonesian rupiah</td><td>-1.3%</td><td></td></tr><tr><td>12 EM Sovereign Bonds</td><td>-1.4%</td><td>12</td><td>Singapore Equities</td><td>-0.3%</td><td>12</td><td>ACWI Telecoms</td><td>-6.6%</td><td>12 German Govt</td><td>-1.5%</td><td>12 Swedish krona</td><td>-1.5%</td><td></td></tr><tr><td>13 Europe Equities</td><td>-1.7%</td><td>13</td><td>Spain Equities</td><td>-2.2%</td><td>13</td><td>ACWI Cons. Discretionary</td><td>-9.0%</td><td>13 Non-US IG Govt</td><td>-1.8%</td><td>13 Euro</td><td>-1.6%</td><td></td></tr><tr><td>14 US Equities</td><td>-3.6%</td><td>14</td><td>S. Africa Equities</td><td>-2.5%</td><td></td><td></td><td></td><td>14 CCC HY</td><td>-1.8%</td><td>14 Taiwanese dollar</td><td>-1.6%</td><td></td></tr><tr><td></td><td></td><td>15</td><td>Switzerland Equities</td><td>-3.0%</td><td></td><td></td><td></td><td>15 UK Govt</td><td>-2.0%</td><td>15 Japanese yen</td><td>-1.7%</td><td></td></tr><tr><td></td><td></td><td>16</td><td>US Equities</td><td>-3.6%</td><td></td><td></td><td></td><td>16 Japan Govt</td><td>-2.3%</td><td>16 South African rand</td><td>-2.4%</td><td></td></tr><tr><td></td><td></td><td>17</td><td>Italy Equities</td><td>-3.6%</td><td></td><td></td><td></td><td>17 European HY</td><td>-2.6%</td><td>17 Turkish lira</td><td>-3.1%</td><td></td></tr><tr><td></td><td></td><td>18</td><td>France Equities</td><td>-4.7%</td><td></td><td></td><td></td><td></td><td></td><td>18 Korean won</td><td>-4.1%</td><td></td></tr><tr><td></td><td></td><td>19</td><td>China Equities</td><td>-5.9%</td><td></td><td></td><td></td><td></td><td></td><td>19 Indian rupee</td><td>-4.4%</td><td></td></tr><tr><td></td><td></td><td>20</td><td>Germany Equities</td><td>-7.0%</td><td></td><td></td><td></td><td></td><td></td><td>20 Bitcoin</td><td>-19.0%</td><td></td></tr><tr><td></td><td></td><td>21</td><td>Greece Equities</td><td>-7.8%</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>22</td><td>India Equities</td><td>-13.6%</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>\n\n[来源: documents/研报/美银：The Flow Show-Long Boom, short Bubble/美银：The Flow Show-Long Boom, short Bubble.md]\npublish_date_iso: 2026-01-08\nobservation_time: 1767830400\ndoc_type: flow_show\ntemporal_untrusted: false\n# Table 8: 2026 YTD ranked returns\n\nYear-to-date cross asset returns in US dollar terms\n\nRanked Returns, USD-terms (YTD 2025)  \n\n<table><tr><td colspan=\"2\">Assets</td><td colspan=\"2\">Equities</td><td colspan=\"2\">Sectors</td><td colspan=\"2\">Fixed Income</td><td colspan=\"2\">FX vs. USD</td><td colspan=\"2\">Commodities</td></tr><tr><td>1 EM Equities</td><td>4.2%</td><td>1 Korea Equities</td><td>10.2%</td><td>1 ACWI BioTechnology</td><td>3.9%</td><td>1 UK Govt</td><td>0.8%</td><td>1 Bitcoin</td><td>3.8%</td><td>1 Platinum</td><td>10.8%</td></tr><tr><td>2 Industrial Metals</td><td>3.7%</td><td>2 Türkiye Equities</td><td>7.4%</td><td>2 ACWI Industrials</td><td>3.6%</td><td>2 30-year Treasury</td><td>0.7%</td><td>2 Brazilian real</td><td>1.6%</td><td>2 Silver</td><td>9.9%</td></tr><tr><td>3 Japan Equities</td><td>3.1%</td><td>3 Taiwan Equities</td><td>5.6%</td><td>3 ACWI Materials</td><td>3.4%</td><td>3 CCC HY</td><td>0.6%</td><td>3 Australian dollar</td><td>0.7%</td><td>3 Copper</td><td>3.6%</td></tr><tr><td>4 Gold</td><td>2.8%</td><td>4 Hong Kong Equities</td><td>4.2%</td><td>4 ACWI Healthcare</td><td>3.3%</td><td>4 BBB IG</td><td>0.3%</td><td>4 South African rand</td><td>0.7%</td><td>4 Iron Ore</td><td>3.3%</td></tr><tr><td>5 Europe Equities</td><td>1.7%</td><td>5 China Equities</td><td>3.7%</td><td>5 ACWI Info Tech</td><td>1.9%</td><td>5 US Corp IG</td><td>0.3%</td><td>5 NZ dollar</td><td>0.3%</td><td>5 Gold</td><td>2.8%</td></tr><tr><td>6 Pacific Rim xJapan</td><td>1.4%</td><td>6 Greece Equities</td><td>3.6%</td><td>6 ACWI Cons. Discretionary</td><td>1.4%</td><td>6 US Corp HY</td><td>0.3%</td><td>6 Singapore dollar</td><td>0.2%</td><td>6 Commodities</td><td>0.3%</td></tr><tr><td>7 UK Equities</td><td>1.4%</td><td>7 Singapore Equities</td><td>3.4%</td><td>7 ACWI Financials</td><td>1.2%</td><td>7 TIPS</td><td>0.3%</td><td>7 Swedish krona</td><td>0.2%</td><td>7 Brent Crude Oil</td><td>-1.5%</td></tr><tr><td>8 US Equities</td><td>1.2%</td><td>8 Japan Equities</td><td>3.1%</td><td>8 ACWI Banks</td><td>1.0%</td><td>8 Treasury Master</td><td>0.3%</td><td>8 Mexican peso</td><td>0.2%</td><td>8 WTI Crude Oil</td><td>-2.5%</td></tr><tr><td>9 US Dollar</td><td>0.4%</td><td>9 S. Africa Equities</td><td>3.0%</td><td>9 ACWI Telecoms</td><td>0.9%</td><td>9 US Mortgage Master</td><td>0.2%</td><td>9 Norwegian krone</td><td>0.0%</td><td></td><td></td></tr><tr><td>10 High Yield Bonds</td><td>0.2%</td><td>10 Brazil Equities</td><td>2.4%</td><td>10 ACWI Real Estate</td><td>0.4%</td><td>10 EM Corporate</td><td>0.2%</td><td>10 Indian rupee</td><td>0.0%</td><td></td><td></td></tr><tr><td>11 Investment Grade Bonds</td><td>0.2%</td><td>11 Portugal Equities</td><td>1.8%</td><td>11 ACWI Utilities</td><td>0.0%</td><td>11 2-year Treasury</td><td>0.1%</td><td>11 Japanese yen</td><td>0.0%</td><td></td><td></td></tr><tr><td>12 Government Bonds</td><td>0.1%</td><td>12 Germany Equities</td><td>1.8%</td><td>12 ACWI Energy</td><td>-0.7%</td><td>12 3-Month Treasury Bills</td><td>0.1%</td>",
+      "legacy_answer": "根据提供的上下文，无法回答问题。  \n\n上下文只包含2026年（以及少量2025年）的YTD（年初至今）排名收益数据表，但问题中提到的“Flow Show 2026-01-08 2026-03-27”以及“rank reversal”可能指的是在2026年1月8日至3月27日期间，石油与美国股票的排名发生了逆转。  \n\n表格中的数据是静态的YTD排名，没有提供具体日期之间的排名变化或资金流向信息，因此无法判断或分析该时间段内的排名逆转情况。  \n\n**答案：** 上下文不足以回答问题，因为缺少2026年1月8日至3月27日期间的排名变化或资金流向数据。",
+      "aligned_answer": "根据提供的上下文，无法确认在2026年1月8日至2026年3月27日期间，石油（Oil）与美国股票（US Equities）之间发生了具体的“排名逆转”（rank reversal）。\n\n**分析如下：**\n1.  **2026年1月8日的数据**（来源：美银：The Flow Show-Long Boom, short Bubble，publish_date_iso: 2026-01-08）显示的是“2025年年初至今（YTD 2025）”的排名。在该排名中，“石油”未出现在“资产（Assets）”类别的前列（排名第一的是“新兴市场股票”），而“美国股票”排名第8，回报率为1.2%。\n2.  **2026年3月27日的数据**（来源：多份Flow Show报告，publish_date_iso: 2026-03-27）显示的是“2026年年初至今（YTD 2026）”的排名。在该排名中，“石油”在“资产（Assets）”类别中排名第一，回报率为57.3%；而“美国股票”排名第14，回报率为-3.6%。\n\n由于两份报告统计的是**不同年份（2025年 vs 2026年）** 的YTD数据，因此无法直接比较并得出在**2026年内**两者排名发生逆转的结论。问题所提及的时间段（2026-01-08 至 2026-03-27）与现有数据的可比性不匹配。\n\n**结论：证据不足。**\n\n来源 + 时间锚点：美银：The Flow Show-Long Boom, short Bubble / 2026-01-08；Flow show-bofa / 2026-03-27\n\n引用锚点: documents/研报/Flow show-bofa/Flow show-bofa.md | 2026-03-27 ; documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md | 2026-03-27",
+      "answer": "根据提供的上下文，无法确认在2026年1月8日至2026年3月27日期间，石油（Oil）与美国股票（US Equities）之间发生了具体的“排名逆转”（rank reversal）。\n\n**分析如下：**\n1.  **2026年1月8日的数据**（来源：美银：The Flow Show-Long Boom, short Bubble，publish_date_iso: 2026-01-08）显示的是“2025年年初至今（YTD 2025）”的排名。在该排名中，“石油”未出现在“资产（Assets）”类别的前列（排名第一的是“新兴市场股票”），而“美国股票”排名第8，回报率为1.2%。\n2.  **2026年3月27日的数据**（来源：多份Flow Show报告，publish_date_iso: 2026-03-27）显示的是“2026年年初至今（YTD 2026）”的排名。在该排名中，“石油”在“资产（Assets）”类别中排名第一，回报率为57.3%；而“美国股票”排名第14，回报率为-3.6%。\n\n由于两份报告统计的是**不同年份（2025年 vs 2026年）** 的YTD数据，因此无法直接比较并得出在**2026年内**两者排名发生逆转的结论。问题所提及的时间段（2026-01-08 至 2026-03-27）与现有数据的可比性不匹配。\n\n**结论：证据不足。**\n\n来源 + 时间锚点：美银：The Flow Show-Long Boom, short Bubble / 2026-01-08；Flow show-bofa / 2026-03-27\n\n引用锚点: documents/研报/Flow show-bofa/Flow show-bofa.md | 2026-03-27 ; documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md | 2026-03-27",
+      "semantic_intent_eval": "single_stock",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 7,
+      "context_dates": [
+        "2026-01-08",
+        "2026-03-27"
+      ],
+      "context_sources_topk": [
+        "documents/研报/Flow show-bofa/Flow show-bofa.md",
+        "documents/研报/美银：The Flow Show-The Lame Buck/美银：The Flow Show-The Lame Buck.md",
+        "documents/研报/美银：The Flow Show-Long Boom, short Bubble/美银：The Flow Show-Long Boom, short Bubble.md"
+      ],
+      "retrieval_query_used": "Flow Show 2026-01-08 2026-03-27 YTD oil US equities rank reversal",
+      "retrieval_attempts": 1,
+      "retrieval_filters_used": {
+        "doc_type_in": [
+          "flow_show"
+        ],
+        "strict_observation_time": false
+      },
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "context_precision": null,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.5,
+      "entity_match": 1.0,
+      "failure_reason_auto": "ragas_timeout_fallback"
+    },
+    {
+      "id": 15,
+      "question": "CRWD盘前为什么大跌？交易台和TMTB Wrap分别提供了什么信息？",
+      "question_en": "Why did CRWD drop heavily pre-market? What context did the trading desk and TMTB Wrap each provide?",
+      "semantic_intent": "compound",
+      "doc_type": "tmtb_wrap",
+      "source_doc": "TMTB 早盘综述 260327 + TMT 交易台 260325",
+      "context": "TMTB Morning Wrap: CRWD -6.5% pre-market (largest loser among TMT). TMT Trading Desk (March 25): RSA Security Software Conference upcoming with CRWD keynote. Software pockets weak: MDB, INTU, NOW, WDAY. Security sector broadly under pressure alongside PANW -5.0%, ZS -4.1%, OKTA -4.0%, NET -3.6%.",
+      "ticker": "CRWD",
+      "tests_phase_a": [
+        "A-1_fallback_hard_template",
+        "A-2_scope_boost"
+      ],
+      "ground_truth": "CRWD 盘前跌 -6.5%，是 TMT 板块最大跌幅。背景是安全软件板块整体承压（PANW -5.0%, ZS -4.1%, OKTA -4.0%, NET -3.6%）。交易台前两天提到 RSA 安全软件大会即将举行且 CRWD 有主题演讲，但软件板块多个子领域（MDB, INTU, NOW, WDAY）普遍疲软。",
+      "ground_truth_en": "CRWD was down 6.5% pre-market, the largest decline in TMT. The backdrop was broad pressure across security software, with PANW down 5.0%, ZS down 4.1%, OKTA down 4.0%, and NET down 3.6%. The desk had noted two days earlier that the RSA security conference was approaching and that CRWD had a keynote, but multiple software subsectors, including MDB, INTU, NOW, and WDAY, were broadly weak.",
+      "ground_truth_mode": "answer_file",
+      "contexts": [
+        "# CRWD/RBRK/ZS: BTIG Positive Post-RSA; AI Tailwinds Emerging, Budgets Reallocating\n\nCRWD/RBRK/ZS：BTIG 在 RSA 之后持积极看法；AI 顺⻛正在显现，预算正在重新分配\n\nBTIG says RSA takeaways point to AI reshaping security budgets, with spend increasingly reallocated toward AI-driven tools rather than net-new budgets, while platform consolidation continues.\n\nBTIG 表示，RSA 的要点显示 AI 正在重塑安全预算，⽀出越来越多地重新分配到以 AI 为驱动的⼯具上，⽽⾮新增预算，同时平台整合仍在继续。\n\nThe firm highlights CrowdStrike and Rubrik as the most bullish, citing strong momentum in endpoint, identity, and next-gen SIEM, with CRWD well positioned to sustain $20 \\% +$ growth and RBRK seeing upside to FY27 ARR.\n\n该公司将 CrowdStrike 和 Rubrik 列为最看涨的公司，指出端点、身份和下⼀代 SIEM ⽅⾯的强劲势头，CRWD 处于有利位置，可维持 $20 \\% +$ 的增⻓，⽽RBRK 在 2027 财年 ARR ⽅⾯存在上⾏空间。\n\nBTIG adds Zscaler remains constructive with stable demand and growing traction in AI security, while broader categories like endpoint, data security, and identity see nearterm tailwinds. Net, the firm views AI as a medium-term driver but expects adoption to take time given vendor complexity and elongated sales cycles.\n\nBTIG 补充称，Zscaler 仍保持建设性，需求稳定并且在 AI 安全⽅⾯的吸引⼒不断增强，⽽更⼴泛的类别如端点、数据安全和身份在短期内看到顺⻛。总体⽽⾔，该公司认为 AI 是中期驱动⼒，但鉴于供应商复杂性和延⻓的销售周期，预计采⽤需要时间。",
+        "# CRWD/RBRK/ZS: BTIG Positive Post-RSA; AI Tailwinds Emerging, Budgets Reallocating\n\nCRWD/RBRK/ZS：BTIG 在 RSA 之后持积极看法；AI 顺⻛正在显现，预算正在重新分配\n\nBTIG says RSA takeaways point to AI reshaping security budgets, with spend increasingly reallocated toward AI-driven tools rather than net-new budgets, while platform consolidation continues.\n\nBTIG 表示，RSA 的要点显示 AI 正在重塑安全预算，⽀出越来越多地重新分配到以 AI 为驱动的⼯具上，⽽⾮新增预算，同时平台整合仍在继续。\n\nThe firm highlights CrowdStrike and Rubrik as the most bullish, citing strong momentum in endpoint, identity, and next-gen SIEM, with CRWD well positioned to sustain $20 \\% +$ growth and RBRK seeing upside to FY27 ARR.\n\n该公司将 CrowdStrike 和 Rubrik 列为最看涨的公司，指出端点、身份和下⼀代 SIEM ⽅⾯的强劲势头，CRWD 处于有利位置，可维持 $20 \\% +$ 的增⻓，⽽RBRK 在 2027 财年 ARR ⽅⾯存在上⾏空间。\n\nBTIG adds Zscaler remains constructive with stable demand and growing traction in AI security, while broader categories like endpoint, data security, and identity see nearterm tailwinds. Net, the firm views AI as a medium-term driver but expects adoption to take time given vendor complexity and elongated sales cycles.\n\nBTIG 补充称，Zscaler 仍保持建设性，需求稳定并且在 AI 安全⽅⾯的吸引⼒不断增强，⽽更⼴泛的类别如端点、数据安全和身份在短期内看到顺⻛。总体⽽⾔，该公司认为 AI 是中期驱动⼒，但鉴于供应商复杂性和延⻓的销售周期，预计采⽤需要时间。",
+        "CRWD/RBRK/ZS：BTIG 在 RSA 之后持积极看法；AI 顺⻛正在显现，预算正在重新分配\n\nBTIG says RSA takeaways point to AI reshaping security budgets, with spend increasingly reallocated toward AI-driven tools rather than net-new budgets, while platform consolidation continues.\n\nBTIG 表示，RSA 的要点显示 AI 正在重塑安全预算，⽀出越来越多地重新分配到以 AI 为驱动的⼯具上，⽽⾮新增预算，同时平台整合仍在继续。\n\nThe firm highlights CrowdStrike and Rubrik as the most bullish, citing strong momentum in endpoint, identity, and next-gen SIEM, with CRWD well positioned to sustain $20 \\% +$ growth and RBRK seeing upside to FY27 ARR.\n\n该公司将 CrowdStrike 和 Rubrik 列为最看涨的公司，指出端点、身份和下⼀代 SIEM ⽅⾯的强劲势头，CRWD 处于有利位置，可维持 $20 \\% +$ 的增⻓，⽽RBRK 在 2027 财年 ARR ⽅⾯存在上⾏空间。\n\nBTIG adds Zscaler remains constructive with stable demand and growing traction in AI security, while broader categories like endpoint, data security, and identity see nearterm tailwinds. Net, the firm views AI as a medium-term driver but expects adoption to take time given vendor complexity and elongated sales cycles.\n\nBTIG 补充称，Zscaler 仍保持建设性，需求稳定并且在 AI 安全⽅⾯的吸引⼒不断增强，⽽更⼴泛的类别如端点、数据安全和身份在短期内看到顺⻛。总体⽽⾔，该公司认为 AI 是中期驱动⼒，但鉴于供应商复杂性和延⻓的销售周期，预计采⽤需要时间。"
+      ],
+      "context_metadata": [
+        {
+          "doc_id": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "source": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "doc_type": "tmtb_wrap",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "apple",
+              "type": "Company",
+              "ticker": "AAPL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "fortinet",
+              "type": "Company",
+              "ticker": "FTNT"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "meta platforms",
+              "type": "Company",
+              "ticker": "META"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "nasdaq",
+              "type": "Company",
+              "ticker": "NDAQ"
+            },
+            {
+              "name": "netflix",
+              "type": "Company",
+              "ticker": "NFLX"
+            },
+            {
+              "name": "nvidia",
+              "type": "Company",
+              "ticker": "NVDA"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "palo alto networks",
+              "type": "Company",
+              "ticker": "PANW"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "seagate technology",
+              "type": "Company",
+              "ticker": "STX"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "skyworks solutions",
+              "type": "Company",
+              "ticker": "SWKS"
+            },
+            {
+              "name": "take-two interactive",
+              "type": "Company",
+              "ticker": "TTWO"
+            },
+            {
+              "name": "teradyne",
+              "type": "Company",
+              "ticker": "TER"
+            },
+            {
+              "name": "tesla",
+              "type": "Company",
+              "ticker": "TSLA"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "wynn resorts",
+              "type": "Company",
+              "ticker": "WYNN"
+            },
+            {
+              "name": "arm holdings",
+              "type": "Company",
+              "ticker": "ARM"
+            },
+            {
+              "name": "zscaler",
+              "type": "Company",
+              "ticker": "ZS"
+            }
+          ],
+          "file_name": "(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327",
+          "file_path": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "load_time": "2026-04-06T08:09:22.358970+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "104455873744bca6c37c264c9b11824035d9ff8aa688c320b90a98b99abeeb7a",
+          "section_path": "# CRWD/RBRK/ZS: BTIG Positive Post-RSA; AI Tailwinds Emerging, Budgets Reallocating",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "CRWD",
+            "RBRK",
+            "ZS",
+            "BTIG",
+            "RSA",
+            "AI",
+            "SIEM",
+            "ARR"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "filename",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.01828023507578101,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01974265388184349,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01974265388184349,
+          "score_after_scope_quality": 0.01974265388184349,
+          "decay_factor": 0.28087550514758153,
+          "entity_density": 0.0,
+          "retrieval_role": "legacy",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "source": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "doc_type": "tmtb_wrap",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "apple",
+              "type": "Company",
+              "ticker": "AAPL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "fortinet",
+              "type": "Company",
+              "ticker": "FTNT"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "meta platforms",
+              "type": "Company",
+              "ticker": "META"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "nasdaq",
+              "type": "Company",
+              "ticker": "NDAQ"
+            },
+            {
+              "name": "netflix",
+              "type": "Company",
+              "ticker": "NFLX"
+            },
+            {
+              "name": "nvidia",
+              "type": "Company",
+              "ticker": "NVDA"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "palo alto networks",
+              "type": "Company",
+              "ticker": "PANW"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "seagate technology",
+              "type": "Company",
+              "ticker": "STX"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "skyworks solutions",
+              "type": "Company",
+              "ticker": "SWKS"
+            },
+            {
+              "name": "take-two interactive",
+              "type": "Company",
+              "ticker": "TTWO"
+            },
+            {
+              "name": "teradyne",
+              "type": "Company",
+              "ticker": "TER"
+            },
+            {
+              "name": "tesla",
+              "type": "Company",
+              "ticker": "TSLA"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "wynn resorts",
+              "type": "Company",
+              "ticker": "WYNN"
+            },
+            {
+              "name": "arm holdings",
+              "type": "Company",
+              "ticker": "ARM"
+            },
+            {
+              "name": "zscaler",
+              "type": "Company",
+              "ticker": "ZS"
+            }
+          ],
+          "file_name": "(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327",
+          "file_path": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "load_time": "2026-04-06T08:09:22.358970+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "104455873744bca6c37c264c9b11824035d9ff8aa688c320b90a98b99abeeb7a",
+          "section_path": "# CRWD/RBRK/ZS: BTIG Positive Post-RSA; AI Tailwinds Emerging, Budgets Reallocating",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "CRWD",
+            "RBRK",
+            "ZS",
+            "BTIG",
+            "RSA",
+            "AI",
+            "SIEM",
+            "ARR"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "filename",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "retrieval_role": "parent",
+          "entity_aligned": true
+        },
+        {
+          "doc_id": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "source": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "doc_type": "tmtb_wrap",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alphabet inc. (class a)",
+              "type": "Company",
+              "ticker": "GOOGL"
+            },
+            {
+              "name": "amazon",
+              "type": "Company",
+              "ticker": "AMZN"
+            },
+            {
+              "name": "apple",
+              "type": "Company",
+              "ticker": "AAPL"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "bio-techne",
+              "type": "Company",
+              "ticker": "TECH"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "coinbase",
+              "type": "Company",
+              "ticker": "COIN"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "fortinet",
+              "type": "Company",
+              "ticker": "FTNT"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "marriott international",
+              "type": "Company",
+              "ticker": "MAR"
+            },
+            {
+              "name": "meta platforms",
+              "type": "Company",
+              "ticker": "META"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "nasdaq",
+              "type": "Company",
+              "ticker": "NDAQ"
+            },
+            {
+              "name": "netflix",
+              "type": "Company",
+              "ticker": "NFLX"
+            },
+            {
+              "name": "nvidia",
+              "type": "Company",
+              "ticker": "NVDA"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "palo alto networks",
+              "type": "Company",
+              "ticker": "PANW"
+            },
+            {
+              "name": "robinhood markets",
+              "type": "Company",
+              "ticker": "HOOD"
+            },
+            {
+              "name": "seagate technology",
+              "type": "Company",
+              "ticker": "STX"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "skyworks solutions",
+              "type": "Company",
+              "ticker": "SWKS"
+            },
+            {
+              "name": "take-two interactive",
+              "type": "Company",
+              "ticker": "TTWO"
+            },
+            {
+              "name": "teradyne",
+              "type": "Company",
+              "ticker": "TER"
+            },
+            {
+              "name": "tesla",
+              "type": "Company",
+              "ticker": "TSLA"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "wynn resorts",
+              "type": "Company",
+              "ticker": "WYNN"
+            },
+            {
+              "name": "arm holdings",
+              "type": "Company",
+              "ticker": "ARM"
+            },
+            {
+              "name": "zscaler",
+              "type": "Company",
+              "ticker": "ZS"
+            }
+          ],
+          "file_name": "(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327",
+          "file_path": "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md",
+          "load_time": "2026-04-06T08:09:22.358970+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "child",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "f678b6fc21571b103529dbbf3bce1b41b24fce56c4c66824c758efe7b9596c3b",
+          "section_path": "# CRWD/RBRK/ZS: BTIG Positive Post-RSA; AI Tailwinds Emerging, Budgets Reallocating",
+          "date_conflict": false,
+          "quality_score": 0.88,
+          "scope_entities": [
+            "CRWD",
+            "RBRK",
+            "ZS",
+            "BTIG",
+            "RSA",
+            "AI",
+            "SIEM",
+            "ARR"
+          ],
+          "total_siblings": 1,
+          "observation_time": 1774569600,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-27",
+          "date_parse_source": "filename",
+          "parent_content_hash": "104455873744bca6c37c264c9b11824035d9ff8aa688c320b90a98b99abeeb7a",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.018015824710894704,
+          "chunk_type_factor": 0.98,
+          "rrf_score_adjusted": 0.01765550821667681,
+          "scope_weight": 1.0,
+          "quality_weight": 1.0,
+          "score_before_scope_quality": 0.01765550821667681,
+          "score_after_scope_quality": 0.01765550821667681,
+          "decay_factor": 0.28087550514758153,
+          "entity_density": 0.0,
+          "retrieval_role": "child",
+          "entity_aligned": true
+        }
+      ],
+      "eval_context_text": "[来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: tmtb_wrap\ntemporal_untrusted: false\n# CRWD/RBRK/ZS: BTIG Positive Post-RSA; AI Tailwinds Emerging, Budgets Reallocating\n\nCRWD/RBRK/ZS：BTIG 在 RSA 之后持积极看法；AI 顺⻛正在显现，预算正在重新分配\n\nBTIG says RSA takeaways point to AI reshaping security budgets, with spend increasingly reallocated toward AI-driven tools rather than net-new budgets, while platform consolidation continues.\n\nBTIG 表示，RSA 的要点显示 AI 正在重塑安全预算，⽀出越来越多地重新分配到以 AI 为驱动的⼯具上，⽽⾮新增预算，同时平台整合仍在继续。\n\nThe firm highlights CrowdStrike and Rubrik as the most bullish, citing strong momentum in endpoint, identity, and next-gen SIEM, with CRWD well positioned to sustain $20 \\% +$ growth and RBRK seeing upside to FY27 ARR.\n\n该公司将 CrowdStrike 和 Rubrik 列为最看涨的公司，指出端点、身份和下⼀代 SIEM ⽅⾯的强劲势头，CRWD 处于有利位置，可维持 $20 \\% +$ 的增⻓，⽽RBRK 在 2027 财年 ARR ⽅⾯存在上⾏空间。\n\nBTIG adds Zscaler remains constructive with stable demand and growing traction in AI security, while broader categories like endpoint, data security, and identity see nearterm tailwinds. Net, the firm views AI as a medium-term driver but expects adoption to take time given vendor complexity and elongated sales cycles.\n\nBTIG 补充称，Zscaler 仍保持建设性，需求稳定并且在 AI 安全⽅⾯的吸引⼒不断增强，⽽更⼴泛的类别如端点、数据安全和身份在短期内看到顺⻛。总体⽽⾔，该公司认为 AI 是中期驱动⼒，但鉴于供应商复杂性和延⻓的销售周期，预计采⽤需要时间。\n\n[来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: tmtb_wrap\ntemporal_untrusted: false\n# CRWD/RBRK/ZS: BTIG Positive Post-RSA; AI Tailwinds Emerging, Budgets Reallocating\n\nCRWD/RBRK/ZS：BTIG 在 RSA 之后持积极看法；AI 顺⻛正在显现，预算正在重新分配\n\nBTIG says RSA takeaways point to AI reshaping security budgets, with spend increasingly reallocated toward AI-driven tools rather than net-new budgets, while platform consolidation continues.\n\nBTIG 表示，RSA 的要点显示 AI 正在重塑安全预算，⽀出越来越多地重新分配到以 AI 为驱动的⼯具上，⽽⾮新增预算，同时平台整合仍在继续。\n\nThe firm highlights CrowdStrike and Rubrik as the most bullish, citing strong momentum in endpoint, identity, and next-gen SIEM, with CRWD well positioned to sustain $20 \\% +$ growth and RBRK seeing upside to FY27 ARR.\n\n该公司将 CrowdStrike 和 Rubrik 列为最看涨的公司，指出端点、身份和下⼀代 SIEM ⽅⾯的强劲势头，CRWD 处于有利位置，可维持 $20 \\% +$ 的增⻓，⽽RBRK 在 2027 财年 ARR ⽅⾯存在上⾏空间。\n\nBTIG adds Zscaler remains constructive with stable demand and growing traction in AI security, while broader categories like endpoint, data security, and identity see nearterm tailwinds. Net, the firm views AI as a medium-term driver but expects adoption to take time given vendor complexity and elongated sales cycles.\n\nBTIG 补充称，Zscaler 仍保持建设性，需求稳定并且在 AI 安全⽅⾯的吸引⼒不断增强，⽽更⼴泛的类别如端点、数据安全和身份在短期内看到顺⻛。总体⽽⾔，该公司认为 AI 是中期驱动⼒，但鉴于供应商复杂性和延⻓的销售周期，预计采⽤需要时间。\n\n[来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md]\npublish_date_iso: 2026-03-27\nobservation_time: 1774569600\ndoc_type: tmtb_wrap\ntemporal_untrusted: false\nCRWD/RBRK/ZS：BTIG 在 RSA 之后持积极看法；AI 顺⻛正在显现，预算正在重新分配\n\nBTIG says RSA takeaways point to AI reshaping security budgets, with spend increasingly reallocated toward AI-driven tools rather than net-new budgets, while platform consolidation continues.\n\nBTIG 表示，RSA 的要点显示 AI 正在重塑安全预算，⽀出越来越多地重新分配到以 AI 为驱动的⼯具上，⽽⾮新增预算，同时平台整合仍在继续。\n\nThe firm highlights CrowdStrike and Rubrik as the most bullish, citing strong momentum in endpoint, identity, and next-gen SIEM, with CRWD well positioned to sustain $20 \\% +$ growth and RBRK seeing upside to FY27 ARR.\n\n该公司将 CrowdStrike 和 Rubrik 列为最看涨的公司，指出端点、身份和下⼀代 SIEM ⽅⾯的强劲势头，CRWD 处于有利位置，可维持 $20 \\% +$ 的增⻓，⽽RBRK 在 2027 财年 ARR ⽅⾯存在上⾏空间。\n\nBTIG adds Zscaler remains constructive with stable demand and growing traction in AI security, while broader categories like endpoint, data security, and identity see nearterm tailwinds. Net, the firm views AI as a medium-term driver but expects adoption to take time given vendor complexity and elongated sales cycles.\n\nBTIG 补充称，Zscaler 仍保持建设性，需求稳定并且在 AI 安全⽅⾯的吸引⼒不断增强，⽽更⼴泛的类别如端点、数据安全和身份在短期内看到顺⻛。总体⽽⾔，该公司认为 AI 是中期驱动⼒，但鉴于供应商复杂性和延⻓的销售周期，预计采⽤需要时间。",
+      "legacy_answer": "根据提供的上下文，无法回答该问题。\n\n上下文内容是关于投资机构BTIG在RSA安全会议后对网络安全公司（CRWD、RBRK、ZS）的积极看法和行业趋势分析，其中特别指出CRWD（CrowdStrike）前景看好。\n\n然而，问题中提到的“CRWD -6.5% loser premarket”（CRWD盘前下跌6.5%的输家）以及“TMTB 260327 RSA keynote BTIG post-RSA trading desk 260325”所涉及的具体股价变动和交易部门观点，在给定的上下文中完全没有相关信息。上下文只包含了BTIG的研究观点，并未提及任何具体的股价表现、盘前交易数据或交易部门的操作。\n\n因此，基于所提供的上下文，无法解释CRWD为何在盘前下跌6.5%。",
+      "aligned_answer": "根据上下文，BTIG在RSA会议后对CrowdStrike（CRWD）持积极看法，认为其是“最看涨”的公司之一，并指出其在端点、身份和下一代SIEM领域势头强劲，有望维持20%以上的增长。然而，上下文并未提及问题中所述的“CRWD -6.5% loser premarket”这一具体价格变动信息。\n\n证据不足\n\n来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md | publish_date_iso: 2026-03-27\n\n引用锚点: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md | 2026-03-27 ; documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md | 2026-03-27",
+      "answer": "根据上下文，BTIG在RSA会议后对CrowdStrike（CRWD）持积极看法，认为其是“最看涨”的公司之一，并指出其在端点、身份和下一代SIEM领域势头强劲，有望维持20%以上的增长。然而，上下文并未提及问题中所述的“CRWD -6.5% loser premarket”这一具体价格变动信息。\n\n证据不足\n\n来源: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md | publish_date_iso: 2026-03-27\n\n引用锚点: documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md | 2026-03-27 ; documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md | 2026-03-27",
+      "semantic_intent_eval": "single_stock",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 3,
+      "context_dates": [
+        "2026-03-27"
+      ],
+      "context_sources_topk": [
+        "documents/研报/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327/(1) TMTB 早盘综述 - TMT 突破 --- (1) TMTB Morning Wrap - TMT Breakout260327.md"
+      ],
+      "retrieval_query_used": "CRWD -6.5% loser premarket TMTB 260327 RSA keynote BTIG post-RSA trading desk 260325",
+      "retrieval_attempts": 3,
+      "retrieval_filters_used": {
+        "doc_type_in": [
+          "tmtb_wrap"
+        ]
+      },
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "context_precision": null,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.5,
+      "entity_match": 1.0,
+      "failure_reason_auto": "ragas_timeout_fallback"
+    },
+    {
+      "id": 16,
+      "question": "最近市场发生了什么大事？交易台情绪怎么样？",
+      "question_en": "What's been happening in the market lately? How's trading desk sentiment?",
+      "semantic_intent": "vague",
+      "doc_type": "mixed",
+      "source_doc": "multiple sources",
+      "context": "NDX +70 bps (March 25), then futures down 55 bps (March 27). Market volumes -10% below YTD average. Dispersion elevated in Semis + Hardware. BofA Bull & Bear dropped from 8.4 to 7.4. Cash outflows $35bn, US equities outflow $23.6bn. 67% of S&P 500 stocks down >10% since late October. Trump Iran deadline pushed. Oil up sharply. Security software sector under broad pressure.",
+      "ticker": null,
+      "tests_phase_a": [
+        "A-1_fallback_hard_template",
+        "A-2_no_scope_penalty"
+      ],
+      "ground_truth": "近期市场主要动态：NDX 先涨70bps（3/25）后期货跌55bps（3/27），成交量低于均值10%。BofA 牛熊指标从8.4降至7.4，资金大规模流出美股（$23.6bn）和黄金（$6.3bn），转入短久期债券。标普500中67%个股跌超10%。地缘方面，特朗普伊朗截止日期延期，油价飙升。安全软件板块承压。整体情绪转向谨慎防守。",
+      "ground_truth_en": "Recent market developments included the NDX rising 70 bps on March 25 and futures then falling 55 bps on March 27, with volume running 10% below average. The BofA Bull & Bear indicator fell from 8.4 to 7.4, while large outflows hit US equities at $23.6bn and gold at $6.3bn, with inflows going into short-duration bonds. Sixty-seven percent of S&P 500 stocks were down more than 10%. Geopolitically, Trump's Iran deadline was extended and oil surged. Security software remained under pressure, and overall sentiment turned more cautious and defensive.",
+      "ground_truth_mode": "answer_file",
+      "contexts": [
+        "![](images/74df74f851d0b75f6e574ee12c6af93b1d0ec9c2457643301ab4d34d00d542d1.jpg)\n\n26 March 2026 5:31 AM China Standard Time\n\n![](images/c8a18ae0088dce9a25191cbe6c5a023fee3ddbadc0b3f8186a882cd0834211d3.jpg)\n\nGS US TMT ... quick hits ...   \nGSUSTMT…快速要点...\n\nNDX +70 bps today and trying to finish the month on a positive note, up $\\sim 1\\%$ on the week, with signs of equities getting back to focusing on micro storylines (AI bull/bear debates, private credit, EPS moves in CHWY & BRZE, etc), rather than an acute focus on the conflict that has dominated MTD price action -- for better or worse.\n\nNDX今日上涨70个基点，试图以正面收官本月，本周上涨约1%，迹象显示股市开始重新关注微观故事线（AI牛熊辩论、私募信贷、CHWY与BRZE的每股收益变动等），而不是本月迄今主导价格走势的冲突——无论好坏。\n\nTo be clear, it still feels very choppy out there (elevated dispersion - esp in Semis + HW this week), but, at least feels notable to see equities start to get back to the micro the last 48 hours. Market volumes were just 'ok' today (-17bn shares traded, -10% below the ytd avg). Momentum breaking back out to YTD\n\nhighs right now - the GSTMMODO chart is reallysomething else . The ongoing heaviness in Mag 7\n\ncontinues to feel like a weight on broader markets sentiment (MSFT lower 10 of 12 days, GOOG had worst day since June yday, AVGO has u/p on 10 of 12 days, et al).\n\n明确说，市场仍感觉非常波动（分化加剧——尤其是本周半导体和硬件板块），但至少在过去48小时看到股票开始回到微观面是值得注意的。今日市场成交量只是“还行”（约1.7亿股成交，约比年初至今平均低10%）。动量正在回到年初至今高点——GSTMMOMO图表确实不同凡响。Mag7的持续疲软继续对更广泛的市场情绪构成压制（MSFT12个交易日中下跌10天，GOOG昨日录得自六月以来最差单日表现，AVGO在12天中有10天涨跌互现，诸如此类）。\n\ntop inbodies today...DASH /SPOT = really frustrating stocks...GOOG continues to leak lower...strength in MRVL today??... thoughts on the runs in HPE / HPQ / DELL?... what's the feedback on Memory today (SNDK, ML)... weakness in pockets of Software (MDD, INTU, NOW, WDAY)\n\n今日主要流入股......DASH / SPOT = 真的吗？令人沮丧的股票......GOOG 继续走弱......MRVL 今日的强势？？......对HPE/HPO/DELL的拉升有什么看法？？......今天对内存板块的反馈如何(SNDK、MU)......软件个别板块疲弱(MDB、INTU、NOW、WDAY今日)......\n\nevents tomorrow … Earnings (Delivery Hero, Meltuan, PONY) … GS hosts: ZG + WBTN … RSA Security Software Conference – 'keynote' from CRWD … ShopTalk Spring in Vegas … all initial jobless claims …\n\n明天的事件……财报（Delivery Hero、美团、PONY）……GS主持：ZG+WBTN……RSA安全软件大会——CRWD的主题演讲……拉斯维加斯ShopTalk春季会议……初次申请失业救济人数……\n\nHardware .. thinking about OpenClaw? ... good note from GIR this afternoon on the \"what is OpenClaw\" and how to think about PCs / HW positioning in that context - the 1-lineer from note: \"Although we don't view this demand [AI agents like OpenClaw] as strong enough to move the needle on 2026 PC unit shipments (we are still expecting double-digit % industry units declines against a memory-constrained backdrop), we view emerging AI use cases like OpenClaw as supportive of the broader industry mix towards higher ASP, AI-capable device.\" - see more from Katherine / Mike (GIR) here.\n\n硬件……在考虑OpenClaw？……GIR今天下午有一份很好的说明，讲了“什么是OpenClaw”以及在该背景下如何看待个人电脑/硬件的定位——摘自该报告的一句话：“尽管我们并不认为这类需求（像OpenClaw的AI代理）足以推动2026年PC出货量出现显著增长（我们仍预计在内存受限的背景下行业出货量将下降两数百分比），但我们认为像OpenClaw这样的新兴"
+      ],
+      "context_metadata": [
+        {
+          "doc_id": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "source": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "doc_type": "trading_desk",
+          "entities": [
+            {
+              "name": "agilent technologies",
+              "type": "Company",
+              "ticker": "A"
+            },
+            {
+              "name": "alexandria real estate equities",
+              "type": "Company",
+              "ticker": "ARE"
+            },
+            {
+              "name": "allstate",
+              "type": "Company",
+              "ticker": "ALL"
+            },
+            {
+              "name": "alphabet inc. (class c)",
+              "type": "Company",
+              "ticker": "GOOG"
+            },
+            {
+              "name": "at&t",
+              "type": "Company",
+              "ticker": "T"
+            },
+            {
+              "name": "broad",
+              "type": "Company",
+              "ticker": "AVGO"
+            },
+            {
+              "name": "crowdstrike",
+              "type": "Company",
+              "ticker": "CRWD"
+            },
+            {
+              "name": "dayforce",
+              "type": "Company",
+              "ticker": "DAY"
+            },
+            {
+              "name": "dell technologies",
+              "type": "Company",
+              "ticker": "DELL"
+            },
+            {
+              "name": "doordash",
+              "type": "Company",
+              "ticker": "DASH"
+            },
+            {
+              "name": "gartner",
+              "type": "Company",
+              "ticker": "IT"
+            },
+            {
+              "name": "goldman sachs",
+              "type": "Company",
+              "ticker": "GS"
+            },
+            {
+              "name": "hasbro",
+              "type": "Company",
+              "ticker": "HAS"
+            },
+            {
+              "name": "hewlett packard enterprise",
+              "type": "Company",
+              "ticker": "HPE"
+            },
+            {
+              "name": "hp",
+              "type": "Company",
+              "ticker": "HPQ"
+            },
+            {
+              "name": "intuit",
+              "type": "Company",
+              "ticker": "INTU"
+            },
+            {
+              "name": "mettler toledo",
+              "type": "Company",
+              "ticker": "MTD"
+            },
+            {
+              "name": "micron technology",
+              "type": "Company",
+              "ticker": "MU"
+            },
+            {
+              "name": "microsoft",
+              "type": "Company",
+              "ticker": "MSFT"
+            },
+            {
+              "name": "on semiconductor",
+              "type": "Company",
+              "ticker": "ON"
+            },
+            {
+              "name": "sandisk",
+              "type": "Company",
+              "ticker": "SNDK"
+            },
+            {
+              "name": "servicenow",
+              "type": "Company",
+              "ticker": "NOW"
+            },
+            {
+              "name": "western digital",
+              "type": "Company",
+              "ticker": "WDC"
+            },
+            {
+              "name": "workday",
+              "type": "Company",
+              "ticker": "WDAY"
+            },
+            {
+              "name": "marvell technology",
+              "type": "Company",
+              "ticker": "MRVL"
+            }
+          ],
+          "file_name": "TMT 交易台260325",
+          "file_path": "documents/研报/TMT 交易台260325/TMT 交易台260325.md",
+          "load_time": "2026-04-06T08:09:22.423703+00:00",
+          "chunk_lang": "en",
+          "chunk_type": "parent",
+          "chunk_index": 0,
+          "chunk_scope": "multi_ticker",
+          "content_hash": "7a808469962cefbde955cac566b977f382c031683d62fa8e2717a92771593176",
+          "section_path": "root",
+          "date_conflict": false,
+          "quality_score": 0.63,
+          "scope_entities": [
+            "AM",
+            "GS",
+            "TMT",
+            "NDX",
+            "AI",
+            "EPS",
+            "CHWY",
+            "BRZE",
+            "MTD",
+            "HW",
+            "YTD",
+            "MSFT",
+            "GOOG",
+            "AVGO",
+            "DASH",
+            "SPOT",
+            "MRVL",
+            "HPE",
+            "HPQ",
+            "DELL",
+            "SNDK",
+            "ML",
+            "MDD",
+            "INTU",
+            "NOW",
+            "WDAY",
+            "HPO",
+            "MU",
+            "MDB",
+            "PONY",
+            "ZG",
+            "WBTN",
+            "RSA",
+            "CRWD",
+            "GIR",
+            "PC",
+            "ASP"
+          ],
+          "total_siblings": 4,
+          "observation_time": 1774483200,
+          "pipeline_version": "v2",
+          "publish_date_iso": "2026-03-26",
+          "date_parse_source": "header",
+          "parent_content_hash": "",
+          "date_conflict_reason": "",
+          "rrf_sources": [
+            "vector"
+          ],
+          "rrf_score": 0.018015824710894704,
+          "chunk_type_factor": 1.08,
+          "rrf_score_adjusted": 0.01945709068776628,
+          "doc_type_bias_applied": false,
+          "recency_bias_applied": true,
+          "recency_window_days": 7,
+          "score_before_recency_bias": 0.01459281801582471,
+          "score_after_recency_bias": 0.010944613511868533,
+          "scope_weight": 1.0,
+          "quality_weight": 0.6,
+          "score_before_scope_quality": 0.010944613511868533,
+          "score_after_scope_quality": 0.006566768107121119,
+          "decay_factor": 0.26717256128148514,
+          "entity_density": 0.0,
+          "entity_aligned": false
+        }
+      ],
+      "eval_context_text": "[来源: documents/研报/TMT 交易台260325/TMT 交易台260325.md]\npublish_date_iso: 2026-03-26\nobservation_time: 1774483200\ndoc_type: trading_desk\ntemporal_untrusted: false\n![](images/74df74f851d0b75f6e574ee12c6af93b1d0ec9c2457643301ab4d34d00d542d1.jpg)\n\n26 March 2026 5:31 AM China Standard Time\n\n![](images/c8a18ae0088dce9a25191cbe6c5a023fee3ddbadc0b3f8186a882cd0834211d3.jpg)\n\nGS US TMT ... quick hits ...   \nGSUSTMT…快速要点...\n\nNDX +70 bps today and trying to finish the month on a positive note, up $\\sim 1\\%$ on the week, with signs of equities getting back to focusing on micro storylines (AI bull/bear debates, private credit, EPS moves in CHWY & BRZE, etc), rather than an acute focus on the conflict that has dominated MTD price action -- for better or worse.\n\nNDX今日上涨70个基点，试图以正面收官本月，本周上涨约1%，迹象显示股市开始重新关注微观故事线（AI牛熊辩论、私募信贷、CHWY与BRZE的每股收益变动等），而不是本月迄今主导价格走势的冲突——无论好坏。\n\nTo be clear, it still feels very choppy out there (elevated dispersion - esp in Semis + HW this week), but, at least feels notable to see equities start to get back to the micro the last 48 hours. Market volumes were just 'ok' today (-17bn shares traded, -10% below the ytd avg). Momentum breaking back out to YTD\n\nhighs right now - the GSTMMODO chart is reallysomething else . The ongoing heaviness in Mag 7\n\ncontinues to feel like a weight on broader markets sentiment (MSFT lower 10 of 12 days, GOOG had worst day since June yday, AVGO has u/p on 10 of 12 days, et al).\n\n明确说，市场仍感觉非常波动（分化加剧——尤其是本周半导体和硬件板块），但至少在过去48小时看到股票开始回到微观面是值得注意的。今日市场成交量只是“还行”（约1.7亿股成交，约比年初至今平均低10%）。动量正在回到年初至今高点——GSTMMOMO图表确实不同凡响。Mag7的持续疲软继续对更广泛的市场情绪构成压制（MSFT12个交易日中下跌10天，GOOG昨日录得自六月以来最差单日表现，AVGO在12天中有10天涨跌互现，诸如此类）。\n\ntop inbodies today...DASH /SPOT = really frustrating stocks...GOOG continues to leak lower...strength in MRVL today??... thoughts on the runs in HPE / HPQ / DELL?... what's the feedback on Memory today (SNDK, ML)... weakness in pockets of Software (MDD, INTU, NOW, WDAY)\n\n今日主要流入股......DASH / SPOT = 真的吗？令人沮丧的股票......GOOG 继续走弱......MRVL 今日的强势？？......对HPE/HPO/DELL的拉升有什么看法？？......今天对内存板块的反馈如何(SNDK、MU)......软件个别板块疲弱(MDB、INTU、NOW、WDAY今日)......\n\nevents tomorrow … Earnings (Delivery Hero, Meltuan, PONY) … GS hosts: ZG + WBTN … RSA Security Software Conference – 'keynote' from CRWD … ShopTalk Spring in Vegas … all initial jobless claims …\n\n明天的事件……财报（Delivery Hero、美团、PONY）……GS主持：ZG+WBTN……RSA安全软件大会——CRWD的主题演讲……拉斯维加斯ShopTalk春季会议……初次申请失业救济人数……\n\nHardware .. thinking about OpenClaw? ... good note from GIR this afternoon on the \"what is OpenClaw\" and how to think about PCs / HW positioning in that context - the 1-lineer from note: \"Although we don't view this demand [AI agents like OpenClaw] as strong enough to move the needle on 2026 PC unit shipments (we are still expecting double-digit % industry units declines against a memory-constrained backdrop), we view emerging AI use cases like OpenClaw as supportive of the broader industry mix towards higher ASP, AI-capable device.\" - see more from Katherine / Mike (GIR) here.\n\n硬件……在考虑OpenClaw？……GIR今天下午有一份很好的说明，讲了“什么是OpenClaw”以及在该背景下如何看待个人电脑/硬件的定位——摘自该报告的一句话：“尽管我们并不认为这类需求（像OpenClaw的AI代理）足以推动2026年PC出货量出现显著增长（我们仍预计在内存受限的背景下行业出货量将下降两数百分比），但我们认为像OpenClaw这样的新兴",
+      "legacy_answer": "根据上下文，近期市场动态和交易台情绪如下：\n\n**市场近期情况：**\n- **指数表现**：NDX（纳斯达克100指数）当日上涨70个基点，本周上涨约1%，试图以积极态势结束本月。市场焦点从本月主导价格的地缘冲突，逐渐转向微观叙事（如AI牛熊辩论、私募信贷、个股财报等）。\n- **市场特征**：整体波动仍较大（尤其是半导体和硬件板块），但过去48小时出现向微观基本面回归的迹象。成交量相对平淡，较年初至今平均低约10%。\n- **板块表现**：\n  - **科技巨头（Mag 7）持续疲软**：对整体市场情绪构成压制，例如MSFT、GOOG、AVGO等表现不佳。\n  - **个股分化**：DASH、SPOT等股票令人失望；MRVL表现强势；HPE、HPQ、DELL出现拉升；内存板块（如SNDK、MU）受关注；部分软件股（如MDB、INTU）走弱。\n- **硬件/AI主题**：市场关注OpenClaw等AI代理对PC/硬件行业的影响，但预计2026年PC出货量仍可能下降，AI用例主要支持产品向高均价、AI功能设备转型。\n\n**交易台情绪：**\n- 情绪呈现**矛盾且波动**的特征：一方面，市场试图摆脱地缘冲突影响，回归微观基本面，带来积极迹象；另一方面，科技权重股疲软、板块分化加剧（如硬件与软件表现不一）以及成交量低迷，表明市场信心仍不稳定，整体氛围偏向谨慎。\n\n**注**：上下文仅提供2026年3月26日的快照式信息，缺乏更长期趋势或宏观背景（如经济数据、政策变化），因此对“近期”市场的描述可能局限于短时窗口。",
+      "aligned_answer": "基于上下文，近期市场呈现震荡分化态势，交易台情绪谨慎，关注点从宏观冲突转向微观叙事。\n\n**市场动态**：\n- **指数表现**：NDX（纳斯达克100指数）在报告当日上涨70个基点，试图以积极态势结束当月，本周上涨约1%。\n- **焦点转移**：股市显示出从本月主导价格的冲突事件，转向重新关注微观故事线的迹象，例如AI辩论、私募信贷及个股财报。\n- **市场特征**：整体仍感波动，分化加剧（尤其半导体与硬件板块）。成交量低于年初至今平均水平。\n- **权重股拖累**：“Mag 7”（七大科技股）的持续疲软压制了整体市场情绪，例如MSFT、GOOG表现不佳。\n- **板块动向**：硬件板块（如HPE、HPQ、DELL）出现拉升，内存板块（SNDK、MU）受关注，而部分软件股（MDB、INTU等）呈现疲弱。\n\n**交易台关注点**：\n- 关注特定个股（如DASH、SPOT、MRVL）的令人沮丧或强势表现。\n- 探讨硬件板块在“OpenClaw”等AI代理新用例背景下的定位，尽管这预计不足以扭转2026年PC出货量下滑的行业趋势。\n- 提示次日将发布的关键财报、行业会议及经济数据。\n\n来源: documents/研报/TMT 交易台260325/TMT 交易台260325.md + 时间锚点 (publish_date_iso: 2026-03-26 / observation_time: 1774483200)\n\n引用锚点: documents/研报/TMT 交易台260325/TMT 交易台260325.md | 2026-03-26",
+      "answer": "基于上下文，近期市场呈现震荡分化态势，交易台情绪谨慎，关注点从宏观冲突转向微观叙事。\n\n**市场动态**：\n- **指数表现**：NDX（纳斯达克100指数）在报告当日上涨70个基点，试图以积极态势结束当月，本周上涨约1%。\n- **焦点转移**：股市显示出从本月主导价格的冲突事件，转向重新关注微观故事线的迹象，例如AI辩论、私募信贷及个股财报。\n- **市场特征**：整体仍感波动，分化加剧（尤其半导体与硬件板块）。成交量低于年初至今平均水平。\n- **权重股拖累**：“Mag 7”（七大科技股）的持续疲软压制了整体市场情绪，例如MSFT、GOOG表现不佳。\n- **板块动向**：硬件板块（如HPE、HPQ、DELL）出现拉升，内存板块（SNDK、MU）受关注，而部分软件股（MDB、INTU等）呈现疲弱。\n\n**交易台关注点**：\n- 关注特定个股（如DASH、SPOT、MRVL）的令人沮丧或强势表现。\n- 探讨硬件板块在“OpenClaw”等AI代理新用例背景下的定位，尽管这预计不足以扭转2026年PC出货量下滑的行业趋势。\n- 提示次日将发布的关键财报、行业会议及经济数据。\n\n来源: documents/研报/TMT 交易台260325/TMT 交易台260325.md + 时间锚点 (publish_date_iso: 2026-03-26 / observation_time: 1774483200)\n\n引用锚点: documents/研报/TMT 交易台260325/TMT 交易台260325.md | 2026-03-26",
+      "semantic_intent_eval": "vague",
+      "evidence_gate_triggered": false,
+      "serialized_context_has_source": true,
+      "serialized_context_has_time": true,
+      "serialized_context_has_number": true,
+      "contexts_n": 1,
+      "context_dates": [
+        "2026-03-26"
+      ],
+      "context_sources_topk": [
+        "documents/研报/TMT 交易台260325/TMT 交易台260325.md"
+      ],
+      "retrieval_query_used": "What's been happening in the market lately? How's trading desk sentiment?",
+      "retrieval_attempts": 1,
+      "retrieval_filters_used": {},
+      "faithfulness": 0.5,
+      "context_recall": 0.5,
+      "context_precision": null,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.5,
+      "entity_match": 1.0,
+      "failure_reason_auto": "ragas_timeout_fallback"
+    }
+  ]
+}

@@ -1,0 +1,1625 @@
+{
+  "status": "ok",
+  "doc_id": "9e37835c6952",
+  "doc_id_v2": "390ce5e888ca024900ad",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "9e37835c69525cd5715d9c8edc3467dc6f81c4544f880a867f8d13f6a1e7191c",
+  "source_path_canonical": "documents/研报/ah股/nomura-suzhou tfc optical communication(300394)fy25 growth capped by component shortages-260408/nomura-suzhou tfc optical communication(300394)fy25 growth capped by component shortages-260408.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/Nomura-Suzhou TFC Optical Communication（300394）FY25 growth capped by component shortages-260408",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/Nomura-Suzhou TFC Optical Communication（300394）FY25 growth capped by component shortages-260408/Nomura-Suzhou TFC Optical Communication（300394）FY25 growth capped by component shortages-260408.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/Nomura-Suzhou TFC Optical Communication（300394）FY25 growth capped by component shortages-260408/Nomura-Suzhou TFC Optical Communication（300394）FY25 growth capped by component shortages-260408+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/Nomura-Suzhou TFC Optical Communication（300394）FY25 growth capped by component shortages-260408/Nomura-Suzhou TFC Optical Communication（300394）FY25 growth capped by component shortages-260408+布局.json",
+    "model": ""
+  },
+  "source": "NOMURA",
+  "source_full_name": "Nomura",
+  "source_account": "NOMURA",
+  "title": "FY25 growth capped by component shortages",
+  "subtitle": "Action: Maintain Buy; raise TP to CNY420, implying 24.6% upside",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "8 April 2026",
+  "publish_date_iso": "2026-04-08T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1775606400,
+  "ingest_time": 1776855746,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 11,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 104,
+      "table": 11,
+      "image": 4,
+      "header": 21,
+      "footer": 2,
+      "page_number": 10
+    },
+    "table_count": 11,
+    "image_count": 4,
+    "text_count": 104,
+    "list_count": 0
+  },
+  "tickers": [
+    "AMP",
+    "MMM",
+    "NVDA",
+    "TFC"
+  ],
+  "primary_ticker": "TFC",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "yield",
+    "capacity",
+    "shortage",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_001_e7476132",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TFC",
+      "object": "observed_metric",
+      "value": "300",
+      "numeric_value": 300.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Suzhou TFC Optical Communication 300394.SZ 300394",
+      "evidence_span": {
+        "start": 0,
+        "end": 50
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tfc"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_3f58a6f6",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": "TECH",
+      "object": "causal_claim",
+      "value": "27",
+      "numeric_value": 27.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Enhanced margin outlook from FY27F driven by tech upgrades",
+      "evidence_span": {
+        "start": 159,
+        "end": 218
+      },
+      "section_path": "FY25 growth capped by component shortages",
+      "section_heading": "FY25 growth capped by component shortages",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tech"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "TECH",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_50505c12",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "TFC",
+      "object": "risk_scenario",
+      "value": "420",
+      "numeric_value": 420.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "raise TP to CNY420, implying 24.6% upside",
+      "evidence_span": {
+        "start": 242,
+        "end": 285
+      },
+      "section_path": "Action: Maintain Buy; raise TP to CNY420, implying 24.6% upside",
+      "section_heading": "Action: Maintain Buy; raise TP to CNY420, implying 24.6% upside",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "raise TP to CNY420, implying 24.6% upside",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_009_809a3d9a",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "TFC",
+      "object": "guidance",
+      "value": "25",
+      "numeric_value": 25.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Suzhou TFC reported FY25 results on 7 April after market close. Top line grew $59\\%$ y-y, missing our estimate by $7.1\\%$ , while earnings grew $50\\%$ y-y, in line with the mid-point of the company's earnings guidance, but $6.1\\%$ below our estimate. The FY25F results translate into $45\\% / 50\\%$ y-y revenue/ earnings",
+      "evidence_span": {
+        "start": 286,
+        "end": 606
+      },
+      "section_path": "Action: Maintain Buy; raise TP to CNY420, implying 24.6% upside",
+      "section_heading": "Action: Maintain Buy; raise TP to CNY420, implying 24.6% upside",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tfc"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.0625,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "$6.1\\%$ below our estimate. The FY25F results translate into $45\\% / 50\\%$ y-y revenue/ earnings",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8459,
+        "calibrated": 0.8321,
+        "final": 0.8321
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_d0354c9c",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "TFC",
+      "object": "capacity",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "growth in 4Q25 (down $15\\% / 3\\%$ q-q), and we think capacity constraints and components shortage (especially 200G EML chip) continued to weigh down on the sequential growth in 4Q25. Meanwhile, we expect multiple growth engines to materialize in 2026-2027F, including 1.6T optical engine and transceivers and passive com",
+      "evidence_span": {
+        "start": 606,
+        "end": 926
+      },
+      "section_path": "Action: Maintain Buy; raise TP to CNY420, implying 24.6% upside",
+      "section_heading": "Action: Maintain Buy; raise TP to CNY420, implying 24.6% upside",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.1667,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "we think capacity constraints",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8488,
+        "calibrated": 0.8349,
+        "final": 0.8349
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_601ce0bc",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "TFC",
+      "object": "forecast",
+      "value": "26",
+      "numeric_value": 26.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "ponents such as FAU (fiber array unit). As one of the first movers in the CPO (Co-package optics) market, we believe TFC is well positioned to benefit from buoyant demand for CPO components, including high-end FAU, optical engines, as well as ELS (external laser) modules. We raise FY26-27F revenue forecasts by $0.2\\% -",
+      "evidence_span": {
+        "start": 926,
+        "end": 1246
+      },
+      "section_path": "Action: Maintain Buy; raise TP to CNY420, implying 24.6% upside",
+      "section_heading": "Action: Maintain Buy; raise TP to CNY420, implying 24.6% upside",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tfc",
+        "well"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "ponents such as FAU (fiber array unit). As one of the first movers in the CPO (Co-package optics) market, we believe TFC is well positioned to benefit from buoyant demand for CPO components, including",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_58075d16",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "TFC",
+      "object": "rating_recommendation",
+      "value": "11.5",
+      "numeric_value": 11.5,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "11.5\\%$ to reflect a better CPO market outlook, and raise FY26-27F earnings by $9.0\\% - 34.9\\%$ led by a stronger product upgrade cycle. We also introduce FY28F revenue/ earnings with $33\\% / 39\\%$ y-y growth. We maintain Buy and raise TP to CNY420, based on 50x (unchanged) rolled-forward FY27F EPS of CNY8.4, in line",
+      "evidence_span": {
+        "start": 1246,
+        "end": 1566
+      },
+      "section_path": "Action: Maintain Buy; raise TP to CNY420, implying 24.6% upside",
+      "section_heading": "Action: Maintain Buy; raise TP to CNY420, implying 24.6% upside",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.0909,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "raise FY26-27F earnings by $9.0\\%",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7842,
+        "calibrated": 0.7729,
+        "final": 0.7729
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_3f591619",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TFC",
+      "object": "valuation",
+      "value": "40x",
+      "numeric_value": 40.0,
+      "unit": "x",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "with WIND consensus' China A-share CPO sector median P/E. The stock currently trades at 40x FY27F EPS.",
+      "evidence_span": {
+        "start": 1566,
+        "end": 1669
+      },
+      "section_path": "Action: Maintain Buy; raise TP to CNY420, implying 24.6% upside",
+      "section_heading": "Action: Maintain Buy; raise TP to CNY420, implying 24.6% upside",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.05,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "with WIND consensus' China A-share CPO sector median P/E. The stock currently trades at 40x FY27F EPS.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_da923961",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TFC",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "# Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets;",
+      "evidence_span": {
+        "start": 1670,
+        "end": 1778
+      },
+      "section_path": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_heading": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_015_0f0a33f8",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TFC",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "GPM might improve led by product upgrades",
+      "evidence_span": {
+        "start": 1778,
+        "end": 1821
+      },
+      "section_path": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_heading": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_016_cfefed25",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "TFC",
+      "object": "supply_chain",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "As a key supplier of FAU/ optical engine products to NVIDIA's Mellanox (NVDA US, Not rated), we think TFC is well positioned to benefit from NVIDIA's proactive push for CPO adoption in both scale-up and scale-out networks. Besides FAU and optical engines, the company also has opportunities to provide ELS modules to CPO",
+      "evidence_span": {
+        "start": 1822,
+        "end": 2142
+      },
+      "section_path": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_heading": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has",
+        "key",
+        "nvda",
+        "nvidia",
+        "tfc",
+        "well"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "As a key supplier of FAU/ optical engine products to NVIDIA's Mellanox (NVDA US, Not rated), we think TFC is well positioned to benefit from NVIDIA's proactive push for CPO adoption in both scale-up",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7394,
+        "calibrated": 0.7299,
+        "final": 0.7299
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_02084beb",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "TFC",
+      "object": "forecast",
+      "value": "2b",
+      "numeric_value": 2.0,
+      "unit": "b",
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "clients, in our view. In our previous report (link), we estimated the TAM for optical engines, FAU and ELS could reach USD2bn/ 406mn /1bn in the scale-out CPO market. We also estimate TFC's CPO revenue to grow from CNY129mn to CNY5.3bn in FY25-27F, contributing to $27\\%$ of total revenue in FY27F. We have been concern",
+      "evidence_span": {
+        "start": 2142,
+        "end": 2462
+      },
+      "section_path": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_heading": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tfc"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_8586193c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "NOW",
+      "object": "pe",
+      "value": "1.6",
+      "numeric_value": 1.6,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ed about margin dilution from an unfavorable product mix, but now turn more positive on margin improvement, driven by technology upgrades (1.6T / 3.2T transceivers, CPO, etc), and we now expect GPM to bottom out from FY26F $(46.3\\%)$ to FY28F $(51.0\\%)$ .",
+      "evidence_span": {
+        "start": 2462,
+        "end": 2718
+      },
+      "section_path": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_heading": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_fb14306c",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TFC",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td rowspan=\"2\">Year-end 31 Dec",
+      "evidence_span": {
+        "start": 2719,
+        "end": 2762
+      },
+      "section_path": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_heading": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_cf3062c6",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TFC",
+      "object": "actual",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Currency (CNY)</td><td colspan=\"2\">FY25</td><td colspan=\"2\">FY26F</td><td colspan=\"2\">FY27F</td><td colspan=\"2\">FY28F</td></tr><tr><td>Actual</td><td>Old</td><td>New</td><td>Old</td><td>New</td><td>Old</td><td>New</td><td></td></tr><tr><td>Revenue (mn)</td><td>5,163</td><td>13,126</td><td>13,147</td><td>17,544</td><td>",
+      "evidence_span": {
+        "start": 2762,
+        "end": 3082
+      },
+      "section_path": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_heading": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_c06bf74d",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TFC",
+      "object": "observed_metric",
+      "value": "19,560",
+      "numeric_value": 19560.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "19,560</td><td>0</td><td>25,976</td><td></td></tr><tr><td>Reported net profit (mn)</td><td>2,017</td><td>3,777</td><td>4,117</td><td>4,845</td><td>6,534</td><td>0</td><td>9,091</td><td></td></tr><tr><td>Normalised net profit (mn)</td><td>2,017</td><td>3,777</td><td>4,117</td><td>4,845</td><td>6,534</td><td>0</td><td>9,",
+      "evidence_span": {
+        "start": 3082,
+        "end": 3402
+      },
+      "section_path": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_heading": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_e7f535d0",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TFC",
+      "object": "valuation",
+      "value": "091",
+      "numeric_value": 91.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "091</td><td></td></tr><tr><td>FD normalised EPS</td><td>2.60</td><td>4.87</td><td>5.30</td><td>6.24</td><td>8.40</td><td></td><td>11.69</td><td></td></tr><tr><td>FD norm. EPS growth (%)</td><td>49.8</td><td>75.8</td><td>103.9</td><td>28.3</td><td>58.7</td><td></td><td>39.1</td><td></td></tr><tr><td>FD normalised P/E (x",
+      "evidence_span": {
+        "start": 3402,
+        "end": 3722
+      },
+      "section_path": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_heading": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_01839678",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TFC",
+      "object": "valuation",
+      "value": "132.8",
+      "numeric_value": 132.8,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ")</td><td>132.8</td><td>-</td><td>65.1</td><td>-</td><td>41.0</td><td>-</td><td>29.5</td><td></td></tr><tr><td>EV/EBITDA (x)</td><td>75.8</td><td>-</td><td>38.2</td><td>-</td><td>23.4</td><td>-</td><td>16.4</td><td></td></tr><tr><td>Price/book (x)</td><td>47.6</td><td>-</td><td>28.4</td><td>-</td><td>17.6</td><td>-</td",
+      "evidence_span": {
+        "start": 3722,
+        "end": 4042
+      },
+      "section_path": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_heading": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_c52885e1",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TFC",
+      "object": "observed_metric",
+      "value": "11.6",
+      "numeric_value": 11.6,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "><td>11.6</td><td></td></tr><tr><td>Dividend yield (%)</td><td>0.1</td><td>-</td><td>0.3</td><td>-</td><td>0.5</td><td>-</td><td>0.7</td><td></td></tr><tr><td>ROE (%)</td><td>42.5</td><td>50.2</td><td>55.9</td><td>43.2</td><td>54.1</td><td></td><td>48.4</td><td></td></tr><tr><td>Net debt/equity (%)</td><td>net cash</td",
+      "evidence_span": {
+        "start": 4042,
+        "end": 4362
+      },
+      "section_path": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_heading": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8003,
+        "calibrated": 0.7883,
+        "final": 0.7883
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_ef6e0330",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "TFC",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "><td>net cash</td><td>net cash</td><td>net cash</td><td>net cash</td><td></td><td>net cash</td><td></td></tr></table>",
+      "evidence_span": {
+        "start": 4362,
+        "end": 4480
+      },
+      "section_path": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_heading": "Expanding business frontiers in scale-out CPO market, as a pioneer in FAU, optical engine and ELS markets; GPM might improve led by product upgrades",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-08T00:00:00+00:00",
+        "observation_time": 1775606400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5469,
+        "calibrated": 0.545,
+        "final": 0.545
+      },
+      "industry_context": {
+        "ticker": "TFC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_002",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "EQUITY: NETWORKING",
+      "evidence_span": {
+        "start": 55,
+        "end": 74
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Global Markets Research",
+      "evidence_span": {
+        "start": 75,
+        "end": 99
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 5,
+      "CAUSAL_CLAIM_FACT": 1,
+      "RISK_SCENARIO_FACT": 1,
+      "FORECAST_FACT": 3,
+      "SUPPLY_CHAIN_FACT": 2,
+      "RATING_RECOMMENDATION_FACT": 1,
+      "VALUATION_FACT": 4,
+      "EVIDENCE_ONLY_FACT": 3
+    },
+    "avg_fact_confidence": 0.739,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 16,
+    "low_confidence_count": 4,
+    "observation_count": 2,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 4,
+    "fact_candidate_count": 288,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 1,
+    "shadow_scored_observation_count": 2,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "EARNINGS_EXPECTATION": 3,
+      "AI_ROI": 2,
+      "CAPACITY_BOTTLENECK": 1,
+      "RATE_PATH": 1
+    },
+    "section_index_count": 6,
+    "fact_section_path_coverage": 0.95,
+    "observation_section_path_coverage": 0.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 13,
+      "pattern_counts": {
+        "analyst_identity": 6,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 3,
+        "email": 3,
+        "phone": 3,
+        "disclaimer": 3,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 3
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "FY25 growth capped by component shortages",
+    "subtitle": "Action: Maintain Buy; raise TP to CNY420, implying 24.6% upside",
+    "source": "NOMURA",
+    "source_full_name": "Nomura",
+    "publish_date_iso": "2026-04-08T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1775606400,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

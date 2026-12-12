@@ -1,0 +1,187 @@
+{
+    "company_focus": "Citigroup",
+    "entities": [
+        {
+            "name": "Citigroup",
+            "type": "Company"
+        },
+        {
+            "name": "Alibaba (BABA)",
+            "type": "Company"
+        },
+        {
+            "name": "JD.com",
+            "type": "Company"
+        },
+        {
+            "name": "Tencent",
+            "type": "Company"
+        },
+        {
+            "name": "Trip.com (TCOM)",
+            "type": "Company"
+        },
+        {
+            "name": "NetEase (NTES)",
+            "type": "Company"
+        },
+        {
+            "name": "Century Huatong",
+            "type": "Company"
+        },
+        {
+            "name": "Baidu",
+            "type": "Company"
+        },
+        {
+            "name": "Didi",
+            "type": "Company"
+        },
+        {
+            "name": "Kingsoft Cloud",
+            "type": "Company"
+        },
+        {
+            "name": "Qwen-Max-3",
+            "type": "Product"
+        },
+        {
+            "name": "AI Cloud",
+            "type": "Sector"
+        },
+        {
+            "name": "Robotaxi",
+            "type": "Sector"
+        },
+        {
+            "name": "Consumption Sentiment",
+            "type": "Metric"
+        },
+        {
+            "name": "Ecommerce VAT",
+            "type": "Macro"
+        },
+        {
+            "name": "Trade-in Program",
+            "type": "Macro"
+        },
+        {
+            "name": "Alicia Yap",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Citigroup",
+            "target": "Consumption Sentiment",
+            "type": "MACRO_MONITOR",
+            "properties": {
+                "year": "2026-E",
+                "value": "Soft/Muted",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Soft consumption affected ecommerce in 2H4Q25; macro expected to remain muted in 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Ecommerce VAT",
+            "target": "Alibaba (BABA)",
+            "type": "REGULATORY_IMPACT",
+            "properties": {
+                "year": "2026",
+                "value": "Negative margin pressure",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Tightening regulation and VAT implementation affect merchant profitability, weighing on platform monetization.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AI Cloud",
+            "target": "Alibaba (BABA)",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2026-E",
+                "value": "High growth",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "BABA confident that overall cloud revenues will sustain high growth with stable margins.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citigroup",
+            "target": "Tencent",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Top Pick",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Identified as a sector top pick following the investor tour.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Trade-in Program",
+            "target": "JD.com",
+            "type": "SECTOR_DRAG",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "Bottoming out",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "JD expects 4Q25 to mark the bottom of the negative drag from the appliance category as a new program starts in 2026.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Alibaba (BABA)",
+            "target": "Qwen-Max-3",
+            "type": "PRODUCT_INTEGRATION",
+            "properties": {
+                "year": "2026",
+                "value": "Ecosystem integration",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Focus on integrating Qwen with Taobao and the broader BABA ecosystem for higher user penetration.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Robotaxi",
+            "target": "Didi",
+            "type": "STRATEGIC_FOCUS",
+            "properties": {
+                "year": "2026",
+                "value": "Overseas focus",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Overseas markets are becoming a bigger focus for robotaxi and AI applications.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Citigroup",
+            "target": "JD.com",
+            "type": "MARKET_OBSERVATION",
+            "properties": {
+                "year": "2026-E",
+                "value": "Solid momentum",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Despite macro softness, demand for general merchandise remains solid with growth momentum sustaining into 2026.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        }
+    ]
+}

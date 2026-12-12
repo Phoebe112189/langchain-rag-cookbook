@@ -1,0 +1,237 @@
+{
+    "company_focus": "Samsung Electronics & SK Hynix",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Samsung Electronics",
+            "type": "Company"
+        },
+        {
+            "name": "SK Hynix",
+            "type": "Company"
+        },
+        {
+            "name": "TrendForce",
+            "type": "Company"
+        },
+        {
+            "name": "Conventional DRAM",
+            "type": "Product"
+        },
+        {
+            "name": "NAND",
+            "type": "Product"
+        },
+        {
+            "name": "PC DRAM",
+            "type": "Product"
+        },
+        {
+            "name": "Server DRAM",
+            "type": "Product"
+        },
+        {
+            "name": "Mobile DRAM",
+            "type": "Product"
+        },
+        {
+            "name": "DDR4 8GB Module",
+            "type": "Product"
+        },
+        {
+            "name": "DDR5 8GB Module",
+            "type": "Product"
+        },
+        {
+            "name": "DDR4 64GB Server Module",
+            "type": "Product"
+        },
+        {
+            "name": "DDR5 64GB Server Module",
+            "type": "Product"
+        },
+        {
+            "name": "LPDDR5",
+            "type": "Product"
+        },
+        {
+            "name": "HBM",
+            "type": "Product"
+        },
+        {
+            "name": "eSSD",
+            "type": "Product"
+        },
+        {
+            "name": "AI Inferencing Servers",
+            "type": "Product"
+        },
+        {
+            "name": "Target Price",
+            "type": "Metric"
+        },
+        {
+            "name": "Pricing",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "TrendForce",
+            "target": "Conventional DRAM",
+            "type": "MARKET_FORECAST",
+            "properties": {
+                "year": "2026-1Q",
+                "value": "+55-60% qoq",
+                "numeric_value": 0.575,
+                "unit": "percentage",
+                "logic": "TrendForce meaningfully raised 1Q26 conventional DRAM pricing growth expectation to 55-60% qoq.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "TrendForce",
+            "target": "NAND",
+            "type": "MARKET_FORECAST",
+            "properties": {
+                "year": "2026-1Q",
+                "value": "+33-38% qoq",
+                "numeric_value": 0.355,
+                "unit": "percentage",
+                "logic": "TrendForce sees strong NAND pricing growth in 1Q26 (+33-38% qoq).",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "PC DRAM",
+            "target": "Pricing",
+            "type": "PRICING_TREND",
+            "properties": {
+                "year": "2025-4Q",
+                "value": "+38-43% qoq",
+                "numeric_value": 0.405,
+                "unit": "percentage",
+                "logic": "4Q25 PC DRAM pricing grew +38-43% qoq.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "PC DRAM",
+            "target": "Pricing",
+            "type": "PRICING_TREND",
+            "properties": {
+                "year": "2026-1Q",
+                "value": "+50-55% qoq",
+                "numeric_value": 0.525,
+                "unit": "percentage",
+                "logic": "TrendForce meaningfully raised 1Q26 PC DRAM pricing growth expectation to 50-55% qoq.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "DDR4 8GB Module",
+            "target": "Pricing",
+            "type": "PRICING_TREND",
+            "properties": {
+                "year": "2025-12",
+                "value": "US$46.5",
+                "numeric_value": 46.5,
+                "unit": "USD",
+                "logic": "In December, DDR4 8GB module pricing increased by 19% mom to US$46.5.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "DDR5 8GB Module",
+            "target": "Pricing",
+            "type": "PRICING_TREND",
+            "properties": {
+                "year": "2025-12",
+                "value": "US$39.5",
+                "numeric_value": 39.5,
+                "unit": "USD",
+                "logic": "In December, DDR5 8GB module pricing rose by 8% mom to US$39.5.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Server DRAM",
+            "target": "Pricing",
+            "type": "PRICING_TREND",
+            "properties": {
+                "year": "2026-1Q",
+                "value": "+60-65% qoq",
+                "numeric_value": 0.625,
+                "unit": "percentage",
+                "logic": "TrendForce meaningfully raised 1Q26 server DRAM pricing growth expectation to 60-65% qoq.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Samsung Electronics",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "W140,000",
+                "numeric_value": 140000.0,
+                "unit": "KRW",
+                "logic": "Our 12m 2026E EV/EBITDA-based SOTP target price for the common share is W140,000.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "SK Hynix",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "W700,000",
+                "numeric_value": 700000.0,
+                "unit": "KRW",
+                "logic": "Our 2026E P/B-based 12m TP for SK Hynix is W700,000.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Mobile DRAM",
+            "target": "LPDDR5",
+            "type": "PRICING_TREND",
+            "properties": {
+                "year": "2026-1Q",
+                "value": "+45-50% qoq",
+                "numeric_value": 0.475,
+                "unit": "percentage",
+                "logic": "For 1Q26, TrendForce forecasts LPDDR5 pricing growth of 45-50% qoq.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Inferencing Servers",
+            "target": "NAND",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "eSSD demand",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Strong demand for eSSD to support AI inferencing server build-out is driving NAND pricing.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        }
+    ]
+}

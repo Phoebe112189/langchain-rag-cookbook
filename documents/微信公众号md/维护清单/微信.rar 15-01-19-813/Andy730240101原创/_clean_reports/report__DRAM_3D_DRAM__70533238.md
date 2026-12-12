@@ -1,0 +1,113 @@
+# 删除报告：突破内存墙_DRAM技术演进及3D_DRAM革命.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/突破内存墙_DRAM技术演进及3D_DRAM革命.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__DRAM_3D_DRAM__70533238.md
+
+## 统计
+- 原始行数: 649
+- 正则后行数: 574
+- 最终行数: 574
+- 正则删除行数(估算): 47
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 47
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUWpa2Ap9SibWicXnia4QYYrSXb4r3efVHbOuPTOoLfrydbShe4v40Gr6Sg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 4.  新兴内存技术如FeRAM和MRAM，尽管有潜力，但因成本和技术限制，短期内难以挑战DRAM市场主导地位。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUAXnOXuKdjXWBibpqfz1WKGa9z1WcrtgThTRNX7tL105PRzf8tGnFoWA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUiapVaoXiamSt3b73ibIMibfw2OAytsiasneCYnadjoticql26BfGgD1j3jEQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUrR5l9rKxMsWrmrBmVicRecvqJ9oGauaEj2TbzzARAF7K4SWEdYNSmRg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUU3hgf4ibJw6icuVOneAFUIvdo7lkvEL0gEDxHLhNP6yZEQDeYia9uZuEkg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUBvkzNDE2icMlABDd8ZibpWksiawjOsIoiaFTiaFvTMeRMIuuUn6SMyU7bGQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUsd6UEEsCtKf7nKricg5jdMiaHrbUtx8ia6x1KZJf4f0qkjEm7j55yge7Q/640?wx_fmt=png&from=appmsg)内存层次架构
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUbYvVlSotTSYib1sUgMBm7FoaPk10N6HANWx3r5sN3xPGDVG4p2RVvtw/640?wx_fmt=png&from=appmsg)基础的DRAM电路由一系列存储单元组成，这些单元经由每行的Wordline与每列的Bitline相互连接。通过激活特定的Wordline与Bitline，即可对二者交点处的存储单元执行读写操作。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUajKJjnBFkibO7RPkJdee4dWL714s5ApfEJm5TJSsjgwGdLRXb58j2rQ/640?wx_fmt=png&from=appmsg)当晶体管因Wordline激活而导通时，电荷能够在Bitline与电容器之间流通。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUfcBBzibm0T7RzcDBu3WuHSFk0iahdtb8asWIKf8d1smiaGbHveqW7eGtw/640?wx_fmt=png&from=appmsg)1T1C（即一个晶体管搭配一个电容）存储单元架构的首个专利由Dennard提出。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUza62BHOkXqLXg19YniaTxrExOhnLRu4tT7LMKocxjjbtgxMr3IoOXVg/640?wx_fmt=png&from=appmsg)感应放大器的首个专利则出自Stein之手。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUQjLLntaL2UUok4TZnMjia4GTUwJBt1HKiaxBfZL5B04ZI7KlMkYV41qA/640?wx_fmt=png&from=appmsg)在DRAM发展的“黄金时期”，单位存储成本在短短20年内骤降了三个数量级。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUndq8nPevaZ7n6yOPxz8DpAFVQJB87lwBhicGebKflpZVmwkYQ9DibSwg/640?wx_fmt=png&from=appmsg)尽管“今时不同往日”的说法屡见不鲜，但内存行业的周期性波动实则已延续50载。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUWy23A8pKnA9yTXnEg0ukmQlhBzPZOcgqr5zUsibrNrlHPOyA3XP9RVA/640?wx_fmt=png&from=appmsg)DRAM的密度扩展速率已放缓至每十年翻两番，而其价格变动则更多地受到周期性因素的左右。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUULZoztXJOU68FkILhKMb0yXMyAgsxEnicceY6DyggoErtCdcgH6iabt9Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUhPoFia0gZeTxxOHJdqA7uYz5n7XlVB5NpTBdCYf2ElNP9nQI4WH21rQ/640?wx_fmt=png&from=appmsg)Samsung DRAM技术路线图概览。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUznxFlsQTsccShXvBHV68DLfRb4GY06yraG7R2Sjo3yhBImPeEtpqDA/640?wx_fmt=png&from=appmsg)标准的6F²布局与采用垂直沟道晶体管的4F²布局之间的对比。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUm43xv7UXJDYtcE9Gys7nxxXuUDIiajxSpPYs7ZWJm5PlqCQ5YnE1GVQ/640?wx_fmt=png&from=appmsg)HBM在带宽与封装密度方面占据领先地位。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUS0PqaVm8zgWmo45mCBYVjuibWRrNmTNTkAYOOgNxug96CHlhHDo7gaA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUlkKTL5icqv6TNbDkbbsf82lFhwfdTgtpsiaAPXeiajIR79K63iafn9PpkA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUibQrYsE8NlAiagr1PUxanA8DKHFwVUXg2SwgXedBaNV0icBVibqlHn24Kw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUU4DHbbGiaLyAsbaWhO6cXmv2CjKxHDPXxzJuibToTD3mhFw2PiaJ0RPic1g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUU00Z5xzhona5xxPf7UFL8YWMqfDh58licMBxbtIh2FLFXFInZpib85DKw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUQ72b5nUBvjzxXwTBOibHzP8T3TFvG3jIIYcru1v2fxqBdeLMchkSSLw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUkWoaRcWYX4GT0jibAufIJy5eicIia73XA0nysAEibQIQtPRicGkesSGBjDA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUU9hNH83b0xnvvcvCJECxPUhz5qOQTiaJWjibuESrEpBSvIJ1BicDBkkLAA/640?wx_fmt=png&from=appmsg)磁隧道结存储器（Magnetic Tunnel Junction RAM）则利用磁性机制而非电学机制来存储信息。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUmsuNmUbDmHOeQZVwMmg4MMCCxFteJE63D3A3UgzF2LdtyxDSDxDZicw/640?wx_fmt=png&from=appmsg)“哑”DRAM：控制逻辑与存储单元相互独立，因此指令需通过一个缓慢且效率较低的接口进行传输。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUU26icADfCwJciaW6ic40vicVSTKmzv9gn1CBy0Y4nqgtso0kMPNJnljgUicw/640?wx_fmt=png&from=appmsg)(a) 紧凑的高电容结构限制了感应放大器的访问。(b) 一幅采用聚焦离子束（FIB）技术拆解DDR4 DRAM感应放大器区域的图像。(c) 一幅1β DRAM中Mat区域边缘结构的示意图。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUgLxZQKA1pYHqI6clHL0HnJFoO3czokHTuHrhmUZibD09MdEjTJ5eRNA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUU6btiaJpxgqmAUEQu75iaQ6XW6BKj63ZOQibKQjewMUcpFNTDrkpw1nqiaw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUKk7D0OqxOqf5XsibIgYC8icInIhQ1Nkj0RN2DEEbTf0JuH8pASu4LUrA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUW9uLqL94ZZf0nuLHHJLwpwMib9oqK4UJa8uwSibw2vTTOo74frj3P3oQ/640?wx_fmt=png&from=appmsg)
+- Macronix在IEDM 2022上展示了3TOC（3晶体管无电容）DRAM，这是一种类似1973年Intel增益单元（gain cell）的技术，并展示了向3D堆叠和GAA（环绕栅极）架构发展的路径。若保持相同的特征尺寸，其堆叠版的单元尺寸为21F²，仅需4层就能超越当前的存储密度。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUiauP9zME4bibnmic9l93u3vBNWgfAeVpicxibSB5s1IVoQUf80DWHk0wJ2Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUxJxLaZu5aXs1GzfMv2JDbpnP6X5IMKZC8MreSUYzWHtgNblnlyvfKQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUxSNR9Ys8O0OGlwO3QHAxlLlhf0VeQPcB6SWlypeIDQiaFxdO9toafWg/640?wx_fmt=png&from=appmsg)
+- 在2D NAND时代，由于需要最大程度地减小水平尺寸，这一领域在光刻间距缩放上长期处于领先地位。密度的提升主要通过存储单元的水平缩小来实现。而向3D NAND及层数扩展的转型，则将光刻缩放从技术路线图中解耦出来，因为密度的提升仅需增加垂直层数，而存储单元的尺寸保持不变。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUPr2ncX7JZUsj95cOHZqVibK7KFWxYEXM5CJtcgjHXV0fYwNLibm2zNNA/640?wx_fmt=png&from=appmsg)传统DRAM制造工艺流程概述。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUrFwNJvvjStEyMBsDnefn79aHepXUddMGJxmYjzb5YqbjtTGdtkJicjw/640?wx_fmt=png&from=appmsg)3D DRAM的结构涵盖垂直Bitline（VBL）、水平Wordline（WL）及水平电容阵列。在第二张图片中，垂直Bitline以圆柱体形态呈现，浅蓝色通道贯穿其中，而深蓝色的Wordline则分布在这些通道的顶部与底部。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUU9qJaiaHnx7mJMibXdt6Z429cvhea1Wb5Zj75AXL5RrBS8AsBNhW89sdw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUgVughUjNhibnLqf2UuT0KNrZDbmh1P6z01KD1ptnTJzVT3eWhDCVG9A/640?wx_fmt=png&from=appmsg)3D DRAM的制造过程需要运用能实现非直线视线的高纵横比刻蚀工艺。
+- 1.  [突破内存墙：软件定义内存技术详解及其应用（演讲/技术白皮书）](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247500811&idx=1&sn=40204a9eea7fe2513140c7563c2f18b4&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUWpa2Ap9SibWicXnia4QYYrSXb4r3efVHbOuPTOoLfrydbShe4v40Gr6Sg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 4.  新兴内存技术如FeRAM和MRAM，尽管有潜力，但因成本和技术限制，短期内难以挑战DRAM市场主导地位。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUAXnOXuKdjXWBibpqfz1WKGa9z1WcrtgThTRNX7tL105PRzf8tGnFoWA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUiapVaoXiamSt3b73ibIMibfw2OAytsiasneCYnadjoticql26BfGgD1j3jEQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUrR5l9rKxMsWrmrBmVicRecvqJ9oGauaEj2TbzzARAF7K4SWEdYNSmRg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUU3hgf4ibJw6icuVOneAFUIvdo7lkvEL0gEDxHLhNP6yZEQDeYia9uZuEkg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUBvkzNDE2icMlABDd8ZibpWksiawjOsIoiaFTiaFvTMeRMIuuUn6SMyU7bGQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUsd6UEEsCtKf7nKricg5jdMiaHrbUtx8ia6x1KZJf4f0qkjEm7j55yge7Q/640?wx_fmt=png&from=appmsg)内存层次架构
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUbYvVlSotTSYib1sUgMBm7FoaPk10N6HANWx3r5sN3xPGDVG4p2RVvtw/640?wx_fmt=png&from=appmsg)基础的DRAM电路由一系列存储单元组成，这些单元经由每行的Wordline与每列的Bitline相互连接。通过激活特定的Wordline与Bitline，即可对二者交点处的存储单元执行读写操作。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUajKJjnBFkibO7RPkJdee4dWL714s5ApfEJm5TJSsjgwGdLRXb58j2rQ/640?wx_fmt=png&from=appmsg)当晶体管因Wordline激活而导通时，电荷能够在Bitline与电容器之间流通。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUfcBBzibm0T7RzcDBu3WuHSFk0iahdtb8asWIKf8d1smiaGbHveqW7eGtw/640?wx_fmt=png&from=appmsg)1T1C（即一个晶体管搭配一个电容）存储单元架构的首个专利由Dennard提出。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUza62BHOkXqLXg19YniaTxrExOhnLRu4tT7LMKocxjjbtgxMr3IoOXVg/640?wx_fmt=png&from=appmsg)感应放大器的首个专利则出自Stein之手。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUQjLLntaL2UUok4TZnMjia4GTUwJBt1HKiaxBfZL5B04ZI7KlMkYV41qA/640?wx_fmt=png&from=appmsg)在DRAM发展的“黄金时期”，单位存储成本在短短20年内骤降了三个数量级。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUndq8nPevaZ7n6yOPxz8DpAFVQJB87lwBhicGebKflpZVmwkYQ9DibSwg/640?wx_fmt=png&from=appmsg)尽管“今时不同往日”的说法屡见不鲜，但内存行业的周期性波动实则已延续50载。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUWy23A8pKnA9yTXnEg0ukmQlhBzPZOcgqr5zUsibrNrlHPOyA3XP9RVA/640?wx_fmt=png&from=appmsg)DRAM的密度扩展速率已放缓至每十年翻两番，而其价格变动则更多地受到周期性因素的左右。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUULZoztXJOU68FkILhKMb0yXMyAgsxEnicceY6DyggoErtCdcgH6iabt9Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUhPoFia0gZeTxxOHJdqA7uYz5n7XlVB5NpTBdCYf2ElNP9nQI4WH21rQ/640?wx_fmt=png&from=appmsg)Samsung DRAM技术路线图概览。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUznxFlsQTsccShXvBHV68DLfRb4GY06yraG7R2Sjo3yhBImPeEtpqDA/640?wx_fmt=png&from=appmsg)标准的6F²布局与采用垂直沟道晶体管的4F²布局之间的对比。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUm43xv7UXJDYtcE9Gys7nxxXuUDIiajxSpPYs7ZWJm5PlqCQ5YnE1GVQ/640?wx_fmt=png&from=appmsg)HBM在带宽与封装密度方面占据领先地位。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUS0PqaVm8zgWmo45mCBYVjuibWRrNmTNTkAYOOgNxug96CHlhHDo7gaA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUlkKTL5icqv6TNbDkbbsf82lFhwfdTgtpsiaAPXeiajIR79K63iafn9PpkA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUibQrYsE8NlAiagr1PUxanA8DKHFwVUXg2SwgXedBaNV0icBVibqlHn24Kw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUU4DHbbGiaLyAsbaWhO6cXmv2CjKxHDPXxzJuibToTD3mhFw2PiaJ0RPic1g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUU00Z5xzhona5xxPf7UFL8YWMqfDh58licMBxbtIh2FLFXFInZpib85DKw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUQ72b5nUBvjzxXwTBOibHzP8T3TFvG3jIIYcru1v2fxqBdeLMchkSSLw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUkWoaRcWYX4GT0jibAufIJy5eicIia73XA0nysAEibQIQtPRicGkesSGBjDA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUU9hNH83b0xnvvcvCJECxPUhz5qOQTiaJWjibuESrEpBSvIJ1BicDBkkLAA/640?wx_fmt=png&from=appmsg)磁隧道结存储器（Magnetic Tunnel Junction RAM）则利用磁性机制而非电学机制来存储信息。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUmsuNmUbDmHOeQZVwMmg4MMCCxFteJE63D3A3UgzF2LdtyxDSDxDZicw/640?wx_fmt=png&from=appmsg)“哑”DRAM：控制逻辑与存储单元相互独立，因此指令需通过一个缓慢且效率较低的接口进行传输。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUU26icADfCwJciaW6ic40vicVSTKmzv9gn1CBy0Y4nqgtso0kMPNJnljgUicw/640?wx_fmt=png&from=appmsg)(a) 紧凑的高电容结构限制了感应放大器的访问。(b) 一幅采用聚焦离子束（FIB）技术拆解DDR4 DRAM感应放大器区域的图像。(c) 一幅1β DRAM中Mat区域边缘结构的示意图。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUgLxZQKA1pYHqI6clHL0HnJFoO3czokHTuHrhmUZibD09MdEjTJ5eRNA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUU6btiaJpxgqmAUEQu75iaQ6XW6BKj63ZOQibKQjewMUcpFNTDrkpw1nqiaw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUKk7D0OqxOqf5XsibIgYC8icInIhQ1Nkj0RN2DEEbTf0JuH8pASu4LUrA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUW9uLqL94ZZf0nuLHHJLwpwMib9oqK4UJa8uwSibw2vTTOo74frj3P3oQ/640?wx_fmt=png&from=appmsg)
+- Macronix在IEDM 2022上展示了3TOC（3晶体管无电容）DRAM，这是一种类似1973年Intel增益单元（gain cell）的技术，并展示了向3D堆叠和GAA（环绕栅极）架构发展的路径。若保持相同的特征尺寸，其堆叠版的单元尺寸为21F²，仅需4层就能超越当前的存储密度。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUiauP9zME4bibnmic9l93u3vBNWgfAeVpicxibSB5s1IVoQUf80DWHk0wJ2Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUxJxLaZu5aXs1GzfMv2JDbpnP6X5IMKZC8MreSUYzWHtgNblnlyvfKQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUxSNR9Ys8O0OGlwO3QHAxlLlhf0VeQPcB6SWlypeIDQiaFxdO9toafWg/640?wx_fmt=png&from=appmsg)
+- 在2D NAND时代，由于需要最大程度地减小水平尺寸，这一领域在光刻间距缩放上长期处于领先地位。密度的提升主要通过存储单元的水平缩小来实现。而向3D NAND及层数扩展的转型，则将光刻缩放从技术路线图中解耦出来，因为密度的提升仅需增加垂直层数，而存储单元的尺寸保持不变。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUPr2ncX7JZUsj95cOHZqVibK7KFWxYEXM5CJtcgjHXV0fYwNLibm2zNNA/640?wx_fmt=png&from=appmsg)传统DRAM制造工艺流程概述。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUrFwNJvvjStEyMBsDnefn79aHepXUddMGJxmYjzb5YqbjtTGdtkJicjw/640?wx_fmt=png&from=appmsg)3D DRAM的结构涵盖垂直Bitline（VBL）、水平Wordline（WL）及水平电容阵列。在第二张图片中，垂直Bitline以圆柱体形态呈现，浅蓝色通道贯穿其中，而深蓝色的Wordline则分布在这些通道的顶部与底部。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUU9qJaiaHnx7mJMibXdt6Z429cvhea1Wb5Zj75AXL5RrBS8AsBNhW89sdw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9gZzMQoDibwDbw2pYDcCiaUUgVughUjNhibnLqf2UuT0KNrZDbmh1P6z01KD1ptnTJzVT3eWhDCVG9A/640?wx_fmt=png&from=appmsg)3D DRAM的制造过程需要运用能实现非直线视线的高纵横比刻蚀工艺。
+- 1.  [突破内存墙：软件定义内存技术详解及其应用（演讲/技术白皮书）](https://mp.weixin.qq.com/s?__biz=Mzg3MDY0OTQ0NA==&mid=2247500811&idx=1&sn=40204a9eea7fe2513140c7563c2f18b4&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

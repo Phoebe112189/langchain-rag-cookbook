@@ -1,0 +1,113 @@
+# 删除报告：AI产品榜_2024年3月榜单_kimi月活暴涨321___破千万.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/小熊跑的快240101转载/AI产品榜_2024年3月榜单_kimi月活暴涨321___破千万.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/小熊跑的快240101转载/_clean_reports/report__AI__2024_3__kimi_321__38d713cb.md
+
+## 统计
+- 原始行数: 192
+- 正则后行数: 96
+- 最终行数: 96
+- 正则删除行数(估算): 47
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 47
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/nenjCgGvomKgibkQFFA163aKDLpksCt8tqUvfkTcWRBicn3wgj1nGwMt6SHufNFNXWicJRh7QF1Am9m6SbtDk48BA/0?wx_fmt=jpeg)
+- [小熊跑的快](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 以下文章来源于AI产品榜 ，作者李榜主
+- [
+- ![](http://wx.qlogo.cn/mmhead/A7sq8BD8oex3G5sPicrEN2oqib4pSkwsRoHXRHWmhWrTjhu2EnDhSsNRN5PtnoxvxTUbl0HLOZkpM/0)
+- **AI产品榜** .
+- AI产品榜 aicpb.com：全球影响力AI产品榜单，互联网女皇 Mary Meeker 都在引用！按月发布；AI产品榜大会：你必参的 AI 行业盛会；发起人：李榜主 wx：QBB2387
+- ](#)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomISpPVModNokWMicdNj4tx7N4tsItDgpxg2eE6YxHer3tr6pwL9ZEoaftypILHKIySIiaDMrHH4LbBw/640?wx_fmt=png&from=appmsg)
+- 本期 AI产品榜由公众号：AI产品榜、小熊跑的快、共识粉碎机、张无常、SV Technology Review、MindCode、莫尔索随笔、Tribune 看台 联合发布。  
+- 总共33个重要榜单，本文里包含 9 个最重要的榜单，更多榜单文末点击 “阅读原文 ” 免费访问 或 直接访问 AI 产品榜官网 aicpb.com。
+- [![](https://mmbiz.qpic.cn/mmbiz_jpg/nenjCgGvomKgibkQFFA163aKDLpksCt8ttkx4icW4nQ2Fm9q0StmwKf2oticodrF2ibHKcPNgXvNt3F3Tib5whxJC1g/640?wx_fmt=jpeg&from=appmsg)](https://mp.weixin.qq.com/s?__biz=MzA5OTM1NjU3OA==&mid=2454316939&idx=1&sn=14d16698934e6b075577a8121e28b3e3&chksm=873edd46b0495450ae66bcae788a161ca631814628a7aa089bc41051a59b24b02d621c9a7dd8&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tCgiaDL4qt9gG0ZzpIxqu3MzYyXPuusL8ONaTFdJI8pb6f6SlEw4f8qQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8t8c6Ulj8NJaYduzJ0kaRHS8xz8Q1tCT0uajt2Eg65P79P5gFxFhiadjQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tKGkcFcRherP9zmfH3XTmVOXegH0DA7kV00uy6ia46VJniaAibCXn6srPw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tNnDe70cicLdE8n4svxHjXbYjOWjEDMYXvSRAerG6zKJ2wibEjWFPjTsQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tUPDLbZvUm2icgOLfFXEsicANNxgqWYIrwmPBu7IPvwO4HO2Mo1ibzuceg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tjM4Z3fXQoSH3eJACCMQA99m4yo4agsShnI2mVZABbWxlH6mlF4icq1Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tMyyqjhY4kDDkSoB49Bc5XlMiaROQuzFyQyWvLfhFXgMFfJFE58bWarg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tsz4oXAeHXlluf8ST73AIydO3zqboMsAYYhl2kHpibhjN6fKd5xIY37w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tLRfkVHbafPoIQ8ppic5cInSIia2exlIYx5HUgInUnRWgorggCy9Yk0Gw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tfVAHA1Fly7P8eXYicsDJEuewjhHWXSq8WTkKiacyGtmv27jcuSUeSM2w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFqLjk4BZ7cThPFOTAaHOdus8ukchTicTfGc4SnkA8E8fUMR73Kib2Vzvw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- **鸣谢** 
+- [AI产品榜｜2024 年 2 月 33 个榜单，ChatGPT已经没在增长了](https://mp.weixin.qq.com/s?__biz=MzA5OTM1NjU3OA==&mid=2454316915&idx=1&sn=b40a8a33f81889f39f68c6c303c639f2&chksm=873eddbeb04954a8753fbc05dd34c7a60c352b607c18cfced495c997b80ffe249ea7a3b33648&scene=21#wechat_redirect)  
+- [GPT-4V深度前瞻，以及行业应用](https://mp.weixin.qq.com/s?__biz=MzU5NjY2MTcyNg==&mid=2247486027&idx=1&sn=c2fdbb0d2497dc92ca3438e8b186082a&scene=21#wechat_redirect)  
+- [Coreweave 何方神圣？](https://mp.weixin.qq.com/s?__biz=MzU5NjY2MTcyNg==&mid=2247485952&idx=1&sn=fe0548d75b55be726de96b401aa1cafc&scene=21#wechat_redirect)  
+- [大模型未来三年的十个假设](https://mp.weixin.qq.com/s?__biz=MzI2MTM2MTgxNQ==&mid=2247486395&idx=1&sn=8856ac8d66efeab83683c528e3151cb2&scene=21#wechat_redirect)  
+- [如何成为初代 AGI 产品经理？](https://mp.weixin.qq.com/s?__biz=MzIwODA3MDUwOQ==&mid=2652773466&idx=1&sn=18fda10c7a5cde758f9f57e3d877bedf&scene=21#wechat_redirect)  
+- SV Technology Review **·** 精彩原创推荐
+- [AI+教育：全国首个“AI张雪峰”诞生，北大创业团队用 AI 重塑教育咨询行业](https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247504448&idx=1&sn=54de9e0249e83249941bd9e690706d19&scene=21#wechat_redirect)  
+- [加速器、孵化器与初创工作室：谁能为你的创业梦想插上翅膀？](https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247504534&idx=1&sn=36d1d4add832ea9f5695844c53a894f2&scene=21#wechat_redirect)  
+- * * *
+-  MindCode **·** 精彩原创推荐
+- [王小川的问题，朱啸虎的局限，杨植麟的挑战](https://mp.weixin.qq.com/s?__biz=MzAxNTYwMzcyNw==&mid=2247484716&idx=1&sn=3ad00f317f80f06d6fd68fe13403179d&scene=21#wechat_redirect)  
+- [什么是AI的“智能涌现”，以及为什么理解它对创业者、从业者、普通人都价值巨大](https://mp.weixin.qq.com/s?__biz=MzAxNTYwMzcyNw==&mid=2247484241&idx=1&sn=dfdc6e692f7669211b26fcd00dc5ce34&scene=21#wechat_redirect)  
+- * * *
+- 莫尔索随笔 **·** 精彩原创推荐
+- [2024 年，基于大模型的 Agent 如何在企业落地？](https://mp.weixin.qq.com/s?__biz=Mzg2OTk1NDQ4Ng==&mid=2247484584&idx=1&sn=7bf4cc2fa7698b4add1d7913564c6a89&scene=21#wechat_redirect)  
+- [开发者必看的国内大模型 API 能力比较（附大量图表）](https://mp.weixin.qq.com/s?__biz=Mzg2OTk1NDQ4Ng==&mid=2247484840&idx=1&sn=b2345bbecaa749441548c3c98f7a0674&scene=21#wechat_redirect)  
+- * * *
+- Tribune 看台 **·** 精彩原创推荐
+- [<看台>专访通润装备（002150）魏娜：有波澜的人生，才是成长的过程](https://mp.weixin.qq.com/s?__biz=Mzg3NDgzOTQ0Nw==&mid=2247485669&idx=1&sn=b9dded3fac54f63709310ccd89bd2f22&scene=21#wechat_redirect)  
+- [<看台>专访梦网科技（002123）朱雯雯：用自己的脚步和眼睛去感受这个世界](https://mp.weixin.qq.com/s?__biz=Mzg3NDgzOTQ0Nw==&mid=2247485474&idx=1&sn=827819e59945f527b053082e5cb91b7a&scene=21#wechat_redirect)  
+- 更多榜单文末点击 “阅读原文 ” 免费访问 或 直接访问 AI 产品榜官网 aicpb.com。
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/nenjCgGvomKgibkQFFA163aKDLpksCt8tqUvfkTcWRBicn3wgj1nGwMt6SHufNFNXWicJRh7QF1Am9m6SbtDk48BA/0?wx_fmt=jpeg)
+- [小熊跑的快](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 以下文章来源于AI产品榜 ，作者李榜主
+- [
+- ![](http://wx.qlogo.cn/mmhead/A7sq8BD8oex3G5sPicrEN2oqib4pSkwsRoHXRHWmhWrTjhu2EnDhSsNRN5PtnoxvxTUbl0HLOZkpM/0)
+- **AI产品榜** .
+- AI产品榜 aicpb.com：全球影响力AI产品榜单，互联网女皇 Mary Meeker 都在引用！按月发布；AI产品榜大会：你必参的 AI 行业盛会；发起人：李榜主 wx：QBB2387
+- ](#)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomISpPVModNokWMicdNj4tx7N4tsItDgpxg2eE6YxHer3tr6pwL9ZEoaftypILHKIySIiaDMrHH4LbBw/640?wx_fmt=png&from=appmsg)
+- 本期 AI产品榜由公众号：AI产品榜、小熊跑的快、共识粉碎机、张无常、SV Technology Review、MindCode、莫尔索随笔、Tribune 看台 联合发布。  
+- 总共33个重要榜单，本文里包含 9 个最重要的榜单，更多榜单文末点击 “阅读原文 ” 免费访问 或 直接访问 AI 产品榜官网 aicpb.com。
+- [![](https://mmbiz.qpic.cn/mmbiz_jpg/nenjCgGvomKgibkQFFA163aKDLpksCt8ttkx4icW4nQ2Fm9q0StmwKf2oticodrF2ibHKcPNgXvNt3F3Tib5whxJC1g/640?wx_fmt=jpeg&from=appmsg)](https://mp.weixin.qq.com/s?__biz=MzA5OTM1NjU3OA==&mid=2454316939&idx=1&sn=14d16698934e6b075577a8121e28b3e3&chksm=873edd46b0495450ae66bcae788a161ca631814628a7aa089bc41051a59b24b02d621c9a7dd8&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tCgiaDL4qt9gG0ZzpIxqu3MzYyXPuusL8ONaTFdJI8pb6f6SlEw4f8qQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8t8c6Ulj8NJaYduzJ0kaRHS8xz8Q1tCT0uajt2Eg65P79P5gFxFhiadjQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tKGkcFcRherP9zmfH3XTmVOXegH0DA7kV00uy6ia46VJniaAibCXn6srPw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tNnDe70cicLdE8n4svxHjXbYjOWjEDMYXvSRAerG6zKJ2wibEjWFPjTsQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tUPDLbZvUm2icgOLfFXEsicANNxgqWYIrwmPBu7IPvwO4HO2Mo1ibzuceg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tjM4Z3fXQoSH3eJACCMQA99m4yo4agsShnI2mVZABbWxlH6mlF4icq1Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tMyyqjhY4kDDkSoB49Bc5XlMiaROQuzFyQyWvLfhFXgMFfJFE58bWarg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tsz4oXAeHXlluf8ST73AIydO3zqboMsAYYhl2kHpibhjN6fKd5xIY37w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tLRfkVHbafPoIQ8ppic5cInSIia2exlIYx5HUgInUnRWgorggCy9Yk0Gw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomKgibkQFFA163aKDLpksCt8tfVAHA1Fly7P8eXYicsDJEuewjhHWXSq8WTkKiacyGtmv27jcuSUeSM2w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/nenjCgGvomI6vmmLBogeOIxxOA83I2BFqLjk4BZ7cThPFOTAaHOdus8ukchTicTfGc4SnkA8E8fUMR73Kib2Vzvw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- **鸣谢** 
+- [AI产品榜｜2024 年 2 月 33 个榜单，ChatGPT已经没在增长了](https://mp.weixin.qq.com/s?__biz=MzA5OTM1NjU3OA==&mid=2454316915&idx=1&sn=b40a8a33f81889f39f68c6c303c639f2&chksm=873eddbeb04954a8753fbc05dd34c7a60c352b607c18cfced495c997b80ffe249ea7a3b33648&scene=21#wechat_redirect)  
+- [GPT-4V深度前瞻，以及行业应用](https://mp.weixin.qq.com/s?__biz=MzU5NjY2MTcyNg==&mid=2247486027&idx=1&sn=c2fdbb0d2497dc92ca3438e8b186082a&scene=21#wechat_redirect)  
+- [Coreweave 何方神圣？](https://mp.weixin.qq.com/s?__biz=MzU5NjY2MTcyNg==&mid=2247485952&idx=1&sn=fe0548d75b55be726de96b401aa1cafc&scene=21#wechat_redirect)  
+- [大模型未来三年的十个假设](https://mp.weixin.qq.com/s?__biz=MzI2MTM2MTgxNQ==&mid=2247486395&idx=1&sn=8856ac8d66efeab83683c528e3151cb2&scene=21#wechat_redirect)  
+- [如何成为初代 AGI 产品经理？](https://mp.weixin.qq.com/s?__biz=MzIwODA3MDUwOQ==&mid=2652773466&idx=1&sn=18fda10c7a5cde758f9f57e3d877bedf&scene=21#wechat_redirect)  
+- SV Technology Review **·** 精彩原创推荐
+- [AI+教育：全国首个“AI张雪峰”诞生，北大创业团队用 AI 重塑教育咨询行业](https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247504448&idx=1&sn=54de9e0249e83249941bd9e690706d19&scene=21#wechat_redirect)  
+- [加速器、孵化器与初创工作室：谁能为你的创业梦想插上翅膀？](https://mp.weixin.qq.com/s?__biz=MzA3MDU4ODkyNg==&mid=2247504534&idx=1&sn=36d1d4add832ea9f5695844c53a894f2&scene=21#wechat_redirect)  
+- * * *
+-  MindCode **·** 精彩原创推荐
+- [王小川的问题，朱啸虎的局限，杨植麟的挑战](https://mp.weixin.qq.com/s?__biz=MzAxNTYwMzcyNw==&mid=2247484716&idx=1&sn=3ad00f317f80f06d6fd68fe13403179d&scene=21#wechat_redirect)  
+- [什么是AI的“智能涌现”，以及为什么理解它对创业者、从业者、普通人都价值巨大](https://mp.weixin.qq.com/s?__biz=MzAxNTYwMzcyNw==&mid=2247484241&idx=1&sn=dfdc6e692f7669211b26fcd00dc5ce34&scene=21#wechat_redirect)  
+- * * *
+- 莫尔索随笔 **·** 精彩原创推荐
+- [2024 年，基于大模型的 Agent 如何在企业落地？](https://mp.weixin.qq.com/s?__biz=Mzg2OTk1NDQ4Ng==&mid=2247484584&idx=1&sn=7bf4cc2fa7698b4add1d7913564c6a89&scene=21#wechat_redirect)  
+- [开发者必看的国内大模型 API 能力比较（附大量图表）](https://mp.weixin.qq.com/s?__biz=Mzg2OTk1NDQ4Ng==&mid=2247484840&idx=1&sn=b2345bbecaa749441548c3c98f7a0674&scene=21#wechat_redirect)  
+- * * *
+- Tribune 看台 **·** 精彩原创推荐
+- [<看台>专访通润装备（002150）魏娜：有波澜的人生，才是成长的过程](https://mp.weixin.qq.com/s?__biz=Mzg3NDgzOTQ0Nw==&mid=2247485669&idx=1&sn=b9dded3fac54f63709310ccd89bd2f22&scene=21#wechat_redirect)  
+- [<看台>专访梦网科技（002123）朱雯雯：用自己的脚步和眼睛去感受这个世界](https://mp.weixin.qq.com/s?__biz=Mzg3NDgzOTQ0Nw==&mid=2247485474&idx=1&sn=827819e59945f527b053082e5cb91b7a&scene=21#wechat_redirect)  
+- 更多榜单文末点击 “阅读原文 ” 免费访问 或 直接访问 AI 产品榜官网 aicpb.com。
+- [阅读原文](javascript:;)

@@ -1,0 +1,203 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "Samsung",
+            "type": "Company"
+        },
+        {
+            "name": "SK hynix",
+            "type": "Company"
+        },
+        {
+            "name": "Micron",
+            "type": "Company"
+        },
+        {
+            "name": "Winbond",
+            "type": "Company"
+        },
+        {
+            "name": "WDC",
+            "type": "Company"
+        },
+        {
+            "name": "ASML",
+            "type": "Company"
+        },
+        {
+            "name": "DISCO",
+            "type": "Company"
+        },
+        {
+            "name": "DRAM",
+            "type": "Metric"
+        },
+        {
+            "name": "NAND",
+            "type": "Metric"
+        },
+        {
+            "name": "HBM",
+            "type": "Product"
+        },
+        {
+            "name": "AI Inference",
+            "type": "Macro"
+        },
+        {
+            "name": "Global Memory Supply",
+            "type": "Metric"
+        },
+        {
+            "name": "Agentic AI",
+            "type": "Macro"
+        }
+    ],
+    "relations": [
+        {
+            "source": "AI Inference",
+            "target": "DRAM",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026-E",
+                "value": "35%",
+                "numeric_value": 0.35,
+                "unit": "percentage",
+                "logic": "Our analysis suggests that text-only AI inference alone could account for 35% of 2026 global memory supply for DRAM (Morgan Stanley).",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Inference",
+            "target": "NAND",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026-E",
+                "value": "92%",
+                "numeric_value": 0.92,
+                "unit": "percentage",
+                "logic": "Our analysis suggests that text-only AI inference alone could account for 92% of 2026 global memory supply for NAND (Morgan Stanley).",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "DRAM",
+            "type": "PRICE_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "70%+ QoQ",
+                "numeric_value": 0.7,
+                "unit": "percentage",
+                "logic": "Morgan Stanley channel checks indicate potential upside to already aggressive 70%+ QoQ hikes for DRAM.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "NAND",
+            "type": "PRICE_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "70%+ QoQ",
+                "numeric_value": 0.7,
+                "unit": "percentage",
+                "logic": "Morgan Stanley channel checks indicate potential upside to already aggressive 70%+ QoQ hikes for NAND.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Samsung",
+            "type": "INVESTMENT_PREFERENCE",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Morgan Stanley prefers higher pricing power in DRAM for companies like Samsung.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "SK hynix",
+            "type": "INVESTMENT_PREFERENCE",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Morgan Stanley prefers higher pricing power in DRAM for companies like SK hynix.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Micron",
+            "type": "INVESTMENT_PREFERENCE",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Morgan Stanley prefers higher pricing power in DRAM for companies like MU (Micron).",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "WDC",
+            "type": "INVESTMENT_PREFERENCE",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Morgan Stanley prefers HDD exposed companies like WDC as part of the memory cycle winners.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "ASML",
+            "type": "INVESTMENT_PREFERENCE",
+            "properties": {
+                "year": "2026",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Morgan Stanley prefers semicap equipment benefits via ASML (EUV).",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Agentic AI",
+            "target": "Global Memory Supply",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Robust requirements",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Agentic AI workflows require far more robust memory requirements to support context and continuous learning (Morgan Stanley).",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        }
+    ]
+}

@@ -1,0 +1,25 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "legacy-session-transcript:transcript_019c9422_structured",
+  "thread_id": null,
+  "task_id": "legacy_migration",
+  "run_id": null,
+  "source_app": "codex",
+  "ts": "2026-03-29T10:22:52.592275+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "legacy",
+    "transcript",
+    "codex",
+    "turn_244"
+  ],
+  "excerpt": "user: 统一 doc_id 生成口径，先生成plan\nassistant: 使用 `report-metadata-agent` 这条链路来统一 `doc_id` 口径，先给你可执行的落地 plan（不改代码阶段）。\n\n**目标定义**\n- 统一一个跨链路 `doc_id_v2` 规范，覆盖：\n  1. metadata 抽取产物\n  2. embedding 入库 `cmetadata`\n  3. 文档级 `doc_metadata`\n  4. 检索 view / 回填脚本\n- 保证：确定性、可重跑、可追溯、可迁移（兼容历史 `doc_id`）。\n\n**统一规则（拟定）**\n1. 规范输入：`source_path_canonical`\n- 统一大小写策略（建议保留原始大小写，仅标准化路径分隔符）\n- 去掉机器前缀（如 `/Users/.../langchain-rag-cookbook/`）\n- 统一成项目内相对路径（如 `documents/研报/.../xxx.md`）\n2. 生成算法：\n- `doc_id_v2 = sha256(source_path_canonical).hexdigest()[:16]`\n- 固定截断长度 16（或 20，需一次定标后冻结）\n3. 冲突策略：\n- 如果发生极小概率冲突，升级到 20 位并记录冲突表（不 silent overwrite）\n4. 兼容字段：\n- 保留旧 `doc_id_legacy`\n- 新增 `doc_id_version = v2_path_sha256_16`\n\n**实施阶段**\n1. Phase A: 规范冻结\n- 出一份 `doc_id_spec.md`（输入规范、哈希算法、测试向量、版本号）\n- 在 metadata/ingestion 两侧都引用同一规范函数（后续代码阶段）\n2. Phase B: 盘点与映射\n- 生成 `doc_id_mapping` 表（legacy ↔",
+  "summary": "user: 统一 doc_id 生成口径，先生成plan\nassistant: 使用 `report-metadata-agent` 这条链路来统一 `doc_id` 口径，先给你可执行的落地 plan（不改代码阶段）。\n\n**目标定义**\n- 统一一个跨链路 `doc_id_v2` 规范，覆盖：\n  1. metadata 抽取产物\n  2. embedding 入库 `cmetadata`\n  3. 文档级 `doc_metadata`\n  4. 检索 view / 回填脚本\n- 保证：确定性、可重跑、可追溯、可迁移（兼容历史 `doc_id`）。\n\n**统一规则（拟定）**\n1. 规范输入：`source_path_canonical`\n- 统一大小写策略（建议保留原始大小写，仅标准化路径分隔符）\n- 去掉机器前缀（如 `/Users/.../langchain-rag-cookbook/`）\n- 统一成项目内相对路径（如 `documents/研报/.../xxx.md`）\n2. 生成算法：\n- `doc_id_v2 = sha256(source_path_canonical).hexdigest()[:16]`\n- 固定截断长度 16（或 20，需一次定标后冻结）\n3. 冲突策略：\n- 如果发生极小概率冲突，升级到 20 位并记录冲突表（不 silent overwrite）\n4. 兼容字段：\n- 保留旧 `doc_id_legacy`\n- 新增 `doc_id_version = v2_path_sha256_16`\n\n**实施阶段**\n1. Phase A: 规范冻结\n- 出一份 `doc_id_spec.md`（输入规范、哈希算法、测试向量、版本号）\n- 在 metadata/ingestion 两侧都引用同一规范函数（后续代码阶段）\n2. Phase B: 盘点与映射\n- 生成 `doc_id_mapping` 表（legacy ↔",
+  "payload": {
+    "user_text_excerpt": "统一 doc_id 生成口径，先生成plan",
+    "assistant_text_excerpt": "使用 `report-metadata-agent` 这条链路来统一 `doc_id` 口径，先给你可执行的落地 plan（不改代码阶段）。\n\n**目标定义**\n- 统一一个跨链路 `doc_id_v2` 规范，覆盖：\n  1. metadata 抽取产物\n  2. embedding 入库 `cmetadata`\n  3. 文档级 `doc_metadata`\n  4. 检索 view / 回填脚本\n- 保证：确定性、可重跑、可追溯、可迁移（兼容历史 `doc_id`）。\n\n**统一规则（拟定）**\n1. 规范输入：`source_path_canonical`\n- 统一大小写策略（建议保留原始大小写，仅标准化路径分隔符）\n- 去掉机器前缀（如 `/Users/.../langchain-rag-cookbook/`）\n- 统一成项目内相对路径（如 `documents/研报/.../xxx.md`）\n2. 生成算法：\n- `doc_id_v2 = sha256(source_path_canonical).hexdigest()[:16]`\n- 固定截断长度 16（或 20，需一次定标后冻结）\n3. 冲突策略：\n- 如果发生极小概率冲突，升级到 20 位并记录冲突表（不 silent overwrite）\n4. 兼容字段：\n- 保留旧 `doc_id_legacy`\n- 新增 `doc_id_version = v2_path_sha256_16`\n\n**实施阶段**\n1. Phase A: 规范冻结\n- 出一份 `doc_id_spec.md`（输入规范、哈希算法、测试向量、版本号）\n- 在 metadata/ingestion 两侧都引用同一规范函数（后续代码阶段）\n2. Phase B: 盘点与映射\n- 生成 `doc_id_mapping` 表（legacy ↔ v2）\n- 字段建议：\n  - `source_path_canonical`\n  - `doc_id_legacy`\n  - `doc_id_v2`\n  - `source_system`（metadata/embedding）\n  - `first_seen_at`\n3. Phase C: 双写过渡\n- 一段时间内同时写 `doc_id`（legacy）和 `doc_id_v2`\n- 所有 join/view 优先 `doc_id_v2`，回退 legacy\n4. Phase D: 回填迁移\n- 分批将 `public.langchain_pg_embedding.cmetadata.doc_id_v2` 回填\n- `doc_metadata` 主键迁移到 `doc_id_v2`（或新增唯一键）\n5. Phase E: 切换与收口\n- 检索查询改为只用 `doc_id_v2`\n- legacy 字段保留观察期，后续可降级为审计用途\n\n**数据模型变更计划**\n1. 新表\n- `public.doc_id_mapping`\n2. 现有表扩展\n- `public.langchain_pg_embedding.cmetadata` 新增键：`doc_id_v2`, `doc_id_version`, `source_path_canonical`\n- `public.doc_metadata` 新增：`doc_id_v2`（唯一）\n3. 视图更新\n- `public.langchain_pg_embedding_enriched_v2`：\n  - `join on doc_id_v2`\n  - fallback legacy（过渡期）\n\n**验收指标**\n1. 一致性\n- 同一 `source_path_canonical` 在 metadata/embedding 两侧 `doc_id_v2` 完全一致（100%）\n2. 覆盖率\n- `doc_id_v2` 覆盖率 > 98%\n3. Join 命中率\n- `embedding_enriched_v2` 的 metadata join 命中率 > 95%\n4. 稳定性\n- 重跑同批输入，`doc_id_v2` 不变（100%）\n5. 回归\n- 检索延迟 P95 不劣于当前 +10%\n\n**风险与对策**\n1. 历史 `source_path` 不规范\n- 对策：先做 canonicalizer + 样本审计（100 条 dry-run）\n2. 多来源同名文件\n- 对策：canonical 路径必须包含目录层级，不只 basename\n3. 老数据缺 `source_path`\n- 对策：保留 legacy fallback，逐步补齐\n\n**执行顺序建议**\n1. 先冻结规范文档与测试向量\n2. 再建映射表做 "
+  },
+  "need_raw": false,
+  "importance": 40
+}

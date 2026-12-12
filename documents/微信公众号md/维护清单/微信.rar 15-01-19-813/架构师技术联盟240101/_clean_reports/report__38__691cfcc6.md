@@ -1,0 +1,261 @@
+# 删除报告：全网最全网络基础思维导图（38张）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/全网最全网络基础思维导图（38张）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__38__691cfcc6.md
+
+## 统计
+- 原始行数: 444
+- 正则后行数: 160
+- 最终行数: 160
+- 正则删除行数(估算): 121
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 121
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDmDEL92MiaibpiaEBOFmGI5rmicwUiaQiceiatE6fQvPI6wTBMibTI2UBQJ19NESSgG1OE2sCibyyNibhQELww/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3Snek8lqTvV3RGQt8GeAPibnAykbFQKlvNRBtf9F04gDOqum9WTUiaJThudUkiblxWCJZdMiaOjQg4OQ2w/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 来源：网络工程师俱乐部
+- **文章来源：[全网最全网络基础思维导图（38张）](https://mp.weixin.qq.com/s?__biz=MzU1NzQ0NjQ3NA==&mid=2247510876&idx=1&sn=ca69999905ad6a223aa54b228bb1dcdd&chksm=fc374f79cb40c66ff6c6c117244ab985d3de7cc6053ab365e8c95730283d3b92a4037029ce51&token=2068188549&lang=zh_CN&scene=21#wechat_redirect)**  
+- **相关阅读：**
+- *   [超算网络中的主流拓扑架构](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747858&idx=1&sn=4774d26004c24b7592da576dcf0b3bcc&chksm=83e8f5b3b49f7ca583135475e79ca0361b6471adf776ab63f6cdefc65af92366c362ec46c87f&scene=21#wechat_redirect)  
+- *   [InfiniBand高性能网络设计概述](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746639&idx=1&sn=d12e2887add2d520f89bbc44221fe231&chksm=83e8e96eb49f60784eaa307da8d45c3a71940d9051ab152ba165beffcb5004080d5610dcde79&scene=21#wechat_redirect)  
+- *   [RoCE v2和InfiniBand网络对比分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746620&idx=1&sn=8612b04924d9ca388d8357627656de37&chksm=83e8e89db49f618b399622ad95f6cca312e2bda24562ef6fd6f9e182bb2b908edeea325e4721&scene=21#wechat_redirect)  
+- *   [一文了解InfiniBand和RoCE网络技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746445&idx=1&sn=f323ccd4c68aef2243f930207ad87411&chksm=83e8e82cb49f613a7bcd235ac3f155d6d40853fe0df8a2e1fe37f014cc4a95fb755679557cb1&scene=21#wechat_redirect)  
+- *   [2023算力框架：服务器/AI计算、存储、网络](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744813&idx=1&sn=9321bbab00cbab272977f12efba7f071&chksm=83e8e18cb49f689a11915bb9d7083e94c776b421f24426d28744f3f9b364eba96dd57198f1bd&scene=21#wechat_redirect)  
+- *   [RoCE、IB和TCP等网络知识及差异对比](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745233&idx=1&sn=1e697dc99fea5f9f77dd180582b870bb&chksm=83e8eff0b49f66e620f2a3c04b7ea98cc2d617ad8e5cc9a0afb3a9ce739e873a22cbf2ac8489&scene=21#wechat_redirect)  
+- *   [算力研究：计算、存储、网络（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743537&idx=1&sn=c59f13b294ad7bc87833fb488dad50ac&chksm=83e8e490b49f6d8687136223116b3360a2218a6bb31028b0f17e513135846dddfc0c2bf61561&scene=21#wechat_redirect)  
+- *   [DPU：存储、网络等可编程关键应用](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742952&idx=1&sn=529d2ab9b61145d80b9d5582f9f58b9f&chksm=83e8e6c9b49f6fdfb681f957c63fb650c40dd0d2e805e1a478c6c57c809413bb8dbfb00e3a31&scene=21#wechat_redirect)  
+- *   [以网络IO为中心，无服务器数据中心（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742913&idx=1&sn=040216bc300d8a88a459ab6fa95b2034&chksm=83e8e6e0b49f6ff6c7284cdc204e19cdbcefd3a2904d44cdc0f53a590958791d2fdf0a5daccf&scene=21#wechat_redirect)  
+- *   [2023中国网络安全市场全景图](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742435&idx=1&sn=8375cb1994de4e5ff8d9b8a28fee375e&chksm=83e8d8c2b49f51d49c83f1a307c0046243147be90e2b40a6486b440b487f82fa84b12ded2d00&scene=21#wechat_redirect)  
+- *   [智算中心网络架构设计实践（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741821&idx=1&sn=bdbbd4c2ac35bf59144f4d04599c4e06&chksm=83e8da5cb49f534ab5d44a5a7926859ef80098bbfa0c9979db38c388fda3e7c292af131adf45&scene=21#wechat_redirect)  
+-  ****01****  ****TCP/IP网络协议栈****   
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3Snek8lqTvV3RGQt8GeAPibnAter7HCQWqjG0KOCeuraLp0ibeHHMdatlzqHEwRIfmDc0P8WIP9beJAg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/oRL2fUHmGZDmDEL92MiaibpiaEBOFmGI5rmvuQibcWxfSpogaea3sArQBReWBcwYs21I0FYrZxoiajmKMqJ2ks7gHUA/640?wx_fmt=gif)
+-  ****02****  ****TCP/IP协议层次划分**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3Snek8lqTvV3RGQt8GeAPibnAbfTUlBTo4ZnJ7PW9KNLAetibiawlI2yRomvteRZhZibAn7YJGAFP13iaZg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+-  ****03****  ****传输介质简介**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2TVQfk0iammzX1Bwt7QCO2bQTyNDabLvxoTVibTias5d09ru5ic7spPB6icw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****04****  ****以太网帧结构**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2OIkxymadQ5EofzBfFiandjUh0cK0MTeiattlWvbqyrKMuSNdGbicibJfOQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****05****  ****IP编址**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2qE1VcuqCuicnib7iaFO1vq7xibOYcQEQvTG3lgWSwXqyAOIhicZorbJYtzg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****06****  ****ICMP协议**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2TGCySo3a0HnqPnC1jzXfhgaUHsyzNLqfoiciaZbLlXb4TDNbRJIiaQwibA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****07****  ****ARP协议**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2d0uibodW72MiaSjtT3G0RgHaQJd1avamKeZVmAtAJhiaUCk2TaBXWiaRzw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****08****  ****传输层协议**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2d3NklcEb9KeRBkiagicuqL2URGfExibGYs91GRpTDk3TezImxRpOVM9YQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****09****  ****路由基础**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2Sxoscy0nn5dXWuysGNsOHbqedxKyGqGBAicUhicNVmue5EtmTeqFgLrg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****10****  ****静态路由基础**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF24czMjfxaSoPkYG2farGUicwQRJet9vSXwib7gNvdKo7icGfJibXhpWF6OQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****11****  ****距离矢量路由协议——RIP**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF20Dm76OoSdayhLiaDSuyPPvqZXIvc7bh0HWVSKiahTsYYkEDFf9hOFMbw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****12****  ****链路状态协议——OSPF**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2Hib8xStCDl3nvV2KWrdkCesU2iapEQfbG9MvKjwKR6ickvBjXm80lJdoA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****13****  ****HDLC&PPP原理与应用**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2icAhic2omsIia4mV2SR66MIQ92ia6P1CBCNakfB402jAn2YpzBicAlShoNg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****14****  ****帧中继原理与配置**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2otE8v4HADv9CG360LH22THEBrD4v9eDtKkJyQAr9oEf1nVr4e3uYAw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****15****  ****PPPoE**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2MBCWpa3FhsNtheGoSJt6AkVKC54n8S6KsuZGMwHANa045w1UpMI5pw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****16****  ****NAT网络地址转换**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2Ftfian1AsaNkAImSSYhbFLYPIssx52dttXiaHdphhLoCHQb0fJV3qPMA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****17****  ****交换网络基础**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2oyprPvHU1FeEnYMu9amR1GU4lOgNWRFuUfNjWGxoDoqicMuku6NPibuw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****18****  ****STP生成树**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2LdfKrAqIQQrsR8gVZwkk9wjdu5ggmd9TdlZFwnl6wEx44dCV2D7vOA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****19****  ****RSTP原理与配置**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2o4ZcoibhRmA3VODV8ZJO5fPAWmKJJZLu2JynhvgxeUkFHLWoOlDcaOQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****20****  ****VRP基础**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2UGIV6QzHqVU0icRqqusMHvXPu60Uib7QNr8wbuhQBlyzCNzEFC3lQ2Qg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****21****  ****命令行基础**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2rREMibTrzRVA9cGoTZbhdm1JssCSy6e6OqH1LkdtPqwQ3o3orz17bXQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****22****  ****文件系统基础**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2ERSKiajN7SeYqgbVsYnfThRT7uJbS5ZEicAVKwn1dZfRibicVeMRpkRsPw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****23****  ****VRP系统管理**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF25Bx4fCWjIrG1toJsKiaib8h1yJ2ibl4oibfBQdCd1oEFX7tMy0gFApricYQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****24****  ****IPv6基础介绍**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2wAbpH29xws1rx9qPibkpx9styibvx8FadjwZTI8gibDVXwOZbfSh4zfPg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****25****  ****IPv6路由基础**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2ma7ibRsPZpgV4tpmAqVkUmarwuMPGMASic6jZWTtclziaCc7ZfiaXlp2rA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****26****  ****DHCPv6**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2J7PKtK0rIAn7AQic847qcVue0jsBTEpf0ibzq98ODgjc0l6JhgZueHEA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****27****  ****链路聚合**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2GPrj6eP2anY1LIv6uGPT8g6ib8wzn7QmTeT8GTJib5c2oKl18YNI2o0Q/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****28****  ****VLAN原理和配置**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2GN3icWP3iabWrjXu7B1UvP4mxrZtCOW73tiajlVDpp3pFKxIkjP2KssKA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****29****  ****GARP和GVRP**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2eDTqlPiaIIdk57Qp7JRgo3TyibeCIaAdeOXR2icfrjNqlnSxicqxhnDgbA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****30****  ****VLAN间路由**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2jQPyPllAb5BzQmy9KduunJ9Qgs8FERd2ypFnbVpicElLQtWdEQeLvDg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****31****  ****VLAN间路由**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2E72QOtMggecUQSUBvnDKrNia09WZuI5Gg0IRUDicB07VFmCuqGOXF8Kg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****32****  ****VLAN间路由**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2YwVzW7DHZAOMnn1icibcTicX5osGjsfqDWGaqK0T1icVX4LEHMsbFX9HzQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****33****  ****VLAN间路由**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2picD8hKDDOiaD1TfEMdET1Z2UcP8OXDibPk8MwKEpQFhsSWnWibRok1EFg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****34****  ****VLAN间路由**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2Hxkq7GZCaSoM5todYL34IE4BnicAkjvnJLTFm0HbduvzRkgLia3g9wnw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****35****  ****VLAN间路由**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2a3ZewdU8oPtXfdgMricAy9VTuqic5SB1Lyb5PAnQHib9BUwjdKd04ymdA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****36****  ****VLAN间路由**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2SaURRzCJHrAHTdtibZVNP29Q6ic7peVdJ4ojdNXuyGqZK1G4nb0EMwpA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****37****  ****GRE原理与配置**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2vPfCqWdibJibwWnicPCJBNsdAxakoibE1LPm8cIickSWvK4VLh4kZVPKHrg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****38****  ****IPSec VPN原理与配置**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2rzS9GIK2jibkoZHnIF7BkUWJjWoIKjs1dBlicVDTwR5r3gY32keW9DYQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **相关阅读：**
+- *   [服务器关键部件：CPU、内存和硬盘](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747742&idx=1&sn=8277d3bd849b0c8744d99058f64677f3&chksm=83e8f53fb49f7c2932a2ee39ae4a534593972f539561550b361ae03296ca85f89a9035aadd85&scene=21#wechat_redirect)  
+- *   [服务器报告：AI服务器产业链及公司解析（2024）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746834&idx=1&sn=e4b7fe14f5d3979c57298d5656d8b260&chksm=83e8e9b3b49f60a5e7a861dd05aef411868b86967ce9967201c5270cb0fb09808ff476084ba1&scene=21#wechat_redirect)  
+- *   [服务器可靠性知识及设计方法](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746643&idx=1&sn=cbd8b58b1dc3e7e129bc6d97c279efde&chksm=83e8e972b49f60648dd1666204c763a6234670a3b4e63cd932cc3083b9d0495b2a6163849665&scene=21#wechat_redirect)  
+- *   [超算及常规服务器算力评估规范](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746617&idx=1&sn=d3d03beccddcb43b9711e0b1cdfe8d6b&chksm=83e8e898b49f618e56aaa942d03f0b466bc6745e3e7b5e1257c66139558f2373123602f640c5&scene=21#wechat_redirect)  
+- *   [从AI服务器谈HBM、HBM2、HBM3、HBM3e技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746569&idx=1&sn=4b72b6d7c7b2be3d689e088263003ee4&chksm=83e8e8a8b49f61befabc1657c52ab22bcc8dcd4efda1cafe552aa771c69b0b881da0153aa008&scene=21#wechat_redirect)  
+- *   [服务器之五大关键组件拆解](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746309&idx=1&sn=24d5ba9f6fcb4d354706043e98eb4216&chksm=83e8eba4b49f62b22b9331d74ac8dfcc0aeac7332e7ac8cc79312c152960b9bf5f6cb8b2f42c&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746307&idx=1&sn=160a3147436efd95fa3da89a43e59326&chksm=83e8eba2b49f62b4c30a3b4c4aef5fedd3def1a8aeb7e8a187ceba9d28c745fbe0dd4cba5b23&scene=21#wechat_redirect)  
+- *   [2023年液冷计算服务器报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745446&idx=1&sn=e5da8f1b73a5c46b1912edb516ca08c1&chksm=83e8ec07b49f6511c34cbd6ecb8153b04f924a77df953fa88c0a7475c0c407e9a0cc94cd3696&scene=21#wechat_redirect)  
+- *   [服务器产业链及竞争格局（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745568&idx=1&sn=756405f73fa567ca2d52d630c6485d11&chksm=83e8ec81b49f659719f823c58befd75e7d85df640dc7010550874f782692dab92b8fc3a51003&scene=21#wechat_redirect)  
+- *   [从Arm v8到v9，服务器发展之路](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745268&idx=1&sn=76c3f16bd65ef7aaddaededee336503b&chksm=83e8efd5b49f66c337c12b8bf0e191e0ed105900cfe56884a59de517f4a90b997673a3aa4e0f&scene=21#wechat_redirect)  
+- *   [2023年服务器计算机CPU行业报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745237&idx=1&sn=eb307f474a6df8eaef1fd3dbf9f5d99d&chksm=83e8eff4b49f66e2101bac70d6046e388f36af596c39e679630181934cd8acb98f9663e42848&scene=21#wechat_redirect)  
+- *   [2023年机架式服务器行业洞察](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744924&idx=1&sn=08116f9b46b9a83fef7a3937c258e901&chksm=83e8ee3db49f672b51a4137fc74d812b30631eb548871fb2592f20cea3b949862d50dd9fc85a&scene=21#wechat_redirect)  
+- *   [2023~2025服务器CPU路线图](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744183&idx=1&sn=746c077657af91dbfdd746c42b4847a7&chksm=83e8e316b49f6a00d6034a396157decd73ce0e9eac94587040a98506484214884ef2d0ddd58f&scene=21#wechat_redirect)  
+- *   [台湾AI服务器厂商分析（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742956&idx=1&sn=ea5568c15b2b3a4cb78d02a4e5580e22&chksm=83e8e6cdb49f6fdbae13491ccac031cd221e065c7d35275d9183334548b4d57e9dc2cf59e60e&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&tp=webp&wxfrom=5&wx_lazy=1)
+- ...(其余 1 行省略)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDmDEL92MiaibpiaEBOFmGI5rmicwUiaQiceiatE6fQvPI6wTBMibTI2UBQJ19NESSgG1OE2sCibyyNibhQELww/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3Snek8lqTvV3RGQt8GeAPibnAykbFQKlvNRBtf9F04gDOqum9WTUiaJThudUkiblxWCJZdMiaOjQg4OQ2w/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 来源：网络工程师俱乐部
+- **文章来源：[全网最全网络基础思维导图（38张）](https://mp.weixin.qq.com/s?__biz=MzU1NzQ0NjQ3NA==&mid=2247510876&idx=1&sn=ca69999905ad6a223aa54b228bb1dcdd&chksm=fc374f79cb40c66ff6c6c117244ab985d3de7cc6053ab365e8c95730283d3b92a4037029ce51&token=2068188549&lang=zh_CN&scene=21#wechat_redirect)**  
+- **相关阅读：**
+- *   [超算网络中的主流拓扑架构](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747858&idx=1&sn=4774d26004c24b7592da576dcf0b3bcc&chksm=83e8f5b3b49f7ca583135475e79ca0361b6471adf776ab63f6cdefc65af92366c362ec46c87f&scene=21#wechat_redirect)  
+- *   [InfiniBand高性能网络设计概述](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746639&idx=1&sn=d12e2887add2d520f89bbc44221fe231&chksm=83e8e96eb49f60784eaa307da8d45c3a71940d9051ab152ba165beffcb5004080d5610dcde79&scene=21#wechat_redirect)  
+- *   [RoCE v2和InfiniBand网络对比分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746620&idx=1&sn=8612b04924d9ca388d8357627656de37&chksm=83e8e89db49f618b399622ad95f6cca312e2bda24562ef6fd6f9e182bb2b908edeea325e4721&scene=21#wechat_redirect)  
+- *   [一文了解InfiniBand和RoCE网络技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746445&idx=1&sn=f323ccd4c68aef2243f930207ad87411&chksm=83e8e82cb49f613a7bcd235ac3f155d6d40853fe0df8a2e1fe37f014cc4a95fb755679557cb1&scene=21#wechat_redirect)  
+- *   [2023算力框架：服务器/AI计算、存储、网络](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744813&idx=1&sn=9321bbab00cbab272977f12efba7f071&chksm=83e8e18cb49f689a11915bb9d7083e94c776b421f24426d28744f3f9b364eba96dd57198f1bd&scene=21#wechat_redirect)  
+- *   [RoCE、IB和TCP等网络知识及差异对比](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745233&idx=1&sn=1e697dc99fea5f9f77dd180582b870bb&chksm=83e8eff0b49f66e620f2a3c04b7ea98cc2d617ad8e5cc9a0afb3a9ce739e873a22cbf2ac8489&scene=21#wechat_redirect)  
+- *   [算力研究：计算、存储、网络（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743537&idx=1&sn=c59f13b294ad7bc87833fb488dad50ac&chksm=83e8e490b49f6d8687136223116b3360a2218a6bb31028b0f17e513135846dddfc0c2bf61561&scene=21#wechat_redirect)  
+- *   [DPU：存储、网络等可编程关键应用](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742952&idx=1&sn=529d2ab9b61145d80b9d5582f9f58b9f&chksm=83e8e6c9b49f6fdfb681f957c63fb650c40dd0d2e805e1a478c6c57c809413bb8dbfb00e3a31&scene=21#wechat_redirect)  
+- *   [以网络IO为中心，无服务器数据中心（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742913&idx=1&sn=040216bc300d8a88a459ab6fa95b2034&chksm=83e8e6e0b49f6ff6c7284cdc204e19cdbcefd3a2904d44cdc0f53a590958791d2fdf0a5daccf&scene=21#wechat_redirect)  
+- *   [2023中国网络安全市场全景图](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742435&idx=1&sn=8375cb1994de4e5ff8d9b8a28fee375e&chksm=83e8d8c2b49f51d49c83f1a307c0046243147be90e2b40a6486b440b487f82fa84b12ded2d00&scene=21#wechat_redirect)  
+- *   [智算中心网络架构设计实践（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741821&idx=1&sn=bdbbd4c2ac35bf59144f4d04599c4e06&chksm=83e8da5cb49f534ab5d44a5a7926859ef80098bbfa0c9979db38c388fda3e7c292af131adf45&scene=21#wechat_redirect)  
+-  ****01****  ****TCP/IP网络协议栈****   
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3Snek8lqTvV3RGQt8GeAPibnAter7HCQWqjG0KOCeuraLp0ibeHHMdatlzqHEwRIfmDc0P8WIP9beJAg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/oRL2fUHmGZDmDEL92MiaibpiaEBOFmGI5rmvuQibcWxfSpogaea3sArQBReWBcwYs21I0FYrZxoiajmKMqJ2ks7gHUA/640?wx_fmt=gif)
+-  ****02****  ****TCP/IP协议层次划分**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3Snek8lqTvV3RGQt8GeAPibnAbfTUlBTo4ZnJ7PW9KNLAetibiawlI2yRomvteRZhZibAn7YJGAFP13iaZg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+-  ****03****  ****传输介质简介**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2TVQfk0iammzX1Bwt7QCO2bQTyNDabLvxoTVibTias5d09ru5ic7spPB6icw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****04****  ****以太网帧结构**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2OIkxymadQ5EofzBfFiandjUh0cK0MTeiattlWvbqyrKMuSNdGbicibJfOQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****05****  ****IP编址**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2qE1VcuqCuicnib7iaFO1vq7xibOYcQEQvTG3lgWSwXqyAOIhicZorbJYtzg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****06****  ****ICMP协议**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2TGCySo3a0HnqPnC1jzXfhgaUHsyzNLqfoiciaZbLlXb4TDNbRJIiaQwibA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****07****  ****ARP协议**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2d0uibodW72MiaSjtT3G0RgHaQJd1avamKeZVmAtAJhiaUCk2TaBXWiaRzw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****08****  ****传输层协议**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2d3NklcEb9KeRBkiagicuqL2URGfExibGYs91GRpTDk3TezImxRpOVM9YQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****09****  ****路由基础**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2Sxoscy0nn5dXWuysGNsOHbqedxKyGqGBAicUhicNVmue5EtmTeqFgLrg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****10****  ****静态路由基础**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF24czMjfxaSoPkYG2farGUicwQRJet9vSXwib7gNvdKo7icGfJibXhpWF6OQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****11****  ****距离矢量路由协议——RIP**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF20Dm76OoSdayhLiaDSuyPPvqZXIvc7bh0HWVSKiahTsYYkEDFf9hOFMbw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****12****  ****链路状态协议——OSPF**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2Hib8xStCDl3nvV2KWrdkCesU2iapEQfbG9MvKjwKR6ickvBjXm80lJdoA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****13****  ****HDLC&PPP原理与应用**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2icAhic2omsIia4mV2SR66MIQ92ia6P1CBCNakfB402jAn2YpzBicAlShoNg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****14****  ****帧中继原理与配置**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2otE8v4HADv9CG360LH22THEBrD4v9eDtKkJyQAr9oEf1nVr4e3uYAw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****15****  ****PPPoE**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2MBCWpa3FhsNtheGoSJt6AkVKC54n8S6KsuZGMwHANa045w1UpMI5pw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****16****  ****NAT网络地址转换**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2Ftfian1AsaNkAImSSYhbFLYPIssx52dttXiaHdphhLoCHQb0fJV3qPMA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****17****  ****交换网络基础**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2oyprPvHU1FeEnYMu9amR1GU4lOgNWRFuUfNjWGxoDoqicMuku6NPibuw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****18****  ****STP生成树**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2LdfKrAqIQQrsR8gVZwkk9wjdu5ggmd9TdlZFwnl6wEx44dCV2D7vOA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****19****  ****RSTP原理与配置**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2o4ZcoibhRmA3VODV8ZJO5fPAWmKJJZLu2JynhvgxeUkFHLWoOlDcaOQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****20****  ****VRP基础**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2UGIV6QzHqVU0icRqqusMHvXPu60Uib7QNr8wbuhQBlyzCNzEFC3lQ2Qg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****21****  ****命令行基础**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2rREMibTrzRVA9cGoTZbhdm1JssCSy6e6OqH1LkdtPqwQ3o3orz17bXQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****22****  ****文件系统基础**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2ERSKiajN7SeYqgbVsYnfThRT7uJbS5ZEicAVKwn1dZfRibicVeMRpkRsPw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****23****  ****VRP系统管理**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF25Bx4fCWjIrG1toJsKiaib8h1yJ2ibl4oibfBQdCd1oEFX7tMy0gFApricYQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****24****  ****IPv6基础介绍**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2wAbpH29xws1rx9qPibkpx9styibvx8FadjwZTI8gibDVXwOZbfSh4zfPg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****25****  ****IPv6路由基础**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2ma7ibRsPZpgV4tpmAqVkUmarwuMPGMASic6jZWTtclziaCc7ZfiaXlp2rA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****26****  ****DHCPv6**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2J7PKtK0rIAn7AQic847qcVue0jsBTEpf0ibzq98ODgjc0l6JhgZueHEA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****27****  ****链路聚合**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2GPrj6eP2anY1LIv6uGPT8g6ib8wzn7QmTeT8GTJib5c2oKl18YNI2o0Q/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****28****  ****VLAN原理和配置**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2GN3icWP3iabWrjXu7B1UvP4mxrZtCOW73tiajlVDpp3pFKxIkjP2KssKA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****29****  ****GARP和GVRP**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2eDTqlPiaIIdk57Qp7JRgo3TyibeCIaAdeOXR2icfrjNqlnSxicqxhnDgbA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****30****  ****VLAN间路由**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2jQPyPllAb5BzQmy9KduunJ9Qgs8FERd2ypFnbVpicElLQtWdEQeLvDg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****31****  ****VLAN间路由**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2E72QOtMggecUQSUBvnDKrNia09WZuI5Gg0IRUDicB07VFmCuqGOXF8Kg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****32****  ****VLAN间路由**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2YwVzW7DHZAOMnn1icibcTicX5osGjsfqDWGaqK0T1icVX4LEHMsbFX9HzQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****33****  ****VLAN间路由**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2picD8hKDDOiaD1TfEMdET1Z2UcP8OXDibPk8MwKEpQFhsSWnWibRok1EFg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****34****  ****VLAN间路由**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2Hxkq7GZCaSoM5todYL34IE4BnicAkjvnJLTFm0HbduvzRkgLia3g9wnw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****35****  ****VLAN间路由**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2a3ZewdU8oPtXfdgMricAy9VTuqic5SB1Lyb5PAnQHib9BUwjdKd04ymdA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****36****  ****VLAN间路由**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2SaURRzCJHrAHTdtibZVNP29Q6ic7peVdJ4ojdNXuyGqZK1G4nb0EMwpA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****37****  ****GRE原理与配置**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2vPfCqWdibJibwWnicPCJBNsdAxakoibE1LPm8cIickSWvK4VLh4kZVPKHrg/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+-  ****38****  ****IPSec VPN原理与配置**** 
+- ![](https://mmbiz.qpic.cn/mmbiz_png/iawyCGLKzL2vQx9ra48D7f5IlOVdjPsF2rzS9GIK2jibkoZHnIF7BkUWJjWoIKjs1dBlicVDTwR5r3gY32keW9DYQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **相关阅读：**
+- *   [服务器关键部件：CPU、内存和硬盘](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747742&idx=1&sn=8277d3bd849b0c8744d99058f64677f3&chksm=83e8f53fb49f7c2932a2ee39ae4a534593972f539561550b361ae03296ca85f89a9035aadd85&scene=21#wechat_redirect)  
+- *   [服务器报告：AI服务器产业链及公司解析（2024）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746834&idx=1&sn=e4b7fe14f5d3979c57298d5656d8b260&chksm=83e8e9b3b49f60a5e7a861dd05aef411868b86967ce9967201c5270cb0fb09808ff476084ba1&scene=21#wechat_redirect)  
+- *   [服务器可靠性知识及设计方法](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746643&idx=1&sn=cbd8b58b1dc3e7e129bc6d97c279efde&chksm=83e8e972b49f60648dd1666204c763a6234670a3b4e63cd932cc3083b9d0495b2a6163849665&scene=21#wechat_redirect)  
+- *   [超算及常规服务器算力评估规范](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746617&idx=1&sn=d3d03beccddcb43b9711e0b1cdfe8d6b&chksm=83e8e898b49f618e56aaa942d03f0b466bc6745e3e7b5e1257c66139558f2373123602f640c5&scene=21#wechat_redirect)  
+- *   [从AI服务器谈HBM、HBM2、HBM3、HBM3e技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746569&idx=1&sn=4b72b6d7c7b2be3d689e088263003ee4&chksm=83e8e8a8b49f61befabc1657c52ab22bcc8dcd4efda1cafe552aa771c69b0b881da0153aa008&scene=21#wechat_redirect)  
+- *   [服务器之五大关键组件拆解](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746309&idx=1&sn=24d5ba9f6fcb4d354706043e98eb4216&chksm=83e8eba4b49f62b22b9331d74ac8dfcc0aeac7332e7ac8cc79312c152960b9bf5f6cb8b2f42c&scene=21#wechat_redirect)  
+- *   [服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746307&idx=1&sn=160a3147436efd95fa3da89a43e59326&chksm=83e8eba2b49f62b4c30a3b4c4aef5fedd3def1a8aeb7e8a187ceba9d28c745fbe0dd4cba5b23&scene=21#wechat_redirect)  
+- *   [2023年液冷计算服务器报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745446&idx=1&sn=e5da8f1b73a5c46b1912edb516ca08c1&chksm=83e8ec07b49f6511c34cbd6ecb8153b04f924a77df953fa88c0a7475c0c407e9a0cc94cd3696&scene=21#wechat_redirect)  
+- *   [服务器产业链及竞争格局（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745568&idx=1&sn=756405f73fa567ca2d52d630c6485d11&chksm=83e8ec81b49f659719f823c58befd75e7d85df640dc7010550874f782692dab92b8fc3a51003&scene=21#wechat_redirect)  
+- *   [从Arm v8到v9，服务器发展之路](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745268&idx=1&sn=76c3f16bd65ef7aaddaededee336503b&chksm=83e8efd5b49f66c337c12b8bf0e191e0ed105900cfe56884a59de517f4a90b997673a3aa4e0f&scene=21#wechat_redirect)  
+- *   [2023年服务器计算机CPU行业报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745237&idx=1&sn=eb307f474a6df8eaef1fd3dbf9f5d99d&chksm=83e8eff4b49f66e2101bac70d6046e388f36af596c39e679630181934cd8acb98f9663e42848&scene=21#wechat_redirect)  
+- *   [2023年机架式服务器行业洞察](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744924&idx=1&sn=08116f9b46b9a83fef7a3937c258e901&chksm=83e8ee3db49f672b51a4137fc74d812b30631eb548871fb2592f20cea3b949862d50dd9fc85a&scene=21#wechat_redirect)  
+- *   [2023~2025服务器CPU路线图](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744183&idx=1&sn=746c077657af91dbfdd746c42b4847a7&chksm=83e8e316b49f6a00d6034a396157decd73ce0e9eac94587040a98506484214884ef2d0ddd58f&scene=21#wechat_redirect)  
+- *   [台湾AI服务器厂商分析（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742956&idx=1&sn=ea5568c15b2b3a4cb78d02a4e5580e22&chksm=83e8e6cdb49f6fdbae13491ccac031cd221e065c7d35275d9183334548b4d57e9dc2cf59e60e&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&tp=webp&wxfrom=5&wx_lazy=1)
+- ...(其余 1 行省略)

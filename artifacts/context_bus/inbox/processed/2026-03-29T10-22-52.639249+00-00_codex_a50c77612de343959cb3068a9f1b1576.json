@@ -1,0 +1,25 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "legacy-session-transcript:transcript_019c9422_structured",
+  "thread_id": null,
+  "task_id": "legacy_migration",
+  "run_id": null,
+  "source_app": "codex",
+  "ts": "2026-03-29T10:22:52.639249+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "legacy",
+    "transcript",
+    "codex",
+    "turn_316"
+  ],
+  "excerpt": "user: 你没有明确如何识别这几类文档类型。L2强模式推断的具体规则你也简述一下\nassistant: 明白，补全两块：`文档类型识别` 和 `L2 强模式推断规则`。\n\n## 1) 文档类型识别（可执行规则）\n\n按“高置信信号优先、冲突打分”做分类，不靠单一关键词。\n\n1. `EARNINGS_REPORT`（财报/业绩解读）\n- 强信号：`Q1/Q2/Q3/Q4`、`FY24/FY2024`、`earnings`、`results`、`guidance`、`EPS`、`revenue`\n- 结构信号：表格中有“actual vs consensus / YoY / QoQ”\n- 阈值：强信号>=2 且结构信号>=1\n\n2. `MACRO_DATA`（宏观数据/宏观点评）\n- 强信号：`CPI/PPI/GDP/NFP/PMI/inflation/rate cut/Fed/ECB/PBOC`\n- 结构信号：宏观指标时间序列\n- 阈值：宏观词>=2 或 宏观词>=1 + 指标序列表\n\n3. `NEWS_EVENT`（新闻/即时事件）\n- 强信号：`announced / broke / reported / filing / resignation / acquisition`\n- 时间信号：明确“某日某时发生”\n- 阈值：事件动词>=1 + 实体>=1 + 明确时点>=1\n\n4. `FORECAST_RESEARCH`（预测/目标价/策略）\n- 强信号：`target price / forecast / estimate / base case / bull case / downside`\n- 时间信号：`next 12M / 2026E / by year-end`\n- 阈值：预测词>=2 或 预测词>=1 + 有效期表达>=1\n\n5. `POLICY_REGULATION`\n- 强信号：`effective from / regulation / rule / gui",
+  "summary": "user: 你没有明确如何识别这几类文档类型。L2强模式推断的具体规则你也简述一下\nassistant: 明白，补全两块：`文档类型识别` 和 `L2 强模式推断规则`。\n\n## 1) 文档类型识别（可执行规则）\n\n按“高置信信号优先、冲突打分”做分类，不靠单一关键词。\n\n1. `EARNINGS_REPORT`（财报/业绩解读）\n- 强信号：`Q1/Q2/Q3/Q4`、`FY24/FY2024`、`earnings`、`results`、`guidance`、`EPS`、`revenue`\n- 结构信号：表格中有“actual vs consensus / YoY / QoQ”\n- 阈值：强信号>=2 且结构信号>=1\n\n2. `MACRO_DATA`（宏观数据/宏观点评）\n- 强信号：`CPI/PPI/GDP/NFP/PMI/inflation/rate cut/Fed/ECB/PBOC`\n- 结构信号：宏观指标时间序列\n- 阈值：宏观词>=2 或 宏观词>=1 + 指标序列表\n\n3. `NEWS_EVENT`（新闻/即时事件）\n- 强信号：`announced / broke / reported / filing / resignation / acquisition`\n- 时间信号：明确“某日某时发生”\n- 阈值：事件动词>=1 + 实体>=1 + 明确时点>=1\n\n4. `FORECAST_RESEARCH`（预测/目标价/策略）\n- 强信号：`target price / forecast / estimate / base case / bull case / downside`\n- 时间信号：`next 12M / 2026E / by year-end`\n- 阈值：预测词>=2 或 预测词>=1 + 有效期表达>=1\n\n5. `POLICY_REGULATION`\n- 强信号：`effective from / regulation / rule / gui",
+  "payload": {
+    "user_text_excerpt": "你没有明确如何识别这几类文档类型。L2强模式推断的具体规则你也简述一下",
+    "assistant_text_excerpt": "明白，补全两块：`文档类型识别` 和 `L2 强模式推断规则`。\n\n## 1) 文档类型识别（可执行规则）\n\n按“高置信信号优先、冲突打分”做分类，不靠单一关键词。\n\n1. `EARNINGS_REPORT`（财报/业绩解读）\n- 强信号：`Q1/Q2/Q3/Q4`、`FY24/FY2024`、`earnings`、`results`、`guidance`、`EPS`、`revenue`\n- 结构信号：表格中有“actual vs consensus / YoY / QoQ”\n- 阈值：强信号>=2 且结构信号>=1\n\n2. `MACRO_DATA`（宏观数据/宏观点评）\n- 强信号：`CPI/PPI/GDP/NFP/PMI/inflation/rate cut/Fed/ECB/PBOC`\n- 结构信号：宏观指标时间序列\n- 阈值：宏观词>=2 或 宏观词>=1 + 指标序列表\n\n3. `NEWS_EVENT`（新闻/即时事件）\n- 强信号：`announced / broke / reported / filing / resignation / acquisition`\n- 时间信号：明确“某日某时发生”\n- 阈值：事件动词>=1 + 实体>=1 + 明确时点>=1\n\n4. `FORECAST_RESEARCH`（预测/目标价/策略）\n- 强信号：`target price / forecast / estimate / base case / bull case / downside`\n- 时间信号：`next 12M / 2026E / by year-end`\n- 阈值：预测词>=2 或 预测词>=1 + 有效期表达>=1\n\n5. `POLICY_REGULATION`\n- 强信号：`effective from / regulation / rule / guidance / tariff / policy`\n- 双日期信号：公告日+生效日\n- 阈值：政策词>=1 + 生效语义>=1\n\n6. `EXPERT_CALL`（访谈/调研纪要）\n- 强信号：`expert call / channel check / meeting notes / transcript`\n- 语义信号：第一手观点、问答体\n- 阈值：访谈词>=1 + Q&A/纪要结构>=1\n\n7. `ALT_DATA`\n- 强信号：`satellite / web scrape / foot traffic / geofence / high-frequency`\n- 时间粒度：小时/分钟级采样\n- 阈值：另类数据词>=1 + 高频时间粒度>=1\n\n8. `RESTATEMENT_REVISION`\n- 强信号：`revised / restated / correction / updated estimate`\n- 版本信号：同 observation period 出现新旧值\n- 阈值：修正词>=1 + 版本冲突证据>=1\n\n冲突处理：\n- 每类打分，取 top1；若 top1-top2 < δ（如 0.15）标记 `HYBRID`，进入人工/LLM二次判定。\n\n---\n\n## 2) L2 强模式推断（具体规则）\n\nL2 只在 L1（显式日期时间）失败时启用，且必须可解释。\n\n1. **季度映射**\n- `2024Q1` -> `obs_start=2024-01-01`, `obs_end=2024-03-31`\n- `FY24 Q4`（需财年起始月）\n  - 若公司财年锚点已知：按公司财年映射到自然日区间\n  - 锚点未知：降级 L3，不硬推\n\n2. **年度映射**\n- `FY2023` 或 `2023 full year` -> `2023-01-01 ~ 2023-12-31`\n- 若明确“fiscal year”且公司财年非自然年：走公司财年映射，否则降置信度\n\n3. **月度映射**\n- `Jan 2026` -> `2026-01-01 ~ 2026-01-31`\n- `2026-01` 同理\n\n4. **滚动窗口映射**\n- `next 12 months`:\n  - `obs_start = publish_date`\n  - `obs_end = publish_date + 12M`\n  - 同时写 `valid_thru = obs_end`\n\n5. **政策生效映射**\n- 句式：`effective from 2026-03-05`\n  - `obs_start=obs_end=2026-03-05`\n  - `publish_date` 保留公告日（若有）\n\n6. **事件时点映射**\n- 句式：`on March 5"
+  },
+  "need_raw": false,
+  "importance": 40
+}

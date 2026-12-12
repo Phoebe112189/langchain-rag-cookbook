@@ -1,0 +1,2237 @@
+{
+  "status": "ok",
+  "doc_id": "b54ac2dc84b4",
+  "doc_id_v2": "497d5f406da9f1523d27",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "b54ac2dc84b425797a25893e3a94ab6cea71dccbef30e7e04f84ea4498d246da",
+  "source_path_canonical": "documents/研报/大摩闭门会-我们在tmt-2026大会上讨论什么-20260303/大摩闭门会-我们在tmt-2026大会上讨论什么-20260303.md",
+  "source_folder": "documents/研报/大摩闭门会-我们在TMT-2026大会上讨论什么-20260303",
+  "source_files": {
+    "md": "documents/研报/大摩闭门会-我们在TMT-2026大会上讨论什么-20260303/大摩闭门会-我们在TMT-2026大会上讨论什么-20260303.md",
+    "content_list": "documents/研报/大摩闭门会-我们在TMT-2026大会上讨论什么-20260303/大摩闭门会-我们在TMT-2026大会上讨论什么-20260303+内容列表.json",
+    "layout": "documents/研报/大摩闭门会-我们在TMT-2026大会上讨论什么-20260303/大摩闭门会-我们在TMT-2026大会上讨论什么-20260303+布局.json",
+    "model": "documents/研报/大摩闭门会-我们在TMT-2026大会上讨论什么-20260303/b3a3dd39-fa1a-498f-9076-32315575526f_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "大摩闭门会：我们在TMT2026大会上讨论什么？20260303: 摘要",
+  "subtitle": "Q&A",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "zh",
+  "publish_date_raw": "fallback_mtime:2026-03-04",
+  "publish_date_iso": "2026-03-04T06:48:05+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1772606885,
+  "ingest_time": 1774436453,
+  "doc_type": "Conference Notes",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 6,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 35,
+      "list": 1,
+      "header": 6
+    },
+    "table_count": 0,
+    "image_count": 0,
+    "text_count": 35,
+    "list_count": 1
+  },
+  "tickers": [
+    "CRM",
+    "INTU",
+    "META",
+    "SHOP",
+    "WDAY",
+    "XYZ"
+  ],
+  "primary_ticker": "META",
+  "causal_signals": [
+    "vs",
+    "成本",
+    "效益",
+    "产能"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_001_21e5c719",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "XYZ",
+      "object": "observed_metric",
+      "value": "$40",
+      "numeric_value": 40.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Block 裁员 $40\\%$ 并推行 AI 项目 Goose，标志软件业从“组织精简”转向“AI重塑用工结构”，引发席位模式承压与商业模式转型的核心争论。",
+      "evidence_span": {
+        "start": 6,
+        "end": 86
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "block"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "Block 裁员 $40\\%$ 并推行 AI 项目 Goose",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7146,
+        "calibrated": 0.706,
+        "final": 0.706
+      },
+      "industry_context": {
+        "ticker": "XYZ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_002_7698b71f",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "CRM",
+      "object": "forecast",
+      "value": "8 亿美元",
+      "numeric_value": 8.0,
+      "unit": "亿美元",
+      "currency": "USD",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "- Salesforce AgentForce 表现强劲，预计年末 ARR 达 8 亿美元， $60\\%$ 订单来自现有客户，体现 AI 代理从试点向生产环境落地的实质性迁移。",
+      "evidence_span": {
+        "start": 89,
+        "end": 177
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "salesforce"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "体现 AI 代理从试点向生产环境落地的实质性迁移",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7146,
+        "calibrated": 0.706,
+        "final": 0.706
+      },
+      "industry_context": {
+        "ticker": "CRM",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_003_9f2fe8f8",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2027年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Workday与Salesforce均面临增长拐点分歧：Workday订阅收入目标放缓至 $12\\% - 13\\%$ ；Salesforce有机CRPO增长 $9\\%$ ，市场关注其2027年增速回升的可见性。",
+      "evidence_span": {
+        "start": 180,
+        "end": 287
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "salesforce",
+        "workday"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5506,
+        "calibrated": 0.6186,
+        "final": 0.6186
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_e2e2dcff",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "指引",
+      "value": "$10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "- Intent第三季度指引保守（营收隐含增速 $10\\%$ vs 上半年 $18\\%$ ），但 TurboTax 辅助服务获客超 500 万次，预示纳税季业绩具备上行潜力。",
+      "evidence_span": {
+        "start": 290,
+        "end": 377
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5506,
+        "calibrated": 0.6286,
+        "final": 0.6286
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_91824eb2",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "META",
+      "object": "预期",
+      "value": "680 亿美元",
+      "numeric_value": 680.0,
+      "unit": "亿美元",
+      "currency": "USD",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "- CoreWeave 订单积压达 680 亿美元，但运营利润率指引仅 $8\\%$ （远低于市场预期 $21\\%$ ），反映 GPU 服务业务在产能扩张期的盈利模型仍存巨大争议。",
+      "evidence_span": {
+        "start": 380,
+        "end": 469
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "CoreWeave 订单积压达 680 亿美元",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7637,
+        "calibrated": 0.8331,
+        "final": 0.8331
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_0f8a3795",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "指引",
+      "value": "$30",
+      "numeric_value": 30.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "- Snowflake营收增速重返 $30\\%$ 区间，但因收购及保守假设导致自由现金流利润率指引下调至 $23\\%$ ，引发财报后股价回撤。",
+      "evidence_span": {
+        "start": 472,
+        "end": 543
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5506,
+        "calibrated": 0.6286,
+        "final": 0.6286
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_32389e8f",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "XYZ",
+      "object": "risk_scenario",
+      "value": "$40",
+      "numeric_value": 40.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Block宣布裁减 $40\\%$ 员工并加大AI应用，会如何影响市场对软件商业模式不确定性的评估？",
+      "evidence_span": {
+        "start": 664,
+        "end": 713
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "block"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.18,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "Block宣布裁减 $40\\%$ 员工并加大AI应用",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7312,
+        "calibrated": 0.7219,
+        "final": 0.7219
+      },
+      "industry_context": {
+        "ticker": "XYZ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_25dbe9e3",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "XYZ",
+      "object": "positioning_flow",
+      "value": "$40",
+      "numeric_value": 40.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Block宣布裁减 $40\\%$ 员工，并显著提高AI在整体员工配置中的占比，市场关注点不仅在于“是否此前运营臃肿、通过组织精简提升效率”，更在于其代号为“Goose”的AI项目对业务流程自动化的推进力度，以及公司如何借助AI从根本上重塑流程与用工结构。",
+      "evidence_span": {
+        "start": 753,
+        "end": 880
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "block"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "并显著提高AI在整体员工配置中的占比",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "XYZ",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_a0965d6a",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": null,
+      "object": "risk_scenario",
+      "value": "技术演进路径仍具不确定性",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "未来一两年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "整体判断是，未来一两年多数公司未必会采取同等幅度的裁员动作，但技术演进路径仍具不确定性；这一议题不仅影响下周会议讨论，也将是2026年剩",
+      "evidence_span": {
+        "start": 978,
+        "end": 1047
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.04,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5709,
+        "calibrated": 0.6081,
+        "final": 0.5081
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "SUPPLY_CHAIN_CONSTRAINT"
+        ],
+        "confidence_bonus": 0.04
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "llm_review": {
+        "verdict": "weak",
+        "confidence_delta": -0.1,
+        "note": "文档描述了AI驱动转型带来的不确定性风险，但属于定性判断，缺乏具体风险指标。",
+        "model": "deepseek-chat",
+        "provider": "deepseek"
+      }
+    },
+    {
+      "fact_id": "fact_020_80635a65",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "分歧点在于增长节奏与验证周期：公司将2027财年订阅收入初步目标设定为 $12\\%$ 至 $13\\%$ ，在剔除部分非有机增长贡献后体现进一步小幅放缓，引发市场对核心业务健康度及核心增长潜力释放的担忧。",
+      "evidence_span": {
+        "start": 1316,
+        "end": 1417
+      },
+      "section_path": "Workday在创始人、前CEO Neelabhushan重返CEO后的首份财报中，核心战略与主要分歧点是什么？对增长与估值应如何理解其关键变量？",
+      "section_heading": "Workday在创始人、前CEO Neelabhushan重返CEO后的首份财报中，核心战略与主要分歧点是什么？对增长与估值应如何理解其关键变量？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5946,
+        "calibrated": 0.6608,
+        "final": 0.6608
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_acac3d71",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "META",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "长期以来看空逻辑集中在企业内容管理（ECM）业务饱和、以及能否成功切入核心财务领域。",
+      "evidence_span": {
+        "start": 1417,
+        "end": 1459
+      },
+      "section_path": "Workday在创始人、前CEO Neelabhushan重返CEO后的首份财报中，核心战略与主要分歧点是什么？对增长与估值应如何理解其关键变量？",
+      "section_heading": "Workday在创始人、前CEO Neelabhushan重返CEO后的首份财报中，核心战略与主要分歧点是什么？对增长与估值应如何理解其关键变量？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4571,
+        "calibrated": 0.4588,
+        "final": 0.2588
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      },
+      "llm_review": {
+        "verdict": "unsupported",
+        "confidence_delta": -0.2,
+        "note": "证据文本仅为对历史看空逻辑的陈述，未包含可验证的数值、时间或具体事件，属于背景描述而非逻辑事实。",
+        "model": "deepseek-chat",
+        "provider": "deepseek"
+      }
+    },
+    {
+      "fact_id": "fact_024_9861cafd",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "估值",
+      "value": "约15倍",
+      "numeric_value": 15.0,
+      "unit": null,
+      "currency": null,
+      "period": "2027财年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "估值层面，按2027财年经股权激励调整后的自由现金流计，当前约15倍，入场点具吸引力，但市场仍在评估需要多长时间才能看到一系列有机创新举措的成果兑现。",
+      "evidence_span": {
+        "start": 1557,
+        "end": 1632
+      },
+      "section_path": "Workday在创始人、前CEO Neelabhushan重返CEO后的首份财报中，核心战略与主要分歧点是什么？对增长与估值应如何理解其关键变量？",
+      "section_heading": "Workday在创始人、前CEO Neelabhushan重返CEO后的首份财报中，核心战略与主要分歧点是什么？对增长与估值应如何理解其关键变量？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5946,
+        "calibrated": 0.5908,
+        "final": 0.5908
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "llm_review": {
+        "verdict": "supported",
+        "confidence_delta": 0.0,
+        "note": "文档明确提及Workday按2027财年自由现金流计的估值倍数。",
+        "model": "deepseek-chat",
+        "provider": "deepseek"
+      }
+    },
+    {
+      "fact_id": "fact_028_7361d9c7",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2024年",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "亮点集中在AgentForce：作为2024年9月发布、处于产品周期1.0版本的解决方案，公司预计年末ARR达到8亿美元，同比增长 $169\\%$ ；目前约2.9万家客户使用该方案，其中一半为付费DataCloud用户，相关业务规模已达10亿美元；更重要的是，本季度 $60\\%$ 的订单来自现有AgentForce客户，体现从试点向生产环境落地的迁移。",
+      "evidence_span": {
+        "start": 1715,
+        "end": 1892
+      },
+      "section_path": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_heading": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6543,
+        "calibrated": 0.7281,
+        "final": 0.7281
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_5e9e8ef4",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "预期",
+      "value": "$16",
+      "numeric_value": 16.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "拖累来自CRPO与部分业务线：第四季度CRPO公布为 $16\\%$ ，剔除汇率影响3个百分点、再剔除Informatica交易影响4个百分点后，经调整的有机恒定汇率CRPO增长为 $9\\%$ ，与指引一致，但此前公司通常能超指引100-150个基点；业务层面，MarketingCloud与CommerceCloud持续拖累，新出现的压力是Tableau未达预期，平台迁移后渠道反馈显示这三块业务均为整体增长拖累因素。",
+      "evidence_span": {
+        "start": 1944,
+        "end": 2153
+      },
+      "section_path": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_heading": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6543,
+        "calibrated": 0.7281,
+        "final": 0.7281
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_55b549fd",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "指标",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2027年",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "股价反应的关键在于管理层对拐点的可见性：公司强调净新增ACV在下半年加速，且其增速已超过整体年度订单价值，并以此作为领先指标；目标是在2027年下半年实现有机订阅收入增速回升至两位数（不含Informatica影响）。",
+      "evidence_span": {
+        "start": 2153,
+        "end": 2262
+      },
+      "section_path": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_heading": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "且其增速已超过整体年度订单价值",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5946,
+        "calibrated": 0.6608,
+        "final": 0.6608
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_033_2ca9f3d5",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "估值",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "估值层面，按2027财年预期当前约19倍GAAP市盈率，公司被视为生成式AI赢家圈的一部分，但该属性仍未被充分定价，市场焦点在于拖累业务修复与拐点兑现节奏能否与AgentForce的高景气形成合力。",
+      "evidence_span": {
+        "start": 2348,
+        "end": 2447
+      },
+      "section_path": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_heading": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "公司被视为生成式AI赢家圈的一部分",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6543,
+        "calibrated": 0.6481,
+        "final": 0.6481
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_037_d02cfc7c",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "预期",
+      "value": "$2.5",
+      "numeric_value": 2.5,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "本季度营收超预期 $2.5\\%$ ，除Mailchimp外几乎所有业务板块均超预期；利润率提升250个基点，推动EPS超市场共识 $12.5\\%$ ，且EPS同比增长 $25\\%$ 。",
+      "evidence_span": {
+        "start": 2530,
+        "end": 2622
+      },
+      "section_path": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_heading": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "除Mailchimp外几乎所有业务板块均超预期",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6543,
+        "calibrated": 0.7281,
+        "final": 0.7281
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_038_02915bb1",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "估值",
+      "value": "19倍",
+      "numeric_value": 19.0,
+      "unit": "倍",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "估值与盈利特征为：当前约19倍GAAP市盈率，非GAAP盈利增长 $25\\%$ ；随着SBC占营收比重下降，GAAP盈利增速有望更高。",
+      "evidence_span": {
+        "start": 2622,
+        "end": 2689
+      },
+      "section_path": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_heading": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6543,
+        "calibrated": 0.6481,
+        "final": 0.6481
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_040_ccbca425",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "指引",
+      "value": "$18",
+      "numeric_value": 18.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "第三季度指引被认为明显保守：上半年营收增长 $18\\%$ ，但第三季度指引隐含营收增速可能降至 $10\\%$ ；上半年营业利润率同比提升240个基点，但第三季度预计营业利润率将下降超过200个基点。",
+      "evidence_span": {
+        "start": 2781,
+        "end": 2880
+      },
+      "section_path": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_heading": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.08,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7095,
+        "calibrated": 0.7811,
+        "final": 0.7811
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "GUIDANCE_SURPRISE"
+        ],
+        "confidence_bonus": 0.08
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_041_fdcd07bf",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "$12",
+      "numeric_value": 12.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "纳税季方面，公司称开局强劲，TurboTax业务增长 $12\\%$ ，但整体税务申报量下降 $5\\%$ ；全辅助服务获客数据方面，纳税季至今网站landing page访问与快闪店进入次数合计已超过500万次，而整个上一个纳税季为420万次。",
+      "evidence_span": {
+        "start": 2880,
+        "end": 3001
+      },
+      "section_path": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_heading": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-04T06:48:05+00:00",
+        "observation_time": 1772606885
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.07,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5946,
+        "calibrated": 0.6608,
+        "final": 0.6608
+      },
+      "industry_context": {
+        "ticker": "META",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [
+          "CAPEX_ALLOCATION",
+          "EARNINGS_EXPECTATION"
+        ],
+        "confidence_bonus": 0.07
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "行业趋势：软件公司正通过AI实现营收与人员增长脱钩（如Shopify），定价模式加速从席位制向使用量/结果导向转型，API数据变现门槛上升。",
+      "evidence_span": {
+        "start": 546,
+        "end": 616
+      },
+      "section_path": "摘要",
+      "section_heading": "摘要",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1633,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "行业趋势：软件公司正通过AI实现营收与人员增长脱钩（如Shopify）",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_008",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "下周参加摩根士丹利TMT/科技大会期间，投资者最关注的软件行业核心议题是什么？",
+      "evidence_span": {
+        "start": 625,
+        "end": 664
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "当前软件行业的创新节奏处于历史高位，但不确定性同样处于高位，软件股整体承压。",
+      "evidence_span": {
+        "start": 715,
+        "end": 753
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "该项目已研究数年，且公司认为COVID期间某一业务板块扩张过快，需要在当前阶段进行适当缩减。",
+      "evidence_span": {
+        "start": 880,
+        "end": 926
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "该事件将成为下周TMT会议上围绕“AI驱动的商业模式转型、席位模式承压与组织结构再配置”的争论焦点之一。",
+      "evidence_span": {
+        "start": 926,
+        "end": 978
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1388,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "该事件将成为下周TMT会议上围绕“AI驱动的商业模式转型、席位模式承压与组织结构再配置”的争论焦点之一",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "余时间的重要讨论点，并可能促使部分软件股回吐阶段性涨幅。",
+      "evidence_span": {
+        "start": 1048,
+        "end": 1076
+      },
+      "section_path": "Q&A",
+      "section_heading": "Q&A",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "对增长与估值应如何理解其关键变量？",
+      "evidence_span": {
+        "start": 1136,
+        "end": 1153
+      },
+      "section_path": "Workday在创始人、前CEO Neelabhushan重返CEO后的首份财报中，核心战略与主要分歧点是什么？对增长与估值应如何理解其关键变量？",
+      "section_heading": "Workday在创始人、前CEO Neelabhushan重返CEO后的首份财报中，核心战略与主要分歧点是什么？对增长与估值应如何理解其关键变量？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "核心战略是加快有机创新，以生成式AI扩展核心系统并围绕核心交易系统外延推进流程自动化。",
+      "evidence_span": {
+        "start": 1155,
+        "end": 1198
+      },
+      "section_path": "Workday在创始人、前CEO Neelabhushan重返CEO后的首份财报中，核心战略与主要分歧点是什么？对增长与估值应如何理解其关键变量？",
+      "section_heading": "Workday在创始人、前CEO Neelabhushan重返CEO后的首份财报中，核心战略与主要分歧点是什么？对增长与估值应如何理解其关键变量？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1633,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "以生成式AI扩展核心系统并围绕核心交易系统外延推进流程自动化",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "核心交易系统具备高精准度、针对性与确定性，尤其适配高度监管流程，不会被淘汰；其周边流程自动化存在巨大机遇，关键在于通过自主创新抢占空白市场，既要抢在ServiceNow之前，也需警惕OpenAI及其通用服务切入企业自动化带来的竞争压力。",
+      "evidence_span": {
+        "start": 1198,
+        "end": 1316
+      },
+      "section_path": "Workday在创始人、前CEO Neelabhushan重返CEO后的首份财报中，核心战略与主要分歧点是什么？对增长与估值应如何理解其关键变量？",
+      "section_heading": "Workday在创始人、前CEO Neelabhushan重返CEO后的首份财报中，核心战略与主要分歧点是什么？对增长与估值应如何理解其关键变量？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_022",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "影响判断的关键变量主要有两点：其一，核心业务是否仍具备可持续增长空间；其二，有机创新形成强组织化解决方案组合所需时间。",
+      "evidence_span": {
+        "start": 1459,
+        "end": 1518
+      },
+      "section_path": "Workday在创始人、前CEO Neelabhushan重返CEO后的首份财报中，核心战略与主要分歧点是什么？对增长与估值应如何理解其关键变量？",
+      "section_heading": "Workday在创始人、前CEO Neelabhushan重返CEO后的首份财报中，核心战略与主要分歧点是什么？对增长与估值应如何理解其关键变量？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "当前体感是，Workday在打造强解决方案组合方面相较主要竞争对手落后约一年。",
+      "evidence_span": {
+        "start": 1518,
+        "end": 1557
+      },
+      "section_path": "Workday在创始人、前CEO Neelabhushan重返CEO后的首份财报中，核心战略与主要分歧点是什么？对增长与估值应如何理解其关键变量？",
+      "section_heading": "Workday在创始人、前CEO Neelabhushan重返CEO后的首份财报中，核心战略与主要分歧点是什么？对增长与估值应如何理解其关键变量？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "AgentForce处于什么阶段、核心经营指标有哪些？",
+      "evidence_span": {
+        "start": 1662,
+        "end": 1689
+      },
+      "section_path": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_heading": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "evidence_span": {
+        "start": 1689,
+        "end": 1713
+      },
+      "section_path": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_heading": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "observation_tier": "HIGH_VALUE_OBSERVATION",
+      "high_value_observation": true,
+      "reflow_status": "retained_high_value"
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "公司同时引入“代理工作单元”等新指标与KPI，用于呈现工作量增长并证明解决方案在企业内部的实际使用强度。",
+      "evidence_span": {
+        "start": 1892,
+        "end": 1944
+      },
+      "section_path": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_heading": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_032",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "结合与CIO交流观察，企业越来越倾向由应用厂商交付智能代理能力；在“谁将获得IT预算增量最大份额”的反馈中，Salesforce位列第四，仅次于微软、亚马逊与OpenAI。",
+      "evidence_span": {
+        "start": 2262,
+        "end": 2348
+      },
+      "section_path": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_heading": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "企业越来越倾向由应用厂商交付智能代理能力",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_034",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Intuit本季度表现、指引策略与市场争议点是什么？",
+      "evidence_span": {
+        "start": 2449,
+        "end": 2475
+      },
+      "section_path": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_heading": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_035",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "纳税季与TurboTax的关键数据如何指向第三季度潜在上行？",
+      "evidence_span": {
+        "start": 2475,
+        "end": 2505
+      },
+      "section_path": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_heading": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_036",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Mailchimp的最新进展与管理层取态如何？",
+      "evidence_span": {
+        "start": 2505,
+        "end": 2528
+      },
+      "section_path": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_heading": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Mailchimp的最新进展与管理层取态如何",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_039",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "股价压力来自指引与市场情绪的交互：公司惯例是在第三季度前不调整全年指引，在当前市场对软件行业高基数与纳税季表现担忧加剧的背景下，投资者更难忽视这一惯例，进而放大对下半年潜在问题的疑虑。",
+      "evidence_span": {
+        "start": 2689,
+        "end": 2781
+      },
+      "section_path": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_heading": "Salesforce季度业绩的亮点与拖累分别是什么？AgentForce处于什么阶段、核心经营指标有哪些？公司对增长拐点的表述与市场反馈的关键矛盾在哪里？",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 5,
+      "FORECAST_FACT": 8,
+      "RISK_SCENARIO_FACT": 2,
+      "POSITIONING_FLOW_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 1,
+      "VALUATION_FACT": 3
+    },
+    "avg_fact_confidence": 0.6592,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 12,
+    "low_confidence_count": 8,
+    "observation_count": 19,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 1,
+    "fact_candidate_count": 238,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 5,
+      "pattern_counts": {
+        "phone": 3,
+        "analyst_identity": 2
+      }
+    },
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 5,
+    "shadow_scored_observation_count": 19,
+    "shadow_high_alignment_observation_count": 3,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 10,
+      "EQUIPMENT_ORDER": 3
+    },
+    "high_value_observation_count": 1
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "大摩闭门会：我们在TMT2026大会上讨论什么？20260303: 摘要",
+    "subtitle": "Q&A",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-03-04T06:48:05+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1772606885,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "llm_fact_review": {
+    "status": "ok",
+    "applied_reviews": 3,
+    "reviewed_candidates": 3,
+    "feedback_cases": [
+      {
+        "fact_id": "fact_021_acac3d71",
+        "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+        "doc_type": "Conference Notes",
+        "calibrated_score": 0.4588,
+        "llm_review_score": 0.15,
+        "score_gap": 0.3088,
+        "verdict": "unsupported",
+        "note": "证据文本仅为对历史看空逻辑的陈述，未包含可验证的数值、时间或具体事件，属于背景描述而非逻辑事实。",
+        "prompt_fix_instruction": "Avoid similar mismatch: if evidence is mostly metadata/header noise, down-rank extraction and grounding. Require stronger numeric/period/entity signals before labeling as logic fact.",
+        "negative_fewshot": {
+          "evidence_text": "长期以来看空逻辑集中在企业内容管理（ECM）业务饱和、以及能否成功切入核心财务领域。",
+          "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+          "expected_behavior": "Treat as observation or lower confidence unless structured fact signals are present."
+        },
+        "run_id": "20260325_191602",
+        "source_folder": "documents/研报/大摩闭门会-我们在TMT-2026大会上讨论什么-20260303",
+        "source": null
+      },
+      {
+        "fact_id": "fact_024_9861cafd",
+        "canonical_fact_type": "VALUATION_FACT",
+        "doc_type": "Conference Notes",
+        "calibrated_score": 0.5908,
+        "llm_review_score": 0.85,
+        "score_gap": 0.2592,
+        "verdict": "supported",
+        "note": "文档明确提及Workday按2027财年自由现金流计的估值倍数。",
+        "prompt_fix_instruction": "Improve extraction guidance: emphasize semantic density checks and avoid over-penalizing non-list dense paragraphs.",
+        "negative_fewshot": {
+          "evidence_text": "估值层面，按2027财年经股权激励调整后的自由现金流计，当前约15倍，入场点具吸引力，但市场仍在评估需要多长时间才能看到一系列有机创新举措的成果兑现。",
+          "reasoning": "None",
+          "expected_behavior": "Treat as observation or lower confidence unless structured fact signals are present."
+        },
+        "run_id": "20260325_191602",
+        "source_folder": "documents/研报/大摩闭门会-我们在TMT-2026大会上讨论什么-20260303",
+        "source": null
+      }
+    ],
+    "reflow_result": {
+      "status": "skipped",
+      "reason": "no_reflow_candidates",
+      "reflow_candidates": 0,
+      "restored_count": 0,
+      "high_value_observation_count": 1
+    },
+    "sampled": true
+  },
+  "feedback_case_count": 2
+}

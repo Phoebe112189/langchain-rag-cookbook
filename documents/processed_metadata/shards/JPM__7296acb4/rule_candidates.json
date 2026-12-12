@@ -1,0 +1,179 @@
+{
+  "status": "ok",
+  "doc_id": "543cc56d0f64",
+  "doc_id_v2": "41be6c03fdb3eeba87e1",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "543cc56d0f64319604f45297946d4050c411399e1048dc5fca51d17d03132c7c",
+  "source_path_canonical": "documents/研报/油气:jpm 交易台/油气:jpm 交易台.md",
+  "source_folder": "documents/研报/油气：JPM 交易台",
+  "source_files": {
+    "md": "documents/研报/油气：JPM 交易台/油气：JPM 交易台.md",
+    "content_list": "documents/研报/油气：JPM 交易台/油气：JPM 交易台+内容列表.json",
+    "layout": "documents/研报/油气：JPM 交易台/油气：JPM 交易台+布局.json",
+    "model": "documents/研报/油气：JPM 交易台/fccf567c-d24f-419f-9a1d-5684f5616623_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": null,
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "fallback_mtime:2026-03-03",
+  "publish_date_iso": "2026-03-03T14:17:32+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1772547452,
+  "ingest_time": 1774437307,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 1,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "image": 1
+    },
+    "table_count": 0,
+    "image_count": 1,
+    "text_count": 0,
+    "list_count": 0
+  },
+  "tickers": [],
+  "primary_ticker": null,
+  "causal_signals": [],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [],
+  "observations_v2": [
+    {
+      "observation_id": "obs_001",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/c3b119774542ffdcfabc8e2c2d6f37734920905a516fb7fbda11f1691a54c7fb.jpg)",
+      "evidence_span": {
+        "start": 1,
+        "end": 80
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 0,
+    "fact_type_distribution": {},
+    "avg_fact_confidence": 0.0,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 0,
+    "low_confidence_count": 0,
+    "observation_count": 1,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 1,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 0,
+    "fact_section_path_coverage": 0.0,
+    "observation_section_path_coverage": 0.0,
+    "denoise_hook": {
+      "enabled": false,
+      "removed_count": 0,
+      "pattern_counts": {}
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": null,
+    "subtitle": null,
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-03-03T14:17:32+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1772547452,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": false,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_title",
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.25
+  },
+  "quality_flags": [
+    "missing_title",
+    "missing_source",
+    "missing_tickers"
+  ],
+  "quality_score": 0.45,
+  "quality_action": "block",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

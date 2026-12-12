@@ -1,0 +1,134 @@
+{
+  "status": "ok",
+  "doc_id": "fdcc1dbab96b",
+  "content_hash": "fdcc1dbab96b773007cc921eea36c78d70c20fdd8c58a8515ffc4a6275644d20",
+  "source_folder": "documents/研报/潍柴动力& Ceres Power管理层电话会议要点_对 Ceres 固体氧化物燃料电池（SOFC）技术应用及潍柴制造产能提升持积极展望",
+  "source_files": {
+    "md": "documents/研报/潍柴动力& Ceres Power管理层电话会议要点_对 Ceres 固体氧化物燃料电池（SOFC）技术应用及潍柴制造产能提升持积极展望/潍柴动力& Ceres Power管理层电话会议要点_对 Ceres 固体氧化物燃料电池（SOFC）技术应用及潍柴制造产能提升持积极展望.md",
+    "content_list": "documents/研报/潍柴动力& Ceres Power管理层电话会议要点_对 Ceres 固体氧化物燃料电池（SOFC）技术应用及潍柴制造产能提升持积极展望/潍柴动力& Ceres Power管理层电话会议要点_对 Ceres 固体氧化物燃料电池（SOFC）技术应用及潍柴制造产能提升持积极展望+内容列表.json",
+    "layout": "documents/研报/潍柴动力& Ceres Power管理层电话会议要点_对 Ceres 固体氧化物燃料电池（SOFC）技术应用及潍柴制造产能提升持积极展望/潍柴动力& Ceres Power管理层电话会议要点_对 Ceres 固体氧化物燃料电池（SOFC）技术应用及潍柴制造产能提升持积极展望+布局.json",
+    "model": "documents/研报/潍柴动力& Ceres Power管理层电话会议要点_对 Ceres 固体氧化物燃料电池（SOFC）技术应用及潍柴制造产能提升持积极展望/b09f593d-85d3-44dc-8f1b-250e4345217a_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Management call takeaways: Positive outlook for Ceres SOFC technology adoption and Weichai's manufacturing capacity ramp-up",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "21 November 2025",
+  "publish_date_iso": "2025-11-21T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1763683200,
+  "ingest_time": 1771156173,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 15,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 136,
+      "list": 8,
+      "header": 46,
+      "footer": 15,
+      "page_number": 14,
+      "image": 14,
+      "table": 2
+    },
+    "table_count": 2,
+    "image_count": 14,
+    "text_count": 136,
+    "list_count": 8
+  },
+  "tickers": [
+    "GS",
+    "MAR"
+  ],
+  "primary_ticker": "GS",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 1,
+    "relation_type_counts": {
+      "FORECAST_METRIC": 1
+    },
+    "mapped_enum_counts": {
+      "FORECAST_METRIC": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 1,
+        "accepted_candidate_count": 1,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "ICE",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "HK$21.00/share), largely inline with its long-term mid-cycle average of 11x, to reflect the improving engine earnings prospects cycle-over-cycle, and a more promising medium-term outlook for KION on the back of German's fiscal expansion plan and the company's ",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": 1763683200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

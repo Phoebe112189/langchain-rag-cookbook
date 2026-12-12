@@ -1,0 +1,2574 @@
+{
+  "node_id": "doc_066",
+  "title": "root",
+  "depth": 0,
+  "heading_type": "root",
+  "children": [
+    {
+      "node_id": "doc_066.s1_1",
+      "title": "How AI Labs Are Solving the Power Crisis: The Onsite Gas Deep Dive",
+      "depth": 1,
+      "heading_type": "h1",
+      "children": [
+        {
+          "node_id": "doc_066.s2_1",
+          "title": "人工智能实验室如何解决电力危机：现场燃气深度分析",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "Bring Your Own Generation, Sayonara Electric Grid, Turbines vs. Recips. vs. Fuel Cells, Why Not Build More CCGTs?, Onsite Power TCO\n\n自带发电，Sayonara电网，涡轮机与电力。与燃料电池相比，为什么不多建CCGT？现场电力总成本\n\nAJEY PANDEY, JER...",
+          "text_length": 633
+        },
+        {
+          "node_id": "doc_066.s2_2",
+          "title": "The Grid is Old and Tired 网格老旧且疲惫",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "Nearly two years ago, we were the first to predict a looming power crunch. In our report AI Datacenter Energy Dilemma - Race for AI Datacenter Space, we forecasted AI Power Demand in the US to grow fr...",
+          "text_length": 562,
+          "children": [
+            {
+              "node_id": "doc_066.s3_1",
+              "title": "AI Datacenter Energy Dilemma - Race for AI Datacenter Space AI数据中心能源困境——AI数据中心空间竞赛",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_066.p1",
+                  "title": "![](images/9c25ce7d460ee9823ff28aa82673a4d4846fc87b775ff99f8...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "![](images/9c25ce7d460ee9823ff28aa82673a4d4846fc87b775ff99f8304316aed252ed4.jpg)  \nSource: ERCOT 2024 Large Flexible Load Task Force (LFLTF)  \n来源：ERCOT 2024大型灵活载荷工作组 (LFLTF)",
+                  "text_length": 173
+                },
+                {
+                  "node_id": "doc_066.p2",
+                  "title": "However, AI infrastructure cannot wait for the grid's multiy...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "However, AI infrastructure cannot wait for the grid's multiyear transmission upgrades. An AI cloud can generate revenue of \\(10 - 12 billion dollars per gigawatt, annually. Getting a 400 MW datacenter...",
+                  "text_length": 367
+                },
+                {
+                  "node_id": "doc_066.p3",
+                  "title": "然而，人工智能基础设施不能等待电网多年的输电升级。AI云每年可创造每吉瓦100至120亿美元的收入。即使提前六个月上线4...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "然而，人工智能基础设施不能等待电网多年的输电升级。AI云每年可创造每吉瓦100至120亿美元的收入。即使提前六个月上线400兆瓦的数据中心，价值数十亿美元。经济需求远远超过过载的电网。行业已经在寻找新的解决方案。",
+                  "text_length": 106
+                },
+                {
+                  "node_id": "doc_066.p4",
+                  "title": "Eighteen months ago, Elon Musk shocked the datacenter indust...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Eighteen months ago, Elon Musk shocked the datacenter industry by building a 100,000-GPU cluster in four months. Multiple innovations enabled this incredible achievement, but the energy strategy was t...",
+                  "text_length": 505
+                },
+                {
+                  "node_id": "doc_066.p5",
+                  "title": "十八个月前，埃隆·马斯克震惊了数据中心行业，他在四个月内构建了一个拥有10万GPU的集群。多项创新促成了这一非凡成就，但...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "十八个月前，埃隆·马斯克震惊了数据中心行业，他在四个月内构建了一个拥有10万GPU的集群。多项创新促成了这一非凡成就，但最令人印象深刻的是能源战略。xAI完全绕过电网，使用卡车上的燃气轮机和发动机在现场发电。如下所示，xAI已在其数据中心附近部署了超过500兆瓦的涡轮机。在AI实验室竞相率先拥有千兆瓦数据中心的世界里，速度是护城河。",
+                  "text_length": 167
+                },
+                {
+                  "node_id": "doc_066.p6",
+                  "title": "![](images/644c7fce345678a8672ff0953fe1566b266fc2cc37f9588ba...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "![](images/644c7fce345678a8672ff0953fe1566b266fc2cc37f9588bad8c791f4222d9a4.jpg)  \nxAl Colossus 1 - twelve SMT-130 turbines (198MW)  \nSource: SemiAnalysis Datacenter Industry Model",
+                  "text_length": 180
+                },
+                {
+                  "node_id": "doc_066.p7",
+                  "title": "![](images/4c19aef16e52a3e321a0a72eca12c98a6893ef078127fe634...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "![](images/4c19aef16e52a3e321a0a72eca12c98a6893ef078127fe6348b3e85ea4381f76.jpg)  \nxAl Colossus 2 - seven Titan 350 turbines (266 MW)  \nSource: SemiAnalysis Datacenter Industry Model",
+                  "text_length": 182
+                },
+                {
+                  "node_id": "doc_066.p8",
+                  "title": "One by one, hyperscalers and AI Labs are following suit and ...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "One by one, hyperscalers and AI Labs are following suit and temporarily abandoning the grid to build their own onsite power plant. As we discussed months ago in the Datacenter Model, in October 2025, ...",
+                  "text_length": 397
+                },
+                {
+                  "node_id": "doc_066.p9",
+                  "title": "超大规模企业和人工智能实验室也纷纷效仿，暂时放弃电网，建设自己的现场发电厂。正如我们几个月前在数据中心模型中讨论的，20...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "超大规模企业和人工智能实验室也纷纷效仿，暂时放弃电网，建设自己的现场发电厂。正如我们几个月前在数据中心模型中讨论的，2025年10月，OpenAI和甲骨文在德克萨斯州下达了有史以来最大的现场天然气发电订单，安装了一座2.3GW的工厂。现场燃气发电市场正进入三位数年增长的时代。",
+                  "text_length": 138
+                },
+                {
+                  "node_id": "doc_066.p10",
+                  "title": "The beneficiaries extend far beyond the usual suspects. Yes,...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "The beneficiaries extend far beyond the usual suspects. Yes, GE Vernova and Siemens Energy have seen their stocks surge. But we're witnessing an unprecedented wave of new entrants, such as:",
+                  "text_length": 189
+                },
+                {
+                  "node_id": "doc_066.p11",
+                  "title": "Doosan Enerbility, the Korean industrial giant, timing its H...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "- Doosan Enerbility, the Korean industrial giant, timing its H-class turbine launch perfectly. It already booked a 1.9GW order to serve Elon's xAI - as we exclusively unpacked to our Datacenter Indust...",
+                  "text_length": 239
+                },
+                {
+                  "node_id": "doc_066.p12",
+                  "title": "Wärtsilä, historically a ship engine manufacturer, realized ...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "- Wärtsilä, historically a ship engine manufacturer, realized the same engines that power cruise ships can power large AI clusters. It has already signed 800MW of US datacenter contracts.",
+                  "text_length": 187
+                },
+                {
+                  "node_id": "doc_066.p13",
+                  "title": "Boom Supersonic—yes, the supersonic jet company—announced a ...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "- Boom Supersonic—yes, the supersonic jet company—announced a 1.2 GW turbine contract with Crusoe, treating the margin from datacenter power generation as another round of funding for their Mach 2 pas...",
+                  "text_length": 212
+                },
+                {
+                  "node_id": "doc_066.p14",
+                  "title": "To understand growth and market share by supplier, we built ...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "To understand growth and market share by supplier, we built a building-by-building tracker of sites deploying onsite gas in our Datacenter Model. The results surprised us: 12 different suppliers have ...",
+                  "text_length": 293
+                },
+                {
+                  "node_id": "doc_066.p15",
+                  "title": "来源：半分析数据中心行业模型",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "来源：半分析数据中心行业模型  \n![](images/01a8d05dff2acb08b915136b549b9a2c438fd0ab4c26849befb6153155605869.jpg)  \nSource: SemiAnalysis Datacenter Industry Model",
+                  "text_length": 146
+                },
+                {
+                  "node_id": "doc_066.p16",
+                  "title": "However, onsite power generation brings its own set of chall...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "However, onsite power generation brings its own set of challenges. Power costs are often (much) more expensive than via the grid, as detailed below. Permitting can be a lengthy and complicated process...",
+                  "text_length": 446
+                },
+                {
+                  "node_id": "doc_066.p17",
+                  "title": "然而，现场发电也带来了一系列挑战。电费通常（远）比电网昂贵，详见下文。许可过程可能漫长且复杂。而且这已经导致了一些数据中...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "然而，现场发电也带来了一系列挑战。电费通常（远）比电网昂贵，详见下文。许可过程可能漫长且复杂。而且这已经导致了一些数据中心延误——最明显的是甲骨文/星际之门（Stargate）级别的设施之一，我们的数据中心行业模型在彭博新闻头条发布前三周就通过分析整个许可流程预测了这一点。",
+                  "text_length": 137
+                },
+                {
+                  "node_id": "doc_066.p18",
+                  "title": "Again, clever firms like xAI have found remedies. Elon's AI ...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Again, clever firms like xAI have found remedies. Elon's AI Lab even pioneered a new site selection process - building at the border of two states to maximize the odds of getting a permit early! While...",
+                  "text_length": 302
+                },
+                {
+                  "node_id": "doc_066.p19",
+                  "title": "同样，像xAI这样聪明的公司找到了解决办法。埃隆的人工智能实验室甚至开创了一种新的选址流程——在两个州的交界处建设，以最...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "同样，像xAI这样聪明的公司找到了解决办法。埃隆的人工智能实验室甚至开创了一种新的选址流程——在两个州的交界处建设，以最大化提前获得许可的几率！虽然田纳西未能按时交付，密西西比州却欣然支持埃隆建造一座堪比GW规模的发电厂。",
+                  "text_length": 111
+                },
+                {
+                  "node_id": "doc_066.p20",
+                  "title": "This report is a deep dive into Bring Your Own Generation (B...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "This report is a deep dive into Bring Your Own Generation (BYOG). We begin with why the grid can't keep up, then provide a technical breakdown of every generation technology available to datacenters—G...",
+                  "text_length": 365
+                },
+                {
+                  "node_id": "doc_066.p21",
+                  "title": "本报告深入探讨了“自带一代”（BYOG）。我们首先讲述电网为何跟不上，然后详细解析数据中心可用的每一代技术——GE Ve...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "本报告深入探讨了“自带一代”（BYOG）。我们首先讲述电网为何跟不上，然后详细解析数据中心可用的每一代技术——GE Vernova的航空衍生物、西门子的工业涡轮机、Jenbacher的高速发动机、Wärtsilä的中速发动机、Bloom Energy的燃料电池，以及更多。",
+                  "text_length": 136
+                },
+                {
+                  "node_id": "doc_066.p22",
+                  "title": "Then we examine deployment configurations and operational ch...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Then we examine deployment configurations and operational challenges: fully islanded datacenters, gas + battery hybrids, Energy-as-a-Service models, and the economics that determine which solutions wi...",
+                  "text_length": 309
+                }
+              ]
+            },
+            {
+              "node_id": "doc_066.s3_2",
+              "title": "Is the Electric Grid Dead in the AI Era? 在人工智能时代，电网已经死了吗？",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_066.p23",
+                  "title": "Before we dive into solutions, we need to understand why the...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Before we dive into solutions, we need to understand why the grid is failing. To be fair, America's electrical system has been the primary enabler of AI infrastructure so far. Elon aside, every major ...",
+                  "text_length": 305
+                },
+                {
+                  "node_id": "doc_066.p24",
+                  "title": "在我们深入解决方案之前，需要先了解电网为何失效。公平地说，到目前为止，美国的电力系统一直是人工智能基础设施的主要推动力。...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "在我们深入解决方案之前，需要先了解电网为何失效。公平地说，到目前为止，美国的电力系统一直是人工智能基础设施的主要推动力。撇开Elon不谈，如今所有主要的GPU和XPU集群都依赖电网供电。我们在之前的SemiAnalysis深度分析中已经涵盖了许多：",
+                  "text_length": 124
+                },
+                {
+                  "node_id": "doc_066.p25",
+                  "title": "Microsoft's AI Strategy showing the massive grid-connected f...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "- Microsoft's AI Strategy showing the massive grid-connected facilities for OpenAI in Wisconsin, Georgia and Arizona.",
+                  "text_length": 117
+                },
+                {
+                  "node_id": "doc_066.p26",
+                  "title": "Our Multi-Datacenter Training report, digging into Google's ...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "- Our Multi-Datacenter Training report, digging into Google's massive grid-powered clusters in Ohio and Iowa/Nebraska, as well as OpenAI's gigawatt cluster in Abilene, TX with Oracle, Crusoe and Lanci...",
+                  "text_length": 203
+                },
+                {
+                  "node_id": "doc_066.p27",
+                  "title": "Our Meta Superintelligence article laying out their AI large...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "- Our Meta Superintelligence article laying out their AI large plans, which include some onsite gas generation, but remain primarily served by AEP's system in Ohio and Entergy in Louisiana.",
+                  "text_length": 189
+                },
+                {
+                  "node_id": "doc_066.p28",
+                  "title": "Our Amazon's AI Resurgence thesis, discussing AWS' massive T...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "- Our Amazon's AI Resurgence thesis, discussing AWS' massive Trainium clusters for Anthropic, connected as well to AEP and Entergy's infrastructure.",
+                  "text_length": 148
+                },
+                {
+                  "node_id": "doc_066.p29",
+                  "title": "These insights appeared in our Datacenter Industry Model mon...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "These insights appeared in our Datacenter Industry Model months or years before official announcements. Our model tracks dozens more large-scale clusters under construction for 2026 delivery and beyon...",
+                  "text_length": 285
+                },
+                {
+                  "node_id": "doc_066.p30",
+                  "title": "But we've hit a tipping point. The large datacenters coming ...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "But we've hit a tipping point. The large datacenters coming online in 2024-25 secured their power in 2022-23, before the gold rush. Since then, the scramble has been relentless. We estimate roughly a ...",
+                  "text_length": 281
+                },
+                {
+                  "node_id": "doc_066.p31",
+                  "title": "![](images/ec6c8f91970b862ca4bd7ed955541111868ca833e310da725...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "![](images/ec6c8f91970b862ca4bd7ed955541111868ca833e310da7258b57266e6dfd3cf.jpg)  \nSource: SemiAnalysis Datacenter Industry Model  \n来源：半分析数据中心行业模型",
+                  "text_length": 146
+                },
+                {
+                  "node_id": "doc_066.p32",
+                  "title": "The result is gridlock - literally. As we explained in AI Tr...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "The result is gridlock - literally. As we explained in AI Training Load Fluctuations at Gigawatt-Scale, the grid is slow by design:",
+                  "text_length": 131
+                },
+                {
+                  "node_id": "doc_066.p33",
+                  "title": "1. Real-time balancing: Electricity supply and demand must m...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "1. Real-time balancing: Electricity supply and demand must match nearly perfectly, every second. A mismatch risks blackouts for millions, as we saw with the Iberian Peninsula blackout in April 2025.",
+                  "text_length": 198
+                },
+                {
+                  "node_id": "doc_066.p34",
+                  "title": "2. System studies: Every large new load (datacenter) or supp...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "2. System studies: Every large new load (datacenter) or supply (power plant) triggers deep engineering studies to ensure it won't destabilize the network. And in some places, grid topology changes so ...",
+                  "text_length": 263
+                },
+                {
+                  "node_id": "doc_066.p35",
+                  "title": "When hundreds of developers simultaneously submit interconne...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "When hundreds of developers simultaneously submit interconnection requests, the system seizes up. It becomes a prisoner's dilemma:",
+                  "text_length": 130
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_3",
+          "title": "当数百名开发者同时提交互联请求时，系统会卡死。这成了囚徒困境：",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- If everyone coordinated, the grid could handle more requests faster.",
+          "text_length": 70
+        },
+        {
+          "node_id": "doc_066.s2_4",
+          "title": "如果大家协调一致，网格就能更快地处理更多请求。",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p36",
+              "title": "FERC Order 2023 has pushed grid operators to adopt cluster s...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "FERC Order 2023 has pushed grid operators to adopt cluster studies for this purpose, but those reforms were solidified only in 2025.",
+              "text_length": 132
+            },
+            {
+              "node_id": "doc_066.p37",
+              "title": "In practice, \"gold rush\" behavior means developers submit mu...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- In practice, \"gold rush\" behavior means developers submit multiple speculative requests to different utilities simultaneously",
+              "text_length": 127
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_5",
+          "title": "实际上，“淘金热”行为意味着开发者会同时向不同的公用事业提交多个投机性请求",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "For example as of mid-2024, AEP Ohio had 35 GW of load requests—and  $68\\%$  didn’t even have land control\n\n例如，截至2024年中，俄亥俄AEP有35 GW的负荷请求——其中68%甚至没有土地控制权\n\n- Speculative requests clog the queue for eve...",
+          "text_length": 325
+        },
+        {
+          "node_id": "doc_066.s2_6",
+          "title": "恶性循环加速",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "![](images/c19286e157906e8b8f2f9b6316f862873e97f7d38368883e7f56f9724db16f5d.jpg)",
+          "text_length": 80
+        },
+        {
+          "node_id": "doc_066.s2_7",
+          "title": "Accounting for Unsigned Demand",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "Criteria for including unsigned load additions into the long-term forecast:\n\nIs an area capacity constrained?  \n- What loads in the interconnection queue already have land control and thus the ability...",
+          "text_length": 1334,
+          "children": [
+            {
+              "node_id": "doc_066.s3_3",
+              "title": "Enter BYOG - Bring Your Own Generation 这时，BYOG 登场——带来你自己的一代",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_066.p38",
+                  "title": "The core value proposition of BYOG is simple: start operatin...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "The core value proposition of BYOG is simple: start operating without waiting for the grid. A datacenter can run indefinitely on local generation, then convert that equipment to backup power once grid...",
+                  "text_length": 228
+                },
+                {
+                  "node_id": "doc_066.p39",
+                  "title": "That's exactly xAI's strategy. They built Colossus using mob...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "That's exactly xAI's strategy. They built Colossus using mobile gas turbines, bringing the facility online in months rather than years. Now everyone is following the playbook.",
+                  "text_length": 175
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_8",
+          "title": "How to Bring Your Own Generation 如何带来你自己的一代",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_066.s2_9",
+          "title": "The Old World vs The New World",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p40",
+              "title": "BYOG involves a complete re-thinking of the way we build pow...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "BYOG involves a complete re-thinking of the way we build power plants. Traditionally, we deliver power via large, centralized GW-scale baseload generators – accompanied by smaller peaker plants to han...",
+              "text_length": 451
+            },
+            {
+              "node_id": "doc_066.p41",
+              "title": "BYOG涉及对我们建设电厂方式的彻底重新思考。传统上，我们通过大型集中式GW级基荷发电机供电，辅以较小的尖峰电站以应对电...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "BYOG涉及对我们建设电厂方式的彻底重新思考。传统上，我们通过大型集中式GW级基荷发电机供电，辅以较小的尖峰电站以应对电网负载的峰值。重载燃气轮机的联合循环模式是最常见的现代部署方式。它们无与伦比的燃油效率（>60%）是我们现代文明的支柱。然而，它们的主要问题是部署速度：",
+              "text_length": 136
+            },
+            {
+              "node_id": "doc_066.p42",
+              "title": "There is typically a multi-year lead time to get large turbi...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- There is typically a multi-year lead time to get large turbines, and current lead times are at an all-time high.",
+              "text_length": 114
+            },
+            {
+              "node_id": "doc_066.p43",
+              "title": "Once delivered, construction and commissioning of a large co...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Once delivered, construction and commissioning of a large combined-cycle power plant takes  $\\sim 2$  years - an eternity in the AI era.",
+              "text_length": 138
+            },
+            {
+              "node_id": "doc_066.p44",
+              "title": "AI Datacenter \"BYOG\" power plants re-shape the playbook, and...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "AI Datacenter \"BYOG\" power plants re-shape the playbook, and xAI led the way for the industry. To deploy faster, Elon's AI Lab relied on small modular 16MW turbines from Solar Turbines, a CAT subsidia...",
+              "text_length": 519
+            },
+            {
+              "node_id": "doc_066.p45",
+              "title": "AI数据中心“自带水电厂”重塑了这一策略，xAI引领了行业的发展。为了更快部署，埃隆的人工智能实验室依赖CAT子公司So...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "AI数据中心“自带水电厂”重塑了这一策略，xAI引领了行业的发展。为了更快部署，埃隆的人工智能实验室依赖CAT子公司Solar Turbines的小型模块化16MW涡轮机。这些涡轮机体积小到可以用标准长途卡车运输。他们几周后就要部署了。埃隆甚至没买——他是从Solaris Energy Infrastructure租来，绕过设备交期。他还利用VoltaGrid的移动卡车燃气发动机车队，加快了配送速...",
+              "text_length": 202
+            },
+            {
+              "node_id": "doc_066.p46",
+              "title": "Other hyperscalers quickly followed suit. Meta's deployment ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Other hyperscalers quickly followed suit. Meta's deployment in Ohio, with Williams, is illustrative – with their power plant comprising five different types of turbines & engines, clearly the design p...",
+              "text_length": 252
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_10",
+          "title": "Equipment Landscape Overview",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "Among gas generators available to datacenter developers, there are three broad categories:",
+          "text_length": 90
+        },
+        {
+          "node_id": "doc_066.s2_11",
+          "title": "在面向数据中心开发者的燃气发生器中，主要分为三类：",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p47",
+              "title": "1. Gas Turbines (GTs) - low-temp, slow-to-ramp industrial ga...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "1. Gas Turbines (GTs) - low-temp, slow-to-ramp industrial gas turbines (IGTs); high-temp, fast-to-ramp aeroderivative gas turbines (Aeros); very large heavy-duty gas turbines.",
+              "text_length": 175
+            },
+            {
+              "node_id": "doc_066.p48",
+              "title": "2. Reciprocating Internal Combustion Engines (RICES) - both ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "2. Reciprocating Internal Combustion Engines (RICES) - both smaller, 3-7 MW high-speed engines; and larger, 10-20 MW medium-speed engines. Sometimes called \"recips\" for short.",
+              "text_length": 175
+            },
+            {
+              "node_id": "doc_066.p49",
+              "title": "There are additional onsite power options such as co-locatin...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "There are additional onsite power options such as co-locating with an existing nuclear power plant, building onsite SMRs, Geothermal, and many more, but we won't discuss them in this report. For the m...",
+              "text_length": 302
+            },
+            {
+              "node_id": "doc_066.p50",
+              "title": "<table><tr><td>Tech</td><td>Size per Unit</td><td>Lead Time<...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "<table><tr><td>Tech</td><td>Size per Unit</td><td>Lead Time</td><td>Start Time to Full Load</td><td>Land Use</td><td>Electrical Efficiency</td><td>Est. LCOE w/ Maintenance</td></tr><tr><td></td><td>MW...",
+              "text_length": 1109
+            },
+            {
+              "node_id": "doc_066.p51",
+              "title": "Understanding which solutions are the best fit for certain u...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Understanding which solutions are the best fit for certain use-cases requires digging into the core tradeoffs. We see the following as most relevant:",
+              "text_length": 149
+            },
+            {
+              "node_id": "doc_066.p52",
+              "title": "Cost: Usually listed as  $\\mathbb{S} / \\mathrm{kW}$ . These ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Cost: Usually listed as  $\\mathbb{S} / \\mathrm{kW}$ . These cost estimates vary wildly and are consistently rising across every generator category. Note that maintenance expenses are also relevant: ...",
+              "text_length": 277
+            },
+            {
+              "node_id": "doc_066.p53",
+              "title": "Lead Time (shipment and installation): Usually listed in mon...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Lead Time (shipment and installation): Usually listed in months or years. Lead times are increasing across every generator category as demand growth outstrips supply.",
+              "text_length": 168
+            },
+            {
+              "node_id": "doc_066.p54",
+              "title": "Note that other factors outside generator availability can a...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Note that other factors outside generator availability can affect time-to-power. Most notably, air permitting for onsite generation can take a year or more, even in fast-to-permit states like Texas.",
+              "text_length": 200
+            },
+            {
+              "node_id": "doc_066.p55",
+              "title": "In addition, installation time varies widely across systems....",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "In addition, installation time varies widely across systems. Some can take barely a few weeks from delivery onsite to power generation, such as small truck-mounted turbines or engines, as well as fuel...",
+              "text_length": 256
+            },
+            {
+              "node_id": "doc_066.p56",
+              "title": "Redundancy & uptime: the expected availability of the genera...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Redundancy & uptime: the expected availability of the generator, expressed in % of uptime over a year, or in “nines” of uptime. The US Electric grid averages  $99.93\\%$  (3 nines) over the last ten ...",
+              "text_length": 448
+            },
+            {
+              "node_id": "doc_066.p57",
+              "title": "冗余与正常运行时间：发电机的预期可用性，以一年内的正常运行时间百分比表示，或以“九”的正常运行时间表示。过去十年，美国电...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "冗余与正常运行时间：发电机的预期可用性，以一年内的正常运行时间百分比表示，或以“九”的正常运行时间表示。过去十年，美国电网的平均覆盖率为 $99.93\\%$ （3个99），部分地区甚至更高。对于现场发电厂，冗余可以通过添加热备用和冷备备用，或通过额外的备用电源来管理。单个涡轮机越大，管理备件和备用设备就越困难。",
+              "text_length": 156
+            },
+            {
+              "node_id": "doc_066.p58",
+              "title": "Ramp Rate: Measured as minutes between cold start and maximu...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Ramp Rate: Measured as minutes between cold start and maximum output. A ramp rate of less than 10 minutes makes a generator eligible as reserve generation for an electric grid or backup power. A slo...",
+              "text_length": 271
+            },
+            {
+              "node_id": "doc_066.p59",
+              "title": "Land Use: Measured as MW/acre. This matters more in space-co...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Land Use: Measured as MW/acre. This matters more in space-constrained areas. Water use for small generation systems is insubstantial, even as a fleet. However, very large turbines do require signifi...",
+              "text_length": 227
+            },
+            {
+              "node_id": "doc_066.p60",
+              "title": "Heat Rate and Fuel Efficiency: Measured as BTU of natural ga...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Heat Rate and Fuel Efficiency: Measured as BTU of natural gas per kWh. A higher heat rate means lower efficiency—more fuel in, same electricity out, more waste left behind. Nameplate heat rate assum...",
+              "text_length": 311
+            },
+            {
+              "node_id": "doc_066.p61",
+              "title": "热量和燃料效率：以每千瓦时的天然气BTU计量。更高的热量意味着效率降低——更多燃料流入，输出相同电力，废弃物也更多。名牌...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "热量和燃料效率：以每千瓦时的天然气BTU计量。更高的热量意味着效率降低——更多燃料流入，输出相同电力，废弃物也更多。名牌热速率假设“峰值”工作条件，通常是最大输出。效率大幅下降到  $50\\%$  以下。",
+              "text_length": 102
+            },
+            {
+              "node_id": "doc_066.p62",
+              "title": "○ Many of these onsite gas systems can be configured as comb...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "○ Many of these onsite gas systems can be configured as combined heat and power (CHP) systems. For datacenters, this would entail using the waste heat from a gas generator for an absorption cooling sy...",
+              "text_length": 269
+            },
+            {
+              "node_id": "doc_066.p63",
+              "title": "In reality, we observe that whoever has an open orderbook an...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "In reality, we observe that whoever has an open orderbook and can provide good timelines tends to win deals, regardless of most other specs!",
+              "text_length": 140
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_12",
+          "title": "Aeroderivatives and IGTs – highly attractive for datacenters航空衍生物和IGT——对数据中心极具吸引力",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "Gas turbines run on a Brayton Cycle: compress air, burn fuel in it, and route the hot gas through a turbine. Turbines are differentiated by inlet temperatures. Lower temperatures correspond to lower i...",
+          "text_length": 367
+        },
+        {
+          "node_id": "doc_066.s2_13",
+          "title": "效率以及更慢的坡道速度。",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p64",
+              "title": "An aeroderivative gas turbine is simply a jet engine bolted ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "An aeroderivative gas turbine is simply a jet engine bolted to the ground. GE Vernova's aeros derive from GE jet engines; Mitsubishi Power's from Pratt & Whitney; Siemens Energy's from Rolls-Royce. Be...",
+              "text_length": 634
+            },
+            {
+              "node_id": "doc_066.p65",
+              "title": "空气衍生燃气轮机其实就是将喷气发动机固定在地面上。GE Vernova的空气动力学源自GE喷气发动机;普惠旗下的三菱动力...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "空气衍生燃气轮机其实就是将喷气发动机固定在地面上。GE Vernova的空气动力学源自GE喷气发动机;普惠旗下的三菱动力;西门子能源来自劳斯莱斯。由于喷气发动机设计用于提供强大动力，且体积紧凑且适合飞行，因此相对容易适应固定动力。延长涡轮轴，在尾端固定发电机线圈，添加进气和排气消声器，并从油箱或管道供油。这也是Boom Supersonic能够如此迅速转向航空衍生燃气轮机的部分原因：他们的大部分工...",
+              "text_length": 211
+            },
+            {
+              "node_id": "doc_066.p66",
+              "title": "We show below a view of the Martin Drake power plant, w/ 6x ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "We show below a view of the Martin Drake power plant, w/ 6x GE Vernova LM2500XPRESS units. This is how electric utilities deploy aeroderivatives, as “peaker plants” for sudden supply shortages in the ...",
+              "text_length": 205
+            },
+            {
+              "node_id": "doc_066.p67",
+              "title": "The core manufacturers for aeroderivative gas turbines are s...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The core manufacturers for aeroderivative gas turbines are similar to those of heavy-duty gas turbines: GE Vernova, Mitsubishi Power, and Siemens Energy dominate the market, selling both aeros and low...",
+              "text_length": 360
+            },
+            {
+              "node_id": "doc_066.p68",
+              "title": "航空衍生燃气轮机的核心制造商与重型燃气轮机制造商相似：GE Vernova、三菱电力和西门子能源主导市场，销售空气动力轮...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "航空衍生燃气轮机的核心制造商与重型燃气轮机制造商相似：GE Vernova、三菱电力和西门子能源主导市场，销售空气动力轮机和低温工业燃气轮机（IGT）。此外，卡特彼勒和Everlence（前称MAN能源系统）也以Solar品牌生产IGTs。",
+              "text_length": 120
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_14",
+          "title": "两款GE Vernova设计主导了航空衍生品市场：",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p69",
+              "title": "• LM2500 - ~34 MW, optimized for fast deployment, especially...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "• LM2500 - ~34 MW, optimized for fast deployment, especially as LM2500XPRESS. LM2500 - ~34兆瓦，优化为快速部署，尤其是LM2500XPRESS。  \n- LM6000 - ~57 MW, now available in fast-deploy LM6000VELOX configurations. LM60...",
+              "text_length": 232
+            },
+            {
+              "node_id": "doc_066.p70",
+              "title": "Aeros are reasonably efficient with fuel but extremely effic...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Aeros are reasonably efficient with fuel but extremely efficient with respect to space and weight. They can fit in tight footprints, and in some configurations can be transported on a pair of tractor ...",
+              "text_length": 451
+            },
+            {
+              "node_id": "doc_066.p71",
+              "title": "空气动力学在燃油效率上还算合理，但在空间和重量方面极其高效。它们可以容纳在狭小的空间内，某些配置甚至可以装在两辆牵引车上...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "空气动力学在燃油效率上还算合理，但在空间和重量方面极其高效。它们可以容纳在狭小的空间内，某些配置甚至可以装在两辆牵引车上运输。简单循环空气动力学通常采用30-60兆瓦封装，冷运行到满输出可在5-10分钟内完成。然而，如果负载低于满稳，效率会下降。Aeros也可以配置为小型联合循环工厂：",
+              "text_length": 143
+            },
+            {
+              "node_id": "doc_066.p72",
+              "title": "1x1 (one combustion turbine feeding one steam turbine), or",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- 1x1 (one combustion turbine feeding one steam turbine), or  \n1x1（一台燃烧轮机为一台蒸汽轮机供电），或  \n- 2x1 (two combustion turbines feeding one steam turbine).  \n2x1（两台燃烧轮机为一台蒸汽轮机供电）。",
+              "text_length": 170
+            },
+            {
+              "node_id": "doc_066.p73",
+              "title": "These combined-cycle setups deliver higher efficiency and mo...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "These combined-cycle setups deliver higher efficiency and more output at the cost of ramp speed. Startup times lengthen to 30-60 minutes.",
+              "text_length": 137
+            },
+            {
+              "node_id": "doc_066.p74",
+              "title": "At current rates, aeros cost  $1,700 - 2,000/kW in all-in ca...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "At current rates, aeros cost  $1,700 - 2,000/kW in all-in capital expenditure, and based on recent orders, they have lead times of 18-36 months and rising. Smaller turbines can have lead times as shor...",
+              "text_length": 588
+            },
+            {
+              "node_id": "doc_066.p75",
+              "title": "以目前的汇率来看，空气动力汽车的全部资本支出为每千瓦1700-2000美元，根据最近的订单，交货期为18-36个月，且还...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "以目前的汇率来看，空气动力汽车的全部资本支出为每千瓦1700-2000美元，根据最近的订单，交货期为18-36个月，且还在增加。小型涡轮机的交货期可短至12个月，较大型气动型（ $\\sim 50$ 兆瓦）则可能长达36个月。这些系统安装很快（通常2-4周），但工厂预订非常紧张。一种变通方法是安装在卡车上的涡轮机，如果有的话，可以租用并快速部署。xAI正是采用了这一策略，与Solaris Energ...",
+              "text_length": 230
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_15",
+          "title": "Industrial Gas Turbines (IGTs)",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_066.s2_16",
+          "title": "工业燃气轮机 (IGT)",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p76",
+              "title": "Industrial gas turbines work on the same cycle as aeros and ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Industrial gas turbines work on the same cycle as aeros and share benefits like compact footprints, modularity, and relatively fast lead times. But they are designed from scratch for stationary use ra...",
+              "text_length": 376
+            },
+            {
+              "node_id": "doc_066.p77",
+              "title": "工业燃气轮机与空气动力轮机运行相同循环，并共享紧凑的体积、模块化和相对较快的交货时间等优势。但它们是从零开始设计的，用于...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "工业燃气轮机与空气动力轮机运行相同循环，并共享紧凑的体积、模块化和相对较快的交货时间等优势。但它们是从零开始设计的，用于固定用途，而非从航空领域改装而来。它们通常在较低的进气口温度下运行，采用更简单的设计，这降低了服务成本，但牺牲了效率和起降速度。",
+              "text_length": 124
+            },
+            {
+              "node_id": "doc_066.p78",
+              "title": "![](images/32ec3387c4adfdf4723e7c95ec142eee3dbc1487f95b16daa...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "![](images/32ec3387c4adfdf4723e7c95ec142eee3dbc1487f95b16daaf26ad592c0e5ee3.jpg)  \nCutaway of SMT130 IGT. Source: Solar Turbines  \nSMT130 IGT的剖面图。来源：太阳能涡轮机",
+              "text_length": 155
+            },
+            {
+              "node_id": "doc_066.p79",
+              "title": "Simple-cycle IGTs span roughly 5-50 MW and ramp from cold to...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Simple-cycle IGTs span roughly 5-50 MW and ramp from cold to full output in  $\\sim 20$  minutes. That makes them too slow, on their own, to serve as peaker plants or emergency backup without help from...",
+              "text_length": 348
+            },
+            {
+              "node_id": "doc_066.p80",
+              "title": "简单循环IGT的功率范围大约为5-50兆瓦，从冷到满输出大约需要20分钟。这使得它们单独运行时速度过慢，无法在没有电池或...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "简单循环IGT的功率范围大约为5-50兆瓦，从冷到满输出大约需要20分钟。这使得它们单独运行时速度过慢，无法在没有电池或柴油机组协助的情况下作为尖峰电站或应急备份。与空气动力学类似，IGT可以升级为联合循环配置，提高效率并进一步减缓加速速度。",
+              "text_length": 121
+            },
+            {
+              "node_id": "doc_066.p81",
+              "title": "The most common dedicated industrial gas turbines are the Si...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The most common dedicated industrial gas turbines are the Siemens Energy SGT-800 and Solar Titan Series. However, smaller heavy-duty gas turbines like the GE Vernova 6B also sometimes take on similar ...",
+              "text_length": 210
+            },
+            {
+              "node_id": "doc_066.p82",
+              "title": "![](images/dd678f49679091c2892d30cbf4a7585516f6f61af35804bb2...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "![](images/dd678f49679091c2892d30cbf4a7585516f6f61af35804bb2d9ec799a0c774bf.jpg)  \nSolar SMT130 (rated for 60 MW). Truck for Scale. Source: CAT (Solar Turbine)  \n太阳能SMT130（额定功率60兆瓦）。卡车换比例。来源：CAT（太阳能涡轮...",
+              "text_length": 202
+            },
+            {
+              "node_id": "doc_066.p83",
+              "title": "At current rates, IGTs cost $1,500- 1,800/kW in all-in capit...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "At current rates, IGTs cost $1,500- 1,800/kW in all-in capital expenditure, with lead times of approximately 12-36 months, similar to aeros. However, procuring a used or refurbished IGT can shrink lea...",
+              "text_length": 274
+            },
+            {
+              "node_id": "doc_066.p84",
+              "title": "以目前的汇率，IGT的全部资本支出成本为每千瓦1500-1800美元，交期约为12至36个月，类似于空气动力学。然而，采...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "以目前的汇率，IGT的全部资本支出成本为每千瓦1500-1800美元，交期约为12至36个月，类似于空气动力学。然而，采购二手或翻新的IGT可以将交货时间缩短到不到12个月，这也是费米美洲采购电力的方式。",
+              "text_length": 102
+            },
+            {
+              "node_id": "doc_066.p85",
+              "title": "Overall, we believe that aeroderivatives and IGTs are a very...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Overall, we believe that aeroderivatives and IGTs are a very attractive solution for onsite power generation, because:",
+              "text_length": 118
+            },
+            {
+              "node_id": "doc_066.p86",
+              "title": "They are the \"right\" size: small enough to facilitate redund...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- They are the \"right\" size: small enough to facilitate redundancy, large enough to avoid having too many units onsite and complexifying maintenance.",
+              "text_length": 149
+            },
+            {
+              "node_id": "doc_066.p87",
+              "title": "They have a fast ramp-rate: while they aren't as energy-effi...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- They have a fast ramp-rate: while they aren't as energy-efficient as others, they can more easily be repurposed for backup power.",
+              "text_length": 131
+            },
+            {
+              "node_id": "doc_066.p88",
+              "title": "They are quick to deploy, normal trucks and construction cre...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- They are quick to deploy, normal trucks and construction crews can transport and install them, instead of the insane heavy-lift infrastructure necessary for heavy-duty turbines.",
+              "text_length": 179
+            },
+            {
+              "node_id": "doc_066.p89",
+              "title": "We'll discuss these concepts later in the report when discus...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "We'll discuss these concepts later in the report when discussing deployment considerations. The main issue with aeros and IGTs is, increasingly, lead times.",
+              "text_length": 156
+            },
+            {
+              "node_id": "doc_066.p90",
+              "title": "The most supply-constrained component in gas turbines are th...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The most supply-constrained component in gas turbines are the turbine blades and cores, which must handle high temperatures and speeds. These blades use exotic monocrystalline nickel alloys that inclu...",
+              "text_length": 449
+            },
+            {
+              "node_id": "doc_066.p91",
+              "title": "燃气轮机中供电最受限的部件是涡轮叶片和核心，必须承受高温和高转速。这些刀片使用稀有的单晶镍合金，包括铌、钴、钽、钨和钇等...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "燃气轮机中供电最受限的部件是涡轮叶片和核心，必须承受高温和高转速。这些刀片使用稀有的单晶镍合金，包括铌、钴、钽、钨和钇等稀土金属。值得注意的是，钇是中国政府出口管制下的稀土之一。而核心则需要供应短缺的高温陶瓷材料。",
+              "text_length": 107
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_17",
+          "title": "Reciprocating Engines (RICE) 往复式发动机 (RICE)",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p92",
+              "title": "Reciprocating engines function like automotive engines, but ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Reciprocating engines function like automotive engines, but at a much larger scale, an 11MW engine can be more than 45 feet (14 m) long. They use four-stroke combustion cycles and are divided by rotat...",
+              "text_length": 210
+            },
+            {
+              "node_id": "doc_066.p93",
+              "title": "Medium-speed engines -  $\\sim 750$  rpm; generally lower mai...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Medium-speed engines -  $\\sim 750$  rpm; generally lower maintenance costs due to lower mechanical stress.",
+              "text_length": 108
+            },
+            {
+              "node_id": "doc_066.p94",
+              "title": "RICES can ramp from cold to full output in 10 minutes, simil...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "RICES can ramp from cold to full output in 10 minutes, similar to aeros in practice. This lets RICES work as peaker plants or as backup generators, eliminating the need",
+              "text_length": 168
+            },
+            {
+              "node_id": "doc_066.p95",
+              "title": "for diesel backups. On paper, RICE O&M looks higher than for...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "for diesel backups. On paper, RICE O&M looks higher than for turbines because there are more moving parts. In practice, they handle fuel impurities, dust, and high ambient temperatures better than man...",
+              "text_length": 253
+            },
+            {
+              "node_id": "doc_066.p96",
+              "title": "RICES可以从冷到满输出在10分钟内完成，类似于实际的气动动力学。这使得RICES可以作为尖峰发电厂或备用发电机，无需...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "RICES可以从冷到满输出在10分钟内完成，类似于实际的气动动力学。这使得RICES可以作为尖峰发电厂或备用发电机，无需柴油备份。理论上，RICE的运送和维护看起来比涡轮机更高，因为有更多活动部件。实际上，它们比许多涡轮机更能处理燃料杂质、灰尘和高温，且在炎热气候下降低额定能力更小。",
+              "text_length": 142
+            },
+            {
+              "node_id": "doc_066.p97",
+              "title": "Medium-speed engine manufacturing is fairly consolidated, wi...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Medium-speed engine manufacturing is fairly consolidated, with the primary manufacturers being Wärtsilä, Bergen Engines, and Everlence (formerly MAN Energy).",
+              "text_length": 157
+            },
+            {
+              "node_id": "doc_066.p98",
+              "title": "High-speed engine manufacturing is not as consolidated as tu...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "High-speed engine manufacturing is not as consolidated as turbines. Outside the prominent players in Jenbacher, CAT, Cummins, and Rolls Royce subsidiary MTU, there are a wide range of manufacturers, b...",
+              "text_length": 570
+            },
+            {
+              "node_id": "doc_066.p99",
+              "title": "高速发动机制造不像涡轮那样集中。除了Jenbacher、CAT、Cummins和劳斯莱斯子公司MTU等知名厂商外，还有众...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "高速发动机制造不像涡轮那样集中。除了Jenbacher、CAT、Cummins和劳斯莱斯子公司MTU等知名厂商外，还有众多制造商，因为高速燃气发动机在功能上等同于目前许多数据中心用作备用电源的柴油发动机设计。最具影响力的往复式发动机是Jenbacher J624，这是一款4.5MW涡轮增压燃气发动机，可装箱以便物流更便捷。该系统是VoltaGrid能源集成服务的首选发电机。",
+              "text_length": 188
+            },
+            {
+              "node_id": "doc_066.p100",
+              "title": "![](images/10c8fc44ef1d5348cbea96f36cc05014519c8d8d81468344e...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "![](images/10c8fc44ef1d5348cbea96f36cc05014519c8d8d81468344ef8e09fc40568f8e.jpg)  \nSource: VoltaGrid  \n来源：VoltaGrid",
+              "text_length": 115
+            },
+            {
+              "node_id": "doc_066.p101",
+              "title": "RICE systems typically generate less power per unit than equ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "RICE systems typically generate less power per unit than equivalent turbines. Medium-speed engines run between 7 MW and 20 MW, with the higher power outputs enabled by turbocharging. High-speed engine...",
+              "text_length": 383
+            },
+            {
+              "node_id": "doc_066.p102",
+              "title": "Reciprocating engines operate at much lower temperatures tha...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Reciprocating engines operate at much lower temperatures than gas turbines, closer to  $600^{\\circ}$ - $700^{\\circ}$ C. This dramatically reduces their need for high-performance alloys. Only the high-...",
+              "text_length": 539
+            },
+            {
+              "node_id": "doc_066.p103",
+              "title": "往复式发动机的运行温度远低于燃气轮机，接近  $600^{\\circ} \\mathrm{C}$  。这大大减少了他们对高...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "往复式发动机的运行温度远低于燃气轮机，接近  $600^{\\circ} \\mathrm{C}$  。这大大减少了他们对高性能合金的需求。只有活塞、燃烧室和涡轮增压器中的高温部件仍需稀有的镍和钴合金，其余部分可用简单的铸铁、钢和铝制造。然而，总体而言，稻米对关键矿物的依赖较少，尤其是在材料供应紧张期间放宽排放管控时。",
+              "text_length": 158
+            },
+            {
+              "node_id": "doc_066.p104",
+              "title": "At current rates, reciprocating engines cost \\(1,700 - 2,000...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "At current rates, reciprocating engines cost \\(1,700 - 2,000/kW in all-in capital expenditure and have lead times of 15-24 months. Compared to turbines, these systems are less delayed in manufacturing...",
+              "text_length": 393
+            },
+            {
+              "node_id": "doc_066.p105",
+              "title": "以目前价格计算，往复式发动机的全部资本支出成本为每千瓦1700-2000美元，交货期为15至24个月。与涡轮机相比，这些...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "以目前价格计算，往复式发动机的全部资本支出成本为每千瓦1700-2000美元，交货期为15至24个月。与涡轮机相比，这些系统制造延迟更短；制造时间更接近12到18个月。然而，中速RICE比涡轮机重得多，安装和调试可能耗时长达~10个月。",
+              "text_length": 118
+            },
+            {
+              "node_id": "doc_066.p106",
+              "title": "High-speed engines can be much faster to deploy. For example...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "High-speed engines can be much faster to deploy. For example, at the initial Colossus 1 deployment, xAI leveraged 34 VoltaGrid truck-mounted systems, incorporating high-speed engines from Jembacher. H...",
+              "text_length": 478
+            },
+            {
+              "node_id": "doc_066.p107",
+              "title": "高速发动机的部署速度要快得多。例如，在最初部署Colossus1时，xAI利用了34套VoltaGrid卡车安装系统，采...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "高速发动机的部署速度要快得多。例如，在最初部署Colossus1时，xAI利用了34套VoltaGrid卡车安装系统，采用了Jembacher的高速发动机。尤其是高速发动机，在能源采购供应商中非常受欢迎（后文将详细说明）。其广泛供应和小型单元尺寸使供电时间更快。下面展示了圣安东尼奥的VoltaGrid50MW部署，配备20台Jembacher J620（每台额定功率3.36千瓦）。",
+              "text_length": 192
+            },
+            {
+              "node_id": "doc_066.p108",
+              "title": "The tradeoff is scale: to build a 2 GW onsite gas system wit...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The tradeoff is scale: to build a 2 GW onsite gas system with 5 MW engines, you need 500 units! That has major operational consequences. If each engine needs minor servicing every 2,000 hours, the mai...",
+              "text_length": 607
+            },
+            {
+              "node_id": "doc_066.p109",
+              "title": "权衡在于规模：要建设一个2GW的现场燃气系统和5兆瓦发动机，你需要500台机组！这会带来重大的作影响。如果每台发动机每2...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "权衡在于规模：要建设一个2GW的现场燃气系统和5兆瓦发动机，你需要500台机组！这会带来重大的作影响。如果每台发动机每2000小时需要进行小规模维护，维护人员每年将进行超过2000次维护，每周近40次。这些成本比涡轮大修（可能需要更换整个核心）更可预测，但对于拥有大量小型单位的舰队来说，成本会累积起来。空间和备件库存也类似增长，尽管垂直堆放小型发电机可以减少土地使用，而中速机车则无法实现这一技巧。",
+              "text_length": 200
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_18",
+          "title": "Fuel cells and Bloom Energy's ascent 燃料电池与Bloom Energy的崛起",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p110",
+              "title": "A fairly niche solution is now taking an increasingly large ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "A fairly niche solution is now taking an increasingly large share of the pie: fuel cells. Often associated with hydrogen, Bloom Energy's SOFC fuel cells can run on natural gas too and are pitched as b...",
+              "text_length": 346
+            },
+            {
+              "node_id": "doc_066.p111",
+              "title": "一个相当小众的解决方案现在占据了越来越大的市场份额：燃料电池。Bloom Energy的SOFC燃料电池通常与氢气相关，...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "一个相当小众的解决方案现在占据了越来越大的市场份额：燃料电池。Bloom Energy的SOFC燃料电池通常与氢气相关，也可以使用天然气，并被定位为基载发电。我们最早在2024年就将Bloom Energy评为数据中心模式的大赢家。从那以后订单激增。",
+              "text_length": 125
+            },
+            {
+              "node_id": "doc_066.p112",
+              "title": "![](images/b634f720b61e95ef1fbd428d8dd0af4a0c0af9c2c365f78ac...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "![](images/b634f720b61e95ef1fbd428d8dd0af4a0c0af9c2c365f78acb51883f8faacc47.jpg)  \nSource: Power Engineering",
+              "text_length": 108
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_19",
+          "title": "来源：动力工程",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "Bloom's \"Energy Server\" is made up multiple  $\\sim 1\\mathrm{kW}$  stacks, assembled into  $\\sim 65\\mathrm{kW}$  modules, and packaged into a  $325\\mathrm{kW}$  power generator. To date, the largest op...",
+          "text_length": 375
+        },
+        {
+          "node_id": "doc_066.s2_20",
+          "title": "Bloom Energy Server Architecture",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "![](images/64f03351fc74f705d4027a67116c46e3582ea982b2d78f6d8168832757f70842.jpg)",
+          "text_length": 80
+        },
+        {
+          "node_id": "doc_066.s2_21",
+          "title": "1. How it Works",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p113",
+              "title": "![](images/c517f78bf0a57a49bc0c731e2447f86db4ff86dca6504030d...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "![](images/c517f78bf0a57a49bc0c731e2447f86db4ff86dca6504030dca11c3d226b8d08.jpg)  \nSource: Bloom Energy",
+              "text_length": 103
+            },
+            {
+              "node_id": "doc_066.p114",
+              "title": "The way they generate energy is very different from that of ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The way they generate energy is very different from that of traditional generators. There is no combustion process. Instead, oxygen is electrochemically reduced to oxide ions, which flows through a ce...",
+              "text_length": 382
+            },
+            {
+              "node_id": "doc_066.p115",
+              "title": "它们的发电方式与传统发电机非常不同。没有燃烧过程。相反，氧气通过电化学还原为氧化物离子，通过陶瓷电解质流动。在燃料电池的...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "它们的发电方式与传统发电机非常不同。没有燃烧过程。相反，氧气通过电化学还原为氧化物离子，通过陶瓷电解质流动。在燃料电池的另一端，这些离子与从甲烷天然气中提取的氢原子结合。这种组合释放水、二氧化碳和电力。",
+              "text_length": 101
+            },
+            {
+              "node_id": "doc_066.p116",
+              "title": "This fundamental difference provides Bloom's fuel cells with...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "This fundamental difference provides Bloom's fuel cells with a key advantage: they do NOT generate material air pollution, besides CO2. The permitting at the EPA level is significantly smoother and ea...",
+              "text_length": 314
+            },
+            {
+              "node_id": "doc_066.p117",
+              "title": "Bloom's killer feature is the speed of deployment. It barely...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Bloom's killer feature is the speed of deployment. It barely requires precast pads and a simple installation of modules. Once factoring-in the electrical work, installation & commissioning can be done...",
+              "text_length": 281
+            },
+            {
+              "node_id": "doc_066.p118",
+              "title": "Bloom's main challenge is cost. Fuel cell efficiency is quit...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Bloom's main challenge is cost. Fuel cell efficiency is quite good, with an equivalent heat rate of 6,000-7,000 BTU/kWh, which is on-par with CCGTs. However, the costs for fuel cell systems are notabl...",
+              "text_length": 400
+            },
+            {
+              "node_id": "doc_066.p119",
+              "title": "布鲁姆面临的主要挑战是成本。燃料电池效率相当不错，等效热量为6,000-7,000 BTU/kWh，与CCGT相当。然而...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "布鲁姆面临的主要挑战是成本。燃料电池效率相当不错，等效热量为6,000-7,000 BTU/kWh，与CCGT相当。然而，燃料电池系统的成本明显高于涡轮机或RICE系统，资本支出在每千瓦3000至4000美元之间。Bloom不宣传爬坡速率，暗示这些设备速度太慢，无法作为峰值或紧急备用。",
+              "text_length": 143
+            },
+            {
+              "node_id": "doc_066.p120",
+              "title": "Maintenance has historically also been notably higher than o...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Maintenance has historically also been notably higher than other solutions. Individual fuel cell stacks last roughly 5-6 years, then must be replaced and refurbished. This percell replacement makes up...",
+              "text_length": 475
+            },
+            {
+              "node_id": "doc_066.p121",
+              "title": "维护费历来也明显高于其他方案。单个燃料电池组大约可以使用5-6年，之后必须更换和翻新。这种每单元更换占服务成本的\\~ $...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "维护费历来也明显高于其他方案。单个燃料电池组大约可以使用5-6年，之后必须更换和翻新。这种每单元更换占服务成本的\\~ $65\\%$ ，尽管具体数字会保密。Bloom几乎不透露其材料，除了电池芯中使用陶瓷，但声称其燃料电池对中国或其他有争议地区的矿产依赖性不强。",
+              "text_length": 130
+            },
+            {
+              "node_id": "doc_066.p122",
+              "title": "![](images/2e2415527619ff68188fb0446b809d87c86c22e544a33b1df...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "![](images/2e2415527619ff68188fb0446b809d87c86c22e544a33b1df59e7374e16adaf4.jpg)  \nSERVICE OFFERING OVERVIEW",
+              "text_length": 108
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_22",
+          "title": "Heavy-duty gas turbines: the future of BYOG?",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_066.s2_23",
+          "title": "重型燃气轮机：BYOG的未来？",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p123",
+              "title": "Before ChatGPT, only utilities and independent power produce...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Before ChatGPT, only utilities and independent power producers (IPPs) had any reason to buy a gas turbine larger than 250 MW, because turbines above that threshold are simply too large to use for most...",
+              "text_length": 452
+            },
+            {
+              "node_id": "doc_066.p124",
+              "title": "在ChatGPT出现之前，只有公用事业公司和独立发电商（IPP）有理由购买超过250兆瓦的燃气轮机，因为超过这个阈值的涡...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "在ChatGPT出现之前，只有公用事业公司和独立发电商（IPP）有理由购买超过250兆瓦的燃气轮机，因为超过这个阈值的涡轮机体积太大，无法用于大多数工业应用。如上所述，部署速度是个问题，但我们越来越多地看到开发者通过较小的航空衍生物/RICE提供“桥梁动力”，然后在大型CCGT投入运行后将其作为备份/冗余转移。",
+              "text_length": 156
+            },
+            {
+              "node_id": "doc_066.p125",
+              "title": "Large turbines are grouped into classes based on combustion ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Large turbines are grouped into classes based on combustion (turbine inlet) temperature and technology stack:",
+              "text_length": 109
+            },
+            {
+              "node_id": "doc_066.p126",
+              "title": "E-Class and F-Class - Older, lower-temperature, lower-effici...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "E-Class and F-Class - Older, lower-temperature, lower-efficiency designs. Some F-class units are still sold, usually into developing markets, because they offer decent efficiency at lower capex. The l...",
+              "text_length": 325
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_24",
+          "title": "车架之间的界限模糊，以下著名型号正处于这一界限之上：",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "GE Vernova 6B",
+          "text_length": 13
+        },
+        {
+          "node_id": "doc_066.s2_25",
+          "title": "通用电气维诺瓦6B",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "GE Vernova 7E",
+          "text_length": 13
+        },
+        {
+          "node_id": "doc_066.s2_26",
+          "title": "通用电气维诺瓦7E",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "Siemens Energy SGT6-2000E",
+          "text_length": 25
+        },
+        {
+          "node_id": "doc_066.s2_27",
+          "title": "西门子能源SGT6-2000E",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "H-Class and equivalents – Modern, high-temperature designs. These run firing temperatures comparable to modern aeros and jet engines, but with roughly 10x the per-unit power. The most prominent exampl...",
+          "text_length": 207
+        },
+        {
+          "node_id": "doc_066.s2_28",
+          "title": "H级及同等车型——现代高温设计。这些发动机的燃烧温度可与现代空气动力学和喷气发动机相当，但单位功率大约是其10倍。最著名的例子有：",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "GE Vernova HA series (e.g., HA.02)\n\nGE Vernova HA 系列 (例如 HA.02)\n\nSiemens Energy H/HL",
+          "text_length": 84
+        },
+        {
+          "node_id": "doc_066.s2_29",
+          "title": "西门子能源H/HL",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p127",
+              "title": "Mitsubishi Heavy Industries J series (e.g., H510J)",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Mitsubishi Heavy Industries J series (e.g., H510J)  \n- More recently, Korean firm Doosan Enerbility has started production of a new H-class turbine, the DGT6. It's rare to see new entrants in a deca...",
+              "text_length": 342
+            },
+            {
+              "node_id": "doc_066.p128",
+              "title": "As shown below, these systems are both very large and heavy....",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "As shown below, these systems are both very large and heavy. The installation and commissioning process can take a while.",
+              "text_length": 121
+            },
+            {
+              "node_id": "doc_066.p129",
+              "title": "![](images/1d94f27170de8cdc5c2497125ada3231346bb06b66d13b593...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "![](images/1d94f27170de8cdc5c2497125ada3231346bb06b66d13b59337ff7de0e03c20f.jpg)  \nA view of the Three Rivers CCGT in Grundy County, IL. Satellite Image. 伊利诺伊州格伦迪县三河CCGT的视角。卫星图像。",
+              "text_length": 178
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_30",
+          "title": "Combined-Cycle Gas Turbines (CCGTs) 联合循环燃气轮机 (CCGT)",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p130",
+              "title": "Combined-cycle gas turbines (CCGTs) exploit the fact that si...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Combined-cycle gas turbines (CCGTs) exploit the fact that simple-cycle exhaust is still very hot, hot enough to boil water into steam. Routing exhaust through a heat recovery steam generator (HRSG) pr...",
+              "text_length": 452
+            },
+            {
+              "node_id": "doc_066.p131",
+              "title": "联合循环燃气轮机（CCGT）利用了简单循环排气仍然非常高温的特性，热到足以将水煮成蒸汽。通过热回收蒸汽发生器（HRSG）...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "联合循环燃气轮机（CCGT）利用了简单循环排气仍然非常高温的特性，热到足以将水煮成蒸汽。通过热回收蒸汽发生器（HRSG）将废气引流，为独立的蒸汽轮机和发电机产生蒸汽。结果是同样燃料的第二轮动力。通过将一个涡轮机的垃圾变成另一个涡轮机的宝藏，CCGT的运行效率比简单循环涡轮高出  $50\\%$  到  $80\\%$  。",
+              "text_length": 160
+            },
+            {
+              "node_id": "doc_066.p132",
+              "title": "The CCGTs most vaunted for large loads are heavy-duty CCGTs,...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The CCGTs most vaunted for large loads are heavy-duty CCGTs, which can reach gigawatt-scale outputs. However, even small aeroderivative or industrial gas turbines can be sold with an integrated steam ...",
+              "text_length": 313
+            },
+            {
+              "node_id": "doc_066.p133",
+              "title": "1x1 - One gas turbine feeding one steam turbine",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- 1x1 - One gas turbine feeding one steam turbine  \n1x1 - 一台燃气轮机为一台蒸汽轮机供电  \n- 2x1 - Two gas turbines feeding one steam turbine  \n2x1 - 两台燃气轮机为一台蒸汽轮机供电",
+              "text_length": 150
+            },
+            {
+              "node_id": "doc_066.p134",
+              "title": "In theory, more gas turbines can feed a single steam turbine...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "In theory, more gas turbines can feed a single steam turbine but returns diminish. The primary drawback of a CCGT system is the ramp rate: the addition of the steam turbine slows the time from cold st...",
+              "text_length": 241
+            },
+            {
+              "node_id": "doc_066.p135",
+              "title": "The other major drawback is the lead time. Installation & co...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The other major drawback is the lead time. Installation & commissioning is even longer than for a simple cycle deployment.",
+              "text_length": 122
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_31",
+          "title": "From equipment to execution: deployment, challenges, economics from设备到执行：部署、挑战、经济性",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p136",
+              "title": "Understanding the equipment landscape is necessary but not s...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Understanding the equipment landscape is necessary but not sufficient. The real complexity in onsite gas isn't choosing between an LM2500 and a Jenbacher J624—it's figuring out how to configure, deplo...",
+              "text_length": 268
+            },
+            {
+              "node_id": "doc_066.p137",
+              "title": "hundreds of transmission lines, and sophisticated market mec...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "hundreds of transmission lines, and sophisticated market mechanisms that together deliver  $99.93\\%$  average uptime. When you go off-grid, you're taking on that complexity yourself—with a single plan...",
+              "text_length": 398
+            },
+            {
+              "node_id": "doc_066.p138",
+              "title": "电网是系统工程的奇迹：数干台发电机、数百条输电线路和复杂的市场机制，共同实现了99.93%的平均运行时间。当你离网时，你...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "电网是系统工程的奇迹：数干台发电机、数百条输电线路和复杂的市场机制，共同实现了99.93%的平均运行时间。当你离网时，你自己承担了这些复杂性——只有一座电厂必须达到电网级别的可靠性。冗余性和运行时间是现场燃气发电成本在结构上远高于电网供电的关键原因。",
+              "text_length": 125
+            },
+            {
+              "node_id": "doc_066.p139",
+              "title": "The next section examines how leading deployments are solvin...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The next section examines how leading deployments are solving this challenge, and what it means for equipment selection.",
+              "text_length": 120
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_32",
+          "title": "Crusoe and xAI: bridge power deployment《克鲁索》与《xAI》：桥梁力量部署",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p140",
+              "title": "One of the most popular onsite gas strategies so far has bee...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "One of the most popular onsite gas strategies so far has been \"bridge power\". The datacenter campuses have an active discussion with the grid to get electrical service, but begin operations before via...",
+              "text_length": 214
+            },
+            {
+              "node_id": "doc_066.p141",
+              "title": "Bridge power clears electricity as a bottleneck to operation...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Bridge power clears electricity as a bottleneck to operation, allowing a datacenter to start training models or generating revenue several months earlier. This speedup is significant! AI cloud revenue...",
+              "text_length": 353
+            },
+            {
+              "node_id": "doc_066.p142",
+              "title": "桥接电力消除了电力作为运行瓶颈的缺口，使数据中心能够提前几个月开始训练模型或产生收入。这种加速非常重要！AI云收入每年可...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "桥接电力消除了电力作为运行瓶颈的缺口，使数据中心能够提前几个月开始训练模型或产生收入。这种加速非常重要！AI云收入每年可净化1000万至1200万美元，这意味着提前六个月让200兆瓦的数据中心供电并上线，可净赚10亿至12亿美元的收入。",
+              "text_length": 118
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_33",
+          "title": "桥梁动力有两个优势：",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p143",
+              "title": "1. The uptime requirements can be matched to the workload. F...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "1. The uptime requirements can be matched to the workload. For example, in Abilene TX and Memphis TN, both xAI and Crusoe/OpenAI are deploying large training clusters. Training jobs don't need particu...",
+              "text_length": 445
+            },
+            {
+              "node_id": "doc_066.p144",
+              "title": "运行时间的要求可以根据工作负载进行匹配。例如，在德克萨斯州阿比林和田纳西州孟菲斯，xAI和Crusoe/OpenAI都在...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "运行时间的要求可以根据工作负载进行匹配。例如，在德克萨斯州阿比林和田纳西州孟菲斯，xAI和Crusoe/OpenAI都在部署大型训练集群。鉴于大型GPU集群固有的不可靠性，培训工作并不需要特别高的运行时间。因此，可以避免为冗余而“过度建设”电厂。一旦网格连接得到保障，校园可以更加可替代，也可用于推断。",
+              "text_length": 151
+            },
+            {
+              "node_id": "doc_066.p145",
+              "title": "2. Favorable economics via removal of diesel generator backu...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "2. Favorable economics via removal of diesel generator backup. In both Memphis and Abilene, the absence of backup reduces datacenter capex/MW. Once a grid connection is secured, the turbines can act a...",
+              "text_length": 279
+            },
+            {
+              "node_id": "doc_066.p146",
+              "title": "To ensure reasonable uptime, xAI paired the turbines with Me...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "To ensure reasonable uptime, xAI paired the turbines with MegaPacks. That also enables to smooth out load fluctuations – an issue we'll discuss below.",
+              "text_length": 150
+            },
+            {
+              "node_id": "doc_066.p147",
+              "title": "![](images/45e476855a266b5444f24b1e3245118eab5d16e05fdb3f7cd...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "![](images/45e476855a266b5444f24b1e3245118eab5d16e05fdb3f7cdba0a2877d8d9c53.jpg)  \nSatellite image over xAI Memphis  \n通过xAI孟菲斯卫星图像",
+              "text_length": 130
+            },
+            {
+              "node_id": "doc_066.p148",
+              "title": "Many generator vendors suggest that datacenter owners should...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Many generator vendors suggest that datacenter owners should never bother interconnecting with the broader electric grid; instead, they argue that their datacenter customers should stay off-grid forev...",
+              "text_length": 309
+            },
+            {
+              "node_id": "doc_066.p149",
+              "title": "They typically sign long-term PPAs with customers who pay fo...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "They typically sign long-term PPAs with customers who pay for electric service – the EaaS vendors essentially acts as a utility. They procure equipment, design the deployment, sometimes assemble the B...",
+              "text_length": 243
+            },
+            {
+              "node_id": "doc_066.p150",
+              "title": "A key challenge when deploying off-grid generation is managi...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "A key challenge when deploying off-grid generation is managing redundancy. For example, the 1.4GW Vantage DC campus in Shackelford County, TX will deploy 2.3GW of VoltaGrid systems. These systems bein...",
+              "text_length": 370
+            },
+            {
+              "node_id": "doc_066.p151",
+              "title": "部署离网发电时的一个关键挑战是管理冗余。例如，位于德克萨斯州沙克尔福德县的1.4GWVantage DC园区将部署2.3...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "部署离网发电时的一个关键挑战是管理冗余。例如，位于德克萨斯州沙克尔福德县的1.4GWVantage DC园区将部署2.3GW的VoltaGrid系统。这些系统体积小便于冗余——但如果你要用大型重型涡轮机部署现场电力，冗余可能就是拥有两个甚至更多发电厂。",
+              "text_length": 126
+            },
+            {
+              "node_id": "doc_066.p152",
+              "title": "Generation vendors will suggest at minimum an N+1 configurat...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Generation vendors will suggest at minimum an N+1 configuration, if not an N+1+1 configuration. An N+1 configuration maintains full generation capacity even if one generator unexpectedly shuts down, w...",
+              "text_length": 675
+            },
+            {
+              "node_id": "doc_066.p153",
+              "title": "发电厂商至少建议采用  $\\mathrm{N} + 1$  配置，甚至  $\\mathrm{N} + 1 + 1$  配...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "发电厂商至少建议采用  $\\mathrm{N} + 1$  配置，甚至  $\\mathrm{N} + 1 + 1$  配置。  $\\mathrm{N} + 1$  配置即使一台发电机意外停机，也能保持全发电能力;而  $\\mathrm{N} + 1 + 1$  配置则在保持另一台发电机待命以实现维护周期的同时，实现这种灵活性。这相当于开车时带着备胎和轮胎修理包。注意，  $\\mathrm{N} +...",
+              "text_length": 304
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_34",
+          "title": "Example 1: 11-MW RICES",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_066.s2_35",
+          "title": "示例1: 11兆瓦稻米",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- Generation fleet:  $26 \\times 11$  MW RICE units\n\n发电车队： $26 \\times 11$  兆瓦RICE机组\n\nTotal capacity: 286 MW\n\n总装机容量：286兆瓦\n\nUnder normal operation:",
+          "text_length": 144
+        },
+        {
+          "node_id": "doc_066.s2_36",
+          "title": "在正常作下:",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "23 engines run at  $\\sim 80\\%$  load to produce  $200+$  MW.\n\n23台发动机以\\~80%负载运行，产生200+ MW的电力。\n\n- One generator failure: 22 engines ramp modestly to  $\\sim 82\\%$  load.\n\n1台发电机故障：22台发动机负载缓升至\\~82%。\n\n- 3 s...",
+          "text_length": 385
+        },
+        {
+          "node_id": "doc_066.s2_37",
+          "title": "发动机低于满载运行可减少运转和维护，额外的机组为维护安排提供了缓冲。",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p154",
+              "title": "Nexus Datacenter is using a similar approach: they have rece...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Nexus Datacenter is using a similar approach: they have recently applied for an air permit for a fleet of thirty Everlence 18V51/60G gas engines, each good for  $20.4\\mathrm{MW}$ , for a total of  $61...",
+              "text_length": 394
+            },
+            {
+              "node_id": "doc_066.p155",
+              "title": "Nexus Datacenter也采用了类似的方法：他们最近申请了一批由三十台Everlence 18V51/60G燃气...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Nexus Datacenter也采用了类似的方法：他们最近申请了一批由三十台Everlence 18V51/60G燃气发动机组成的机队的空中许可，每台可装配20.4兆瓦，总发电量为613兆瓦。该场地还将配备152兆瓦的柴油备用发电，可能满足整个场地的N+1冗余需求。",
+              "text_length": 136
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_38",
+          "title": "Example 2: 30-MW Aeroderivatives",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_066.s2_39",
+          "title": "示例2：30兆瓦航空衍生物",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- Generation fleet:  $9 \\times 30$  MW aeros\n\n发电机队： $9 \\times 30$  兆瓦aeros发动机\n\nTotal capacity: 270 MW\n\n总装机容量：270兆瓦\n\nUnder normal operation:",
+          "text_length": 139
+        },
+        {
+          "node_id": "doc_066.s2_40",
+          "title": "在正常作下：",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- 7 turbines run at  $\\sim 95\\%$  load for best efficiency.\n\n7台涡轮机以~95%负载运行以达到最佳效率。\n\n- One turbine failure: the 8th turbine starts, maintaining output.\n\n一次涡轮故障：第八台涡轮启动，保持输出。\n\n- The 9th turbine remains...",
+          "text_length": 228
+        },
+        {
+          "node_id": "doc_066.s2_41",
+          "title": "第9台涡轮机仍作为备用机进行维护。",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "Because turbine overhauls are more disruptive than engine maintenance, some vendors offer hot-swap programs: a turbine due for major service is swapped out for a replacement core.\n\n由于涡轮大修比发动机维护更具干扰性，一...",
+          "text_length": 837,
+          "children": [
+            {
+              "node_id": "doc_066.s3_4",
+              "title": "Example 3: Meta + Williams Socrates South 示例3: Meta + 威廉姆斯·苏格拉底南",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_066.p156",
+                  "title": "Meta and Williams are building a pair of 200 MW behind-the-m...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Meta and Williams are building a pair of 200 MW behind-the-meter gas plants to power Meta's New Albany Hub, which we have covered in this article: Meta's new ultra-fast \"tent\" datacenters in Ohio - Se...",
+                  "text_length": 210
+                },
+                {
+                  "node_id": "doc_066.p157",
+                  "title": "![](images/6253f9b7bc028cfcb4fb169efb03600675add3a132f904299...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "![](images/6253f9b7bc028cfcb4fb169efb03600675add3a132f9042997c845b44bcf32d6.jpg)  \nSocrates South Satellite Image (Nov 11, 2025)  \n索克拉底斯南卫星图像（2025年11月11日）",
+                  "text_length": 154
+                },
+                {
+                  "node_id": "doc_066.p158",
+                  "title": "$3 \\times$  Solar Titan 250 IGTs (23 MW)",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "-  $3 \\times$  Solar Titan 250 IGTs (23 MW)  \n$3 \\times$  太阳泰坦250IGTs (23兆瓦)  \n-  $9 \\times$  Solar Titan 130 IGTs (16.5 MW)  \n$9 \\times$  太阳泰坦 130 IGTs (16.5兆瓦)  \n•  $3 \\times$  Siemens SGT-400 IGTs ...",
+                  "text_length": 247
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_42",
+          "title": "$15 \\times$  卡特彼勒3520快速启动发动机 (3.1兆瓦)",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p159",
+              "title": "Nameplate capacity inside the fence is 306 MW: roughly 260 M...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Nameplate capacity inside the fence is 306 MW: roughly 260 MW from turbines and 46 MW from engines. Under normal conditions, a subset of IGTs runs steadily to deliver 200 MW. If one or two IGTs trip, ...",
+              "text_length": 375
+            },
+            {
+              "node_id": "doc_066.p160",
+              "title": "围栏内的名牌容量为306兆瓦：约260兆瓦来自涡轮机，46兆瓦来自发动机。在正常条件下，部分IGT稳定运行以输送200兆...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "围栏内的名牌容量为306兆瓦：约260兆瓦来自涡轮机，46兆瓦来自发动机。在正常条件下，部分IGT稳定运行以输送200兆瓦。如果一两艘IGT发生故障，RICE舰队可以迅速跳跃以覆盖空隙。额外的IGT仍可供维护切换。这支持N+1+1的仪表后方设计。",
+              "text_length": 123
+            },
+            {
+              "node_id": "doc_066.p161",
+              "title": "However, this is a patchwork implementation compared to the ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "However, this is a patchwork implementation compared to the first two examples. The turbines don't match, and the engines used are smaller, 1800-rpm high-speed gas engines. This suggests that Williams...",
+              "text_length": 267
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_43",
+          "title": "Match the grid's uptime: Overbuild, Grid-as-backup, Batteries",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_066.s2_44",
+          "title": "匹配电网的正常运行时间：超建、电网作为备份、电池",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p162",
+              "title": "To match the \"three nines\" of uptime provided by the grid, a...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "To match the \"three nines\" of uptime provided by the grid, an onsite power plant must be \"overbuilt\" for redundancy. This is typically the key reason for higher onsite generation power costs, relative...",
+              "text_length": 213
+            },
+            {
+              "node_id": "doc_066.p163",
+              "title": "Redundancy introduces a new headache for operators: there is...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Redundancy introduces a new headache for operators: there is a tradeoff between the size of a system and the \"overbuild\" ratio. While H class and F class turbines are more energy-efficient than aeros,...",
+              "text_length": 493
+            },
+            {
+              "node_id": "doc_066.p164",
+              "title": "冗余给操作员带来了新的难题：系统规模与“超建”比例之间存在权衡。虽然H级和F级涡轮比空气动力涡轮更节能，但更高的冗余需求...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "冗余给操作员带来了新的难题：系统规模与“超建”比例之间存在权衡。虽然H级和F级涡轮比空气动力涡轮更节能，但更高的冗余需求意味着，如果设计不当，基于重型涡轮机的孤岛式系统可能会产生比航空发动机更高的电力成本。除了简单的“过度建设”，还必须考虑其他解决方案，比如使用较小的涡轮机作为“备用”、电池，甚至电网连接。",
+              "text_length": 154
+            },
+            {
+              "node_id": "doc_066.p165",
+              "title": "To understand the overbuild ratio, we can use a practical ex...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "To understand the overbuild ratio, we can use a practical example. In Shackelford County, TX, VoltaGrid is poweing a 1.4GW datacenter (IT capacity) with 2.3GW of Jembacher systems (64% overbuild). We ...",
+              "text_length": 241
+            },
+            {
+              "node_id": "doc_066.p166",
+              "title": "为了理解过建比率，我们可以用一个实际例子。在德克萨斯州沙克尔福德县，VoltaGrid正在建设一个1.4GW的数据中心（...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "为了理解过建比率，我们可以用一个实际例子。在德克萨斯州沙克尔福德县，VoltaGrid正在建设一个1.4GW的数据中心（IT容量），配备2.3GW的Jembacher系统（ $64\\%$  超建）。我们可以这样分解：",
+              "text_length": 108
+            },
+            {
+              "node_id": "doc_066.p167",
+              "title": "Peak PUE overbuild: as is typical for a grid-connected sites...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Peak PUE overbuild: as is typical for a grid-connected sites in Texas, there is a  $1.4 \\times 1.5 \\times$  over provisioning, largely related to cooling.",
+              "text_length": 156
+            },
+            {
+              "node_id": "doc_066.p168",
+              "title": "For H/F class systems, a simple overbuild is often not the m...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "For H/F class systems, a simple overbuild is often not the most economical path. Some operators are considering a grid connection solely for backup purposes - but that introduces interconnection timel...",
+              "text_length": 722
+            },
+            {
+              "node_id": "doc_066.p169",
+              "title": "对于H/F级系统，简单的过度建造往往不是最经济的方案。一些运营商考虑仅作为备用电网连接——但这会带来互联时间限制，并使选...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "对于H/F级系统，简单的过度建造往往不是最经济的方案。一些运营商考虑仅作为备用电网连接——但这会带来互联时间限制，并使选址过程复杂（需要接入高压线路）。也可以建造一个大型电池厂——正如我们在下面用xAI的Colossus 2部署展示的那样——但这既昂贵又不切实际，因为典型的存储时间只有2-4小时。最后，可以组合不同尺寸的涡轮和发动机，H级的联合循环模式作为基载运行，IGT/aeros/RICE作为...",
+              "text_length": 205
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_45",
+          "title": "Managing Load Surges 管理负载浪涌",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "AI compute load, particularly training, is highly variable, including megawatt-scale power surges and dips on a sub-second basis. The more inertia a power system has, the better it can manage short-te...",
+          "text_length": 3314,
+          "children": [
+            {
+              "node_id": "doc_066.s3_5",
+              "title": "Can we even build enough gas power plants to power AI?",
+              "depth": 3,
+              "heading_type": "h3"
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_46",
+          "title": "我们真的能建造足够的燃气发电厂来驱动人工智能吗？",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p170",
+              "title": "Current lead times for gas generation systems are unpreceden...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Current lead times for gas generation systems are unprecedented. Historically, gas turbine manufacturers have only taken orders on average 20 months in advance of shipment from factories, but now the ...",
+              "text_length": 505
+            },
+            {
+              "node_id": "doc_066.p171",
+              "title": "目前燃气发电系统的交货时间前所未有。历史上，燃气轮机制造商平均只在工厂发货前20个月接单，但现在GE Vernova、西...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "目前燃气发电系统的交货时间前所未有。历史上，燃气轮机制造商平均只在工厂发货前20个月接单，但现在GE Vernova、西门子能源和三菱三大制造商正接受2028年和2029年的订单，预订名额不退还。所有公共燃气系统制造商都报告数据中心需求上升，但大多数厂商对此持谨慎态度，不是全力打造。",
+              "text_length": 142
+            },
+            {
+              "node_id": "doc_066.p172",
+              "title": "GE Vernova has promised to increase production to 24 GW/year...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- GE Vernova has promised to increase production to 24 GW/year, but that only returns them to its 2007-2016 levels. They are investing in new staff in machinery, but do not intend to increase factory ...",
+              "text_length": 210
+            },
+            {
+              "node_id": "doc_066.p173",
+              "title": "Siemens Energy also plans to invest in production without in...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Siemens Energy also plans to invest in production without increasing factory footprint. They are instead prioritizing price increases, leaning on service revenue, and prioritizing investments with s...",
+              "text_length": 318
+            },
+            {
+              "node_id": "doc_066.p174",
+              "title": "西门子能源也计划在不扩大工厂规模的情况下投资生产。他们反而优先考虑价格上涨，依赖服务收入，优先投资回本期短。他们计划在2...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "西门子能源也计划在不扩大工厂规模的情况下投资生产。他们反而优先考虑价格上涨，依赖服务收入，优先投资回本期短。他们计划在2028-30财年将年装机容量从 $\\sim 20\\mathrm{GW}$  扩展到  $>30\\mathrm{GW}$  。",
+              "text_length": 122
+            },
+            {
+              "node_id": "doc_066.p175",
+              "title": "Mitsubishi Heavy Industries has guided to increase gas turbi...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Mitsubishi Heavy Industries has guided to increase gas turbine & combined-cycle production by  $30 \\%$ in recent earnings calls, contrary to Bloomberg reporting",
+              "text_length": 162
+            },
+            {
+              "node_id": "doc_066.p176",
+              "title": "Caterpillar plans to double engine production and  $2.5 \\tim...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Caterpillar plans to double engine production and  $2.5 \\times$  turbine production between 2024 and 2030, but their Solar-branded turbine production averaged  $\\sim 600$  MW/year between 2020–2024,...",
+              "text_length": 252
+            },
+            {
+              "node_id": "doc_066.p177",
+              "title": "Wärtsilä has promised only incremental expansion, preferring...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Wärtsilä has promised only incremental expansion, preferring to \"wait and see\" on datacenter demand and preserve relationships with marine customers.",
+              "text_length": 151
+            },
+            {
+              "node_id": "doc_066.p178",
+              "title": "Of the major gas generation manufacturers, only Bloom Energy...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Of the major gas generation manufacturers, only Bloom Energy, Caterpillar, and newcomer Boom Supersonic have announced ambitious expansion plans. Bloom Energy has claimed they can reach 2 GW/year of p...",
+              "text_length": 629
+            },
+            {
+              "node_id": "doc_066.p179",
+              "title": "在主要燃气发电制造商中，只有Bloom Energy、Caterpillar和新晋的Boom Supersonic宣布了...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "在主要燃气发电制造商中，只有Bloom Energy、Caterpillar和新晋的Boom Supersonic宣布了雄心勃勃的扩张计划。Bloom Energy声称，到2026年底可实现2 GW年产能，Boom Supersonic计划在2028年底达到2 GW/年。乍一看，尽管需求激增，几乎没有制造商显得完全“AGI效应”。部分犹豫反映了制造业的真实限制;这很大程度上反映了30年来能源生产繁...",
+              "text_length": 263
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_47",
+          "title": "The Two Boom-Bust Cycles of Gas Turbines 燃气轮机的两次繁荣与衰退周期",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p180",
+              "title": "Since the mid-‘90s, the gas turbine industry has seen two bo...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Since the mid-‘90s, the gas turbine industry has seen two boom-bust cycles rock the industry. The first boom, between 1997 and 2002, was driven by electric power deregulation in parts of the United St...",
+              "text_length": 727
+            },
+            {
+              "node_id": "doc_066.p181",
+              "title": "自90年代中期以来，燃气轮机行业经历了两次繁荣与萧条周期的动荡。1997年至2002年间的第一次繁荣，是由美国部分地区的...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "自90年代中期以来，燃气轮机行业经历了两次繁荣与萧条周期的动荡。1997年至2002年间的第一次繁荣，是由美国部分地区的电力放松管制推动的，吸引了新公司成为独立电力生产商，同时（具有讽刺意味的是）互联网泡沫带来的电力需求增长预期很高，正如Huber和Mills的论文《互联网始于煤炭》所广为人知的那样。像Calpine、Duke、Williams和NRG这样的大型企业下单，将GE Vernova（当...",
+              "text_length": 290
+            },
+            {
+              "node_id": "doc_066.p182",
+              "title": "Annual U.S. simple-cycle gas turbine power plant capacity ad...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Annual U.S. simple-cycle gas turbine power plant capacity additions (1970-2025) megawatts  \n来源：能源信息管理局  \n![](images/fc0c78bb7e41cb2dcc0e775a89f7737d58be53da0b220a414a94aca6077e2985.jpg)  \nData source:...",
+              "text_length": 307
+            },
+            {
+              "node_id": "doc_066.p183",
+              "title": "The crash came fast. The dot-com bubble burst, the Enron sca...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The crash came fast. The dot-com bubble burst, the Enron scandal shook the power trading business, and orders dried up, leaving GE and Siemens in a manufacturing winter for the next few years. The sec...",
+              "text_length": 520
+            },
+            {
+              "node_id": "doc_066.p184",
+              "title": "撞击来得很快。互联网泡沫破裂，安然丑闻震撼了电力交易行业，订单枯竭，使通用电气和西门子在接下来的几年内陷入制造业寒冬。燃...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "撞击来得很快。互联网泡沫破裂，安然丑闻震撼了电力交易行业，订单枯竭，使通用电气和西门子在接下来的几年内陷入制造业寒冬。燃气轮机行业的第二次“繁荣”与其说是繁荣，不如说是订单的稳定。2006年至2016年间，GE年均约20吉瓦涡轮出货，西门子约15吉瓦。随后，在2017年至2022年间，市场陷入低谷，GE和西门子的产量均低于每年10吉瓦。",
+              "text_length": 169
+            },
+            {
+              "node_id": "doc_066.p185",
+              "title": "These two large companies have both institutional memory of ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "These two large companies have both institutional memory of the Y2K gas turbine boom and recent memory of generationally low sales. Notably, Mitsubishi Heavy Industries has largely escaped these boom-...",
+              "text_length": 324
+            },
+            {
+              "node_id": "doc_066.p186",
+              "title": "become part of a “Big Three” because the larger companies ha...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "become part of a “Big Three” because the larger companies have shrunk to its sales volume and other players like Alstom Energy and Westinghouse have shuttered or been acquired. This may in part explai...",
+              "text_length": 311
+            },
+            {
+              "node_id": "doc_066.p187",
+              "title": "这两家大型公司既有对千年燃气涡轮热潮的机构记忆，也有近年来销售低迷的记忆。值得注意的是，三菱重工业基本避免了这些繁荣与萧...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "这两家大型公司既有对千年燃气涡轮热潮的机构记忆，也有近年来销售低迷的记忆。值得注意的是，三菱重工业基本避免了这些繁荣与萧条的周期。直到极近，MHI仅出售GE Vernova和西门子能源的硬件一小部分。它之所以成为“三大巨头”之一，是因为大型公司已减少销售额，而阿尔斯通能源和西屋电气等其他企业已关闭或被收购。这或许部分解释了MHI对扩张的兴趣，尽管其所谓的双倍计划尚未在财报电话会议中得到证实。",
+              "text_length": 197
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_48",
+          "title": "Supply Chain Bottlenecks供应链瓶颈",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p188",
+              "title": "However, within gas turbines, even a guarantee of high futur...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "However, within gas turbines, even a guarantee of high future demand may not push forward increased production, because of internal bottlenecks in the production and logistics of gas turbine cores.",
+              "text_length": 197
+            },
+            {
+              "node_id": "doc_066.p189",
+              "title": "Gas turbine blades and vanes are among the high watermarks f...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Gas turbine blades and vanes are among the high watermarks for civilizational technological competence, requiring an insane quality of metallurgy and machining to manufacture properly.",
+              "text_length": 184
+            },
+            {
+              "node_id": "doc_066.p190",
+              "title": "![](images/aaa22a7c41203c5f2645dd7fbb97e2a15c5d91e21f16be0ca...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "![](images/aaa22a7c41203c5f2645dd7fbb97e2a15c5d91e21f16be0cabb7f8302ad2a8ff.jpg)  \nMachining a single turbine blade. Source: Reliable Turbine Services, LLC  \n加工单个涡轮叶片。来源：可靠涡轮服务有限责任公司",
+              "text_length": 182
+            },
+            {
+              "node_id": "doc_066.p191",
+              "title": "Turbine blades and vanes are among the most demanding compon...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Turbine blades and vanes are among the most demanding components modern industry makes. Manufacturing them requires extraordinary metallurgical and machining precision. As a result, Western production...",
+              "text_length": 231
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_49",
+          "title": "精密铸件公司 (PCC)",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "Howmet Aerospace",
+          "text_length": 16
+        },
+        {
+          "node_id": "doc_066.s2_50",
+          "title": "豪梅特航空航天",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- Consolidated Precision Products (CPP)",
+          "text_length": 39
+        },
+        {
+          "node_id": "doc_066.s2_51",
+          "title": "综合精密产品公司（CPP）",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- Doncasters\n\nThese companies supply not only industrial and electrical gas turbines but also civilian and military jet engines as well. All except CPP have vertically-integrated metals supply, but th...",
+          "text_length": 2027,
+          "children": [
+            {
+              "node_id": "doc_066.s3_6",
+              "title": "New entrants to the rescue: from jets to ships? 新加入救援的队伍：从喷气机到舰船？",
+              "depth": 3,
+              "heading_type": "h3",
+              "children": [
+                {
+                  "node_id": "doc_066.p192",
+                  "title": "As often, in times of constraints, many smart firms are expl...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "As often, in times of constraints, many smart firms are exploring solutions. ProEnergy was one of the first to come with innovations. Its PE6000 program retrofits CF6-80C2 engine cores from Boeing 747...",
+                  "text_length": 319
+                },
+                {
+                  "node_id": "doc_066.p193",
+                  "title": "在压力时期，许多聪明的公司都在探索解决方案。ProEnergy是最早带来创新的机构之一。其PE6000项目改装了波音74...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "在压力时期，许多聪明的公司都在探索解决方案。ProEnergy是最早带来创新的机构之一。其PE6000项目改装了波音747的CF6-80C2发动机核心，并交付了与GE Vernova LM6000规格和包装几乎相同的可运行航空衍生燃气轮机。",
+                  "text_length": 120
+                },
+                {
+                  "node_id": "doc_066.p194",
+                  "title": "More recently, Boom Supersonic has announced the development...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "More recently, Boom Supersonic has announced the development of the Superpower aeroderivative gas turbine, based on their supersonic jet engine design. Its proposed form factor looks remarkably simila...",
+                  "text_length": 589
+                },
+                {
+                  "node_id": "doc_066.p195",
+                  "title": "最近，Boom Supersonic宣布开发基于其超音速喷气发动机设计的Superpower航空衍生燃气轮机。其拟议的外...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "最近，Boom Supersonic宣布开发基于其超音速喷气发动机设计的Superpower航空衍生燃气轮机。其拟议的外形与GE Vernova LM2500极为相似，原理相同：一台小型喷气发动机可装入一个集装箱（辅助进气口、控制装置和排气设备可装进1-2个集装箱）。该发动机的测试仍在进行中，但初步宣传规格显示，Superpower即使在高温环境下，每单位也能输出42兆瓦的功率。",
+                  "text_length": 191
+                },
+                {
+                  "node_id": "doc_066.p196",
+                  "title": "The first 1.2 GW of production has already been booked for C...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "The first 1.2 GW of production has already been booked for Crusoe, with a targeted 200 MW of production in 2027 and 1 GW in 2028, and 2 GW in 2029. The initial order",
+                  "text_length": 165
+                },
+                {
+                  "node_id": "doc_066.p197",
+                  "title": "price suggests a hardware cost of \\(1,000/kW, but that figur...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "price suggests a hardware cost of \\(1,000/kW, but that figure does not include balance of plant, shipping, or commissioning, and should not be directly compared against all-in cost figures. Boom Super...",
+                  "text_length": 363
+                },
+                {
+                  "node_id": "doc_066.p198",
+                  "title": "Crusoe的首批1.2GW发电量已预订，目标为2027年200兆瓦，2028年为1GW，2029年为2GW。初始订单价...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Crusoe的首批1.2GW发电量已预订，目标为2027年200兆瓦，2028年为1GW，2029年为2GW。初始订单价格显示硬件成本为每千瓦1000美元，但该数字未包含设备、运输或调试余额，不应直接与整体成本进行比较。Boom Supersonic在刀片和叶片生产方面实现垂直整合生产，但在冶金方面依赖外部供应商，这可能仍是供应链瓶颈。",
+                  "text_length": 169
+                },
+                {
+                  "node_id": "doc_066.p199",
+                  "title": "We haven't yet seen other firms jump on the retrofit wagon. ...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "We haven't yet seen other firms jump on the retrofit wagon. However, medium-speed engines are largely manufactured by firms with a long experience building ship engines – such as Wärtsila. In fact, th...",
+                  "text_length": 345
+                },
+                {
+                  "node_id": "doc_066.p200",
+                  "title": "我们还没看到其他公司加入改造潮流。然而，中速发动机主要由拥有丰富造船经验的公司制造，如Wärtsila。事实上，它们基本...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "我们还没看到其他公司加入改造潮流。然而，中速发动机主要由拥有丰富造船经验的公司制造，如Wärtsila。事实上，它们基本上是相同的发动机，并且可以在同一工厂制造。我们什么时候能看到旧舰船发动机被改装用于数据中心的动力？",
+                  "text_length": 109
+                },
+                {
+                  "node_id": "doc_066.p201",
+                  "title": "Let's now turn our attention to comparing the different solu...",
+                  "depth": 4,
+                  "heading_type": "paragraph",
+                  "text_preview": "Let's now turn our attention to comparing the different solutions and manufacturers. We'll also analyze the economics and TCO of onsite power generation, and compare it to the electric grid in the US.",
+                  "text_length": 200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_52",
+          "title": "Onsite gas TCO analysis and leading manufacturers",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_066.s2_53",
+          "title": "现场燃气TCO分析及主要制造商",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p202",
+              "title": "The cost of ownership for generation resources can roughly b...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The cost of ownership for generation resources can roughly be split into $/kW for capital expenditure and $/MWh for operating expenditure, with upfront fixed costs for permitting:",
+              "text_length": 179
+            },
+            {
+              "node_id": "doc_066.p203",
+              "title": "<table><tr><td colspan=\"2\">Generation Type</td><td colspan=\"...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "<table><tr><td colspan=\"2\">Generation Type</td><td colspan=\"2\">IGT</td><td colspan=\"2\">Aero</td><td colspan=\"2\">High-Speed RICE</td><td colspan=\"2\">Medium-Speed RICE</td><td colspan=\"2\">Fuel Cell</td>...",
+              "text_length": 3936
+            },
+            {
+              "node_id": "doc_066.p204",
+              "title": "Note that Bloom fuel cells have a functional service life of...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Note that Bloom fuel cells have a functional service life of 5-6 years. The useful life figure attached reflects a 15-year service agreement, in which end-of-life cells are replaced through the servic...",
+              "text_length": 278
+            },
+            {
+              "node_id": "doc_066.p205",
+              "title": "Different projects account for capital differently. A pure m...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Different projects account for capital differently. A pure merchant power plant must recover capex via energy sales and capacity payments. Some onsite systems, though, are better compared to \"powered ...",
+              "text_length": 511
+            },
+            {
+              "node_id": "doc_066.p206",
+              "title": "不同项目对资本的解释不同。纯商业电厂必须通过能源销售和装能付款回收资本支出。不过，有些现场系统比“有电的土地”更好。在许...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "不同项目对资本的解释不同。纯商业电厂必须通过能源销售和装能付款回收资本支出。不过，有些现场系统比“有电的土地”更好。在许多数据中心热点，地块的定价更多是按预先批准的电力服务数量和通电时间来定价，而非按面积计价。在极端情况下，有动力的土地  $< 18$ -month time-to-power is so exorbitantly priced that it's cheaper to buy u...",
+              "text_length": 250
+            },
+            {
+              "node_id": "doc_066.p207",
+              "title": "These TCO estimates assume a doubly-redundant \"overbuild.\" T...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "These TCO estimates assume a doubly-redundant \"overbuild.\" The first overbuild factor is for PUE, converting IT load into all-in datacenter load. Our estimate assumes a PUE of 1.4. The second overbuil...",
+              "text_length": 645
+            },
+            {
+              "node_id": "doc_066.p208",
+              "title": "这些总成本估算假设了双重冗余的“超建”。第一个超建因素是PUE，将IT负载转化为数据中心的全部负载。我们的估计假设PUE...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "这些总成本估算假设了双重冗余的“超建”。第一个超建因素是PUE，将IT负载转化为数据中心的全部负载。我们的估计假设PUE为1.4。第二个超建系数是上述N+1+1冗余，使现场电力系统能够保持99.9%的可靠性，同时允许维护周期。公用事业电网运营商在评估需要在电网上安装多少发电机时，还会叠加冗余率：首先，他们将整个电网发电需求加上储备余裕，然后用有效负荷承载能力（ELCC）降低系统中所有发电机的额定额...",
+              "text_length": 201
+            },
+            {
+              "node_id": "doc_066.p209",
+              "title": "This redundancy increases overall capex. However, these cape...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "This redundancy increases overall capex. However, these capex costs can also be mitigated reducing the overbuild. This can be managed through \"peak shaving\" (setting an artificial ceiling on power dra...",
+              "text_length": 538
+            },
+            {
+              "node_id": "doc_066.p210",
+              "title": "这种冗余增加了整体资本支出。然而，这些资本支出成本也可以通过减少过度建设来缓解。这可以通过“削峰”（通过减少计算量设定人...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "这种冗余增加了整体资本支出。然而，这些资本支出成本也可以通过减少过度建设来缓解。这可以通过“削峰”（通过减少计算量设定人为的功耗上限）或通过密集的网络系统来管理，将工作负载从园区内的一个数据中心转移到另一个。我们附上的TCO估计假设PUE超建为  $140\\%$  ，但网络良好的超大规模园区可以承受  $120\\%$  的PUE超建，而有胆识的开发者甚至能进一步降低这一优势。",
+              "text_length": 189
+            },
+            {
+              "node_id": "doc_066.p211",
+              "title": "However, these estimates only cover the cost of installing a...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "However, these estimates only cover the cost of installing and operating these energy resources. The cost recovery and ultimate business case of each of these systems depends on how they are deployed ...",
+              "text_length": 227
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_54",
+          "title": "Retooling Onsite Generation After Interconnection 互联后现场发电的重新配置",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "However, bridge power is (in theory) only temporary. The decision to invest in onsite generation solutions must also consider what the assets will do when (or if) the datacenter interconnects with gri...",
+          "text_length": 332
+        },
+        {
+          "node_id": "doc_066.s2_55",
+          "title": "Backup Power (<100 hrs) 备用电源 (<100 hrs)",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p212",
+              "title": "Backup systems run only during emergencies, usually less tha...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Backup systems run only during emergencies, usually less than 100 hours per year. They can be expensive to operate and maintain, as long as they start reliably and ramp to full power under 10 minutes.",
+              "text_length": 200
+            },
+            {
+              "node_id": "doc_066.p213",
+              "title": "Many datacenters already have banks of small high-speed dies...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Many datacenters already have banks of small high-speed diesel generators that serve this purpose. However, a fast-ramping aeroderivative or RICE generator can also",
+              "text_length": 164
+            },
+            {
+              "node_id": "doc_066.p214",
+              "title": "function as indefinite backup power, owing to their fast ram...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "function as indefinite backup power, owing to their fast ramp rates. A BESS can also serve as backup power, but its effectiveness is limited by total energy storage—if a battery is designed for 4-hour...",
+              "text_length": 276
+            },
+            {
+              "node_id": "doc_066.p215",
+              "title": "许多数据中心已经拥有一批小型高速柴油发电机，用于实现这一目的。然而，快速斜坡空气衍生物或RICE发电机也可作为无限备份电...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "许多数据中心已经拥有一批小型高速柴油发电机，用于实现这一目的。然而，快速斜坡空气衍生物或RICE发电机也可作为无限备份电源，因其快速的斜坡速率。BESS也可以作为备用电源，但其效能受限于总储能——如果电池设计为4小时储能，5小时停电后仍需维持电力。",
+              "text_length": 124
+            },
+            {
+              "node_id": "doc_066.p216",
+              "title": "Reconfiguring a bridge power solution to backup power will f...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Reconfiguring a bridge power solution to backup power will face no administrative hurdles, although other configurations described below will allow onsite energy resources to earn extra revenue, impro...",
+              "text_length": 221
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_56",
+          "title": "Peaker Plants (100-1,000 hrs)峰值工厂 (100-1000小时)",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p217",
+              "title": "Power demand on the electric grid fluctuates between hours a...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Power demand on the electric grid fluctuates between hours and seasons. The grid is primarily sized for peak demands, but most of the time, overall electric load is far below that peak. Peaker plants ...",
+              "text_length": 307
+            },
+            {
+              "node_id": "doc_066.p218",
+              "title": "Unlike sudden power outages, peak events are largely predict...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Unlike sudden power outages, peak events are largely predictable, because they are primarily driven by heating, air conditioning, and behind-the-meter solar generation. Typically, peak events occur on...",
+              "text_length": 512
+            },
+            {
+              "node_id": "doc_066.p219",
+              "title": "与突发停电不同，峰值事件大多是可预测的，因为它们主要由供暖、空调和超额太阳能驱动。通常，高峰事件发生在非常炎热的深夜或非...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "与突发停电不同，峰值事件大多是可预测的，因为它们主要由供暖、空调和超额太阳能驱动。通常，高峰事件发生在非常炎热的深夜或非常寒冷的清晨，主要由高暖通空调需求和BTM光伏系统发电量下降推动。峰值事件通常需要快速响应的电力资源，否则成本过高无法持续运行。RICE发电机、航空衍生涡轮和BESSS都符合这些标准。",
+              "text_length": 152
+            },
+            {
+              "node_id": "doc_066.p220",
+              "title": "In the case of batteries, they can be configured to charge d...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "In the case of batteries, they can be configured to charge during low-cost times of the day and discharge during high-cost times of the day, especially during peak events. This appears to be how xAI u...",
+              "text_length": 313
+            },
+            {
+              "node_id": "doc_066.p221",
+              "title": "The challenge here is administrative. Large datacenters rare...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "The challenge here is administrative. Large datacenters rarely see real-time wholesale prices directly unless they use a wholesale power tariff or contract for energy directly. However, if they want t...",
+              "text_length": 256
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_57",
+          "title": "公用事业需求响应项目",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- Direct engagement with grid operators like ERCOT, PJM, or MISO",
+          "text_length": 64
+        },
+        {
+          "node_id": "doc_066.s2_58",
+          "title": "直接与电网运营商如ERCOT、PJM或MISO合作",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "- Capacity markets (PJM, MISO) where resources get paid to stand by for emergencies",
+          "text_length": 83
+        },
+        {
+          "node_id": "doc_066.s2_59",
+          "title": "容量市场（PJM、MISO），资源获得报酬以备不时之需",
+          "depth": 2,
+          "heading_type": "h2",
+          "text_preview": "ERCOT lacks a capacity market but offers scarcity pricing that rewards generation during tight periods, at the cost of greater risk for generators that need scarcity pricing to secure revenue.",
+          "text_length": 192
+        },
+        {
+          "node_id": "doc_066.s2_60",
+          "title": "ERCOT缺乏容量市场，但提供稀缺定价，在紧张时期奖励发电，代价是需要稀缺定价以获得收入的发电者面临更大风险。",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p222",
+              "title": "However, operating onsite gas generation or energy storage a...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "However, operating onsite gas generation or energy storage as peak assets requires integration with local electric utilities and/or grid operators. This can be used as an incentive to speed up grid in...",
+              "text_length": 846
+            },
+            {
+              "node_id": "doc_066.p223",
+              "title": "然而，作为尖峰资产运营现场燃气发电或储能需要与当地电力公用事业和/或电网运营商整合。这可以作为加速电网互联的激励措施，但...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "然而，作为尖峰资产运营现场燃气发电或储能需要与当地电力公用事业和/或电网运营商整合。这可以作为加速电网互联的激励措施，但也使数据中心开发者面临额外的管理复杂性。此外，将现场燃气系统重新配置为尖峰电厂，要求系统具有良好的经济性，这与其对共址数据中心的价值无关。如果本地电网地形已经出现发电过剩，那么当现场燃气系统不再是桥梁电力资产时，就会陷入困境。这个问题可以通过将资产锁定在长期（15年或更长）的双边...",
+              "text_length": 230
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_61",
+          "title": "Dispatchable Generation (1,000-7,000 hrs) 可调度生成 (1,000-7,000小时)",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p224",
+              "title": "When generator vendors say \"baseload generation,\" they somet...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "When generator vendors say \"baseload generation,\" they sometimes mean \"dispatchable generation.\" Once a datacenter has interconnected with the broader electric grid, it could reconfigure some or all o...",
+              "text_length": 495
+            },
+            {
+              "node_id": "doc_066.p225",
+              "title": "当发电机厂商说“基载发电”时，有时指的是“可调度发电”。一旦数据中心与更广泛的电网互联，它可以重新配置部分或全部发电资产...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "当发电机厂商说“基载发电”时，有时指的是“可调度发电”。一旦数据中心与更广泛的电网互联，它可以重新配置部分或全部发电资产，使其“在电表前”运行（FTM），并将电力卖给批发电力市场。这些系统由电网运营商根据运行成本、坡道速率和当地物理限制分配，业主将获得发电的报酬。",
+              "text_length": 132
+            },
+            {
+              "node_id": "doc_066.p226",
+              "title": "This approach would enable the continued use of slower-to-ra...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "This approach would enable the continued use of slower-to-ramp generation resources like industrial gas turbines, small combined-cycle gas turbines, and gas-fed fuel cells. However, it also requires t...",
+              "text_length": 599
+            },
+            {
+              "node_id": "doc_066.p227",
+              "title": "这种方法将使得工业燃气轮机、小型联合循环燃气轮机和燃气燃料电池等慢速发电资源得以持续使用。然而，这也要求这些资源在每能源...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "这种方法将使得工业燃气轮机、小型联合循环燃气轮机和燃气燃料电池等慢速发电资源得以持续使用。然而，这也要求这些资源在每能源成本上与现有的煤炭、天然气和可再生能源方案具有竞争力。这同样要求现场燃气系统在设计阶段就配置为盈利的商用电厂。这很有挑战性，因为商户电力生产本身就是一项具有挑战性的行业，更不用说对于批发电力经验有限的超大规模企业来说更是如此。",
+              "text_length": 173
+            },
+            {
+              "node_id": "doc_066.p228",
+              "title": "More importantly, all of these onsite gas systems have relat...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "More importantly, all of these onsite gas systems have relatively high costs of electricity, relative to low wholesale power costs, particularly in Texas, which has seen the most interest in onsite ga...",
+              "text_length": 593
+            },
+            {
+              "node_id": "doc_066.p229",
+              "title": "更重要的是，所有这些现场燃气系统的电价相对较高，而批发电价较低，尤其是在德州，那里对现场燃气的兴趣最高。即使是最低成本的...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "更重要的是，所有这些现场燃气系统的电价相对较高，而批发电价较低，尤其是在德州，那里对现场燃气的兴趣最高。即使是最低成本的选项，也不太可能超过5%的时间满足基于成本的调度。即使开发商为其现场燃气系统抵销资本支出，除非数据中心由H级CCGT供电，否则其现场燃气系统仍难以满足在批发电力市场中保持竞争力所需的高效",
+              "text_length": 153
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_62",
+          "title": "Who are the Winners?",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_066.s2_63",
+          "title": "谁是获奖者?",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p230",
+              "title": "Among manufacturers of generators, the winners are whoever c...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Among manufacturers of generators, the winners are whoever can scale the fastest and fulfill the most new orders.",
+              "text_length": 113
+            },
+            {
+              "node_id": "doc_066.p231",
+              "title": "GE Vernova (GEV) and Siemens Energy (ENR.DE) are the big pla...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- GE Vernova (GEV) and Siemens Energy (ENR.DE) are the big players, but they're playing it safe. There's a bidding war for their hardware, which directly increases their margins, but their orders thro...",
+              "text_length": 325
+            },
+            {
+              "node_id": "doc_066.p232",
+              "title": "GE Vernova（GEV）和西门子能源（ENR.DE）是主要参与者，但他们采取了保守策略。他们的硬件正处于竞价战，这...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "GE Vernova（GEV）和西门子能源（ENR.DE）是主要参与者，但他们采取了保守策略。他们的硬件正处于竞价战，这直接提高了利润率，但订单到2029年都已经订好了。除非新客户多付钱排队，否则他们要到2030年才会看到新的收入增长。",
+              "text_length": 118
+            },
+            {
+              "node_id": "doc_066.p233",
+              "title": "Mitsubishi Power (7011) is scaling faster, but they have not...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Mitsubishi Power (7011) is scaling faster, but they have not announced any projects for datacenters yet. However, their FT8 and FT4000 aeroderivative turbines are proven designs that could easily ta...",
+              "text_length": 259
+            },
+            {
+              "node_id": "doc_066.p234",
+              "title": "Doosan Enerbility (034020) is underrated. Their stock has sp...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Doosan Enerbility (034020) is underrated. Their stock has spiked in 2025 after they shipped their first H-Class turbine, but we think there's more room to grow. As of December 2025, Doosan has signe...",
+              "text_length": 467
+            },
+            {
+              "node_id": "doc_066.p235",
+              "title": "斗山能源（034020）被低估了。2025年他们首批H级涡轮机出货后库存激增，但我们认为仍有增长空间。截至2025年12...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "斗山能源（034020）被低估了。2025年他们首批H级涡轮机出货后库存激增，但我们认为仍有增长空间。截至2025年12月，斗山已签订合同，为xAI生产5台H级风机，首批两台将于2026年底前出货。斗山已经是吉瓦级蒸汽涡轮机生产商，所以他们懂得如何扩展。GEV和西门子能源的任何犹豫，都意味着斗山免费拥有房地产。",
+              "text_length": 156
+            },
+            {
+              "node_id": "doc_066.p236",
+              "title": "Caterpillar (CAT) is scaling now, and they're among the few ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Caterpillar (CAT) is scaling now, and they're among the few companies that manufacture turbines and reciprocating engines. CAT's Solar turbines are the choice for Solaris Energy, but some developers...",
+              "text_length": 226
+            },
+            {
+              "node_id": "doc_066.p237",
+              "title": "Everlence (private) also manufacturers both turbines and eng...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Everlence (private) also manufacturers both turbines and engines, but they've remained quiet so far. They have recently signed a deal for 600 MW of engines, which suggests they have capacity for dat...",
+              "text_length": 209
+            },
+            {
+              "node_id": "doc_066.p238",
+              "title": "Wärtsilä and Bergen (both private) both see the opportunity ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Wärtsilä and Bergen (both private) both see the opportunity and are ready to sign with datacenters. However, they both have existing relationships with shipbuilders, and these customers tend to have...",
+              "text_length": 340
+            },
+            {
+              "node_id": "doc_066.p239",
+              "title": "Wärtsilä和Bergen（均为私营）都看到了机会，准备与数据中心签约。不过，他们都与造船商有现有合作关系，这些客户...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Wärtsilä和Bergen（均为私营）都看到了机会，准备与数据中心签约。不过，他们都与造船商有现有合作关系，这些客户往往记忆力很强。如果他们将生产从传统客户转向人工智能，可能会失去这些已有客户十年。",
+              "text_length": 101
+            },
+            {
+              "node_id": "doc_066.p240",
+              "title": "Cummins (CMI), Rolls Royce (RR.LSE) and Jenbacher (private) ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Cummins (CMI), Rolls Royce (RR.LSE) and Jenbacher (private) have lots of room to scale. Cummins and Rolls Royce have not signed datacenter contracts yet, but Jenbacher has massive deals for VoltaGri...",
+              "text_length": 202
+            },
+            {
+              "node_id": "doc_066.p241",
+              "title": "Bloom Energy (BE) is on track to scale even more. For all th...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Bloom Energy (BE) is on track to scale even more. For all their issues with high capex and opex, their proposed time-to-power is by far the fastest option for datacenter customers—and for many custo...",
+              "text_length": 231
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_64",
+          "title": "The Next Bottleneck: Supporting Construction 下一个瓶颈：支持施工",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p242",
+              "title": "We have seen orders spike for generation manufacturers, but ...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "We have seen orders spike for generation manufacturers, but the turbine/engine is only the first step: onsite power also needs electrical equipment, EPCs, and gas contracts.",
+              "text_length": 173
+            },
+            {
+              "node_id": "doc_066.p243",
+              "title": "Electrical Equipment: Provide the switchgear, power distribu...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Electrical Equipment: Provide the switchgear, power distribution, protection, and power-quality hardware that connects onsite gas generators to the datacenter or facility load safely and reliably.",
+              "text_length": 198
+            },
+            {
+              "node_id": "doc_066.p244",
+              "title": "Midstream Gas: Own and operate the pipelines, processing pla...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Midstream Gas: Own and operate the pipelines, processing plants, and compression infrastructure that deliver natural gas to onsite generators at the required pressure, volume, and reliability.",
+              "text_length": 194
+            },
+            {
+              "node_id": "doc_066.p245",
+              "title": "Engineering, Procurement and Construction (EPCs): Design, pr...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "- Engineering, Procurement and Construction (EPCs): Design, procure, and construct turnkey onsite gas generation systems, integrating engines or turbines with electrical, gas, and civil infrastructure...",
+              "text_length": 293
+            },
+            {
+              "node_id": "doc_066.p246",
+              "title": "We think the closest EPC pure play is Argan (AGX), who is we...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "We think the closest EPC pure play is Argan (AGX), who is well-positioned to take 2027-28 contracts for CCGTs ordered in 2025-26. Build costs have risen from a normalized $1,000/kW to $2,200-$2,500/kW...",
+              "text_length": 783
+            },
+            {
+              "node_id": "doc_066.p247",
+              "title": "我们认为最接近的EPC纯粹竞争者是Argan（AGX），他们有能力接受2027-28年度合同，购买2025-26年订购的...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "我们认为最接近的EPC纯粹竞争者是Argan（AGX），他们有能力接受2027-28年度合同，购买2025-26年订购的CCGT项目。近期项目的建造成本已从标准化的每千瓦1000美元上涨至2200至2500美元。对于像AGX这样固定合同运营的EPC，由于向业主自给设备（OFE）的转变，RUPO的增长将不会达到同样的水平。竞争性电力企业（CPV）和大型科技公司通常会购买关键材料，如涡轮机，EPC则签...",
+              "text_length": 279
+            }
+          ]
+        },
+        {
+          "node_id": "doc_066.s2_65",
+          "title": "Discussion about this post",
+          "depth": 2,
+          "heading_type": "h2"
+        },
+        {
+          "node_id": "doc_066.s2_66",
+          "title": "关于这篇帖子的讨论",
+          "depth": 2,
+          "heading_type": "h2",
+          "children": [
+            {
+              "node_id": "doc_066.p248",
+              "title": "Hmm ... Reading this, I get the appearance that Bloom is sti...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "Hmm ... Reading this, I get the appearance that Bloom is still underappreciated. This piece doesn't talk much about how and why Bloom can scale and no insights into the fundamentals of how they have m...",
+              "text_length": 331
+            },
+            {
+              "node_id": "doc_066.p249",
+              "title": "嗯……读到这里，我感觉布鲁姆依然被低估。这篇文章并没有详细说明布鲁姆如何以及为什么能实现规模，也没有深入探讨他们是如何成...",
+              "depth": 3,
+              "heading_type": "paragraph",
+              "text_preview": "嗯……读到这里，我感觉布鲁姆依然被低估。这篇文章并没有详细说明布鲁姆如何以及为什么能实现规模，也没有深入探讨他们是如何成为选手的根本原因。一个月前我发布了一篇关于Bloom的深入分析，供可能对这些内容及更多内容感兴趣的人参考——",
+              "text_length": 114
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

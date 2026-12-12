@@ -1,0 +1,107 @@
+# 删除报告：事后诸葛亮_Allocator的本分.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/事后诸葛亮_Allocator的本分.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__Allocator__1f2f5a55.md
+
+## 统计
+- 原始行数: 225
+- 正则后行数: 222
+- 最终行数: 222
+- 正则删除行数(估算): 44
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 44
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qlogo.cn/mmbiz_jpg/uELNJttk9dVztKGeFdhy8xzCtORu50Ac2BWn56sGuWhCwaAxvLLrBAHrcZMFmYjibYL1SHo2ACI2HhfgbZS81icg/0?wx_fmt=jpeg)
+- 原创 事后诸葛亮 事后诸葛亮 [海外对冲](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- Mark  
+- 小宋  
+- Mark  
+- Mark  
+- Alan  
+- Mark  
+- 小宋  
+- Mark  
+- 小宋  
+- Mark  
+- Alan  
+- mark  
+- 小宋  
+- Mark  
+- Alan  
+- 小宋  
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- 小宋  
+- Mark  
+- 小宋  
+- Mark  
+- 小宋  
+- Mark  
+- Alan  
+- Mark  
+- 小宋  
+- Alan  
+- Mark  
+- 小宋  
+- Alan  
+- 小宋  
+- Mark  
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qlogo.cn/mmbiz_jpg/uELNJttk9dVztKGeFdhy8xzCtORu50Ac2BWn56sGuWhCwaAxvLLrBAHrcZMFmYjibYL1SHo2ACI2HhfgbZS81icg/0?wx_fmt=jpeg)
+- 原创 事后诸葛亮 事后诸葛亮 [海外对冲](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- Mark  
+- 小宋  
+- Mark  
+- Mark  
+- Alan  
+- Mark  
+- 小宋  
+- Mark  
+- 小宋  
+- Mark  
+- Alan  
+- mark  
+- 小宋  
+- Mark  
+- Alan  
+- 小宋  
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- Mark  
+- Alan  
+- 小宋  
+- Mark  
+- 小宋  
+- Mark  
+- 小宋  
+- Mark  
+- Alan  
+- Mark  
+- 小宋  
+- Alan  
+- Mark  
+- 小宋  
+- Alan  
+- 小宋  
+- Mark  

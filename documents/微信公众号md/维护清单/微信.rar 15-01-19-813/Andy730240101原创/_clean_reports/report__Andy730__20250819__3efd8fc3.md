@@ -1,0 +1,261 @@
+# 删除报告：Andy730数据存储行业周报_20250819.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/Andy730数据存储行业周报_20250819.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__Andy730__20250819__3efd8fc3.md
+
+## 统计
+- 原始行数: 474
+- 正则后行数: 462
+- 最终行数: 462
+- 正则删除行数(估算): 130
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 130
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8U1rs8D8uQg5meNh8h1Sy2SMqG4691QjYnFPzeTYyzWwqqKwM5ibBPEQ6qEdMB8a7OHBPApAbGdlQ/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 5.  VAST Data与SK Telecom合作：在韩国主权AI基础设施Haein Cluster中部署VAST AI操作系统，基于NVIDIA Blackwell平台，支持GPU即服务、接近裸金属性能与快速虚拟GPU配置，通过DASE架构和SR-IOV链路聚合重塑GPU虚拟化与AI云模式。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8U1rs8D8uQg5meNh8h1Sy2KeMyAJy9ibNpkARibJia4lmgnEDljoZk7383bACGZtKX2gpmickyTPlVzg/640?wx_fmt=png&from=appmsg)
+- 2025年8月13日，LTO计划发布第10代领先磁带技术，提供无与伦比的介质密度  
+- 由IBM、Hewlett Packard Enterprise和Quantum联合开发的LTO计划发布了LTO-10的规格，这是最新一代Linear Tape-Open（LTO）Ultrium磁带技术。主要规格包括30TB原生容量（按2.5:1压缩比可达75TB）、400MBps原生数据速率、全新磁头设计提升可靠性、更高的带宽接口以及采用NIST标准化算法的量子安全加密（quantum-safe encryption）。相较LTO-9，容量提升66.6%，无需介质优化即可节省大量设置时间。LTO-10针对长期归档、合规性和混合云环境优化，强调成本效益、cyber-resiliency和数据耐久性。这是首款支持后量子密码学（post-quantum cryptography）的磁带驱动器，增强密钥交换安全性。不支持向后兼容性。制造商可通过LTO计划获得许可。  
+- 2025年8月12日，Fujifilm与Amazon Web Services合作，为大型东海岸医疗系统变革病理学交付与诊断  
+- Fujifilm Healthcare Americas Corporation宣布与美国东海岸一家领先的医疗系统合作，部署基于AWS的Synapse® Pathology解决方案。该举措采用混合存储架构，结合本地与云端存储，加速五家医院站点的病理诊断工作流程。该云解决方案与Epic Beaker实验室信息系统紧密集成，简化病例管理。Fujifilm强调，这是迈向企业级数字化转型和提升临床协作的重要一步。  
+- 2025年8月13日，Quantum财务报告问题加剧  
+- Quantum披露，其2025财年第四季度及全年财务报告因财务报告不一致而推迟。CFO Lewis Moorehead在2025年8月8日的SEC文件中表示，此前报告的2025财年第三季度收入7260万美元被高估，应为6870万美元，同比下降4.5%。收入减少390万美元，预计导致GAAP运营净损失从7140万美元增至7530万美元。公司将问题归因于“服务和订阅收入不一致”并承认内部控制存在“缺陷或重大弱点”。受此消息影响，Quantum股价从8月8日高点8.02美元跌至8月12日低点7.02美元。  
+- 2025年8月11日，保护组织从保护数据开始  
+- 基于磁带的备份和归档策略如何与业务风险、数据价值和法规要求对齐。主要内容包括根据数据关键性推荐分层存储、集成磁带实现成本效益高的长期保留，以及利用物理隔离（air-gapped）磁带防御勒索病毒。文章强调Spectra的磁带库适用于处理拍字节（petabyte）级数据的企业的可扩展解决方案。  
+- 2025年8月12日，考虑数据流出费用后……  
+- Spectra Logic发布文章，比较基于对象的磁带与公有云存储在备份和归档中的优势，指出云存储的隐藏成本，如数据流出费用和检索延迟。文章强调磁带在成本可预测性（无变动费用）、更快的本地访问以及通过物理隔离增强安全性方面的优势。文章定位Spectra的磁带库为大规模数据保留的优越选择，归档工作负载的总拥有成本（TCO）可降低高达50%。  
+- 2025年8月15日，Western Digital的战略投资者参与：AI驱动存储领导力的路线图  
+- Western Digital（WDC）在近期顶级投资者会议上展示了其定位为AI驱动存储领导者的战略路线图。公司预计2024至2028年HDD艾字节出货量年复合增长率（CAGR）达23%，受AI工作负载驱动，如文本到图像和视频生成，以及模型训练的大型数据湖。核心技术包括正在与主要超大规模客户测试的热辅助磁记录（HAMR，Heat-Assisted Magnetic Recording），以及能量辅助垂直磁记录（ePMR）和超高密度叠瓦式磁记录（UltraSMR）技术的进步。Western Digital还强调了OCCL 2.0和成本优化的HAMR存储解决方案，旨在提升容量、效率和供应链灵活性。财务方面，公司报告2025财年第四季度收入26.1亿美元，并宣布20亿美元的股票回购计划，凸显在AI驱动需求增长中的财务韧性。  
+- 2025年8月11日，报告称特朗普100%芯片关税计划不会影响Samsung和SK hynix  
+- 据报道，美国总统特朗普提议对进口半导体征收100%关税，预计不会对韩国主要芯片制造商Samsung和SK hynix产生重大影响。美国商务部长Howard Lutnick澄清，在美国投资建厂的公司可免除关税。Samsung和SK hynix均符合条件。Samsung已在德克萨斯州奥斯汀运营一家代工厂，并计划于2026年在德克萨斯州泰勒开设新厂。SK hynix承诺在美国建设价值38.7亿美元的先进芯片封装厂。关税是美国推动国内半导体制造的举措之一。  
+- 2025年8月11日，Kioxia发布2025财年第二季度财务业绩  
+- Kioxia公布2025财年第二季度综合财务业绩，显示净利同比大幅下降74%，为182亿日元。原因包括NAND闪存市场（特别是智能手机和PC）复苏缓慢，以及日元升值的影响。营业利润下降64%，至448亿日元，收入下降20%，为3427亿日元。尽管如此，收入环比降幅放缓，仅为1.2%。公司连续第六个季度保持正现金流，并预计第三季度因数据中心和企业级SSD需求增加以及过渡至第9代BiCS FLASH™ NAND而表现强劲。  
+- 2025年8月13日，Kioxia与Dell Technologies宣布面向AI的高容量数据存储解决方案  
+- Kioxia America, Inc.与Dell Technologies合作，推出高容量和高效率的数据存储解决方案。核心产品为KIOXIA LC9系列245.76TB NVMe™ SSD，专为高要求AI规模工作负载设计，显著降低数据中心的电力和冷却需求。该SSD采用Kioxia第8代BiCS FLASH™ 3D闪存，配备32-die四级单元（QLC）堆栈和创新的CMOS键合阵列（CBA，CMOS-Bonded Array）技术，提供30.72TB至245.76TB的行业领先容量。具备PCIe® 5.0性能和双端口功能，这些驱动器是传统HDD的闪存替代品，支持组织更高效地管理AI和机器学习应用的大规模数据集。在2025年Future of Memory and Storage（FMS）展会上展示了该SSD的现场演示。  
+- 2025年8月13日，Kioxia展示AI服务器基础设施解决方案  
+- Kioxia宣布通过其闪存和SSD解决方案推动AI服务器基础设施的可扩展性。公司强调与Dell Technologies超过二十年的合作，实现了存储里程碑。Kioxia在2025年FMS展会上展示了其高容量KIOXIA LC9系列245.76TB SSD的现场演示，采用32-die堆栈的Kioxia第8代BiCS FLASH QLC 3D闪存，满足生成式AI工作负载的极端性能和密度要求。  
+- 2025年8月11日，Micron更新2025财年第四季度指导  
+- Micron Technology更新了2025财年第四季度（截至8月28日）的财务指导，因DRAM市场价格改善和执行力强劲而向上调整。非GAAP指导预计收入为112亿美元（上下浮动1亿美元），高于此前107亿美元（上下浮动3亿美元）。非GAAP毛利率预计为44.5%（上下0.5%），高于此前42.0%。非GAAP每股摊薄收益（EPS）预计为2.85美元（上下0.07美元），超过此前2.50美元。Micron执行副总裁兼首席业务官Sumit Sadana将在KeyBanc技术会议上分享进一步更新。  
+- 2025年8月13日，Micron发布面向AI和数据中心的尖端SSD  
+- Micron推出两款面向超大规模和AI数据中心的企业存储技术创新：  
+- \- 6600 ION SSD：PCIe Gen 5驱动器，单U.2形态提供122TB容量，每49TB功耗1瓦，支持每机架高达88PB，目标是替代传统硬盘。2026年计划推出245TB版本。  
+- \- 9650 SSD：全球首款PCIe Gen 6 SSD，顺序读取速度达28GB/s，写入速度14GB/s，高达550万IOPS，针对AI密集型数据中心工作负载，设定新性能基准，但不适用于消费级PC。  
+- 这些发布凸显Micron专注于满足AI基础设施加速需求的尖端存储解决方案。  
+- 2025年8月12日，Samsung计划复兴Z-NAND：比常规NAND快15倍，效率高80%  
+- Samsung宣布复兴其Z-NAND高性能闪存技术，最初于2010年代中期推出，作为Intel Optane的竞争者，目标是AI工作负载，弥合内存与大容量存储之间的差距。下一代Z-NAND宣称峰值性能比常规NAND高15倍，能耗降低约80%。关键创新包括GPU发起的直接存储（GIDS，GPU-Initiated Direct Storage）技术，支持GPU直接访问Z-NAND，无需CPU或DRAM参与，降低大型AI模型数据传输的延迟。历史上，Z-NAND提供低延迟和高IOPS，但因密度增益有限和成本高昂而面临采用挑战。AI基础设施的成功取决于基准测试、定价和生态系统整合（如软件和加速器支持）。未提供具体发布时间或定价，重点为AI数据中心。  
+- 2025年8月13日，Samsung Electronics成功验证Chemours的Opteon双相浸没冷却液  
+- Samsung Electronics验证了Chemours的Opteon双相浸没冷却液，用于其第四代固态硬盘（SSD）。这是首款通过Samsung基于Open Compute Project（OCP）标准严格测试的双相浸没冷却液。合作包括Liquid Stack和PKI Corporation，在商业规模的48U浸没冷却槽中进行测试。该验证是应对AI和下一代芯片冷却与能耗需求的重要一步，计划对后续SSD代际进行测试。该技术可减少60%空间需求和高达90%的冷却能耗。  
+- 2025年8月15日，Samsung DRAM市场份额据报在2025年上半年跌至33%，押注HBM和DDR5复苏  
+- TrendForce援引韩国媒体报道，Samsung全球DRAM市场份额在2025年上半年降至32.7%，同比下降8.8个百分点。原因包括在高带宽内存（HBM，High-Bandwidth Memory）市场挣扎，未能与NVIDIA达成HBM3E合作。Samsung计划在下半年聚焦HBM和高端DDR5，重新设计HBM3E DRAM并提高生产效率，同时推出定制HBM解决方案。报道指出，Samsung与Tesla达成数十亿美元芯片生产协议，预计2028年见成果。  
+- 2025年8月17日，Samsung在FMS 2025展示256TB MVP NVMe SSD及更多产品  
+- 在FMS 2025上，Samsung展示了多款新存储和内存产品。核心产品为256TB MVP NVMe SSD，标志着高容量存储的重大突破。Samsung还展示了PM9G3 SSD，U.2形态最高64TB，以及面向AI加速器的HBM4和CMM-D CXL内存模块，旨在提升下一代服务器的内存带宽和容量。  
+- 2025年8月11日，内存中心AI：SanDisk高带宽闪存将重定义AI基础设施  
+- 在Future of Memory and Storage（FMS）展会上，SanDisk分享了其高带宽闪存（High Bandwidth Flash，HBF）技术的进展，旨在显著提升AI工作负载。该技术结合3D NAND闪存的大容量和高带宽内存的速度，为AI处理提供传统GPU的创新替代方案，降低成本并为初创公司和小型开发者提供更大访问性。  
+- 2025年8月14日，SanDisk报告2025财年第四季度及全年财务业绩  
+- SanDisk公布2025财年第四季度财务业绩，收入和非GAAP每股摊薄收益（EPS）超预期。第四季度收入19.01亿美元，环比增长12%，同比增长8%。非GAAP每股摊薄收益为0.29美元。首席执行官David Goeckeler强调BiCS8技术的成功量产以及高带宽闪存（HBF）为AI推理解决方案创造的新范式。2026财年第一季度业务展望预计收入在21亿至22亿美元之间，非GAAP每股摊薄收益在0.70至0.90美元之间。客户端部门表现突出，收入11亿美元，环比增长19%，云部门收入环比增长8%，达2.13亿美元。  
+- 2025年8月15日，SanDisk在NAND供应限制中恢复增长  
+- SanDisk宣布收入环比增长12%，从上一季度的低迷中恢复。得益于NAND闪存供应短缺，SanDisk得以提高价格，增加收入。公司持续受益于数据存储应用的强劲需求和市场供应限制。  
+- 2025年8月13日，SK hynix预测高带宽内存市场年增长30%  
+- SK hynix高带宽内存（HBM）业务规划负责人Choi Joon-yong预测，至2030年HBM芯片市场年增长率达30%。公司预计定制HBM市场到2030年将达数百亿美元，受AI应用需求和主要科技公司AI资本支出的增加驱动。  
+- 2025年8月15日，SK hynix超越Samsung成为领先DRAM制造商  
+- 据TechPowerUp报道，SK hynix首次在三十多年内超越Samsung Electronics，成为全球领先的DRAM制造商。此市场变化归因于SK hynix在高带宽内存（HBM）市场的强势地位，尤其是与NVIDIA的独家供应协议。2025年上半年，SK hynix全球DRAM市场份额增至36.3%，超过Samsung的32.7%。  
+- 2025年8月11日，Astera Labs以Scorpio和UALink抢占50亿美元AI基础设施2.0机会  
+- Astera Labs展示其通过PCIe 6.0技术、扩展网络和开放生态系统创新领导AI基础设施2.0市场的战略愿景。Scorpio P系列智能交换矩阵（Smart Fabric Switches）为统一GPU集群提供太比特级吞吐量，Aries 6智能齿轮箱（Smart Gearbox）解决PCIe 6.0兼容性问题。作为UALink联盟创始成员，Astera Labs推动互操作性，加速超大规模客户采用PCIe Gen 6和CXL解决方案。2025年第二季度财务业绩显示收入同比增长150%，超出50亿美元市场机会的预期。  
+- 2025年8月15日，Astera Labs报告2025财年第二季度财务业绩  
+- Astera Labs公布2025财年第二季度（截至6月30日）强劲财务业绩，季度收入创纪录1.919亿美元，环比增长20%，同比增长150%，运营现金流创纪录1.354亿美元。PCIe 6产品组合进入量产，应用于定制机架级AI系统，Scorpio交换矩阵获得多个新设计订单。  
+- 2025年8月15日，Astera Labs与Micron实现突破性PCIe 6性能  
+- 在2025年Future of Memory and Storage（FMS）会议上，Astera Labs与Micron使用量产PCIe 6技术展示超过100GB/s的持续吞吐量。这是行业首次展示，采用四款Micron 9650 PCIe Gen6 SSD和Astera Labs的Scorpio P系列交换矩阵，为AI平台性能设定新基准，确保GPU持续获得数据，最大限度减少空闲时间。  
+- 2025年8月15日，Astera Labs与AI机架级连接的静默革命  
+- Astera Labs通过其智能连接平台（Intelligent Connectivity Platform）引领AI机架级基础设施转型，整合PCIe Gen 6、CXL、Ethernet和UALink。Scorpio交换矩阵支持NVIDIA的NVLink Fusion生态系统，适用于高级GPU扩展网络。CXL内存控制器缓解AI工作负载的内存访问瓶颈。2025年第二季度收入同比增长150%，达1.919亿美元，毛利率强劲，受益于与NVIDIA和AMD等超大规模客户的合作。Astera Labs在1000亿美元AI连接市场的早期PCIe Gen 6采用和联盟领导地位突出。  
+- 2025年8月14日，Phison Electronics Corp. 2025财年第二季度财报亮点  
+- Phison报告2025年第二季度创纪录收入178.9亿新台币（约5.78亿美元），同比增长13%。毛利率环比提升至21.5%，运营利润率达13%，为13个季度最高。客户端SSD控制器收入环比增长90%，同比增长49%，移动存储控制器出货量环比增长74%。尽管如此，外汇波动对收入和毛利率造成8%影响，公司面临控制器供应短缺。董事会批准6.5%股息。  
+- 2025年8月16日，Phison Pascari D205V 122.88TB NVMe SSD亮相FMS 2025  
+- 在Flash Memory Summit（FMS）2025上，Phison展示了Pascari D205V 122.88TB NVMe SSD。这款高容量PCIe Gen5 NVMe解决方案支持U.2和E3.L 1T等多种形态，专为AI和数据密集型工作负载设计，耐久性为0.3 DWPD，顺序读取速度高达14.7GB/s，写入速度高达3.2GB/s。每驱动器122.88TB容量支持2U服务器实现3PB容量，满足AI集群对高密度存储的需求。  
+- 2025年8月11日，Silicon Motion参加KeyBanc Capital Markets技术领导论坛  
+- Silicon Motion在KeyBanc Capital Markets技术领导论坛上阐述了数据存储的战略愿景。公司计划通过PCIe Gen 5技术将客户端SSD控制器市场份额提升至40%以上，目标2026-2027年企业级SSD贡献5%至10%收入，汽车部门收入未来几年增长至10%以上。公司计划保持48%至50%的毛利率和20%至25%的运营利润率。关键亮点包括PCIe 5控制器平均售价（ASP）预计高出40%至50%，高端控制器ASP几乎是PCIe 4的两倍。  
+- 2025年8月12日，GigaOm发布2025年对象存储雷达报告  
+- GigaOm发布2025年对象存储雷达报告，评估近24家对象存储供应商，指出市场从利基产品转向“广泛平台战略”。报告指出市场日益拥挤和成熟，强调性能、部署便捷性、安全性和多租户能力。关键发现包括：  
+- \- 领导者：Scality、Dell、Cloudian和Pure Storage总体评分最高。DDN和Hitachi Vantara晋升为领导者类别，其他领导者包括Weka、MinIO和NetApp。  
+- \- 新兴功能：GigaOm强调对象内容索引和容器对象存储接口（COSI，Container Object Storage Interface）支持的重要性。Pure Storage和Scality在此类别中得分最高。  
+- \- 商业标准：Cloudian和MinIO在成本、性能和灵活性等商业标准中表现强劲。  
+- \- 市场趋势：报告观察到“平台聚焦”产品趋势，超越核心对象存储，满足更广泛的企业需求。  
+- 2025年8月15日，Cloudian解决AI最大基础设施难题  
+- 优化AI和机器学习工作负载数据存储的方法。文章强调Cloudian统一架构融合存储与计算层，消除网络延迟，采用对象存储基础结合元数据标记处理非结构化数据，并集成向量数据库层实现实时向量嵌入。文章强调与NVIDIA GPU的紧密集成，支持直接数据访问，为模型训练和推理提供近乎零延迟。作者推测这可能引发AI基础设施架构的根本转变，摆脱围绕存储限制的优化。  
+- 2025年8月12日，DDN AI数据智能平台获FMS 2025最佳展示奖  
+- DDN因与意大利超级计算中心CINECA的合作获得FMS 2025“最具创新客户实施”最佳展示奖。DDN AI数据智能平台为价值300亿欧元的EUROfusion项目提供支持，涉及核聚变研究的实时等离子体模拟。该解决方案利用DDN的Infinia和EXAScaler，每天处理5-6PB数据，保持99.999%正常运行时间，实现10倍数据压缩和75%能耗降低。  
+- 2025年8月13日，智能基础设施助力更安全、更智能、更快速的汽车AI  
+- DDN博客文章强调其存储解决方案在汽车行业处理自动驾驶车辆海量数据的能力。文章指出，单辆测试车辆每天可生成20-40TB数据。DDN的Infinia提供亚毫秒级延迟和超过95%的吞吐量效率，防止数据帧丢失。DDN平台支持全球十大汽车制造商中的六家，用于实时传感器数据摄取、AI推理和数字孪生（digital twins）预测性维护。  
+- 2025年8月14日，GPU即服务（GPUaaS）：可扩展AI基础设施的支柱  
+- DDN在GPU即服务（GPUaaS）市场中通过解决数据瓶颈发挥关键作用。其平台统一并加速数据生命周期，支持多模态数据集的高吞吐量和低延迟访问。文章以欧洲云服务商Scaleway为例，其部署DDN Infinia为NVIDIA-based AI基础设施提供支持，提升数据管道效率，简化存储操作，改善AI客户的经济性。  
+- 2025年8月15日，DDN Infinia在Oracle Cloud Infrastructure上：统一AI工作负载的性能与简单性  
+- DDN宣布与Oracle Cloud Infrastructure（OCI）合作，提供云原生AI存储解决方案。概念验证（POC）展示了DDN Infinia在OCI高性能计算上的S3工作负载性能，支持AI、机器学习、媒体和高性能计算（HPC）应用。基准测试显示持续高吞吐量（10.6GiB/s）、高IOPS和超低延迟，GET延迟为1.7毫秒，首字节时间（TTFB，Time-to-First-Byte）为5毫秒，较AWS S3高25倍。该解决方案支持艾字节级数据集和超过20万个GPU。  
+- 2025年8月11日，Dell AI数据平台升级助力客户利用NVIDIA和Elastic推动企业AI  
+- Dell Technologies宣布升级其AI数据平台，支持AI工作负载全生命周期。新版非结构化数据引擎与开源搜索AI领导者Elastic合作开发，提供大规模非结构化数据集的实时、安全访问，支持推理、分析和智能搜索。该平台与NVIDIA的AI数据平台参考设计集成，Dell的PowerEdge R7725服务器是首款支持NVIDIA RTX PRO 6000 Blackwell服务器版GPU的2U服务器平台。新功能旨在简化AI开发和部署，将大型数据集转化为高质量实时智能，适用于生成式AI应用。  
+- 2025年8月12日，Hitachi Vantara因对象存储创新获GigaOm认可，虚拟存储平台新增业界首创S3表功能  
+- Hitachi Vantara因其Virtual Storage Platform One（VSP One）原生支持对象存储上的SQL查询而获GigaOm认可，这一业界首创功能简化数据管道，无需额外基础设施支持对象存储分析。Hitachi Vantara计划引入NVMe-QLC和TLC闪存支持，降低成本并提升性能。公司愿景是将块、文件、对象、软件定义和大型机存储统一在单一控制平面VSP 360下。此外，VSP One Object解决方案获得2025年Fortress网络安全奖（数据保护类别）。GigaOm还认可Hitachi在AI优化高性能和主存储领域的领导地位。  
+- 2025年8月11日，HPE通过NVIDIA Blackwell和最新NVIDIA AI模型加速系统助力企业推动代理式AI和物理AI创新  
+- HPE宣布升级其NVIDIA AI Computing by HPE产品组合，支持企业AI工作负载全生命周期。公司将推出配备NVIDIA RTX PRO 6000 Blackwell服务器版GPU的HPE ProLiant Compute服务器，HPE ProLiant DL385 Gen11为2U形态，HPE ProLiant Compute DL380a Gen12支持高达8个NVIDIA RTX PRO 6000 GPU的4U形态，均已可订购，将于2025年9月2日起发货。这些服务器针对高性能计算和AI工作负载优化。HPE Private Cloud AI为与NVIDIA联合开发的AI工厂解决方案，升级支持新型NVIDIA GPU、无缝扩展、物理隔离管理和企业级多租户能力，支持NVIDIA Nemotron模型（代理式AI）、Cosmos Reason VLM（物理AI和机器人）以及NVIDIA Blueprint for Video Search and Summarization（VSS 2.4）。HPE Private Cloud AI下一代计划于2025年下半年发布。HPE的GreenLake Intelligence愿景旨在将代理式AI引入整个基础设施堆栈。新产品包括HPE Aruba Networking的Agentic AI Mesh，使用专用代理和网络副驾驶实现网络功能自动化和自愈能力。公司还通过OpsRamp收购深化网络和数据可观测性，并扩展Unleash AI生态系统，新增超24个合作伙伴，加速现代AI应用采用。  
+- 2025年8月14日，MinIO推出MinIO Academy，因AI采用推动对象存储专业技能需求  
+- MinIO宣布推出MinIO Academy，一个集中教育中心，旨在解决处理PB和EB级命名空间专业人员在对象存储技术方面的技能差距。学院提供全面培训资源、文档和针对管理员、开发者和数据工程师的角色特定内容的实践实验室。MinIO联合首席执行官兼联合创始人AB Periasamy指出，AI采用的增加使对象存储成为基础，学院旨在分享公司深厚专业知识。学院提供免费Quick Start计划，包括60天AIStor试用，以及授权MinIO合作伙伴的合作伙伴赋能计划。  
+- 2025年8月11日，Pure Storage宣称其Direct Flash Modules在功耗和碳排放上优于传统SSD和HDD  
+- Pure Storage发布数据，称其Direct Flash Modules（DFM）在功耗和嵌入式碳排放（embodied carbon emissions）方面优于传统SSD和HDD。75TB和150TB容量的DFM所需单位更少，HDD和15.36TB SSD系统功耗分别是75TB DFM系统的2.4倍和150TB DFM系统的4.8倍，预计300TB DFM将进一步拉大差距。在嵌入式碳排放方面，DFM因更高单驱动器容量和系统级控制器而总量较低，假设10年寿命的10PB有效容量系统（10MB/s吞吐量），HDD和SSD在5年后更换。这些优势提升企业数据存储的可持续性，降低成本并提高可靠性。  
+- 2025年8月14日，VAST Data与SK Telecom合作优化韩国最大AI基础设施，基于NVIDIA超级计算机  
+- VAST Data与SK Telecom（SKT）合作，在韩国主权AI基础设施Haein Cluster中部署VAST AI操作系统，基于NVIDIA Blackwell加速计算平台。该集群入选韩国“AI计算资源利用增强（GPU租赁支持）计划”，为国家级AI训练和推理提供支持。基于Supermicro的NVIDIA HGX服务器架构的解耦共享一切（DASE，disaggregated, shared-everything）平台，支持GPU即服务（GPUaaS），提供接近裸金属性能，GPU环境10分钟内配置，安全多租户、动态资源分配和企业级正常运行时间。系统支持高吞吐量数据管道、无网关本地多协议访问、数据隐私工作负载隔离和AI工作负载扩展，解决虚拟化环境性能瓶颈。  
+- 2025年8月14日，SK Telecom与VAST Data重写GPU虚拟化规则  
+- VAST Data与SK Telecom合作，将其AI操作系统集成到Petasus AI Cloud，支持主权GPU虚拟化，通过SR-IOV虚拟功能链路聚合（VF LAG，Virtual Functions Link Aggregation）实现高达14GB/s的接近裸金属RDMA吞吐量，确保高可用性。系统在存储结构层强制租户级隔离，支持多协议工作负载（对象存储、共享VM启动磁盘、AI训练数据）通过统一可扩展数据结构，提供API驱动的即时资源分配，无需手动干预。附加功能包括Prometheus监控集成、REST API管理、缓存卸载、数据解耦和面向未来推理工作负载的细粒度服务质量（QoS），在多租户AI环境中简化架构并增强安全性和性能。  
+- 2025年8月14日，VAST Data AI操作系统融入韩国主权AI云GPU服务  
+- 文章详细介绍了VAST Data与SK Telecom的合作，聚焦VAST AI操作系统在SKT新型Petasus AI Cloud中的技术实施。VAST AI操作系统及其解耦共享一切（DASE）平台为租户创建“虚拟GPU服务器系统”，可在10分钟内配置，自动分配和隔离GPU和存储资源以匹配租户特定需求，目标是接近裸金属性能。SK Telecom副总裁DK Lee称赞VAST Data架构支持完全虚拟化、生产级AI云。  
+- 2025年8月11日，VDURA与NMSU合作开创AI与HPC数据基础设施的后量子密码学  
+- VDURA宣布与新墨西哥州立大学（NMSU）战略合作，共同开发和商业化后量子密码学（PQC，post-quantum cryptography）技术。目标是将量子韧性加密嵌入VDURA的闪存优化架构，保护AI和HPC工作负载的拍字节级数据管道。合作将NIST选定的PQC算法集成到VDURA的并行文件系统堆栈，支持GPU加速工作负载的线速加密，无性能折衷。合作旨在将学术研究转化为可部署解决方案。  
+- 2025年8月14日，VDURA观点：SSD还是HDD？不是二选一，而是两者兼用  
+- VDURA产品管理副总裁Chris Girard评论SSD与HDD之争，认为结合NVMe-SSD和HDD的混合架构是AI和HPC工作负载最有效的方法。他指出，价格差距使HDD在批量容量上仍具优势，分层闪存-磁盘架构在整体成本和效率上更优。Girard提到Solidigm/VAST和Pure Storage的TCO模型和碳排放研究忽略了混合系统的长期TCO更低和HDD在温冷数据上的能效优势。VDURA混合设计宣称10年TCO比全闪存方案低60%，并为两种介质提供10年驱动器保障计划。  
+- 2025年8月15日，庆祝Amazon Aurora十周年  
+- AWS庆祝Amazon Aurora发布十周年，该服务于2014年re:Invent首次公布，2015年7月全面可用。Aurora基于解耦存储与计算的设计，提供高性能和高可用性，同时成本更低。过去十年，Aurora的创新聚焦于安全性、可扩展性、可预测定价和多区域能力。关键里程碑包括：  
+- \- 2017年10月：引入PostgreSQL兼容性。  
+- \- 2018年11月：推出全球数据库（Global Database），支持跨区域灾难恢复。  
+- \- 2023年：添加pgvector向量功能。  
+- 近期更新包括最大存储容量翻倍至256TiB，2025年5月Amazon Aurora DSQL全面可用，6月推出模型上下文协议（MCP，Model Context Protocol）服务器支持AI代理集成。2025年8月21日将举行直播活动庆祝这些创新。  
+- 2025年8月12日，Azure存储如何为OpenAI的AI工作负载提供支持  
+- 文章详细说明Azure Blob Storage如何为AI工作负载提供基础，包括OpenAI的ChatGPT和DALL·E。Microsoft与OpenAI合作开发了Azure Scaled Accounts和Blobfuse2等创新，现已向所有Azure客户开放。文章强调，企业可安全地将自身数据与Azure AI服务集成，确保艾字节级的高性能和访问控制。这是“E2E: 10-minute Drill”系列的总结。  
+- 2025年8月13日，Azure Storage Discovery进入公开预览  
+- Microsoft发布Azure Storage Discovery公开预览，提供Azure Blob Storage的增强分析功能。该服务与Azure Copilot集成，支持自然语言查询，洞察数据资产，包括存储数据量、区域增长速度和成本优化点。免费定价计划提供最多15天的容量和配置洞察，标准计划提供最多18个月的活动、错误和安全配置高级洞察。  
+- 2025年8月14日，Azure Files Provisioned V2全面可用  
+- Microsoft Azure宣布Azure Files Provisioned V2全面可用。新计费模型改变云文件存储的付费方式，支持独立配置存储、IOPS和吞吐量。文章强调该模型提供更可预测且潜在更低的成本，消除每操作费用，并按需提供更高性能，单文件共享可扩展至50,000 IOPS和5GiB/s吞吐量。  
+- 2025年8月11日，Wasabi与Dell合作帮助客户控制云存储成本  
+- Wasabi与Dell Technologies宣布合作，为企业IT环境（尤其是AI时代）提供更可靠和成本效益高的云存储解决方案。这是长期战略关系的初始阶段，Dell客户可通过Dell的Extended Technology Complete（ETC）计划将Wasabi的Hot Cloud Storage与Dell ObjectScale、PowerScale和PowerProtect解决方案集成。Wasabi的2025年云存储指数报告发现，近半数云存储账单来自费用，而非仅容量。Wasabi ANZ地区总经理Craig Stockdale表示，合作提供更可预测的成本和通过异地副本增强网络安全性。Dell Technologies ANZ总经理Jamie Humphrey指出，合作为客户提供更大的云支出选择和灵活性。  
+- 2025年8月11日，Nutanix获2025年Gartner® Magic Quadrant™容器管理挑战者称号  
+- Nutanix宣布在2025年Gartner Magic Quadrant容器管理报告中被评为挑战者，因其“执行能力”和“愿景完整性”获认可。这是Nutanix首次列入该报告，此前通过整合D2iQ, Inc.的Kubernetes平台推出Nutanix Kubernetes Platform（NKP）。NKP支持客户在数据中心、边缘或公有云中运行现代和传统应用。Nutanix产品与解决方案营销高级副总裁Lee Caswell表示，此认可证明公司专注于产品创新和客户成功。NKP帮助客户现代化应用并简化混合多云环境操作。文章提及北美一家领先金融机构和印度Karnataka Bank使用NKP支持关键业务应用。Nutanix还推出Cloud Native AOS解决方案，将企业存储和数据服务扩展至超大规模Kubernetes服务和裸金属云原生环境，无需虚拟机管理程序。  
+- 2025年8月17日，Cohesity完成Veritas收购，目标数据保护领导地位  
+- Cohesity完成对Veritas企业业务的收购，成为数据保护与韧性市场的主要领导者。战略合并使公司年收入达约17亿美元，客户群从5000扩展至超1.2万，包括大部分Fortune 100和Global 500公司。Cohesity首席执行官Sanjay Poonen表示，收购为创新提供跳板，联合工程团队将加速数据安全、云原生解决方案和AI驱动洞察的开发。  
+- 2025年8月14日，AI的双刃剑：助力教育未来安全  
+- AI在教育的双重角色。AI提供个性化学习等优势，同时催生更复杂的网络威胁，如超现实钓鱼和自适应恶意软件。作者Jason Meserve倡导教育机构采取“真正网络韧性”策略，强调AI赋能安全解决方案主动检测和响应威胁，同时保护AI系统本身免受数据毒化（data poisoning）和盗窃。文章建议以强大数据保护为基础，结合零信任架构的整体方法。  
+- ...(其余 10 行省略)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8U1rs8D8uQg5meNh8h1Sy2SMqG4691QjYnFPzeTYyzWwqqKwM5ibBPEQ6qEdMB8a7OHBPApAbGdlQ/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 5.  VAST Data与SK Telecom合作：在韩国主权AI基础设施Haein Cluster中部署VAST AI操作系统，基于NVIDIA Blackwell平台，支持GPU即服务、接近裸金属性能与快速虚拟GPU配置，通过DASE架构和SR-IOV链路聚合重塑GPU虚拟化与AI云模式。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8U1rs8D8uQg5meNh8h1Sy2KeMyAJy9ibNpkARibJia4lmgnEDljoZk7383bACGZtKX2gpmickyTPlVzg/640?wx_fmt=png&from=appmsg)
+- 2025年8月13日，LTO计划发布第10代领先磁带技术，提供无与伦比的介质密度  
+- 由IBM、Hewlett Packard Enterprise和Quantum联合开发的LTO计划发布了LTO-10的规格，这是最新一代Linear Tape-Open（LTO）Ultrium磁带技术。主要规格包括30TB原生容量（按2.5:1压缩比可达75TB）、400MBps原生数据速率、全新磁头设计提升可靠性、更高的带宽接口以及采用NIST标准化算法的量子安全加密（quantum-safe encryption）。相较LTO-9，容量提升66.6%，无需介质优化即可节省大量设置时间。LTO-10针对长期归档、合规性和混合云环境优化，强调成本效益、cyber-resiliency和数据耐久性。这是首款支持后量子密码学（post-quantum cryptography）的磁带驱动器，增强密钥交换安全性。不支持向后兼容性。制造商可通过LTO计划获得许可。  
+- 2025年8月12日，Fujifilm与Amazon Web Services合作，为大型东海岸医疗系统变革病理学交付与诊断  
+- Fujifilm Healthcare Americas Corporation宣布与美国东海岸一家领先的医疗系统合作，部署基于AWS的Synapse® Pathology解决方案。该举措采用混合存储架构，结合本地与云端存储，加速五家医院站点的病理诊断工作流程。该云解决方案与Epic Beaker实验室信息系统紧密集成，简化病例管理。Fujifilm强调，这是迈向企业级数字化转型和提升临床协作的重要一步。  
+- 2025年8月13日，Quantum财务报告问题加剧  
+- Quantum披露，其2025财年第四季度及全年财务报告因财务报告不一致而推迟。CFO Lewis Moorehead在2025年8月8日的SEC文件中表示，此前报告的2025财年第三季度收入7260万美元被高估，应为6870万美元，同比下降4.5%。收入减少390万美元，预计导致GAAP运营净损失从7140万美元增至7530万美元。公司将问题归因于“服务和订阅收入不一致”并承认内部控制存在“缺陷或重大弱点”。受此消息影响，Quantum股价从8月8日高点8.02美元跌至8月12日低点7.02美元。  
+- 2025年8月11日，保护组织从保护数据开始  
+- 基于磁带的备份和归档策略如何与业务风险、数据价值和法规要求对齐。主要内容包括根据数据关键性推荐分层存储、集成磁带实现成本效益高的长期保留，以及利用物理隔离（air-gapped）磁带防御勒索病毒。文章强调Spectra的磁带库适用于处理拍字节（petabyte）级数据的企业的可扩展解决方案。  
+- 2025年8月12日，考虑数据流出费用后……  
+- Spectra Logic发布文章，比较基于对象的磁带与公有云存储在备份和归档中的优势，指出云存储的隐藏成本，如数据流出费用和检索延迟。文章强调磁带在成本可预测性（无变动费用）、更快的本地访问以及通过物理隔离增强安全性方面的优势。文章定位Spectra的磁带库为大规模数据保留的优越选择，归档工作负载的总拥有成本（TCO）可降低高达50%。  
+- 2025年8月15日，Western Digital的战略投资者参与：AI驱动存储领导力的路线图  
+- Western Digital（WDC）在近期顶级投资者会议上展示了其定位为AI驱动存储领导者的战略路线图。公司预计2024至2028年HDD艾字节出货量年复合增长率（CAGR）达23%，受AI工作负载驱动，如文本到图像和视频生成，以及模型训练的大型数据湖。核心技术包括正在与主要超大规模客户测试的热辅助磁记录（HAMR，Heat-Assisted Magnetic Recording），以及能量辅助垂直磁记录（ePMR）和超高密度叠瓦式磁记录（UltraSMR）技术的进步。Western Digital还强调了OCCL 2.0和成本优化的HAMR存储解决方案，旨在提升容量、效率和供应链灵活性。财务方面，公司报告2025财年第四季度收入26.1亿美元，并宣布20亿美元的股票回购计划，凸显在AI驱动需求增长中的财务韧性。  
+- 2025年8月11日，报告称特朗普100%芯片关税计划不会影响Samsung和SK hynix  
+- 据报道，美国总统特朗普提议对进口半导体征收100%关税，预计不会对韩国主要芯片制造商Samsung和SK hynix产生重大影响。美国商务部长Howard Lutnick澄清，在美国投资建厂的公司可免除关税。Samsung和SK hynix均符合条件。Samsung已在德克萨斯州奥斯汀运营一家代工厂，并计划于2026年在德克萨斯州泰勒开设新厂。SK hynix承诺在美国建设价值38.7亿美元的先进芯片封装厂。关税是美国推动国内半导体制造的举措之一。  
+- 2025年8月11日，Kioxia发布2025财年第二季度财务业绩  
+- Kioxia公布2025财年第二季度综合财务业绩，显示净利同比大幅下降74%，为182亿日元。原因包括NAND闪存市场（特别是智能手机和PC）复苏缓慢，以及日元升值的影响。营业利润下降64%，至448亿日元，收入下降20%，为3427亿日元。尽管如此，收入环比降幅放缓，仅为1.2%。公司连续第六个季度保持正现金流，并预计第三季度因数据中心和企业级SSD需求增加以及过渡至第9代BiCS FLASH™ NAND而表现强劲。  
+- 2025年8月13日，Kioxia与Dell Technologies宣布面向AI的高容量数据存储解决方案  
+- Kioxia America, Inc.与Dell Technologies合作，推出高容量和高效率的数据存储解决方案。核心产品为KIOXIA LC9系列245.76TB NVMe™ SSD，专为高要求AI规模工作负载设计，显著降低数据中心的电力和冷却需求。该SSD采用Kioxia第8代BiCS FLASH™ 3D闪存，配备32-die四级单元（QLC）堆栈和创新的CMOS键合阵列（CBA，CMOS-Bonded Array）技术，提供30.72TB至245.76TB的行业领先容量。具备PCIe® 5.0性能和双端口功能，这些驱动器是传统HDD的闪存替代品，支持组织更高效地管理AI和机器学习应用的大规模数据集。在2025年Future of Memory and Storage（FMS）展会上展示了该SSD的现场演示。  
+- 2025年8月13日，Kioxia展示AI服务器基础设施解决方案  
+- Kioxia宣布通过其闪存和SSD解决方案推动AI服务器基础设施的可扩展性。公司强调与Dell Technologies超过二十年的合作，实现了存储里程碑。Kioxia在2025年FMS展会上展示了其高容量KIOXIA LC9系列245.76TB SSD的现场演示，采用32-die堆栈的Kioxia第8代BiCS FLASH QLC 3D闪存，满足生成式AI工作负载的极端性能和密度要求。  
+- 2025年8月11日，Micron更新2025财年第四季度指导  
+- Micron Technology更新了2025财年第四季度（截至8月28日）的财务指导，因DRAM市场价格改善和执行力强劲而向上调整。非GAAP指导预计收入为112亿美元（上下浮动1亿美元），高于此前107亿美元（上下浮动3亿美元）。非GAAP毛利率预计为44.5%（上下0.5%），高于此前42.0%。非GAAP每股摊薄收益（EPS）预计为2.85美元（上下0.07美元），超过此前2.50美元。Micron执行副总裁兼首席业务官Sumit Sadana将在KeyBanc技术会议上分享进一步更新。  
+- 2025年8月13日，Micron发布面向AI和数据中心的尖端SSD  
+- Micron推出两款面向超大规模和AI数据中心的企业存储技术创新：  
+- \- 6600 ION SSD：PCIe Gen 5驱动器，单U.2形态提供122TB容量，每49TB功耗1瓦，支持每机架高达88PB，目标是替代传统硬盘。2026年计划推出245TB版本。  
+- \- 9650 SSD：全球首款PCIe Gen 6 SSD，顺序读取速度达28GB/s，写入速度14GB/s，高达550万IOPS，针对AI密集型数据中心工作负载，设定新性能基准，但不适用于消费级PC。  
+- 这些发布凸显Micron专注于满足AI基础设施加速需求的尖端存储解决方案。  
+- 2025年8月12日，Samsung计划复兴Z-NAND：比常规NAND快15倍，效率高80%  
+- Samsung宣布复兴其Z-NAND高性能闪存技术，最初于2010年代中期推出，作为Intel Optane的竞争者，目标是AI工作负载，弥合内存与大容量存储之间的差距。下一代Z-NAND宣称峰值性能比常规NAND高15倍，能耗降低约80%。关键创新包括GPU发起的直接存储（GIDS，GPU-Initiated Direct Storage）技术，支持GPU直接访问Z-NAND，无需CPU或DRAM参与，降低大型AI模型数据传输的延迟。历史上，Z-NAND提供低延迟和高IOPS，但因密度增益有限和成本高昂而面临采用挑战。AI基础设施的成功取决于基准测试、定价和生态系统整合（如软件和加速器支持）。未提供具体发布时间或定价，重点为AI数据中心。  
+- 2025年8月13日，Samsung Electronics成功验证Chemours的Opteon双相浸没冷却液  
+- Samsung Electronics验证了Chemours的Opteon双相浸没冷却液，用于其第四代固态硬盘（SSD）。这是首款通过Samsung基于Open Compute Project（OCP）标准严格测试的双相浸没冷却液。合作包括Liquid Stack和PKI Corporation，在商业规模的48U浸没冷却槽中进行测试。该验证是应对AI和下一代芯片冷却与能耗需求的重要一步，计划对后续SSD代际进行测试。该技术可减少60%空间需求和高达90%的冷却能耗。  
+- 2025年8月15日，Samsung DRAM市场份额据报在2025年上半年跌至33%，押注HBM和DDR5复苏  
+- TrendForce援引韩国媒体报道，Samsung全球DRAM市场份额在2025年上半年降至32.7%，同比下降8.8个百分点。原因包括在高带宽内存（HBM，High-Bandwidth Memory）市场挣扎，未能与NVIDIA达成HBM3E合作。Samsung计划在下半年聚焦HBM和高端DDR5，重新设计HBM3E DRAM并提高生产效率，同时推出定制HBM解决方案。报道指出，Samsung与Tesla达成数十亿美元芯片生产协议，预计2028年见成果。  
+- 2025年8月17日，Samsung在FMS 2025展示256TB MVP NVMe SSD及更多产品  
+- 在FMS 2025上，Samsung展示了多款新存储和内存产品。核心产品为256TB MVP NVMe SSD，标志着高容量存储的重大突破。Samsung还展示了PM9G3 SSD，U.2形态最高64TB，以及面向AI加速器的HBM4和CMM-D CXL内存模块，旨在提升下一代服务器的内存带宽和容量。  
+- 2025年8月11日，内存中心AI：SanDisk高带宽闪存将重定义AI基础设施  
+- 在Future of Memory and Storage（FMS）展会上，SanDisk分享了其高带宽闪存（High Bandwidth Flash，HBF）技术的进展，旨在显著提升AI工作负载。该技术结合3D NAND闪存的大容量和高带宽内存的速度，为AI处理提供传统GPU的创新替代方案，降低成本并为初创公司和小型开发者提供更大访问性。  
+- 2025年8月14日，SanDisk报告2025财年第四季度及全年财务业绩  
+- SanDisk公布2025财年第四季度财务业绩，收入和非GAAP每股摊薄收益（EPS）超预期。第四季度收入19.01亿美元，环比增长12%，同比增长8%。非GAAP每股摊薄收益为0.29美元。首席执行官David Goeckeler强调BiCS8技术的成功量产以及高带宽闪存（HBF）为AI推理解决方案创造的新范式。2026财年第一季度业务展望预计收入在21亿至22亿美元之间，非GAAP每股摊薄收益在0.70至0.90美元之间。客户端部门表现突出，收入11亿美元，环比增长19%，云部门收入环比增长8%，达2.13亿美元。  
+- 2025年8月15日，SanDisk在NAND供应限制中恢复增长  
+- SanDisk宣布收入环比增长12%，从上一季度的低迷中恢复。得益于NAND闪存供应短缺，SanDisk得以提高价格，增加收入。公司持续受益于数据存储应用的强劲需求和市场供应限制。  
+- 2025年8月13日，SK hynix预测高带宽内存市场年增长30%  
+- SK hynix高带宽内存（HBM）业务规划负责人Choi Joon-yong预测，至2030年HBM芯片市场年增长率达30%。公司预计定制HBM市场到2030年将达数百亿美元，受AI应用需求和主要科技公司AI资本支出的增加驱动。  
+- 2025年8月15日，SK hynix超越Samsung成为领先DRAM制造商  
+- 据TechPowerUp报道，SK hynix首次在三十多年内超越Samsung Electronics，成为全球领先的DRAM制造商。此市场变化归因于SK hynix在高带宽内存（HBM）市场的强势地位，尤其是与NVIDIA的独家供应协议。2025年上半年，SK hynix全球DRAM市场份额增至36.3%，超过Samsung的32.7%。  
+- 2025年8月11日，Astera Labs以Scorpio和UALink抢占50亿美元AI基础设施2.0机会  
+- Astera Labs展示其通过PCIe 6.0技术、扩展网络和开放生态系统创新领导AI基础设施2.0市场的战略愿景。Scorpio P系列智能交换矩阵（Smart Fabric Switches）为统一GPU集群提供太比特级吞吐量，Aries 6智能齿轮箱（Smart Gearbox）解决PCIe 6.0兼容性问题。作为UALink联盟创始成员，Astera Labs推动互操作性，加速超大规模客户采用PCIe Gen 6和CXL解决方案。2025年第二季度财务业绩显示收入同比增长150%，超出50亿美元市场机会的预期。  
+- 2025年8月15日，Astera Labs报告2025财年第二季度财务业绩  
+- Astera Labs公布2025财年第二季度（截至6月30日）强劲财务业绩，季度收入创纪录1.919亿美元，环比增长20%，同比增长150%，运营现金流创纪录1.354亿美元。PCIe 6产品组合进入量产，应用于定制机架级AI系统，Scorpio交换矩阵获得多个新设计订单。  
+- 2025年8月15日，Astera Labs与Micron实现突破性PCIe 6性能  
+- 在2025年Future of Memory and Storage（FMS）会议上，Astera Labs与Micron使用量产PCIe 6技术展示超过100GB/s的持续吞吐量。这是行业首次展示，采用四款Micron 9650 PCIe Gen6 SSD和Astera Labs的Scorpio P系列交换矩阵，为AI平台性能设定新基准，确保GPU持续获得数据，最大限度减少空闲时间。  
+- 2025年8月15日，Astera Labs与AI机架级连接的静默革命  
+- Astera Labs通过其智能连接平台（Intelligent Connectivity Platform）引领AI机架级基础设施转型，整合PCIe Gen 6、CXL、Ethernet和UALink。Scorpio交换矩阵支持NVIDIA的NVLink Fusion生态系统，适用于高级GPU扩展网络。CXL内存控制器缓解AI工作负载的内存访问瓶颈。2025年第二季度收入同比增长150%，达1.919亿美元，毛利率强劲，受益于与NVIDIA和AMD等超大规模客户的合作。Astera Labs在1000亿美元AI连接市场的早期PCIe Gen 6采用和联盟领导地位突出。  
+- 2025年8月14日，Phison Electronics Corp. 2025财年第二季度财报亮点  
+- Phison报告2025年第二季度创纪录收入178.9亿新台币（约5.78亿美元），同比增长13%。毛利率环比提升至21.5%，运营利润率达13%，为13个季度最高。客户端SSD控制器收入环比增长90%，同比增长49%，移动存储控制器出货量环比增长74%。尽管如此，外汇波动对收入和毛利率造成8%影响，公司面临控制器供应短缺。董事会批准6.5%股息。  
+- 2025年8月16日，Phison Pascari D205V 122.88TB NVMe SSD亮相FMS 2025  
+- 在Flash Memory Summit（FMS）2025上，Phison展示了Pascari D205V 122.88TB NVMe SSD。这款高容量PCIe Gen5 NVMe解决方案支持U.2和E3.L 1T等多种形态，专为AI和数据密集型工作负载设计，耐久性为0.3 DWPD，顺序读取速度高达14.7GB/s，写入速度高达3.2GB/s。每驱动器122.88TB容量支持2U服务器实现3PB容量，满足AI集群对高密度存储的需求。  
+- 2025年8月11日，Silicon Motion参加KeyBanc Capital Markets技术领导论坛  
+- Silicon Motion在KeyBanc Capital Markets技术领导论坛上阐述了数据存储的战略愿景。公司计划通过PCIe Gen 5技术将客户端SSD控制器市场份额提升至40%以上，目标2026-2027年企业级SSD贡献5%至10%收入，汽车部门收入未来几年增长至10%以上。公司计划保持48%至50%的毛利率和20%至25%的运营利润率。关键亮点包括PCIe 5控制器平均售价（ASP）预计高出40%至50%，高端控制器ASP几乎是PCIe 4的两倍。  
+- 2025年8月12日，GigaOm发布2025年对象存储雷达报告  
+- GigaOm发布2025年对象存储雷达报告，评估近24家对象存储供应商，指出市场从利基产品转向“广泛平台战略”。报告指出市场日益拥挤和成熟，强调性能、部署便捷性、安全性和多租户能力。关键发现包括：  
+- \- 领导者：Scality、Dell、Cloudian和Pure Storage总体评分最高。DDN和Hitachi Vantara晋升为领导者类别，其他领导者包括Weka、MinIO和NetApp。  
+- \- 新兴功能：GigaOm强调对象内容索引和容器对象存储接口（COSI，Container Object Storage Interface）支持的重要性。Pure Storage和Scality在此类别中得分最高。  
+- \- 商业标准：Cloudian和MinIO在成本、性能和灵活性等商业标准中表现强劲。  
+- \- 市场趋势：报告观察到“平台聚焦”产品趋势，超越核心对象存储，满足更广泛的企业需求。  
+- 2025年8月15日，Cloudian解决AI最大基础设施难题  
+- 优化AI和机器学习工作负载数据存储的方法。文章强调Cloudian统一架构融合存储与计算层，消除网络延迟，采用对象存储基础结合元数据标记处理非结构化数据，并集成向量数据库层实现实时向量嵌入。文章强调与NVIDIA GPU的紧密集成，支持直接数据访问，为模型训练和推理提供近乎零延迟。作者推测这可能引发AI基础设施架构的根本转变，摆脱围绕存储限制的优化。  
+- 2025年8月12日，DDN AI数据智能平台获FMS 2025最佳展示奖  
+- DDN因与意大利超级计算中心CINECA的合作获得FMS 2025“最具创新客户实施”最佳展示奖。DDN AI数据智能平台为价值300亿欧元的EUROfusion项目提供支持，涉及核聚变研究的实时等离子体模拟。该解决方案利用DDN的Infinia和EXAScaler，每天处理5-6PB数据，保持99.999%正常运行时间，实现10倍数据压缩和75%能耗降低。  
+- 2025年8月13日，智能基础设施助力更安全、更智能、更快速的汽车AI  
+- DDN博客文章强调其存储解决方案在汽车行业处理自动驾驶车辆海量数据的能力。文章指出，单辆测试车辆每天可生成20-40TB数据。DDN的Infinia提供亚毫秒级延迟和超过95%的吞吐量效率，防止数据帧丢失。DDN平台支持全球十大汽车制造商中的六家，用于实时传感器数据摄取、AI推理和数字孪生（digital twins）预测性维护。  
+- 2025年8月14日，GPU即服务（GPUaaS）：可扩展AI基础设施的支柱  
+- DDN在GPU即服务（GPUaaS）市场中通过解决数据瓶颈发挥关键作用。其平台统一并加速数据生命周期，支持多模态数据集的高吞吐量和低延迟访问。文章以欧洲云服务商Scaleway为例，其部署DDN Infinia为NVIDIA-based AI基础设施提供支持，提升数据管道效率，简化存储操作，改善AI客户的经济性。  
+- 2025年8月15日，DDN Infinia在Oracle Cloud Infrastructure上：统一AI工作负载的性能与简单性  
+- DDN宣布与Oracle Cloud Infrastructure（OCI）合作，提供云原生AI存储解决方案。概念验证（POC）展示了DDN Infinia在OCI高性能计算上的S3工作负载性能，支持AI、机器学习、媒体和高性能计算（HPC）应用。基准测试显示持续高吞吐量（10.6GiB/s）、高IOPS和超低延迟，GET延迟为1.7毫秒，首字节时间（TTFB，Time-to-First-Byte）为5毫秒，较AWS S3高25倍。该解决方案支持艾字节级数据集和超过20万个GPU。  
+- 2025年8月11日，Dell AI数据平台升级助力客户利用NVIDIA和Elastic推动企业AI  
+- Dell Technologies宣布升级其AI数据平台，支持AI工作负载全生命周期。新版非结构化数据引擎与开源搜索AI领导者Elastic合作开发，提供大规模非结构化数据集的实时、安全访问，支持推理、分析和智能搜索。该平台与NVIDIA的AI数据平台参考设计集成，Dell的PowerEdge R7725服务器是首款支持NVIDIA RTX PRO 6000 Blackwell服务器版GPU的2U服务器平台。新功能旨在简化AI开发和部署，将大型数据集转化为高质量实时智能，适用于生成式AI应用。  
+- 2025年8月12日，Hitachi Vantara因对象存储创新获GigaOm认可，虚拟存储平台新增业界首创S3表功能  
+- Hitachi Vantara因其Virtual Storage Platform One（VSP One）原生支持对象存储上的SQL查询而获GigaOm认可，这一业界首创功能简化数据管道，无需额外基础设施支持对象存储分析。Hitachi Vantara计划引入NVMe-QLC和TLC闪存支持，降低成本并提升性能。公司愿景是将块、文件、对象、软件定义和大型机存储统一在单一控制平面VSP 360下。此外，VSP One Object解决方案获得2025年Fortress网络安全奖（数据保护类别）。GigaOm还认可Hitachi在AI优化高性能和主存储领域的领导地位。  
+- 2025年8月11日，HPE通过NVIDIA Blackwell和最新NVIDIA AI模型加速系统助力企业推动代理式AI和物理AI创新  
+- HPE宣布升级其NVIDIA AI Computing by HPE产品组合，支持企业AI工作负载全生命周期。公司将推出配备NVIDIA RTX PRO 6000 Blackwell服务器版GPU的HPE ProLiant Compute服务器，HPE ProLiant DL385 Gen11为2U形态，HPE ProLiant Compute DL380a Gen12支持高达8个NVIDIA RTX PRO 6000 GPU的4U形态，均已可订购，将于2025年9月2日起发货。这些服务器针对高性能计算和AI工作负载优化。HPE Private Cloud AI为与NVIDIA联合开发的AI工厂解决方案，升级支持新型NVIDIA GPU、无缝扩展、物理隔离管理和企业级多租户能力，支持NVIDIA Nemotron模型（代理式AI）、Cosmos Reason VLM（物理AI和机器人）以及NVIDIA Blueprint for Video Search and Summarization（VSS 2.4）。HPE Private Cloud AI下一代计划于2025年下半年发布。HPE的GreenLake Intelligence愿景旨在将代理式AI引入整个基础设施堆栈。新产品包括HPE Aruba Networking的Agentic AI Mesh，使用专用代理和网络副驾驶实现网络功能自动化和自愈能力。公司还通过OpsRamp收购深化网络和数据可观测性，并扩展Unleash AI生态系统，新增超24个合作伙伴，加速现代AI应用采用。  
+- 2025年8月14日，MinIO推出MinIO Academy，因AI采用推动对象存储专业技能需求  
+- MinIO宣布推出MinIO Academy，一个集中教育中心，旨在解决处理PB和EB级命名空间专业人员在对象存储技术方面的技能差距。学院提供全面培训资源、文档和针对管理员、开发者和数据工程师的角色特定内容的实践实验室。MinIO联合首席执行官兼联合创始人AB Periasamy指出，AI采用的增加使对象存储成为基础，学院旨在分享公司深厚专业知识。学院提供免费Quick Start计划，包括60天AIStor试用，以及授权MinIO合作伙伴的合作伙伴赋能计划。  
+- 2025年8月11日，Pure Storage宣称其Direct Flash Modules在功耗和碳排放上优于传统SSD和HDD  
+- Pure Storage发布数据，称其Direct Flash Modules（DFM）在功耗和嵌入式碳排放（embodied carbon emissions）方面优于传统SSD和HDD。75TB和150TB容量的DFM所需单位更少，HDD和15.36TB SSD系统功耗分别是75TB DFM系统的2.4倍和150TB DFM系统的4.8倍，预计300TB DFM将进一步拉大差距。在嵌入式碳排放方面，DFM因更高单驱动器容量和系统级控制器而总量较低，假设10年寿命的10PB有效容量系统（10MB/s吞吐量），HDD和SSD在5年后更换。这些优势提升企业数据存储的可持续性，降低成本并提高可靠性。  
+- 2025年8月14日，VAST Data与SK Telecom合作优化韩国最大AI基础设施，基于NVIDIA超级计算机  
+- VAST Data与SK Telecom（SKT）合作，在韩国主权AI基础设施Haein Cluster中部署VAST AI操作系统，基于NVIDIA Blackwell加速计算平台。该集群入选韩国“AI计算资源利用增强（GPU租赁支持）计划”，为国家级AI训练和推理提供支持。基于Supermicro的NVIDIA HGX服务器架构的解耦共享一切（DASE，disaggregated, shared-everything）平台，支持GPU即服务（GPUaaS），提供接近裸金属性能，GPU环境10分钟内配置，安全多租户、动态资源分配和企业级正常运行时间。系统支持高吞吐量数据管道、无网关本地多协议访问、数据隐私工作负载隔离和AI工作负载扩展，解决虚拟化环境性能瓶颈。  
+- 2025年8月14日，SK Telecom与VAST Data重写GPU虚拟化规则  
+- VAST Data与SK Telecom合作，将其AI操作系统集成到Petasus AI Cloud，支持主权GPU虚拟化，通过SR-IOV虚拟功能链路聚合（VF LAG，Virtual Functions Link Aggregation）实现高达14GB/s的接近裸金属RDMA吞吐量，确保高可用性。系统在存储结构层强制租户级隔离，支持多协议工作负载（对象存储、共享VM启动磁盘、AI训练数据）通过统一可扩展数据结构，提供API驱动的即时资源分配，无需手动干预。附加功能包括Prometheus监控集成、REST API管理、缓存卸载、数据解耦和面向未来推理工作负载的细粒度服务质量（QoS），在多租户AI环境中简化架构并增强安全性和性能。  
+- 2025年8月14日，VAST Data AI操作系统融入韩国主权AI云GPU服务  
+- 文章详细介绍了VAST Data与SK Telecom的合作，聚焦VAST AI操作系统在SKT新型Petasus AI Cloud中的技术实施。VAST AI操作系统及其解耦共享一切（DASE）平台为租户创建“虚拟GPU服务器系统”，可在10分钟内配置，自动分配和隔离GPU和存储资源以匹配租户特定需求，目标是接近裸金属性能。SK Telecom副总裁DK Lee称赞VAST Data架构支持完全虚拟化、生产级AI云。  
+- 2025年8月11日，VDURA与NMSU合作开创AI与HPC数据基础设施的后量子密码学  
+- VDURA宣布与新墨西哥州立大学（NMSU）战略合作，共同开发和商业化后量子密码学（PQC，post-quantum cryptography）技术。目标是将量子韧性加密嵌入VDURA的闪存优化架构，保护AI和HPC工作负载的拍字节级数据管道。合作将NIST选定的PQC算法集成到VDURA的并行文件系统堆栈，支持GPU加速工作负载的线速加密，无性能折衷。合作旨在将学术研究转化为可部署解决方案。  
+- 2025年8月14日，VDURA观点：SSD还是HDD？不是二选一，而是两者兼用  
+- VDURA产品管理副总裁Chris Girard评论SSD与HDD之争，认为结合NVMe-SSD和HDD的混合架构是AI和HPC工作负载最有效的方法。他指出，价格差距使HDD在批量容量上仍具优势，分层闪存-磁盘架构在整体成本和效率上更优。Girard提到Solidigm/VAST和Pure Storage的TCO模型和碳排放研究忽略了混合系统的长期TCO更低和HDD在温冷数据上的能效优势。VDURA混合设计宣称10年TCO比全闪存方案低60%，并为两种介质提供10年驱动器保障计划。  
+- 2025年8月15日，庆祝Amazon Aurora十周年  
+- AWS庆祝Amazon Aurora发布十周年，该服务于2014年re:Invent首次公布，2015年7月全面可用。Aurora基于解耦存储与计算的设计，提供高性能和高可用性，同时成本更低。过去十年，Aurora的创新聚焦于安全性、可扩展性、可预测定价和多区域能力。关键里程碑包括：  
+- \- 2017年10月：引入PostgreSQL兼容性。  
+- \- 2018年11月：推出全球数据库（Global Database），支持跨区域灾难恢复。  
+- \- 2023年：添加pgvector向量功能。  
+- 近期更新包括最大存储容量翻倍至256TiB，2025年5月Amazon Aurora DSQL全面可用，6月推出模型上下文协议（MCP，Model Context Protocol）服务器支持AI代理集成。2025年8月21日将举行直播活动庆祝这些创新。  
+- 2025年8月12日，Azure存储如何为OpenAI的AI工作负载提供支持  
+- 文章详细说明Azure Blob Storage如何为AI工作负载提供基础，包括OpenAI的ChatGPT和DALL·E。Microsoft与OpenAI合作开发了Azure Scaled Accounts和Blobfuse2等创新，现已向所有Azure客户开放。文章强调，企业可安全地将自身数据与Azure AI服务集成，确保艾字节级的高性能和访问控制。这是“E2E: 10-minute Drill”系列的总结。  
+- 2025年8月13日，Azure Storage Discovery进入公开预览  
+- Microsoft发布Azure Storage Discovery公开预览，提供Azure Blob Storage的增强分析功能。该服务与Azure Copilot集成，支持自然语言查询，洞察数据资产，包括存储数据量、区域增长速度和成本优化点。免费定价计划提供最多15天的容量和配置洞察，标准计划提供最多18个月的活动、错误和安全配置高级洞察。  
+- 2025年8月14日，Azure Files Provisioned V2全面可用  
+- Microsoft Azure宣布Azure Files Provisioned V2全面可用。新计费模型改变云文件存储的付费方式，支持独立配置存储、IOPS和吞吐量。文章强调该模型提供更可预测且潜在更低的成本，消除每操作费用，并按需提供更高性能，单文件共享可扩展至50,000 IOPS和5GiB/s吞吐量。  
+- 2025年8月11日，Wasabi与Dell合作帮助客户控制云存储成本  
+- Wasabi与Dell Technologies宣布合作，为企业IT环境（尤其是AI时代）提供更可靠和成本效益高的云存储解决方案。这是长期战略关系的初始阶段，Dell客户可通过Dell的Extended Technology Complete（ETC）计划将Wasabi的Hot Cloud Storage与Dell ObjectScale、PowerScale和PowerProtect解决方案集成。Wasabi的2025年云存储指数报告发现，近半数云存储账单来自费用，而非仅容量。Wasabi ANZ地区总经理Craig Stockdale表示，合作提供更可预测的成本和通过异地副本增强网络安全性。Dell Technologies ANZ总经理Jamie Humphrey指出，合作为客户提供更大的云支出选择和灵活性。  
+- 2025年8月11日，Nutanix获2025年Gartner® Magic Quadrant™容器管理挑战者称号  
+- Nutanix宣布在2025年Gartner Magic Quadrant容器管理报告中被评为挑战者，因其“执行能力”和“愿景完整性”获认可。这是Nutanix首次列入该报告，此前通过整合D2iQ, Inc.的Kubernetes平台推出Nutanix Kubernetes Platform（NKP）。NKP支持客户在数据中心、边缘或公有云中运行现代和传统应用。Nutanix产品与解决方案营销高级副总裁Lee Caswell表示，此认可证明公司专注于产品创新和客户成功。NKP帮助客户现代化应用并简化混合多云环境操作。文章提及北美一家领先金融机构和印度Karnataka Bank使用NKP支持关键业务应用。Nutanix还推出Cloud Native AOS解决方案，将企业存储和数据服务扩展至超大规模Kubernetes服务和裸金属云原生环境，无需虚拟机管理程序。  
+- 2025年8月17日，Cohesity完成Veritas收购，目标数据保护领导地位  
+- Cohesity完成对Veritas企业业务的收购，成为数据保护与韧性市场的主要领导者。战略合并使公司年收入达约17亿美元，客户群从5000扩展至超1.2万，包括大部分Fortune 100和Global 500公司。Cohesity首席执行官Sanjay Poonen表示，收购为创新提供跳板，联合工程团队将加速数据安全、云原生解决方案和AI驱动洞察的开发。  
+- 2025年8月14日，AI的双刃剑：助力教育未来安全  
+- AI在教育的双重角色。AI提供个性化学习等优势，同时催生更复杂的网络威胁，如超现实钓鱼和自适应恶意软件。作者Jason Meserve倡导教育机构采取“真正网络韧性”策略，强调AI赋能安全解决方案主动检测和响应威胁，同时保护AI系统本身免受数据毒化（data poisoning）和盗窃。文章建议以强大数据保护为基础，结合零信任架构的整体方法。  
+- ...(其余 10 行省略)

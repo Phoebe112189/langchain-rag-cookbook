@@ -1,0 +1,21 @@
+# 删除报告：美国的法院系统称_在大幅降低预期后_能够产生幻觉的人工智能系统已准备好部署_____我们确实对这个项目的目标做了一些调整_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/F8AI250101/美国的法院系统称_在大幅降低预期后_能够产生幻觉的人工智能系统已准备好部署_____我们确实对这个项目的目标做了一些调整_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/F8AI250101/_clean_reports/report__doc__fd34a56d.md
+
+## 统计
+- 原始行数: 27
+- 正则后行数: 27
+- 最终行数: 27
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

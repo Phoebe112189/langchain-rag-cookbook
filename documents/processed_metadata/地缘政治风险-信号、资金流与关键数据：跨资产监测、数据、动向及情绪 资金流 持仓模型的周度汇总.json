@@ -1,0 +1,179 @@
+{
+    "company_focus": "Global Macro & Geopolitical Risk / Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "Bank of England",
+            "type": "Company"
+        },
+        {
+            "name": "Bradley Tian",
+            "type": "Person"
+        },
+        {
+            "name": "Oil",
+            "type": "Product"
+        },
+        {
+            "name": "DXY",
+            "type": "Macro"
+        },
+        {
+            "name": "UK Gilts",
+            "type": "Macro"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Macro"
+        },
+        {
+            "name": "MSCI ACWI",
+            "type": "Macro"
+        },
+        {
+            "name": "Venezuela",
+            "type": "Macro"
+        },
+        {
+            "name": "Iran",
+            "type": "Macro"
+        },
+        {
+            "name": "Geopolitical Risk",
+            "type": "Macro"
+        },
+        {
+            "name": "Unemployment Rate",
+            "type": "Metric"
+        },
+        {
+            "name": "Fed Rate Cuts",
+            "type": "Metric"
+        },
+        {
+            "name": "PMI",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Venezuela",
+            "target": "Oil",
+            "type": "SUPPLY_DISRUPTION_RISK",
+            "properties": {
+                "year": "2026",
+                "value": "Price increase",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Oil ended the week higher on Venezuela and Iran supply disruption concerns.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Iran",
+            "target": "Oil",
+            "type": "SUPPLY_DISRUPTION_RISK",
+            "properties": {
+                "year": "2026",
+                "value": "Price increase",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Geopolitical uncertainty in Iran contributed to higher oil prices.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "DXY",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "+0.7%",
+                "numeric_value": 0.007,
+                "unit": "percentage",
+                "logic": "The DXY gained 0.7% following geopolitical uncertainty and a soft unemployment print.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Federal Reserve",
+            "target": "Fed Rate Cuts",
+            "type": "POLICY_EXPECTATION",
+            "properties": {
+                "year": "2026",
+                "value": "Probability fell",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "The market-implied probability of Fed rate cuts fell after the unemployment rate declined.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Bank of England",
+            "target": "UK Gilts",
+            "type": "MACRO_INFLUENCE",
+            "properties": {
+                "year": "2026",
+                "value": "Bull-flattened",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "UK gilts bull-flattened after a downside surprise in UK construction PMI.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Unemployment Rate",
+            "target": "Fed Rate Cuts",
+            "type": "MACRO_INDICATOR",
+            "properties": {
+                "year": "2026",
+                "value": "Declined",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Improved economic momentum and a decline in the unemployment rate led economists to push back rate cuts.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "S&P 500",
+            "type": "MARKET_FORECAST",
+            "properties": {
+                "year": "2026-Q4",
+                "value": "Forecast provided",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Morgan Stanley maintains target forecasts for major equity indices for Q4 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Geopolitical Risk",
+            "target": "USD",
+            "type": "SAFE_HAVEN_EFFECT",
+            "properties": {
+                "year": "2026",
+                "value": "Test of status",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Geopolitical uncertainty is serving as a key test for gauging USD's safe-haven status.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

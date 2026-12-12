@@ -1,0 +1,171 @@
+# 删除报告：四种主流计算虚拟化架构对比.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/四种主流计算虚拟化架构对比.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__doc__da0adca6.md
+
+## 统计
+- 原始行数: 259
+- 正则后行数: 147
+- 最终行数: 147
+- 正则删除行数(估算): 76
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 76
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZAW02S76OyTluIEWCfrlTsRPl1ersvHDgM8uKkhOpgT2X4BPhpTPcrib2pv6KvU3IOqJS4kUwvXLLg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SkhQlcRvNJ98pQL21GBMUeAjsfUHncsnXG04YFPWpQYJK6TSO864aKQP9YKmpqTbX7Xca5XKGP5qA/640?wx_fmt=jpeg&wxfrom=13&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- 文章来自”[**VMware、Hyper-V、Xen和KVM虚拟化架构对比分析**](https://mp.weixin.qq.com/s?__biz=MzU1NzQ0NjQ3NA==&mid=2247509638&idx=1&sn=bd7c2b2b7124262f4be222fc66e12f19&scene=21#wechat_redirect)“。  
+- **相关阅读：**
+- *   [超融合HCI基础设施市场报告（2023Q4）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744376&idx=1&sn=7226a58dbf2d11b205decf63c0463be3&chksm=83e8e059b49f694fecbb7d6df9bf9828d4e1d700ee2d3af0658cb79eb57d30460a214843bca3&scene=21#wechat_redirect)  
+- *   [市场分析：分布式存储、软件定义存储、超融合存储（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742949&idx=1&sn=efa1a755988b8548e09aea74099d8a46&chksm=83e8e6c4b49f6fd2f649a48c2f867cf10a896bf972e5332f1336efa4ac5140ab747a05b1723c&scene=21#wechat_redirect)  
+- *   [数据中心超融合以太技术（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742845&idx=1&sn=6676be13c53e715db723f78ad431860f&chksm=83e8e65cb49f6f4a5e9c3f9a9df83cd084ea0b2fd8944d0930fd449cf50383318cbe3ec475c0&scene=21#wechat_redirect)  
+- *   [超融合数据中心网络发展及趋势](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739852&idx=1&sn=633648e451f5c01ccd7e3d487f097b4c&chksm=83e8d2edb49f5bfbfe2a3e7b73e1355989262059614fb26dbb5d3eb2d6ce2526d0f20e9e66f1&scene=21#wechat_redirect)  
+- *   [超融合技术方案建议及实践](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740040&idx=1&sn=7cd86e40a8090c1a647c05bbc2554ccc&chksm=83e8d329b49f5a3f1b817902a957416f18e03609ebf4c9e152671c12460d82f91a4cbd4b0afe&scene=21#wechat_redirect)  
+- *   [超融合架构与云、传统架构对比](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739693&idx=1&sn=e42ee41db88c18cb9f29fb4b768e76c8&chksm=83e8d58cb49f5c9aec14d8e12d02053feb00c11c194488f6acb3b745f11b7a31fa8da63ddd8e&scene=21#wechat_redirect)  
+- *   [2022中国超融合厂商格局（Gartner）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738534&idx=2&sn=7687b29751cc48c21d508c84b789f14f&chksm=83e8c907b49f401196fc8c2ebd62531c7350942685deaea5b1c9f99e7f2235eeb04cf64b674b&scene=21#wechat_redirect)  
+- *   [中国HCI超融合竞争格局（2022）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650737254&idx=1&sn=45230de6dbf08e41e7f323def878d41f&chksm=83e8cc07b49f4511b6cc09105e735ef2d217014d6c190ef8ce853591f36adaf3dc5e71c764fa&scene=21#wechat_redirect)  
+- *   [超融合数据中心网络解决方案](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736883&idx=1&sn=dd67c7d2321257ad5974bf7fdf6709a6&chksm=83e8ce92b49f478496d13ef801db639c04099921711c827047de948539321c865443d9010f70&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SmPNVODVMDunxEN4ufrgtTia2cxD97iaRWzLcpjfibUMkT3RKuPvBDFwcJic51LibhggrR6JDOegjbOH9w/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SmPNVODVMDunxEN4ufrgtTiamS68nGh7AyicN76V49Dn71ORRNnehJCEGChbqoiakCWYUDAByUJ7dlzw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SmPNVODVMDunxEN4ufrgtTiaZuW3sqW9U79UMRGWOyicnmichTkQ9KwmmicO5hA1BQKCpbmsd8KfAtAAQ/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SmPNVODVMDunxEN4ufrgtTiaz2k2QicKRXDsxTu5A8YTf2wU9uVM3oTgHmFjTMwYxWnicXWiaiaiarvvpMw/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SmPNVODVMDunxEN4ufrgtTiaUkZxoPlmiboOGTvibW9e52qkcsY3UlUSwXoGT7r01BLMJiceibMRicu69gw/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SmPNVODVMDunxEN4ufrgtTiaUfgQytLKzib69g4iaB5JaT0hsRLWcEwmkIia1RZiasVdywCC8kUSA1pTMA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)KVM虚拟化架构示意图
+- **来源：**
+- **GPU技术篇**  
+- **[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745891&idx=1&sn=ad5bb4a9bdd7932da5757b89b245ef7d&scene=21#wechat_redirect)  
+- **[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740144&idx=1&sn=8ab61c5124467332fed5f808ab18850c&scene=21#wechat_redirect)  
+- *   [GPU分析：全球竞争格局与未来发展](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514143&idx=1&sn=4cebf523260f0a61fd3baf14d8d301b9&chksm=faa24015cdd5c903f5ac2d6297ae77204312775bf317123b2186636e856dbd9b1e9be8bb1c5e&scene=21#wechat_redirect)  
+- *   [2023年GPU显卡技术词条报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513898&idx=1&sn=2ee545c10f3717c7fb2e529870430e5b&chksm=faa24f20cdd5c6365eceba7db775b9390cb3e98b1696c8938afae0d189f87496c5803c129735&scene=21#wechat_redirect)  
+- *   [英伟达GPU龙头稳固，国内逐步追赶（详解）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247512085&idx=1&sn=6ae114f463ab94cbfc7124f88942d318&chksm=faa2481fcdd5c10902de362a30cd7db7fc1b90921c1c9acd749c234ae2b8027f9568c20b4465&scene=21#wechat_redirect)  
+- *   [GPU/CPU领域散热工艺的发展与路径演绎](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510156&idx=1&sn=a08984a7196a9c666e56c79cdcd96d8a&chksm=faa25086cdd5d990a0b01a97c5f7af309dab1a69e3c5361369655fc486893e8509c8255a9481&scene=21#wechat_redirect)  
+- *   [探析ARM第五代GPU架构](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509654&idx=1&sn=7e4922d34dc9dc59ab1c873ce9b052a5&chksm=faa25e9ccdd5d78a83f710e0452795874b267b37ef16a87bf602854d90190306ca7b8f13e22e&scene=21#wechat_redirect)  
+- *   [新型GPU云桌面发展白皮书](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509640&idx=1&sn=7d112db9e4ca01957059345e3ef88ec1&chksm=faa25e82cdd5d7942050c59c831e117e79ba457b1e058b44b1e5bf8b7a26ace7822ccfc21f1d&scene=21#wechat_redirect)  
+- *   [十大国产GPU产品及规格概述](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509584&idx=1&sn=1ba56b863b96478ca91f4e6ae1de5e4b&chksm=faa25e5acdd5d74c4b3646c4f84880f2d0b4ca5eb72dbd8971199b392b2a5813fc09eefcfadf&scene=21#wechat_redirect)  
+- *   [GPU平台生态：英伟达CUDA和AMD ROCm对比分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508827&idx=1&sn=5befbf93a19518cafadc353bc915e717&chksm=faa25b51cdd5d247b3cd1debc9f6d4bfb265983b41b5cbc45d54b962e4b494a51616872bbb55&scene=21#wechat_redirect)  
+- *   [GPU竞争壁垒：微架构和平台生态](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508253&idx=1&sn=a1811a1c11ba6e29936bf8440badc426&chksm=faa25917cdd5d001081afcacb44149b8c550eb10ba60c0581745348465827ccfdfc50260fb9e&scene=21#wechat_redirect)  
+- *   [GPU微架构、性能指标、场景、生态链及竞争格局（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508015&idx=1&sn=ccfceba7f964886bd2f152c8d3495b05&chksm=faa25825cdd5d133d0aa68d3510065bf089ce1035672c130d690afaec1edeabd19c9d7363d32&scene=21#wechat_redirect)  
+- *   [大模型训练，绕不开GPU和英伟达](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507549&idx=1&sn=732da6c9dee7405da66cd773deeb4b47&chksm=faa22657cdd5af41b089e73250d7404a5b59b72ef5882ad40ef73975e7bd509b0b157bd0e9bf&scene=21#wechat_redirect)  
+- *   [Nvidia/AMD竞争：GPU架构创新和新兴领域前瞻探索](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247506257&idx=1&sn=02822bc3e60b0e13ca32ccde8b85f772&chksm=faa2215bcdd5a84d61de3c7329a15339c637ba5b9e372e3fca673828310ebf4e66f5778baf5f&scene=21#wechat_redirect)  
+- *   [走进芯时代：AI算力GPU行业深度报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507158&idx=1&sn=9f4a370567cb973c021ccc56d61e1406&chksm=faa224dccdd5adca29edbe3ee98e3544db7a827685f9ffc0c5000a6e0e4bcc7291a27e547d0e&scene=21#wechat_redirect)  
+- *   [独立GPU市场，AMD份额大跌？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505915&idx=1&sn=9494422c159a126b013ce8662f7a4633&chksm=faa22ff1cdd5a6e7f9b3f6b301f8d96ade9f7b82d3f214686f4907cb4f1c77af1690eb615da2&scene=21#wechat_redirect)  
+- *   [CPU渲染和GPU渲染优劣分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505875&idx=1&sn=4df17f8620ab1ecbb3a7e90379a54c99&chksm=faa22fd9cdd5a6cfc92c54e74da2b22b2f36eb4cc6e84909b94f54ddad9d4941306ba4712b7e&scene=21#wechat_redirect)  
+- *   [NVIDIA Hopper GPU：芯片三围、架构、成本和性能分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505715&idx=2&sn=4f79ac9ace79109fc20c1cc743eece87&chksm=faa22f39cdd5a62fcdaa93bfb161f5b288c53ce146dcb5297c1b1851ba92d4a8a3193fcea575&scene=21#wechat_redirect)  
+- *   [国内GPU厂商及细分行业前景（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505711&idx=1&sn=fa01a833977f8533e1227c701c357ee6&chksm=faa22f25cdd5a633849175e8055f5dcf912d22e76538d684b16bde925f9bac92a5496c75b19d&scene=21#wechat_redirect)  
+- *   [ChatGPT对GPU算力的需求测算与分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505639&idx=1&sn=b4c392a2a1476d3ce8d00c8a61856d62&chksm=faa22eedcdd5a7fbf1dbd36cf7d1bfe3e231e01d5560a529603f2c5a4fbe20c78336915dce2f&scene=21#wechat_redirect)  
+- *   [AMD RDNA2 GPU架构详解](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505675&idx=1&sn=8c10b255e602bd6730df78890aa072c7&chksm=faa22f01cdd5a61710c8793538c24eed56034f285237f2f410e098441806e303d0e10536ab57&scene=21#wechat_redirect)  
+- **DPU技术篇**  
+- *   [DPU硬件标准化思考与探索（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742841&idx=1&sn=e125e914c7a029b0e15fbaf857ce2aae&chksm=83e8e658b49f6f4e5d4d1722447ae20f16e12065d7afeb0e1897f86cc3a4606e2855c54f7d73&scene=21#wechat_redirect)
+- *   [DPU：存储、网络等可编程关键应用](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742952&idx=1&sn=529d2ab9b61145d80b9d5582f9f58b9f&chksm=83e8e6c9b49f6fdfb681f957c63fb650c40dd0d2e805e1a478c6c57c809413bb8dbfb00e3a31&scene=21#wechat_redirect)
+- *   [2023直击DPU：“第三颗”主力芯片](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741382&idx=1&sn=65803ca745ca17f6321af148a2148105&chksm=83e8dce7b49f55f1024f86fcf9f87d71cdb9df151314c960c5c45331614874c66b2ac5c6c7c2&scene=21#wechat_redirect)”
+- *   [数据中心为什么需要DPU?](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739616&idx=1&sn=3e5cb90a65b0a75f961aba3c0bb6a96a&chksm=83e8d5c1b49f5cd7482f7c4645ed2c14f38fbef0999e0d0ad7c93ff423de483620478bc47584&scene=21#wechat_redirect)
+- *   [DPU全球混战，国内多家崛起（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739164&idx=1&sn=fa81f4f3641aaad28c92f87239b225de&chksm=83e8d7bdb49f5eabb3db0b77c9f261300a3fce0899ae7aaf814e8c36f70b9fc7342a6df63dde&scene=21#wechat_redirect)
+- *   [云计算通用可编程DPU发展（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739142&idx=1&sn=669a48b669fc2d6a9cb6dba3bd97effb&chksm=83e8d7a7b49f5eb1bd86dd4c6f7bb7678551f29f577eafc8adbea0754f55b6ee6163df73637f&scene=21#wechat_redirect)
+- *   [DPU全球格局，国内5家崛起（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738767&idx=1&sn=a5837843f4f03f9528a3f8f5faf6ab11&chksm=83e8d62eb49f5f386508e702a10098cbc03731b79c4bf0e598789301c464eea72eba9f02c786&scene=21#wechat_redirect)
+- *   [从市场预测，谈DPU产业链发展](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738928&idx=1&sn=81afb03c6bb96a4a5acbeb13a8300753&chksm=83e8d691b49f5f87486d64f5a86556749c9901a77abcc46ce26ad87dd4300ef32f5ead56cf00&scene=21#wechat_redirect)
+- *   [主流DPU架构实现及技术对比](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650735998&idx=1&sn=395763ca1b2cd30f95eef80c4bd9584f&chksm=83e8c31fb49f4a092ad206de3e84a44d4f0e87f08a682793d63af8d0c859443324741e84cd75&scene=21#wechat_redirect)
+- *   [详解DPU存储、安全卸载及架构](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247504424&idx=1&sn=6a3310ccd3f914c27a8cd17cb1eafe55&chksm=faa22a22cdd5a3345e5e3c42109fae4456060b77c170ad30e43176b220e72e6261def84d15a3&scene=21#wechat_redirect)  
+- *   [详解DPU网络卸载场景及架构](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247504423&idx=1&sn=a48a988befb123bfaa8871cf5588e107&chksm=faa22a2dcdd5a33bfae5434573d205f17c89a4f7dd9988fee26db8b4b7fe61b80bf55c7b9010&scene=21#wechat_redirect)  
+- *   [浅谈DPU产业发展现状](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247504375&idx=1&sn=b617bbca5a848d64afbbf12b1952daa9&chksm=faa229fdcdd5a0eb45920d18e6a011e1b9d17b60bdca31ff4c56f3e82f7a97ea19e08221b449&scene=21#wechat_redirect)  
+- *   [DPU性能评测系统框架与测试流程](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247503186&idx=1&sn=23a30e91b14d8765fc747ae2c99d841c&chksm=faa23558cdd5bc4edb3c0a5280dc44a9bc36443b7e396b6becdf89f6b6535860e4acc01f4953&scene=21#wechat_redirect)  
+- *   [DPU编程框架及关键技术](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247502819&idx=1&sn=595e23e281f3b88eb04dee5300dc75be&chksm=faa233e9cdd5baffa8bc95380e2e409b5677f7dc31bf42f3339cb83cf5b283e0595c279d05db&scene=21#wechat_redirect)  
+- *   [未来网络：SmartNIC/DPU技术](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247502735&idx=1&sn=a00b361f85b8e8a8e57027ef40e7612b&chksm=faa23385cdd5ba937eee05b46217c7f8c65bf0430bc6560d24c4d30fe41da1f6026ed1e74528&scene=21#wechat_redirect)  
+- *   [收藏：DPU性能基准如何测评？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247501763&idx=1&sn=07c7a128469e20c8f18edf492cb5b5bf&chksm=faa23fc9cdd5b6df6025080bf0741db61b2a447c8f9a99df4a0c2a70c1a5b664f6cd93a333fb&scene=21#wechat_redirect)  
+- *   [2022年中国DPU行业白皮书（最新版）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247501682&idx=1&sn=92ed4d11dbb2add1ba2e49f448594470&chksm=faa23f78cdd5b66eea13ea330524893ae38437edf32c22613d03d91d554bd6923ddf4b1a612f&scene=21#wechat_redirect)  
+- *   [从DPU产业现状，谈英伟达DPU架构](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247500627&idx=1&sn=1ce6358e18a60a5d13dbf1574b808a41&chksm=faa23b59cdd5b24f18ef86e9018537020c09ff13e0fb3ea2f5ce03d2d0a1509fd606ffd755d3&scene=21#wechat_redirect)  
+- *   [从DPU的崛起谈谈计算体系变革](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247498902&idx=1&sn=af79bbff3b230046d324c17d79aa8a0b&chksm=faa2049ccdd58d8ad6e06e3b0e4079e25e0ac246ed5c0e235c677fb75c490daea992ffbc2827&scene=21#wechat_redirect)  
+- *   [详解：DPU五层架构软件栈模型](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247498381&idx=1&sn=163e6318cbd31f42ea4641411282cc57&chksm=faa20287cdd58b9123609703c2c1c40e2499947a86ad656b76de428b659903f354074f65fcc2&scene=21#wechat_redirect)
+- 更新提醒：“[**存储系统基础知识全解（终极版）**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”和“[**服务器基础知识全解(终极版)**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740144&idx=1&sn=8ab61c5124467332fed5f808ab18850c&chksm=83e8d3d1b49f5ac70927726b4c2e0f63a16204ec74ba056669b2425e02fea83793ffd10ca6d8&scene=21#wechat_redirect)”已经更新发布，还没有获取的读者，请在点击“原文链接”在微店留言获取（PDF阅读版本）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZAW02S76OyTluIEWCfrlTsRPl1ersvHDgM8uKkhOpgT2X4BPhpTPcrib2pv6KvU3IOqJS4kUwvXLLg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SkhQlcRvNJ98pQL21GBMUeAjsfUHncsnXG04YFPWpQYJK6TSO864aKQP9YKmpqTbX7Xca5XKGP5qA/640?wx_fmt=jpeg&wxfrom=13&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- 文章来自”[**VMware、Hyper-V、Xen和KVM虚拟化架构对比分析**](https://mp.weixin.qq.com/s?__biz=MzU1NzQ0NjQ3NA==&mid=2247509638&idx=1&sn=bd7c2b2b7124262f4be222fc66e12f19&scene=21#wechat_redirect)“。  
+- **相关阅读：**
+- *   [超融合HCI基础设施市场报告（2023Q4）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744376&idx=1&sn=7226a58dbf2d11b205decf63c0463be3&chksm=83e8e059b49f694fecbb7d6df9bf9828d4e1d700ee2d3af0658cb79eb57d30460a214843bca3&scene=21#wechat_redirect)  
+- *   [市场分析：分布式存储、软件定义存储、超融合存储（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742949&idx=1&sn=efa1a755988b8548e09aea74099d8a46&chksm=83e8e6c4b49f6fd2f649a48c2f867cf10a896bf972e5332f1336efa4ac5140ab747a05b1723c&scene=21#wechat_redirect)  
+- *   [数据中心超融合以太技术（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742845&idx=1&sn=6676be13c53e715db723f78ad431860f&chksm=83e8e65cb49f6f4a5e9c3f9a9df83cd084ea0b2fd8944d0930fd449cf50383318cbe3ec475c0&scene=21#wechat_redirect)  
+- *   [超融合数据中心网络发展及趋势](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739852&idx=1&sn=633648e451f5c01ccd7e3d487f097b4c&chksm=83e8d2edb49f5bfbfe2a3e7b73e1355989262059614fb26dbb5d3eb2d6ce2526d0f20e9e66f1&scene=21#wechat_redirect)  
+- *   [超融合技术方案建议及实践](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740040&idx=1&sn=7cd86e40a8090c1a647c05bbc2554ccc&chksm=83e8d329b49f5a3f1b817902a957416f18e03609ebf4c9e152671c12460d82f91a4cbd4b0afe&scene=21#wechat_redirect)  
+- *   [超融合架构与云、传统架构对比](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739693&idx=1&sn=e42ee41db88c18cb9f29fb4b768e76c8&chksm=83e8d58cb49f5c9aec14d8e12d02053feb00c11c194488f6acb3b745f11b7a31fa8da63ddd8e&scene=21#wechat_redirect)  
+- *   [2022中国超融合厂商格局（Gartner）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738534&idx=2&sn=7687b29751cc48c21d508c84b789f14f&chksm=83e8c907b49f401196fc8c2ebd62531c7350942685deaea5b1c9f99e7f2235eeb04cf64b674b&scene=21#wechat_redirect)  
+- *   [中国HCI超融合竞争格局（2022）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650737254&idx=1&sn=45230de6dbf08e41e7f323def878d41f&chksm=83e8cc07b49f4511b6cc09105e735ef2d217014d6c190ef8ce853591f36adaf3dc5e71c764fa&scene=21#wechat_redirect)  
+- *   [超融合数据中心网络解决方案](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736883&idx=1&sn=dd67c7d2321257ad5974bf7fdf6709a6&chksm=83e8ce92b49f478496d13ef801db639c04099921711c827047de948539321c865443d9010f70&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SmPNVODVMDunxEN4ufrgtTia2cxD97iaRWzLcpjfibUMkT3RKuPvBDFwcJic51LibhggrR6JDOegjbOH9w/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SmPNVODVMDunxEN4ufrgtTiamS68nGh7AyicN76V49Dn71ORRNnehJCEGChbqoiakCWYUDAByUJ7dlzw/640?wx_fmt=png&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SmPNVODVMDunxEN4ufrgtTiaZuW3sqW9U79UMRGWOyicnmichTkQ9KwmmicO5hA1BQKCpbmsd8KfAtAAQ/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SmPNVODVMDunxEN4ufrgtTiaz2k2QicKRXDsxTu5A8YTf2wU9uVM3oTgHmFjTMwYxWnicXWiaiaiarvvpMw/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SmPNVODVMDunxEN4ufrgtTiaUkZxoPlmiboOGTvibW9e52qkcsY3UlUSwXoGT7r01BLMJiceibMRicu69gw/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SmPNVODVMDunxEN4ufrgtTiaUfgQytLKzib69g4iaB5JaT0hsRLWcEwmkIia1RZiasVdywCC8kUSA1pTMA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1)KVM虚拟化架构示意图
+- **来源：**
+- **GPU技术篇**  
+- **[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745891&idx=1&sn=ad5bb4a9bdd7932da5757b89b245ef7d&scene=21#wechat_redirect)  
+- **[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740144&idx=1&sn=8ab61c5124467332fed5f808ab18850c&scene=21#wechat_redirect)  
+- *   [GPU分析：全球竞争格局与未来发展](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514143&idx=1&sn=4cebf523260f0a61fd3baf14d8d301b9&chksm=faa24015cdd5c903f5ac2d6297ae77204312775bf317123b2186636e856dbd9b1e9be8bb1c5e&scene=21#wechat_redirect)  
+- *   [2023年GPU显卡技术词条报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513898&idx=1&sn=2ee545c10f3717c7fb2e529870430e5b&chksm=faa24f20cdd5c6365eceba7db775b9390cb3e98b1696c8938afae0d189f87496c5803c129735&scene=21#wechat_redirect)  
+- *   [英伟达GPU龙头稳固，国内逐步追赶（详解）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247512085&idx=1&sn=6ae114f463ab94cbfc7124f88942d318&chksm=faa2481fcdd5c10902de362a30cd7db7fc1b90921c1c9acd749c234ae2b8027f9568c20b4465&scene=21#wechat_redirect)  
+- *   [GPU/CPU领域散热工艺的发展与路径演绎](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510156&idx=1&sn=a08984a7196a9c666e56c79cdcd96d8a&chksm=faa25086cdd5d990a0b01a97c5f7af309dab1a69e3c5361369655fc486893e8509c8255a9481&scene=21#wechat_redirect)  
+- *   [探析ARM第五代GPU架构](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509654&idx=1&sn=7e4922d34dc9dc59ab1c873ce9b052a5&chksm=faa25e9ccdd5d78a83f710e0452795874b267b37ef16a87bf602854d90190306ca7b8f13e22e&scene=21#wechat_redirect)  
+- *   [新型GPU云桌面发展白皮书](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509640&idx=1&sn=7d112db9e4ca01957059345e3ef88ec1&chksm=faa25e82cdd5d7942050c59c831e117e79ba457b1e058b44b1e5bf8b7a26ace7822ccfc21f1d&scene=21#wechat_redirect)  
+- *   [十大国产GPU产品及规格概述](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509584&idx=1&sn=1ba56b863b96478ca91f4e6ae1de5e4b&chksm=faa25e5acdd5d74c4b3646c4f84880f2d0b4ca5eb72dbd8971199b392b2a5813fc09eefcfadf&scene=21#wechat_redirect)  
+- *   [GPU平台生态：英伟达CUDA和AMD ROCm对比分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508827&idx=1&sn=5befbf93a19518cafadc353bc915e717&chksm=faa25b51cdd5d247b3cd1debc9f6d4bfb265983b41b5cbc45d54b962e4b494a51616872bbb55&scene=21#wechat_redirect)  
+- *   [GPU竞争壁垒：微架构和平台生态](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508253&idx=1&sn=a1811a1c11ba6e29936bf8440badc426&chksm=faa25917cdd5d001081afcacb44149b8c550eb10ba60c0581745348465827ccfdfc50260fb9e&scene=21#wechat_redirect)  
+- *   [GPU微架构、性能指标、场景、生态链及竞争格局（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508015&idx=1&sn=ccfceba7f964886bd2f152c8d3495b05&chksm=faa25825cdd5d133d0aa68d3510065bf089ce1035672c130d690afaec1edeabd19c9d7363d32&scene=21#wechat_redirect)  
+- *   [大模型训练，绕不开GPU和英伟达](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507549&idx=1&sn=732da6c9dee7405da66cd773deeb4b47&chksm=faa22657cdd5af41b089e73250d7404a5b59b72ef5882ad40ef73975e7bd509b0b157bd0e9bf&scene=21#wechat_redirect)  
+- *   [Nvidia/AMD竞争：GPU架构创新和新兴领域前瞻探索](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247506257&idx=1&sn=02822bc3e60b0e13ca32ccde8b85f772&chksm=faa2215bcdd5a84d61de3c7329a15339c637ba5b9e372e3fca673828310ebf4e66f5778baf5f&scene=21#wechat_redirect)  
+- *   [走进芯时代：AI算力GPU行业深度报告](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507158&idx=1&sn=9f4a370567cb973c021ccc56d61e1406&chksm=faa224dccdd5adca29edbe3ee98e3544db7a827685f9ffc0c5000a6e0e4bcc7291a27e547d0e&scene=21#wechat_redirect)  
+- *   [独立GPU市场，AMD份额大跌？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505915&idx=1&sn=9494422c159a126b013ce8662f7a4633&chksm=faa22ff1cdd5a6e7f9b3f6b301f8d96ade9f7b82d3f214686f4907cb4f1c77af1690eb615da2&scene=21#wechat_redirect)  
+- *   [CPU渲染和GPU渲染优劣分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505875&idx=1&sn=4df17f8620ab1ecbb3a7e90379a54c99&chksm=faa22fd9cdd5a6cfc92c54e74da2b22b2f36eb4cc6e84909b94f54ddad9d4941306ba4712b7e&scene=21#wechat_redirect)  
+- *   [NVIDIA Hopper GPU：芯片三围、架构、成本和性能分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505715&idx=2&sn=4f79ac9ace79109fc20c1cc743eece87&chksm=faa22f39cdd5a62fcdaa93bfb161f5b288c53ce146dcb5297c1b1851ba92d4a8a3193fcea575&scene=21#wechat_redirect)  
+- *   [国内GPU厂商及细分行业前景（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505711&idx=1&sn=fa01a833977f8533e1227c701c357ee6&chksm=faa22f25cdd5a633849175e8055f5dcf912d22e76538d684b16bde925f9bac92a5496c75b19d&scene=21#wechat_redirect)  
+- *   [ChatGPT对GPU算力的需求测算与分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505639&idx=1&sn=b4c392a2a1476d3ce8d00c8a61856d62&chksm=faa22eedcdd5a7fbf1dbd36cf7d1bfe3e231e01d5560a529603f2c5a4fbe20c78336915dce2f&scene=21#wechat_redirect)  
+- *   [AMD RDNA2 GPU架构详解](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247505675&idx=1&sn=8c10b255e602bd6730df78890aa072c7&chksm=faa22f01cdd5a61710c8793538c24eed56034f285237f2f410e098441806e303d0e10536ab57&scene=21#wechat_redirect)  
+- **DPU技术篇**  
+- *   [DPU硬件标准化思考与探索（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742841&idx=1&sn=e125e914c7a029b0e15fbaf857ce2aae&chksm=83e8e658b49f6f4e5d4d1722447ae20f16e12065d7afeb0e1897f86cc3a4606e2855c54f7d73&scene=21#wechat_redirect)
+- *   [DPU：存储、网络等可编程关键应用](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742952&idx=1&sn=529d2ab9b61145d80b9d5582f9f58b9f&chksm=83e8e6c9b49f6fdfb681f957c63fb650c40dd0d2e805e1a478c6c57c809413bb8dbfb00e3a31&scene=21#wechat_redirect)
+- *   [2023直击DPU：“第三颗”主力芯片](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741382&idx=1&sn=65803ca745ca17f6321af148a2148105&chksm=83e8dce7b49f55f1024f86fcf9f87d71cdb9df151314c960c5c45331614874c66b2ac5c6c7c2&scene=21#wechat_redirect)”
+- *   [数据中心为什么需要DPU?](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739616&idx=1&sn=3e5cb90a65b0a75f961aba3c0bb6a96a&chksm=83e8d5c1b49f5cd7482f7c4645ed2c14f38fbef0999e0d0ad7c93ff423de483620478bc47584&scene=21#wechat_redirect)
+- *   [DPU全球混战，国内多家崛起（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739164&idx=1&sn=fa81f4f3641aaad28c92f87239b225de&chksm=83e8d7bdb49f5eabb3db0b77c9f261300a3fce0899ae7aaf814e8c36f70b9fc7342a6df63dde&scene=21#wechat_redirect)
+- *   [云计算通用可编程DPU发展（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739142&idx=1&sn=669a48b669fc2d6a9cb6dba3bd97effb&chksm=83e8d7a7b49f5eb1bd86dd4c6f7bb7678551f29f577eafc8adbea0754f55b6ee6163df73637f&scene=21#wechat_redirect)
+- *   [DPU全球格局，国内5家崛起（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738767&idx=1&sn=a5837843f4f03f9528a3f8f5faf6ab11&chksm=83e8d62eb49f5f386508e702a10098cbc03731b79c4bf0e598789301c464eea72eba9f02c786&scene=21#wechat_redirect)
+- *   [从市场预测，谈DPU产业链发展](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738928&idx=1&sn=81afb03c6bb96a4a5acbeb13a8300753&chksm=83e8d691b49f5f87486d64f5a86556749c9901a77abcc46ce26ad87dd4300ef32f5ead56cf00&scene=21#wechat_redirect)
+- *   [主流DPU架构实现及技术对比](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650735998&idx=1&sn=395763ca1b2cd30f95eef80c4bd9584f&chksm=83e8c31fb49f4a092ad206de3e84a44d4f0e87f08a682793d63af8d0c859443324741e84cd75&scene=21#wechat_redirect)
+- *   [详解DPU存储、安全卸载及架构](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247504424&idx=1&sn=6a3310ccd3f914c27a8cd17cb1eafe55&chksm=faa22a22cdd5a3345e5e3c42109fae4456060b77c170ad30e43176b220e72e6261def84d15a3&scene=21#wechat_redirect)  
+- *   [详解DPU网络卸载场景及架构](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247504423&idx=1&sn=a48a988befb123bfaa8871cf5588e107&chksm=faa22a2dcdd5a33bfae5434573d205f17c89a4f7dd9988fee26db8b4b7fe61b80bf55c7b9010&scene=21#wechat_redirect)  
+- *   [浅谈DPU产业发展现状](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247504375&idx=1&sn=b617bbca5a848d64afbbf12b1952daa9&chksm=faa229fdcdd5a0eb45920d18e6a011e1b9d17b60bdca31ff4c56f3e82f7a97ea19e08221b449&scene=21#wechat_redirect)  
+- *   [DPU性能评测系统框架与测试流程](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247503186&idx=1&sn=23a30e91b14d8765fc747ae2c99d841c&chksm=faa23558cdd5bc4edb3c0a5280dc44a9bc36443b7e396b6becdf89f6b6535860e4acc01f4953&scene=21#wechat_redirect)  
+- *   [DPU编程框架及关键技术](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247502819&idx=1&sn=595e23e281f3b88eb04dee5300dc75be&chksm=faa233e9cdd5baffa8bc95380e2e409b5677f7dc31bf42f3339cb83cf5b283e0595c279d05db&scene=21#wechat_redirect)  
+- *   [未来网络：SmartNIC/DPU技术](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247502735&idx=1&sn=a00b361f85b8e8a8e57027ef40e7612b&chksm=faa23385cdd5ba937eee05b46217c7f8c65bf0430bc6560d24c4d30fe41da1f6026ed1e74528&scene=21#wechat_redirect)  
+- *   [收藏：DPU性能基准如何测评？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247501763&idx=1&sn=07c7a128469e20c8f18edf492cb5b5bf&chksm=faa23fc9cdd5b6df6025080bf0741db61b2a447c8f9a99df4a0c2a70c1a5b664f6cd93a333fb&scene=21#wechat_redirect)  
+- *   [2022年中国DPU行业白皮书（最新版）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247501682&idx=1&sn=92ed4d11dbb2add1ba2e49f448594470&chksm=faa23f78cdd5b66eea13ea330524893ae38437edf32c22613d03d91d554bd6923ddf4b1a612f&scene=21#wechat_redirect)  
+- *   [从DPU产业现状，谈英伟达DPU架构](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247500627&idx=1&sn=1ce6358e18a60a5d13dbf1574b808a41&chksm=faa23b59cdd5b24f18ef86e9018537020c09ff13e0fb3ea2f5ce03d2d0a1509fd606ffd755d3&scene=21#wechat_redirect)  
+- *   [从DPU的崛起谈谈计算体系变革](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247498902&idx=1&sn=af79bbff3b230046d324c17d79aa8a0b&chksm=faa2049ccdd58d8ad6e06e3b0e4079e25e0ac246ed5c0e235c677fb75c490daea992ffbc2827&scene=21#wechat_redirect)  
+- *   [详解：DPU五层架构软件栈模型](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247498381&idx=1&sn=163e6318cbd31f42ea4641411282cc57&chksm=faa20287cdd58b9123609703c2c1c40e2499947a86ad656b76de428b659903f354074f65fcc2&scene=21#wechat_redirect)
+- 更新提醒：“[**存储系统基础知识全解（终极版）**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”和“[**服务器基础知识全解(终极版)**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740144&idx=1&sn=8ab61c5124467332fed5f808ab18850c&chksm=83e8d3d1b49f5ac70927726b4c2e0f63a16204ec74ba056669b2425e02fea83793ffd10ca6d8&scene=21#wechat_redirect)”已经更新发布，还没有获取的读者，请在点击“原文链接”在微店留言获取（PDF阅读版本）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)

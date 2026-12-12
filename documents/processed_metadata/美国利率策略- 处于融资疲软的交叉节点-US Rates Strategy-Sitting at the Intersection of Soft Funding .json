@@ -1,0 +1,171 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "Managed Care",
+            "type": "Sector"
+        },
+        {
+            "name": "Biopharma",
+            "type": "Sector"
+        },
+        {
+            "name": "MedTech",
+            "type": "Sector"
+        },
+        {
+            "name": "Life Science Tools",
+            "type": "Sector"
+        },
+        {
+            "name": "UnitedHealth Group",
+            "type": "Company"
+        },
+        {
+            "name": "Eli Lilly",
+            "type": "Company"
+        },
+        {
+            "name": "Intuitive Surgical",
+            "type": "Company"
+        },
+        {
+            "name": "Thermo Fisher Scientific",
+            "type": "Company"
+        },
+        {
+            "name": "Medicare Advantage",
+            "type": "Metric"
+        },
+        {
+            "name": "Utilization Trends",
+            "type": "Metric"
+        },
+        {
+            "name": "R&D Productivity",
+            "type": "Metric"
+        },
+        {
+            "name": "GLP-1",
+            "type": "Product"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Morgan Stanley",
+            "target": "Managed Care",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Attractive",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Expect margin recovery in Medicare Advantage as pricing catches up to utilization.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "UnitedHealth Group",
+            "type": "TOP_PICK",
+            "properties": {
+                "year": "2026",
+                "value": "Overweight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Diversified growth and scale provide a hedge against volatile medical cost trends.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Eli Lilly",
+            "target": "GLP-1",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2026-E",
+                "value": "Significant growth",
+                "numeric_value": null,
+                "unit": "USD",
+                "logic": "Expansion into new indications and improved supply chain capacity drive growth.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "MedTech",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Attractive",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Stable procedure volumes and innovation in robotic surgery support sector growth.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Intuitive Surgical",
+            "target": "Utilization Trends",
+            "type": "PERFORMANCE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "High procedure volume",
+                "numeric_value": null,
+                "unit": "count",
+                "logic": "System placement expansion and rising adoption of multi-port procedures.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Life Science Tools",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "Equal-weight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Recovery in bioprocessing demand is underway but China macro remains a headwind.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Thermo Fisher Scientific",
+            "target": "R&D Productivity",
+            "type": "SUPPLY_CHAIN",
+            "properties": {
+                "year": "2026",
+                "value": "Improving",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Normalized inventory levels and uptick in early-stage biotech funding.",
+                "weight": 0.6,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Medicare Advantage",
+            "target": "Managed Care",
+            "type": "POLICY_IMPACT",
+            "properties": {
+                "year": "2026-E",
+                "value": "Regulatory headwind",
+                "numeric_value": -0.02,
+                "unit": "percentage",
+                "logic": "CMS rate updates and risk model changes continue to pressure baseline margins.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        }
+    ]
+}

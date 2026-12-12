@@ -1,0 +1,303 @@
+{
+  "pipeline": "V2_HeaderAware_Semantic",
+  "timestamp": "2026-03-16T08:15:26.349992",
+  "length_stats": {
+    "count": 296,
+    "min": 50,
+    "max": 4566,
+    "mean": 1060.7,
+    "median": 967.0,
+    "stdev": 789.7,
+    "p10": 159,
+    "p90": 1977
+  },
+  "type_distribution": {
+    "parent": 96,
+    "child": 200
+  },
+  "dedup": {
+    "total_chunks": 296,
+    "unique_chunks": 278,
+    "duplicate_chunks": 18,
+    "dedup_rate": 0.0608
+  },
+  "information_completeness": {
+    "total_questions": 15,
+    "single_chunk_hit": 0,
+    "multi_chunk_hit": 7,
+    "partial_hit": 6,
+    "miss": 2,
+    "completeness_rate": 0.4667,
+    "single_chunk_rate": 0.0,
+    "fragmentation_rate": 0.4667,
+    "details": [
+      {
+        "question": "根据摩根士丹利的报告，2026年全球内存行业（特别是DRAM）预计将出现超级周期的五个主要原因是什么？",
+        "status": "multi_chunk_hit",
+        "key_phrases": [
+          "DRAM",
+          "报告列出了五个主要原因",
+          "为中心的资本支出增加",
+          "2",
+          "5",
+          "1",
+          "3",
+          "内存容量增加",
+          "4"
+        ],
+        "matched_phrases": [
+          "DRAM",
+          "2",
+          "1",
+          "5",
+          "3",
+          "4"
+        ],
+        "hit_chunk_count": 227
+      },
+      {
+        "question": "美光（MU）对2026财年第二季度（截至2026年2月）的营收环比增长指引是多少？这一指引与行业渠道检查的发现有何关联？",
+        "status": "multi_chunk_hit",
+        "key_phrases": [
+          "15%",
+          "30%",
+          "这与渠道检查发现的大多数一线",
+          "Feb",
+          "销售指引为环比增长",
+          "26",
+          "财年第二季度",
+          "2026",
+          "37%",
+          "2025"
+        ],
+        "matched_phrases": [
+          "15%",
+          "30%",
+          "Feb",
+          "26",
+          "2026",
+          "2025"
+        ],
+        "hit_chunk_count": 95
+      },
+      {
+        "question": "摩根大通（J.P. Morgan）对亚马逊（AMZN）和 Alphabet（GOOGL）在2026年的评级和股价目标分别是什么？",
+        "status": "partial_hit",
+        "key_phrases": [
+          "Overweight",
+          "AMZN",
+          "的评级为",
+          "其对亚马逊",
+          "385美",
+          "根据摩根大通的报告",
+          "GOOGL",
+          "305美"
+        ],
+        "matched_phrases": [
+          "Overweight"
+        ],
+        "hit_chunk_count": 19
+      },
+      {
+        "question": "高盛（Goldman Sachs）对2026年美国GDP增长的预测是多少？与市场共识相比如何？主要的增长驱动力是什么？",
+        "status": "partial_hit",
+        "key_phrases": [
+          "高盛预测",
+          "2.6%",
+          "2.0%",
+          "高于市场共识的",
+          "主要的增长驱动力包括",
+          "2026"
+        ],
+        "matched_phrases": [
+          "2.6%",
+          "2026"
+        ],
+        "hit_chunk_count": 34
+      },
+      {
+        "question": "在2025年底的渠道检查中，关于全球内存市场的三个关键发现是什么？",
+        "status": "multi_chunk_hit",
+        "key_phrases": [
+          "DRAM",
+          "三个关键发现是",
+          "紧急订单增加",
+          "2",
+          "合同价格走强",
+          "1",
+          "3"
+        ],
+        "matched_phrases": [
+          "3",
+          "DRAM",
+          "2",
+          "1"
+        ],
+        "hit_chunk_count": 223
+      },
+      {
+        "question": "摩根士丹利在2026年展望中，对AI相关和非AI相关半导体领域的偏好是什么？他们对逻辑和内存芯片的看法如何？",
+        "status": "partial_hit",
+        "key_phrases": [
+          "年展望中更偏好",
+          "相关半导体",
+          "2026",
+          "摩根士丹利在"
+        ],
+        "matched_phrases": [
+          "2026"
+        ],
+        "hit_chunk_count": 33
+      },
+      {
+        "question": "根据高盛的预测，到2026年底，大多数发达经济体的核心通胀率预计将接近什么水平？实现这一目标的主要有利因素是什么？",
+        "status": "partial_hit",
+        "key_phrases": [
+          "高盛预测",
+          "实现这一目标的主要有利因素包括",
+          "大多数发达经济体的核心通胀率预计将接近",
+          "2%",
+          "2026"
+        ],
+        "matched_phrases": [
+          "2%",
+          "2026"
+        ],
+        "hit_chunk_count": 47
+      },
+      {
+        "question": "在“美洲资本市场2026年展望”中，报告对哪些类型的资产管理公司最为看好？这些公司的盈利对资本市场敏感收入的暴露度大约是多少？",
+        "status": "partial_hit",
+        "key_phrases": [
+          "Traditional",
+          "报告对另类",
+          "40%",
+          "30%",
+          "KKR",
+          "资产管理公司最为看好",
+          "这几家公司对资本市场敏感收入的盈利暴露度最高",
+          "TPG",
+          "Alternative",
+          ","
+        ],
+        "matched_phrases": [
+          "40%",
+          ",",
+          "30%",
+          "Alternative"
+        ],
+        "hit_chunk_count": 255
+      },
+      {
+        "question": "高盛对中国2025年的GDP增长预测是多少？与市场共识相比如何？支撑这一预测的主要部门是什么？",
+        "status": "multi_chunk_hit",
+        "key_phrases": [
+          "4.8%",
+          "4.5%",
+          "高盛预测中国",
+          "高于市场共识的",
+          "增长率为",
+          "2025"
+        ],
+        "matched_phrases": [
+          "4.8%",
+          "4.5%",
+          "2025"
+        ],
+        "hit_chunk_count": 44
+      },
+      {
+        "question": "报告指出，推动2026年DRAM超级周期的因素中，AI内存容量的增加主要由哪些新产品或技术引领？",
+        "status": "miss",
+        "key_phrases": [
+          "内存容量的增加主要由英伟达",
+          "NVDA",
+          "平台和新的",
+          "专用集成电路"
+        ],
+        "matched_phrases": [],
+        "hit_chunk_count": 0
+      },
+      {
+        "question": "根据“美洲资本市场2026年展望”，2025年全球已宣布的并购（M&A）交易量同比增长了多少？与周期性平均水平相比处于什么位置？",
+        "status": "partial_hit",
+        "key_phrases": [
+          "尽管增长显著",
+          "40%",
+          "年全球已宣布的并购",
+          "交易量同比增长了",
+          "2025"
+        ],
+        "matched_phrases": [
+          "40%",
+          "2025"
+        ],
+        "hit_chunk_count": 40
+      },
+      {
+        "question": "在内存行业，2025年第四季度和2026年第一季度，一线OEM厂商同意的常规DRAM价格季度环比涨幅指引分别是多少？",
+        "status": "multi_chunk_hit",
+        "key_phrases": [
+          "厂商已同意",
+          "15%",
+          "30%",
+          "年第四季度常规",
+          "2026",
+          "大多数一线",
+          "2025"
+        ],
+        "matched_phrases": [
+          "15%",
+          "30%",
+          "2026",
+          "2025"
+        ],
+        "hit_chunk_count": 54
+      },
+      {
+        "question": "高盛对美联储（Fed）在2026年3月和6月会议的利率政策有何具体预测？",
+        "status": "multi_chunk_hit",
+        "key_phrases": [
+          "Fed",
+          "高盛预测",
+          "月的会议上各降息",
+          "6",
+          "50",
+          "2026",
+          "3"
+        ],
+        "matched_phrases": [
+          "Fed",
+          "6",
+          "50",
+          "2026",
+          "3"
+        ],
+        "hit_chunk_count": 205
+      },
+      {
+        "question": "报告提到，DRAM/NAND供应紧张的原因之一是新内存（如1c DRAM）面临什么生产挑战？",
+        "status": "multi_chunk_hit",
+        "key_phrases": [
+          "DRAM",
+          "面临的生产挑战是良率较低或制造周期时间较长",
+          "1"
+        ],
+        "matched_phrases": [
+          "DRAM",
+          "1"
+        ],
+        "hit_chunk_count": 214
+      },
+      {
+        "question": "在内存芯片制造领域，限制晶圆产能扩张的一个关键物理约束是什么？",
+        "status": "miss",
+        "key_phrases": [
+          "限制晶圆产能扩张的一个关键物理约束是可用于扩产的洁净室空间有限"
+        ],
+        "matched_phrases": [],
+        "hit_chunk_count": 0
+      }
+    ]
+  }
+}

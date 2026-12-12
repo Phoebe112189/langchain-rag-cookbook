@@ -1,0 +1,1403 @@
+{
+  "status": "ok",
+  "doc_id": "ee3ee4037108",
+  "doc_id_v2": "b123d0f5231dadf3992e",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "ee3ee40371084fef66516903bc3da185ef08bfc13b6bb1d32a379d2ddc1bbdb4",
+  "source_path_canonical": "documents/研报/ah股/赣锋锂业-2025 财年业绩触及预盈区间上限/赣锋锂业-2025 财年业绩触及预盈区间上限.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/赣锋锂业-2025 财年业绩触及预盈区间上限",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/赣锋锂业-2025 财年业绩触及预盈区间上限/赣锋锂业-2025 财年业绩触及预盈区间上限.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/赣锋锂业-2025 财年业绩触及预盈区间上限/赣锋锂业-2025 财年业绩触及预盈区间上限+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/赣锋锂业-2025 财年业绩触及预盈区间上限/赣锋锂业-2025 财年业绩触及预盈区间上限+布局.json",
+    "model": ""
+  },
+  "source": "CITI",
+  "source_full_name": "Citi",
+  "source_account": "CITI",
+  "title": "Ganfeng Lithium (1772.HK): FY25 results touch the higher-band of prelim alert",
+  "subtitle": "CITI'S TAKE",
+  "analyst_names": [
+    "Jack Shang",
+    "Jack ShangCFA"
+  ],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "30 Mar 2026 12:05:57 ET",
+  "publish_date_iso": "2026-03-30T12:05:57-05:00",
+  "publish_timezone": "ET",
+  "observation_time": 1774890357,
+  "ingest_time": 1776855994,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 11,
+  "page_count_header": 11,
+  "page_count_consistent": true,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 92,
+      "table": 6,
+      "header": 43,
+      "footer": 2,
+      "page_number": 10,
+      "image": 2,
+      "list": 1
+    },
+    "table_count": 6,
+    "image_count": 2,
+    "text_count": 92,
+    "list_count": 1
+  },
+  "tickers": [
+    "AMP",
+    "C",
+    "ESS",
+    "MAR",
+    "XYZ"
+  ],
+  "primary_ticker": "C",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "yield",
+    "performance"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_005_919db6db",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ESS",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Ganfeng reported its 2025 net profit at Rmb1,613mn, swinging back to positive territory, in line with its preliminary results alert. Implied 4Q25 net profit delivered Rmb1,587mn, including the investment income of $\\sim$ Rmb1.2bn (mainly on the sale of independent ESS program). Stripping out the investment income and a",
+      "evidence_span": {
+        "start": 134,
+        "end": 454
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "ess"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.821,
+        "calibrated": 0.8081,
+        "final": 0.8081
+      },
+      "industry_context": {
+        "ticker": "ESS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_6bce6b06",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "C",
+      "object": "forecast",
+      "value": "768m",
+      "numeric_value": 768.0,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "sset impairment, core NP should come to as Rmb768mn in 4Q25, $+73\\%$ QoQ, due to the lithium price uplift and battery GpM recovery on back of the robust ESS demand. Looking ahead, 1Q26 results might be a mixed bag, whereas improving lithium segment profit on (1) lithium price uplift and (2) cost savings from increasing",
+      "evidence_span": {
+        "start": 454,
+        "end": 774
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost",
+        "ess"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_055f361e",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "pe",
+      "value": "3x",
+      "numeric_value": 3.0,
+      "unit": "x",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Implications — Ganfeng Lithium-H and Ganfeng-A currently trade at 3x 2026E P/B and 3x 2026E P/B, respectively.",
+      "evidence_span": {
+        "start": 852,
+        "end": 963
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_f53ecf05",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "target price",
+      "value": "30 M",
+      "numeric_value": 30.0,
+      "unit": "M",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Buy</td><td></td></tr><tr><td>Price (30 Mar 26 16:10)</td><td>HK$74.55</td></tr><tr><td>Target price</td><td>HK$66.70</td></tr><tr><td>Expected share price return</td><td>-10.5%</td></tr><tr><td>Expected dividend yield</td><td>0.1%</td></tr><tr><td>Expected total return</td><td>-10.5%</td></tr><tr><td>Ma",
+      "evidence_span": {
+        "start": 964,
+        "end": 1284
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mar",
+        "target"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8479,
+        "calibrated": 0.834,
+        "final": 0.834
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_968e118e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "$182,583M",
+      "numeric_value": 182583.0,
+      "unit": "M",
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "rket Cap</td><td>HK$182,583M</td></tr><tr><td></td><td>US$23,309M</td></tr></table>",
+      "evidence_span": {
+        "start": 1284,
+        "end": 1368
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_1ddd5a74",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "valuation",
+      "value": "31",
+      "numeric_value": 31.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td>Year to 31 Dec</td><td>Net Profit (RmbM)</td><td>Diluted EPS (Rmb)</td><td>EPS growth (%)</td><td>P/E (x)</td><td>P/B (x)</td><td>ROE (%)</td><td>Yield (%)</td></tr><tr><td>2023A</td><td>4,984</td><td>2.471</td><td>-75.7</td><td>26.6</td><td>2.8</td><td>10.9</td><td>1.2</td></tr><tr><td>2024A</td><td>-2,",
+      "evidence_span": {
+        "start": 1371,
+        "end": 1691
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_d82aa320",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "069",
+      "numeric_value": 69.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "069</td><td>-1.025</td><td>-141.5</td><td>na</td><td>3.2</td><td>-4.7</td><td>0.2</td></tr><tr><td>2025E</td><td>440</td><td>0.218</td><td>121.3</td><td>na</td><td>3.1</td><td>1.0</td><td>0.1</td></tr><tr><td>2026E</td><td>1,446</td><td>0.717</td><td>228.8</td><td>91.8</td><td>3.1</td><td>3.4</td><td>0.2</td></tr><tr><",
+      "evidence_span": {
+        "start": 1691,
+        "end": 2011
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": true,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_79888afd",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "td>2027E</td><td>1,768</td><td>0.877</td><td>22.3</td><td>75.0</td><td>3.0</td><td>4.0</td><td>0.3</td></tr><tr><td colspan=\"8\">Source: Powered by dataCentral</td></tr></table>",
+      "evidence_span": {
+        "start": 2011,
+        "end": 2188
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_3aadf6a3",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "C",
+      "object": "forecast",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td colspan=\"2\">(Rmb mn)</td><td>1Q24</td><td>2Q24</td><td>3Q24</td><td>4Q24</td><td>1Q25</td><td>2Q25</td><td>3Q25</td><td>4Q25</td><td>YoY</td><td>QoQ</td></tr><tr><td colspan=\"2\">Lithium benchmark prices</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr",
+      "evidence_span": {
+        "start": 2190,
+        "end": 2510
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8479,
+        "calibrated": 0.834,
+        "final": 0.834
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_45d9da2e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "><td colspan=\"2\">Asian metal battery grade LC 99.5% (Rmb/mt)</td><td>100,317</td><td>104,600</td><td>79,133</td><td>75,458</td><td>75,175</td><td>65,332</td><td>72,853</td><td>88,229</td><td>17%</td><td>21%</td></tr><tr><td colspan=\"2\">Asian metal battery grade LOH 56.5% (Rmb/mt)</td><td>88,625</td><td>96,700</td><td>7",
+      "evidence_span": {
+        "start": 2510,
+        "end": 2830
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_95075105",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "5,700",
+      "numeric_value": 5700.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "5,700</td><td>69,567</td><td>70,083</td><td>64,167</td><td>68,900</td><td>80,950</td><td>16%</td><td>17%</td></tr><tr><td colspan=\"2\">Asian metal spodumene price 5.5% (US$/t)</td><td>1,053</td><td>1,186</td><td>857</td><td>771</td><td>809</td><td>699</td><td>812</td><td>1,045</td><td>36%</td><td>29%</td></tr><tr><td co",
+      "evidence_span": {
+        "start": 2830,
+        "end": 3150
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_da3ade2f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "lspan=\"2\">Gross revenue</td><td>5,058</td><td>4,531</td><td>4,336</td><td>4,981</td><td>3,772</td><td>4,604</td><td>6,249</td><td>8,457</td><td>70%</td><td>35%</td></tr><tr><td colspan=\"2\">Sales tax and surcharges</td><td>(18)</td><td>(24)</td><td>(28)</td><td>(47)</td><td>(26)</td><td>(68)</td><td>(93)</td><td>(20)</t",
+      "evidence_span": {
+        "start": 3150,
+        "end": 3470
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_869ae851",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "-58%",
+      "numeric_value": -58.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d><td>-58%</td><td>-79%</td></tr><tr><td colspan=\"2\">Net revenue</td><td>5,039</td><td>4,507</td><td>4,310</td><td>4,934</td><td>3,746</td><td>4,537</td><td>6,156</td><td>8,437</td><td>71%</td><td>37%</td></tr><tr><td colspan=\"2\">COGS</td><td>(4,756)</td><td>(3,797)</td><td>(3,932)</td><td>(4,377)</td><td>(3,283)</td><",
+      "evidence_span": {
+        "start": 3470,
+        "end": 3790
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_ec830560",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "4,160",
+      "numeric_value": 4160.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "td>(4,160)</td><td>(5,213)</td><td>(6,797)</td><td>55%</td><td>30%</td></tr><tr><td colspan=\"2\">Gross profit</td><td>284</td><td>710</td><td>379</td><td>558</td><td>463</td><td>377</td><td>943</td><td>1,640</td><td>194%</td><td>74%</td></tr><tr><td colspan=\"2\">SG&amp;",
+      "evidence_span": {
+        "start": 3790,
+        "end": 4058
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amp"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_57847160",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "336",
+      "numeric_value": 336.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "A</td><td>(336)</td><td>(303)</td><td>(295)</td><td>(84)</td><td>(349)</td><td>(308)</td><td>(372)</td><td>(328)</td><td>289%</td><td>-12%</td></tr><tr><td colspan=\"2\">R&amp;",
+      "evidence_span": {
+        "start": 4058,
+        "end": 4232
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amp"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_417ce1a8",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "217",
+      "numeric_value": 217.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "D</td><td>(217)</td><td>(242)</td><td>(226)</td><td>(226)</td><td>(190)</td><td>(243)</td><td>(295)</td><td>(313)</td><td>39%</td><td>6%</td></tr><tr><td colspan=\"2\">Fair value change gain/(loss)</td><td>(269)</td><td>(605)</td><td>303</td><td>(912)</td><td>(225)</td><td>(53)</td><td>420</td><td>(29)</td><td>-97%</td><",
+      "evidence_span": {
+        "start": 4232,
+        "end": 4552
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_1ada53c0",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "td>n.a.</td></tr><tr><td colspan=\"2\">Asset impairment loss</td><td>(98)</td><td>10</td><td>(218)</td><td>(173)</td><td>(64)</td><td>(132)</td><td>(54)</td><td>(338)</td><td>96%</td><td>528%</td></tr><tr><td colspan=\"2\">Investment income</td><td>5</td><td>25</td><td>8</td><td>(36)</td><td>12</td><td>547</td><td>168</td>",
+      "evidence_span": {
+        "start": 4552,
+        "end": 4872
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_a1dbef88",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "1,157",
+      "numeric_value": 1157.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<td>1,157</td><td>n.a.</td><td>596%</td></tr><tr><td colspan=\"2\">Foreign exchange gain/(loss)</td><td>(58)</td><td>(180)</td><td>249</td><td>(63)</td><td>(29)</td><td>(120)</td><td>(48)</td><td>(57)</td><td>-10%</td><td>17%</td></tr><tr><td colspan=\"2\">Other income</td><td>87</td><td>181</td><td>12</td><td>106</td><td>",
+      "evidence_span": {
+        "start": 4872,
+        "end": 5192
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_2b936cab",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "C",
+      "object": "observed_metric",
+      "value": "106",
+      "numeric_value": 106.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "106</td><td>90</td><td>84</td><td>31</td><td>-71%</td><td>-63%</td></tr><tr><td colspan=\"2\">EBIT</td><td>(603)</td><td>(404)</td><td>212</td><td>(830)</td><td>(276)</td><td>157</td><td>845</td><td>1,763</td><td>n.a.</td><td>109%</td></tr><tr><td colspan=\"2\">Share of profit of associate/CE</td><td>254</td><td>98</td><td",
+      "evidence_span": {
+        "start": 5192,
+        "end": 5512
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_e57ad7bd",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "C",
+      "object": "pe",
+      "value": "41",
+      "numeric_value": 41.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ">41</td><td>(293)</td><td>(19)</td><td>(226)</td><td>(92)</td><td>258</td><td>n.a.</td><td>n.a.</td></tr><tr><td colspan=\"2\">Net interest expense</td><td>(151)</td><td>(199)</td><td>(187)</td><td>(239)</td><td>(236)</td><td>(339)</td><td>(256)</td><td>(392)</td><td>64%</td><td>53%</td></tr><tr><td colspan=\"2\">Profit be",
+      "evidence_span": {
+        "start": 5512,
+        "end": 5832
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "CITI",
+        "publish_date_iso": "2026-03-30T12:05:57-05:00",
+        "observation_time": 1774890357
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "C",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "FORECAST_FACT",
+      "evidence_text": "Goulamina spod should partially offset the QoQ deteriorated battery margin.",
+      "evidence_span": {
+        "start": 774,
+        "end": 851
+      },
+      "section_path": "CITI'S TAKE",
+      "section_heading": "CITI'S TAKE",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 5,
+      "FORECAST_FACT": 2,
+      "OBSERVED_METRIC_FACT": 13
+    },
+    "avg_fact_confidence": 0.7958,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 20,
+    "low_confidence_count": 0,
+    "observation_count": 1,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 247,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 3,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 27,
+      "pattern_counts": {
+        "analyst_identity": 16,
+        "phone": 5,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 4,
+        "email": 4,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 2,
+        "disclaimer": 2
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Ganfeng Lithium (1772.HK): FY25 results touch the higher-band of prelim alert",
+    "subtitle": "CITI'S TAKE",
+    "source": "CITI",
+    "source_full_name": "Citi",
+    "publish_date_iso": "2026-03-30T12:05:57-05:00",
+    "publish_timezone": "ET",
+    "observation_time": 1774890357,
+    "analyst_names": [
+      "Jack Shang",
+      "Jack ShangCFA"
+    ],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": true
+    },
+    "flags": [],
+    "score": 1.0
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

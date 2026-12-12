@@ -1,0 +1,1650 @@
+{
+  "run_id": "e2e_naive_rag_20260420_144133",
+  "generated_at": "2026-04-20T14:41:33.194485",
+  "pipeline": "naive_rag",
+  "dry_run": true,
+  "item_count": 20,
+  "items": [
+    {
+      "id": "v2_fe_001",
+      "bucket": "financial_extraction",
+      "question_as_of_date": "2026-01-29",
+      "question": "SK海力士2025Q4 HBM收入占存储总收入的比例约为多少？",
+      "answer": "SK海力士2025Q4 HBM收入占存储总收入约40%，较上季度提升约5个百分点，成为增长的核心驱动力。",
+      "ground_truth": "HBM收入占SK海力士存储总收入约40%，是推动Q4超预期的核心因素。",
+      "ground_truth_en": "HBM revenue accounted for ~40% of SK Hynix total memory revenue in 4Q25, the primary driver of the earnings beat.",
+      "contexts": [
+        "SK海力士2025年第四季度财报显示，HBM（高带宽内存）收入在存储总收入中的占比达到约40%，较三季度提升约5个百分点。公司指出HBM3E出货量持续攀升，AI服务器需求旺盛是主要驱动力。",
+        "SK海力士管理层在业绩说明会上表示，传统DRAM和NAND部分需求疲软，但HBM强劲增长抵消了下行压力，整体毛利率同比有所改善。",
+        "台湾PCB覆铜板供应链数据显示，ABF载板二季度开始出现供应偏紧迹象，但与HBM存储业务无直接关联。",
+        "全球半导体行业协会SEMI发布的数据显示，2025年Q4全球晶圆产能利用率回升至约83%，主要受益于AI相关需求。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/SK 海力士：业绩回顾-2025 年第四季度超预期，传统存储与 HBM 表现强劲，股东回报存上行空间；目标价上调至 120 万韩元，重申 买入.md",
+          "evidence_span": "HBM收入在存储总收入中的占比达到约40%，较三季度提升约5个百分点",
+          "publish_date_iso": "2026-01-29",
+          "doc_type": "earnings_review",
+          "ticker": "000660.KS",
+          "sector": "memory_semiconductor",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/SK 海力士：存储上行周期中勿逆势操作；上调目标价.md",
+          "evidence_span": "传统DRAM和NAND部分需求疲软，但HBM强劲增长抵消了下行压力，整体毛利率同比有所改善",
+          "publish_date_iso": "2026-01-20",
+          "doc_type": "sector_note",
+          "ticker": "000660.KS",
+          "sector": "memory_semiconductor",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/台湾 PCB 覆铜板-日东电工业绩显示玻璃供应持续短缺.md",
+          "evidence_span": "ABF载板二季度开始出现供应偏紧迹象",
+          "publish_date_iso": "2026-01-15",
+          "doc_type": "supply_chain",
+          "ticker": null,
+          "sector": "pcb_substrate",
+          "role": "distractor"
+        },
+        {
+          "source_file": "一体化Markdown/全球存储芯片市场综合跟踪.md",
+          "evidence_span": "2025年Q4全球晶圆产能利用率回升至约83%",
+          "publish_date_iso": "2026-01-10",
+          "doc_type": "industry_tracker",
+          "ticker": null,
+          "sector": "semiconductor",
+          "role": "weak"
+        }
+      ],
+      "gold_numerics": [
+        {
+          "name": "hbm_revenue_share",
+          "value": 0.4,
+          "tolerance": 0.05
+        }
+      ],
+      "gold_entities": {
+        "tickers": [
+          "000660.KS"
+        ],
+        "companies": [
+          "SK海力士",
+          "SK Hynix"
+        ],
+        "sectors": [
+          "HBM",
+          "存储"
+        ]
+      },
+      "gold_risks": [
+        "competition",
+        "technology"
+      ],
+      "gold_investment_stance": "bullish",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 0.6666666666666666,
+        "gold_answer": "SK海力士2025Q4 HBM收入占存储总收入约40%，较上季度提升约5个百分点，成为增长的核心驱动力。",
+        "gold_contexts": [
+          "SK海力士2025年第四季度财报显示，HBM（高带宽内存）收入在存储总收入中的占比达到约40%，较三季度提升约5个百分点。公司指出HBM3E出货量持续攀升，AI服务器需求旺盛是主要驱动力。",
+          "SK海力士管理层在业绩说明会上表示，传统DRAM和NAND部分需求疲软，但HBM强劲增长抵消了下行压力，整体毛利率同比有所改善。",
+          "台湾PCB覆铜板供应链数据显示，ABF载板二季度开始出现供应偏紧迹象，但与HBM存储业务无直接关联。",
+          "全球半导体行业协会SEMI发布的数据显示，2025年Q4全球晶圆产能利用率回升至约83%，主要受益于AI相关需求。"
+        ]
+      }
+    },
+    {
+      "id": "v2_fe_002",
+      "bucket": "financial_extraction",
+      "question_as_of_date": "2026-02-01",
+      "question": "三星电子在研报中预期2026年DRAM价格涨幅约为多少？",
+      "answer": "研报预测三星电子受益于DRAM供应短缺加剧，2026年DRAM均价涨幅预期约15-20%，目标价上调至24万韩元。",
+      "ground_truth": "2026年DRAM价格涨幅预期约15-20%，推动三星目标价升至24万韩元。",
+      "ground_truth_en": "DRAM ASP expected to rise ~15-20% in 2026 due to intensifying supply shortage, driving target price to 240,000 KRW.",
+      "contexts": [
+        "三星电子存储芯片研报指出，受AI服务器需求强劲及HBM产能受限影响，2026年DRAM供应短缺将持续加剧，预计2026全年DRAM均价涨幅在15-20%区间，上调目标价至24万韩元。",
+        "分析师指出，三星传统DRAM产能逐步向HBM切换，导致标准DDR5供应下降，进一步支撑价格预期。",
+        "全球CPU服务器出货量数据显示，2025年Q4同比增长约12%，但该增速与存储DRAM价格走势相关性较弱。",
+        "SK海力士同期目标价上调至120万韩元，预计2026年HBM3E市占率维持全球第一。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/三星电子：存储芯片供应短缺加剧，上调 2026 年价格预期，目标价升至 24 万韩元.md",
+          "evidence_span": "2026全年DRAM均价涨幅在15-20%区间，上调目标价至24万韩元",
+          "publish_date_iso": "2026-02-01",
+          "doc_type": "equity_research",
+          "ticker": "005930.KS",
+          "sector": "memory_semiconductor",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/三星电子：存储芯片供应短缺加剧，上调 2026 年价格预期，目标价升至 24 万韩元.md",
+          "evidence_span": "三星传统DRAM产能逐步向HBM切换，导致标准DDR5供应下降",
+          "publish_date_iso": "2026-02-01",
+          "doc_type": "equity_research",
+          "ticker": "005930.KS",
+          "sector": "memory_semiconductor",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/全球存储、半导体设备与 AI 供应链展望.md",
+          "evidence_span": "2025年Q4全球CPU服务器出货量同比增长约12%",
+          "publish_date_iso": "2026-01-08",
+          "doc_type": "supply_chain",
+          "ticker": null,
+          "sector": "server",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [
+        {
+          "name": "dram_asp_growth_low",
+          "value": 0.15,
+          "tolerance": 0.03
+        },
+        {
+          "name": "dram_asp_growth_high",
+          "value": 0.2,
+          "tolerance": 0.03
+        }
+      ],
+      "gold_entities": {
+        "tickers": [
+          "005930.KS"
+        ],
+        "companies": [
+          "三星电子",
+          "Samsung"
+        ],
+        "sectors": [
+          "DRAM",
+          "存储"
+        ]
+      },
+      "gold_risks": [
+        "competition",
+        "inventory"
+      ],
+      "gold_investment_stance": "bullish",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 1.0,
+        "gold_answer": "研报预测三星电子受益于DRAM供应短缺加剧，2026年DRAM均价涨幅预期约15-20%，目标价上调至24万韩元。",
+        "gold_contexts": [
+          "三星电子存储芯片研报指出，受AI服务器需求强劲及HBM产能受限影响，2026年DRAM供应短缺将持续加剧，预计2026全年DRAM均价涨幅在15-20%区间，上调目标价至24万韩元。",
+          "分析师指出，三星传统DRAM产能逐步向HBM切换，导致标准DDR5供应下降，进一步支撑价格预期。",
+          "全球CPU服务器出货量数据显示，2025年Q4同比增长约12%，但该增速与存储DRAM价格走势相关性较弱。",
+          "SK海力士同期目标价上调至120万韩元，预计2026年HBM3E市占率维持全球第一。"
+        ]
+      }
+    },
+    {
+      "id": "v2_fe_003",
+      "bucket": "financial_extraction",
+      "question_as_of_date": "2026-01-30",
+      "question": "META和微软2026年云资本开支同比增幅预期是否超过60%？",
+      "answer": "是的。研报指出META和微软2026年资本开支增速预期均将超过60%，两者合计资本开支规模进一步扩大，这对AI算力供应链形成强劲需求支撑。",
+      "ground_truth": "是，META和微软2026年云资本开支同比增幅预期将超过60%。",
+      "ground_truth_en": "Yes, both META and Microsoft are expected to grow cloud capex YoY by more than 60% in 2026.",
+      "contexts": [
+        "云资本开支总结报告指出，META与微软2026年资本开支将延续强劲势头，同比增幅有望轻松超过60%，两者合计资本开支规模持续扩大，成为全球AI算力建设的核心驱动力。",
+        "Citi云收入增速跟踪报告显示，2025年Q4云收入整体同比增速约29%，AWS领跑。",
+        "AI应用追踪数据显示2026年1月AI应用采用率升至17.7%，主要由企业端拉动。",
+        "亚马逊AWS服务器采购合同总规模在2025年Q3扩大约25%，资本密度提升。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/云资本开支总结_META 与微软 2026 年资本开支将延续强劲势头，同比增幅有望轻松超过 60__.md",
+          "evidence_span": "META与微软2026年资本开支将延续强劲势头，同比增幅有望轻松超过60%",
+          "publish_date_iso": "2026-01-30",
+          "doc_type": "capex_summary",
+          "ticker": "META",
+          "sector": "cloud_hyperscaler",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/云资本开支总结_META 与微软 2026 年资本开支将延续强劲势头，同比增幅有望轻松超过 60__.md",
+          "evidence_span": "两者合计资本开支规模持续扩大，成为全球AI算力建设的核心驱动力",
+          "publish_date_iso": "2026-01-30",
+          "doc_type": "capex_summary",
+          "ticker": "MSFT",
+          "sector": "cloud_hyperscaler",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/citi 云收入增速和 capex 增速.md",
+          "evidence_span": "2025年Q4云收入整体同比增速约29%，AWS领跑",
+          "publish_date_iso": "2026-01-20",
+          "doc_type": "sector_tracker",
+          "ticker": null,
+          "sector": "cloud",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/AI 应用追踪-2026 年 1 月.md",
+          "evidence_span": "2026年1月AI应用采用率升至17.7%",
+          "publish_date_iso": "2026-02-05",
+          "doc_type": "adoption_tracker",
+          "ticker": null,
+          "sector": "ai_applications",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [
+        {
+          "name": "capex_yoy_growth_threshold",
+          "value": 0.6,
+          "tolerance": 0.02
+        }
+      ],
+      "gold_entities": {
+        "tickers": [
+          "META",
+          "MSFT"
+        ],
+        "companies": [
+          "META",
+          "微软",
+          "Microsoft"
+        ],
+        "sectors": [
+          "云资本开支",
+          "AI算力"
+        ]
+      },
+      "gold_risks": [
+        "macro",
+        "valuation"
+      ],
+      "gold_investment_stance": "bullish",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 1.0,
+        "gold_answer": "是的。研报指出META和微软2026年资本开支增速预期均将超过60%，两者合计资本开支规模进一步扩大，这对AI算力供应链形成强劲需求支撑。",
+        "gold_contexts": [
+          "云资本开支总结报告指出，META与微软2026年资本开支将延续强劲势头，同比增幅有望轻松超过60%，两者合计资本开支规模持续扩大，成为全球AI算力建设的核心驱动力。",
+          "Citi云收入增速跟踪报告显示，2025年Q4云收入整体同比增速约29%，AWS领跑。",
+          "AI应用追踪数据显示2026年1月AI应用采用率升至17.7%，主要由企业端拉动。",
+          "亚马逊AWS服务器采购合同总规模在2025年Q3扩大约25%，资本密度提升。"
+        ]
+      }
+    },
+    {
+      "id": "v2_fe_004",
+      "bucket": "financial_extraction",
+      "question_as_of_date": "2026-01-15",
+      "question": "亚洲科技行业报告预测2026下半年至2028年ABF载板短缺率区间是多少？",
+      "answer": "报告预测2026下半年至2028年ABF载板短缺率将达10%-42%，其中2027-2028年短缺最为严重，支持上调京瓷评级至买入。",
+      "ground_truth": "2026下半年至2028年ABF载板短缺率预计达10%-42%。",
+      "ground_truth_en": "ABF substrate shortage rate is forecast at 10-42% from 2H2026 to 2028.",
+      "contexts": [
+        "亚洲科技行业周期重启报告指出，受先进封装需求激增驱动，2026下半年至2028年ABF载板短缺率将达10-42%，短缺峰值预计出现在2027年，分析师据此上调京瓷评级至买入，维持揖斐电买入评级。",
+        "台湾PCB覆铜板报告显示，日东电工业绩已反映玻璃纤维布供应持续短缺，ABF载板玻纱供应链紧张局面将延续至2026年底。",
+        "全球存储市场NAND闪存演变报告指出，2025年NAND平均售价同比下跌约18%，主要因消费级需求疲软。",
+        "先进封装领域，台积电CoWoS产能2025年同比扩产约50%，但仍无法完全满足AI GPU封装需求。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/亚洲科技行业：上行周期重启-2026 下半年 - 2028 年 ABF 载板短缺率将达 10-42_；上调京瓷评级至买入，维持揖斐电买入评级（对比 CL）",
+          "evidence_span": "2026下半年至2028年ABF载板短缺率将达10-42%，短缺峰值预计出现在2027年",
+          "publish_date_iso": "2026-01-15",
+          "doc_type": "sector_note",
+          "ticker": "6971.T",
+          "sector": "abf_substrate",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/台湾 PCB 覆铜板-日东电工业绩显示玻璃供应持续短缺.md",
+          "evidence_span": "ABF载板玻纱供应链紧张局面将延续至2026年底",
+          "publish_date_iso": "2026-01-12",
+          "doc_type": "supply_chain",
+          "ticker": null,
+          "sector": "pcb_substrate",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/全球存储市场NAND闪存演变、创新与展望.md",
+          "evidence_span": "2025年NAND平均售价同比下跌约18%",
+          "publish_date_iso": "2025-12-20",
+          "doc_type": "industry_report",
+          "ticker": null,
+          "sector": "nand_flash",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [
+        {
+          "name": "abf_shortage_low",
+          "value": 0.1,
+          "tolerance": 0.02
+        },
+        {
+          "name": "abf_shortage_high",
+          "value": 0.42,
+          "tolerance": 0.05
+        }
+      ],
+      "gold_entities": {
+        "tickers": [
+          "6971.T"
+        ],
+        "companies": [
+          "京瓷",
+          "揖斐电",
+          "Kyocera",
+          "Ibiden"
+        ],
+        "sectors": [
+          "ABF载板",
+          "先进封装"
+        ]
+      },
+      "gold_risks": [
+        "supply_chain",
+        "customer_concentration"
+      ],
+      "gold_investment_stance": "bullish",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 1.0,
+        "gold_answer": "报告预测2026下半年至2028年ABF载板短缺率将达10%-42%，其中2027-2028年短缺最为严重，支持上调京瓷评级至买入。",
+        "gold_contexts": [
+          "亚洲科技行业周期重启报告指出，受先进封装需求激增驱动，2026下半年至2028年ABF载板短缺率将达10-42%，短缺峰值预计出现在2027年，分析师据此上调京瓷评级至买入，维持揖斐电买入评级。",
+          "台湾PCB覆铜板报告显示，日东电工业绩已反映玻璃纤维布供应持续短缺，ABF载板玻纱供应链紧张局面将延续至2026年底。",
+          "全球存储市场NAND闪存演变报告指出，2025年NAND平均售价同比下跌约18%，主要因消费级需求疲软。",
+          "先进封装领域，台积电CoWoS产能2025年同比扩产约50%，但仍无法完全满足AI GPU封装需求。"
+        ]
+      }
+    },
+    {
+      "id": "v2_fe_005",
+      "bucket": "financial_extraction",
+      "question_as_of_date": "2026-02-05",
+      "question": "META 2025Q4业绩说明会上确认的2026年资本开支指引中值约为多少亿美元？",
+      "answer": "META在2025Q4业绩说明会上确认2026年资本开支指引中值约为600亿美元，反映其AI基础设施建设力度大幅加码。",
+      "ground_truth": "META 2026年资本开支指引中值约为600亿美元。",
+      "ground_truth_en": "META guided for ~$60 billion in capex for 2026 (midpoint), reflecting aggressive AI infrastructure investment.",
+      "contexts": [
+        "META 2025年第四季度业绩初步解读报告指出，公司在电话会议中确认2026年资本开支指引中值约为600亿美元，收入与支出同步扩张，管理层强调AI投资回报率可观，维持全面加速战略。",
+        "META投资备忘录显示，公司加码AI算力布局，Llama模型推理需求是资本开支提升的主要驱动因素之一。",
+        "云资本支出前瞻报告强调，关键支出保障持续增长，META和微软属于高确定性扩张方向。",
+        "全球IO硬件报告指出，AI超大规模企业应付款项规模攀升，对ODM品牌商利润存在通缩效应。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/Meta：2025 年第四季度业绩初步解读.md",
+          "evidence_span": "2026年资本开支指引中值约为600亿美元，收入与支出同步扩张",
+          "publish_date_iso": "2026-02-01",
+          "doc_type": "earnings_preview",
+          "ticker": "META",
+          "sector": "cloud_hyperscaler",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/Meta ：AI 全面提速，营收与支出同步扩张.md",
+          "evidence_span": "Llama模型推理需求是资本开支提升的主要驱动因素之一",
+          "publish_date_iso": "2026-02-05",
+          "doc_type": "equity_research",
+          "ticker": "META",
+          "sector": "ai_infrastructure",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/云资本支出前瞻_关键支出保障持续增长.md",
+          "evidence_span": "META和微软属于高确定性扩张方向",
+          "publish_date_iso": "2026-01-25",
+          "doc_type": "capex_preview",
+          "ticker": null,
+          "sector": "cloud_capex",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/AI 超大规模企业应付款项.md",
+          "evidence_span": "AI超大规模企业应付款项规模攀升，对ODM品牌商利润存在通缩效应",
+          "publish_date_iso": "2026-01-18",
+          "doc_type": "accounting_note",
+          "ticker": null,
+          "sector": "odm",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [
+        {
+          "name": "meta_capex_2026_bn_usd",
+          "value": 600,
+          "tolerance": 0.1
+        }
+      ],
+      "gold_entities": {
+        "tickers": [
+          "META"
+        ],
+        "companies": [
+          "Meta",
+          "META"
+        ],
+        "sectors": [
+          "AI算力",
+          "云资本开支"
+        ]
+      },
+      "gold_risks": [
+        "valuation",
+        "macro"
+      ],
+      "gold_investment_stance": "bullish",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 1.0,
+        "gold_answer": "META在2025Q4业绩说明会上确认2026年资本开支指引中值约为600亿美元，反映其AI基础设施建设力度大幅加码。",
+        "gold_contexts": [
+          "META 2025年第四季度业绩初步解读报告指出，公司在电话会议中确认2026年资本开支指引中值约为600亿美元，收入与支出同步扩张，管理层强调AI投资回报率可观，维持全面加速战略。",
+          "META投资备忘录显示，公司加码AI算力布局，Llama模型推理需求是资本开支提升的主要驱动因素之一。",
+          "云资本支出前瞻报告强调，关键支出保障持续增长，META和微软属于高确定性扩张方向。",
+          "全球IO硬件报告指出，AI超大规模企业应付款项规模攀升，对ODM品牌商利润存在通缩效应。"
+        ]
+      }
+    },
+    {
+      "id": "v2_it_001",
+      "bucket": "industry_trend",
+      "question_as_of_date": "2026-02-10",
+      "question": "在当前AI推理需求快速增长的背景下，国产算力服务器公司的核心受益逻辑是什么？",
+      "answer": "核心逻辑是国产替代加速叠加推理需求激增。DeepSeek等模型推理token消耗量快速增长，直接拉动国产GPU及算力服务器采购；叠加出口管制背景下，国内云厂商优先采购国产AI芯片，形成政策+需求双重驱动。",
+      "ground_truth": "国产算力受益于AI推理token消耗量增长和国产替代政策双重驱动，是当前最高确定性的需求方向。",
+      "ground_truth_en": "Domestic compute benefits from dual drivers: surging AI inference token demand and import substitution policy, making it the highest-conviction demand theme.",
+      "contexts": [
+        "中国互联网行业2026年展望指出，ChatBot从尝鲜到养成习惯，日常多轮对话增长将直接利好推理需求及token吞吐量，随着智能体扩展查询深度，token消耗量将复合增长，支持云和AI技术栈利用率提高。阿里巴巴和百度被列为最直接的算力受益标的。",
+        "研报指出，出口管制限制英伟达H100/H200向中国供货后，国内AI公司加速采购华为昇腾910B及国产GPU，国产替代比例明显提升。",
+        "全球IO硬件报告中指出，存储对云资本开支有通胀效应，HBM价格上涨推高AI服务器整机成本。",
+        "AI应用追踪2026年1月数据显示，企业AI采用率升至17.7%，主要由企业端驱动，消费端相对滞后。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/中国互联网行业 2026 年展望.md",
+          "evidence_span": "日常多轮对话增长将直接利好推理需求及token吞吐量，随着智能体扩展查询深度，token消耗量将复合增长",
+          "publish_date_iso": "2026-01-06",
+          "doc_type": "sector_outlook",
+          "ticker": null,
+          "sector": "china_internet_ai",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/中金公司 _ 阿里云深度：AI驱动下的全栈布局与全球扩张机遇.md",
+          "evidence_span": "国内AI公司加速采购华为昇腾910B及国产GPU，国产替代比例明显提升",
+          "publish_date_iso": "2026-01-20",
+          "doc_type": "company_research",
+          "ticker": "9988.HK",
+          "sector": "china_cloud",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/全球 IO 硬件：存储对云资本开支的通胀效应.md",
+          "evidence_span": "HBM价格上涨推高AI服务器整机成本",
+          "publish_date_iso": "2026-01-14",
+          "doc_type": "hardware_research",
+          "ticker": null,
+          "sector": "ai_server",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/AI 应用追踪-2026 年 1 月.md",
+          "evidence_span": "企业AI采用率升至17.7%，主要由企业端驱动",
+          "publish_date_iso": "2026-02-05",
+          "doc_type": "adoption_tracker",
+          "ticker": null,
+          "sector": "ai_applications",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [],
+      "gold_entities": {
+        "tickers": [
+          "9988.HK"
+        ],
+        "companies": [
+          "阿里巴巴",
+          "百度",
+          "华为"
+        ],
+        "sectors": [
+          "国产算力",
+          "AI推理"
+        ]
+      },
+      "gold_risks": [
+        "policy_regulatory",
+        "competition"
+      ],
+      "gold_investment_stance": "bullish",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 1.0,
+        "gold_answer": "核心逻辑是国产替代加速叠加推理需求激增。DeepSeek等模型推理token消耗量快速增长，直接拉动国产GPU及算力服务器采购；叠加出口管制背景下，国内云厂商优先采购国产AI芯片，形成政策+需求双重驱动。",
+        "gold_contexts": [
+          "中国互联网行业2026年展望指出，ChatBot从尝鲜到养成习惯，日常多轮对话增长将直接利好推理需求及token吞吐量，随着智能体扩展查询深度，token消耗量将复合增长，支持云和AI技术栈利用率提高。阿里巴巴和百度被列为最直接的算力受益标的。",
+          "研报指出，出口管制限制英伟达H100/H200向中国供货后，国内AI公司加速采购华为昇腾910B及国产GPU，国产替代比例明显提升。",
+          "全球IO硬件报告中指出，存储对云资本开支有通胀效应，HBM价格上涨推高AI服务器整机成本。",
+          "AI应用追踪2026年1月数据显示，企业AI采用率升至17.7%，主要由企业端驱动，消费端相对滞后。"
+        ]
+      }
+    },
+    {
+      "id": "v2_it_002",
+      "bucket": "industry_trend",
+      "question_as_of_date": "2026-01-20",
+      "question": "先进封装ABF载板的需求驱动因素是什么？为何2026年下半年开始景气度加速？",
+      "answer": "主要驱动是AI GPU封装需求激增，CoWoS等先进封装工艺对ABF载板需求远高于传统封装。2026年下半年AI服务器采购进入密集期，叠加ABF玻纱供应链瓶颈，导致供需缺口扩大，景气度加速向上。",
+      "ground_truth": "AI GPU先进封装需求激增叠加ABF玻纱供应瓶颈，2026年下半年ABF载板供需缺口扩大，景气加速。",
+      "ground_truth_en": "AI GPU advanced packaging demand surge combined with ABF glass fiber supply bottlenecks widens the supply-demand gap from 2H2026, accelerating the upcycle.",
+      "contexts": [
+        "亚洲科技行业上行周期重启报告指出，AI GPU对CoWoS及先进封装工艺的需求远超传统封装，ABF载板单位用量大幅提升。2026年下半年开始，AI服务器采购密集期与ABF玻纱供应链瓶颈叠加，短缺率预计达10-42%。",
+        "日东电工业绩报告显示，玻璃纤维布（玻纱）供应持续短缺，是ABF载板产能扩张的主要制约因素。",
+        "台积电2026年CoWoS产能规划显示，CoWoS-L及CoWoS-S产能合计同比扩张约50%，但依然无法满足全部AI封装需求。",
+        "NAND闪存市场2026年上半年供需趋于平衡，智能手机换机周期复苏有望拉动消费级存储需求。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/亚洲科技行业：上行周期重启-2026 下半年 - 2028 年 ABF 载板短缺率将达 10-42_；上调京瓷评级至买入，维持揖斐电买入评级（对比 CL）",
+          "evidence_span": "AI GPU对CoWoS及先进封装工艺的需求远超传统封装，ABF载板单位用量大幅提升",
+          "publish_date_iso": "2026-01-15",
+          "doc_type": "sector_note",
+          "ticker": null,
+          "sector": "advanced_packaging",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/台湾 PCB 覆铜板-日东电工业绩显示玻璃供应持续短缺.md",
+          "evidence_span": "玻璃纤维布（玻纱）供应持续短缺，是ABF载板产能扩张的主要制约因素",
+          "publish_date_iso": "2026-01-12",
+          "doc_type": "supply_chain",
+          "ticker": null,
+          "sector": "pcb_substrate",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/全球存储市场NAND闪存演变、创新与展望.md",
+          "evidence_span": "NAND闪存市场2026年上半年供需趋于平衡，智能手机换机周期复苏有望拉动消费级存储需求",
+          "publish_date_iso": "2025-12-20",
+          "doc_type": "industry_report",
+          "ticker": null,
+          "sector": "nand_flash",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [
+        {
+          "name": "abf_shortage_peak",
+          "value": 0.42,
+          "tolerance": 0.05
+        }
+      ],
+      "gold_entities": {
+        "tickers": [],
+        "companies": [
+          "京瓷",
+          "揖斐电",
+          "台积电"
+        ],
+        "sectors": [
+          "ABF载板",
+          "先进封装",
+          "CoWoS"
+        ]
+      },
+      "gold_risks": [
+        "supply_chain",
+        "customer_concentration"
+      ],
+      "gold_investment_stance": "bullish",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 1.0,
+        "gold_answer": "主要驱动是AI GPU封装需求激增，CoWoS等先进封装工艺对ABF载板需求远高于传统封装。2026年下半年AI服务器采购进入密集期，叠加ABF玻纱供应链瓶颈，导致供需缺口扩大，景气度加速向上。",
+        "gold_contexts": [
+          "亚洲科技行业上行周期重启报告指出，AI GPU对CoWoS及先进封装工艺的需求远超传统封装，ABF载板单位用量大幅提升。2026年下半年开始，AI服务器采购密集期与ABF玻纱供应链瓶颈叠加，短缺率预计达10-42%。",
+          "日东电工业绩报告显示，玻璃纤维布（玻纱）供应持续短缺，是ABF载板产能扩张的主要制约因素。",
+          "台积电2026年CoWoS产能规划显示，CoWoS-L及CoWoS-S产能合计同比扩张约50%，但依然无法满足全部AI封装需求。",
+          "NAND闪存市场2026年上半年供需趋于平衡，智能手机换机周期复苏有望拉动消费级存储需求。"
+        ]
+      }
+    },
+    {
+      "id": "v2_it_003",
+      "bucket": "industry_trend",
+      "question_as_of_date": "2026-02-15",
+      "question": "800V直流数据中心架构对电气设备供应链有何增量影响？",
+      "answer": "800V直流架构显著提升电气设备单台价值量，配电柜、母线、断路器等高压直流组件需求大幅增加，同时对UPS、PDU等设备提出更高技术要求，有利于具备高压直流能力的电气设备厂商。",
+      "ground_truth": "800V直流架构提升电气设备单台价值量，驱动配电及高压直流设备需求，利好具备相关能力的电气设备厂商。",
+      "ground_truth_en": "800VDC architecture increases per-rack electrical equipment content value, driving demand for high-voltage DC distribution and benefiting suppliers with HV-DC capabilities.",
+      "contexts": [
+        "AI供电深度报告指出，800V直流数据中心架构的推进将显著提升电气设备单位价值量，配电柜、直流母线和断路器等高压直流组件需求快速增长，ABB等电气供应商将直接受益。相关报告量化了800V直流转型对电力设备内容与增长的影响。",
+        "ABB电气与自动化订单数据显示，2026年一季度数据中心相关订单同比大幅增长，符合行业对800V直流方向的判断。",
+        "Nomura全球AI趋势追踪报告指出，META 4Q25业绩超预期，AI推理工作量持续增长，但未直接涉及800V架构。",
+        "中国高净值人群财富管理白皮书显示，高净值人群2025年对实物资产配置比例上升。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/AI 供电：深度解析 800V 直流转型-量化其对电力设备内容与增长的影响.md",
+          "evidence_span": "800V直流数据中心架构的推进将显著提升电气设备单位价值量，配电柜、直流母线和断路器等高压直流组件需求快速增长",
+          "publish_date_iso": "2026-02-10",
+          "doc_type": "industry_deep_dive",
+          "ticker": "ABB.ST",
+          "sector": "electrical_equipment",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/ABB- 电气与自动化订单双双爆发，对该股及同业均利好.md",
+          "evidence_span": "2026年一季度数据中心相关订单同比大幅增长",
+          "publish_date_iso": "2026-02-15",
+          "doc_type": "earnings_note",
+          "ticker": "ABB.ST",
+          "sector": "electrical_equipment",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/Nomura-Global AI Trend Tracker：META 4Q25 earnings read~through.md",
+          "evidence_span": "META 4Q25业绩超预期，AI推理工作量持续增长",
+          "publish_date_iso": "2026-01-29",
+          "doc_type": "earnings_note",
+          "ticker": "META",
+          "sector": "cloud_hyperscaler",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [],
+      "gold_entities": {
+        "tickers": [
+          "ABB.ST"
+        ],
+        "companies": [
+          "ABB"
+        ],
+        "sectors": [
+          "800V直流",
+          "电气设备",
+          "数据中心"
+        ]
+      },
+      "gold_risks": [
+        "technology",
+        "customer_concentration"
+      ],
+      "gold_investment_stance": "bullish",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 1.0,
+        "gold_answer": "800V直流架构显著提升电气设备单台价值量，配电柜、母线、断路器等高压直流组件需求大幅增加，同时对UPS、PDU等设备提出更高技术要求，有利于具备高压直流能力的电气设备厂商。",
+        "gold_contexts": [
+          "AI供电深度报告指出，800V直流数据中心架构的推进将显著提升电气设备单位价值量，配电柜、直流母线和断路器等高压直流组件需求快速增长，ABB等电气供应商将直接受益。相关报告量化了800V直流转型对电力设备内容与增长的影响。",
+          "ABB电气与自动化订单数据显示，2026年一季度数据中心相关订单同比大幅增长，符合行业对800V直流方向的判断。",
+          "Nomura全球AI趋势追踪报告指出，META 4Q25业绩超预期，AI推理工作量持续增长，但未直接涉及800V架构。",
+          "中国高净值人群财富管理白皮书显示，高净值人群2025年对实物资产配置比例上升。"
+        ]
+      }
+    },
+    {
+      "id": "v2_it_004",
+      "bucket": "industry_trend",
+      "question_as_of_date": "2026-02-01",
+      "question": "当前全球存储行业中，TPU/GPU服务器需求与智能手机/PC存储需求的景气度分化如何？",
+      "answer": "分化明显。TPU、GPU服务器存储需求强劲持续，HBM及高性能DRAM供不应求；而智能手机和PC相关存储面临更多下行压力，消费级需求尚未显著复苏，形成AI侧强、消费侧弱的景气分化格局。",
+      "ground_truth": "AI服务器存储（TPU/GPU侧）景气强劲，智能手机/PC存储面临下行压力，两端显著分化。",
+      "ground_truth_en": "TPU/GPU server memory demand is strong while smartphone/PC memory faces more downside pressure — a clear bifurcation between AI and consumer demand.",
+      "contexts": [
+        "全球存储行业报告指出，TPU、GPU及存储芯片需求持续强劲，但智能手机与PC半导体面临更多下行压力，景气分化态势明显。AI服务器端HBM及高性能DRAM供应偏紧，而消费级NAND和DDR4需求回暖不及预期。",
+        "全球存储周度主题报告显示，DRAM现货价格走弱，主要受消费端补货需求低于预期影响。",
+        "SK海力士2025Q4超预期业绩显示HBM需求仍高增长，但传统存储部分不及预期。",
+        "IT服务CIO调研显示，2026年服务预算增速预期小幅回落，企业IT支出优先级向AI工具集中。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/TPU、GPU 及存储芯片需求持续强劲，但智能手机与 PC 半导体面临更多下行压力.md",
+          "evidence_span": "TPU、GPU及存储芯片需求持续强劲，但智能手机与PC半导体面临更多下行压力，景气分化态势明显",
+          "publish_date_iso": "2026-01-28",
+          "doc_type": "sector_note",
+          "ticker": null,
+          "sector": "memory_semiconductor",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/全球存储- 本周主题：存储行业模型更新，DRAM 现货价格走弱.md",
+          "evidence_span": "DRAM现货价格走弱，主要受消费端补货需求低于预期影响",
+          "publish_date_iso": "2026-01-25",
+          "doc_type": "weekly_update",
+          "ticker": null,
+          "sector": "dram",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/IT 服务 - 2025 年第四季度 CIO 调研.md",
+          "evidence_span": "2026年服务预算增速预期小幅回落，企业IT支出优先级向AI工具集中",
+          "publish_date_iso": "2026-01-22",
+          "doc_type": "cio_survey",
+          "ticker": null,
+          "sector": "it_services",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [],
+      "gold_entities": {
+        "tickers": [],
+        "companies": [],
+        "sectors": [
+          "HBM",
+          "DRAM",
+          "存储",
+          "AI服务器"
+        ]
+      },
+      "gold_risks": [
+        "inventory",
+        "competition"
+      ],
+      "gold_investment_stance": "neutral",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 1.0,
+        "gold_answer": "分化明显。TPU、GPU服务器存储需求强劲持续，HBM及高性能DRAM供不应求；而智能手机和PC相关存储面临更多下行压力，消费级需求尚未显著复苏，形成AI侧强、消费侧弱的景气分化格局。",
+        "gold_contexts": [
+          "全球存储行业报告指出，TPU、GPU及存储芯片需求持续强劲，但智能手机与PC半导体面临更多下行压力，景气分化态势明显。AI服务器端HBM及高性能DRAM供应偏紧，而消费级NAND和DDR4需求回暖不及预期。",
+          "全球存储周度主题报告显示，DRAM现货价格走弱，主要受消费端补货需求低于预期影响。",
+          "SK海力士2025Q4超预期业绩显示HBM需求仍高增长，但传统存储部分不及预期。",
+          "IT服务CIO调研显示，2026年服务预算增速预期小幅回落，企业IT支出优先级向AI工具集中。"
+        ]
+      }
+    },
+    {
+      "id": "v2_it_005",
+      "bucket": "industry_trend",
+      "question_as_of_date": "2026-02-10",
+      "question": "非GPU服务器（CPU服务器、存储服务器）的需求是否也在2026年形成独立上行驱动？",
+      "answer": "是的。研报指出云半导体领域非GPU服务器正推动进一步上行空间，存储服务器和CPU服务器受益于AI相关工作负载扩展，即使GPU需求已经有较高预期，非GPU侧依然形成独立驱动，是被低估的补涨方向。",
+      "ground_truth": "非GPU服务器（存储/CPU侧）也在形成独立上行驱动，是AI价值链中被低估的上行方向。",
+      "ground_truth_en": "Non-GPU servers (CPU and storage servers) are forming an independent upside driver in 2026, an underappreciated part of the AI value chain.",
+      "contexts": [
+        "云半导体报告指出，非GPU服务器正驱动进一步上行空间，存储服务器和CPU密集型工作负载受益于AI推理扩展，即便市场对GPU需求已有较高定价，非GPU服务器侧仍是低估的上行方向。",
+        "AI价值链全景解析报告指出，各标的实际AI上行空间存在差异，部分非GPU供应商被低估，值得重点关注。",
+        "全球IO硬件报告中提到，AI超大规模企业应付款项攀升反映整体服务器采购规模持续扩大。",
+        "亚马逊AWS扩产能公告显示，AWS 2026年将在全球新增约15个可用区，主要面向企业云计算需求。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/云半导体：非 GPU 服务器推动进一步上行.md",
+          "evidence_span": "非GPU服务器正驱动进一步上行空间，存储服务器和CPU密集型工作负载受益于AI推理扩展",
+          "publish_date_iso": "2026-02-08",
+          "doc_type": "sector_note",
+          "ticker": null,
+          "sector": "cloud_semiconductor",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/AI 价值链全景解析-各标的实际 AI 上行空间几何？谁是被低估的赢家.md",
+          "evidence_span": "部分非GPU供应商被低估，值得重点关注",
+          "publish_date_iso": "2026-02-05",
+          "doc_type": "thematic_research",
+          "ticker": null,
+          "sector": "ai_value_chain",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/亚马逊-云服务龙头全力扩产能，给予买入评级.md",
+          "evidence_span": "AWS 2026年将在全球新增约15个可用区",
+          "publish_date_iso": "2026-01-30",
+          "doc_type": "company_research",
+          "ticker": "AMZN",
+          "sector": "cloud",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [],
+      "gold_entities": {
+        "tickers": [],
+        "companies": [],
+        "sectors": [
+          "非GPU服务器",
+          "云半导体",
+          "AI价值链"
+        ]
+      },
+      "gold_risks": [
+        "valuation",
+        "competition"
+      ],
+      "gold_investment_stance": "bullish",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 1.0,
+        "gold_answer": "是的。研报指出云半导体领域非GPU服务器正推动进一步上行空间，存储服务器和CPU服务器受益于AI相关工作负载扩展，即使GPU需求已经有较高预期，非GPU侧依然形成独立驱动，是被低估的补涨方向。",
+        "gold_contexts": [
+          "云半导体报告指出，非GPU服务器正驱动进一步上行空间，存储服务器和CPU密集型工作负载受益于AI推理扩展，即便市场对GPU需求已有较高定价，非GPU服务器侧仍是低估的上行方向。",
+          "AI价值链全景解析报告指出，各标的实际AI上行空间存在差异，部分非GPU供应商被低估，值得重点关注。",
+          "全球IO硬件报告中提到，AI超大规模企业应付款项攀升反映整体服务器采购规模持续扩大。",
+          "亚马逊AWS扩产能公告显示，AWS 2026年将在全球新增约15个可用区，主要面向企业云计算需求。"
+        ]
+      }
+    },
+    {
+      "id": "v2_cr_001",
+      "bucket": "company_relation",
+      "question_as_of_date": "2026-01-30",
+      "question": "在AI价值链中，CoreWeave与英伟达的合作关系对AI云服务供给格局有何影响？",
+      "answer": "CoreWeave与英伟达深化战略联盟，作为英伟达GPU的优先承接方，CoreWeave在AI算力租用市场份额快速提升，对传统云厂商形成竞争压力，同时强化了英伟达对云端推理市场的渗透路径。",
+      "ground_truth": "CoreWeave深化与英伟达联盟后，在AI算力租用市场快速扩张，对传统云厂商形成竞争，强化了英伟达的云端渗透。",
+      "ground_truth_en": "CoreWeave's deepened alliance with NVIDIA accelerates its share gain in the AI compute rental market, pressuring traditional cloud providers and reinforcing NVIDIA's cloud inference penetration.",
+      "contexts": [
+        "CoreWeave研报指出，CoreWeave与英伟达扩大战略合作，成为英伟达H100/H200 GPU的优先承接方和展示平台，AI算力租用市场份额快速提升，对AWS、Azure的GPU实例业务形成竞争压力。",
+        "AI价值链报告提到，CoreWeave等新兴算力运营商的崛起使AI云服务市场格局更加分散，但英伟达GPU的稀缺性依然是议价核心。",
+        "全球存储市场报告指出，CoreWeave数据中心建设对HBM和高性能DRAM需求有直接拉动。",
+        "中国在线娱乐与软件行业报告显示，国内游戏公司加大AI内容生成投入，与CoreWeave业务无关。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/CoreWeave- 深化联盟：CoreWeave 与英伟达扩大合作.md",
+          "evidence_span": "CoreWeave与英伟达扩大战略合作，成为英伟达H100/H200 GPU的优先承接方和展示平台，AI算力租用市场份额快速提升",
+          "publish_date_iso": "2026-01-28",
+          "doc_type": "company_research",
+          "ticker": "CRWV",
+          "sector": "ai_cloud",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/AI 价值链全景解析-各标的实际 AI 上行空间几何？谁是被低估的赢家.md",
+          "evidence_span": "英伟达GPU的稀缺性依然是议价核心",
+          "publish_date_iso": "2026-02-05",
+          "doc_type": "thematic_research",
+          "ticker": "NVDA",
+          "sector": "ai_hardware",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/中国在线娱乐与软件行业提取结果.md",
+          "evidence_span": "国内游戏公司加大AI内容生成投入",
+          "publish_date_iso": "2025-12-15",
+          "doc_type": "sector_note",
+          "ticker": null,
+          "sector": "china_gaming",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [],
+      "gold_entities": {
+        "tickers": [
+          "CRWV",
+          "NVDA"
+        ],
+        "companies": [
+          "CoreWeave",
+          "英伟达",
+          "NVIDIA"
+        ],
+        "sectors": [
+          "AI算力",
+          "GPU"
+        ]
+      },
+      "gold_risks": [
+        "customer_concentration",
+        "competition"
+      ],
+      "gold_investment_stance": "bullish",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 1.0,
+        "gold_answer": "CoreWeave与英伟达深化战略联盟，作为英伟达GPU的优先承接方，CoreWeave在AI算力租用市场份额快速提升，对传统云厂商形成竞争压力，同时强化了英伟达对云端推理市场的渗透路径。",
+        "gold_contexts": [
+          "CoreWeave研报指出，CoreWeave与英伟达扩大战略合作，成为英伟达H100/H200 GPU的优先承接方和展示平台，AI算力租用市场份额快速提升，对AWS、Azure的GPU实例业务形成竞争压力。",
+          "AI价值链报告提到，CoreWeave等新兴算力运营商的崛起使AI云服务市场格局更加分散，但英伟达GPU的稀缺性依然是议价核心。",
+          "全球存储市场报告指出，CoreWeave数据中心建设对HBM和高性能DRAM需求有直接拉动。",
+          "中国在线娱乐与软件行业报告显示，国内游戏公司加大AI内容生成投入，与CoreWeave业务无关。"
+        ]
+      }
+    },
+    {
+      "id": "v2_cr_002",
+      "bucket": "company_relation",
+      "question_as_of_date": "2026-01-15",
+      "question": "在先进封装供应链中，ABF载板厂商（揖斐电/京瓷）与台积电CoWoS之间是什么关系？",
+      "answer": "台积电CoWoS封装工艺是ABF载板的核心下游。台积电CoWoS产能扩张直接拉动ABF载板需求，CoWoS-L/CoWoS-S均需要高性能ABF载板作为基板。ABF载板厂商揖斐电和京瓷是台积电先进封装的关键供应商，两者形成深度绑定关系。",
+      "ground_truth": "台积电CoWoS是ABF载板核心下游，揖斐电和京瓷是台积电先进封装的关键基板供应商，双向深度绑定。",
+      "ground_truth_en": "TSMC CoWoS is the core downstream of ABF substrates; Ibiden and Kyocera are key substrate suppliers to TSMC's advanced packaging, forming a deeply bound supply relationship.",
+      "contexts": [
+        "亚洲科技行业报告指出，台积电CoWoS-L及CoWoS-S均依赖高性能ABF载板，揖斐电和京瓷是台积电先进封装的关键基板供应商，台积电CoWoS产能扩张直接拉动两家公司订单。",
+        "台湾PCB覆铜板报告说明，ABF载板玻纱供应短缺对揖斐电产能形成制约，限制了对台积电的供货弹性。",
+        "SK海力士HBM供应给英伟达，HBM通过CoWoS封装集成到GPU中，形成HBM→CoWoS→ABF载板的完整供应链。",
+        "Palantir商业及政府超级周期信心增强，与先进封装供应链无关。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/亚洲科技行业：上行周期重启-2026 下半年 - 2028 年 ABF 载板短缺率将达 10-42_；上调京瓷评级至买入，维持揖斐电买入评级（对比 CL）",
+          "evidence_span": "台积电CoWoS-L及CoWoS-S均依赖高性能ABF载板，揖斐电和京瓷是台积电先进封装的关键基板供应商",
+          "publish_date_iso": "2026-01-15",
+          "doc_type": "sector_note",
+          "ticker": "2331.T",
+          "sector": "advanced_packaging",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/台湾 PCB 覆铜板-日东电工业绩显示玻璃供应持续短缺.md",
+          "evidence_span": "ABF载板玻纱供应短缺对揖斐电产能形成制约",
+          "publish_date_iso": "2026-01-12",
+          "doc_type": "supply_chain",
+          "ticker": "4062.T",
+          "sector": "pcb_substrate",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/Palantir ：商业及政府超级周期信心增强.md",
+          "evidence_span": "商业及政府超级周期信心增强，评级上调至买入",
+          "publish_date_iso": "2026-01-10",
+          "doc_type": "equity_research",
+          "ticker": "PLTR",
+          "sector": "software",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [],
+      "gold_entities": {
+        "tickers": [
+          "2331.T",
+          "4062.T",
+          "TSM"
+        ],
+        "companies": [
+          "台积电",
+          "揖斐电",
+          "京瓷",
+          "Ibiden",
+          "Kyocera",
+          "TSMC"
+        ],
+        "sectors": [
+          "ABF载板",
+          "CoWoS",
+          "先进封装"
+        ]
+      },
+      "gold_risks": [
+        "supply_chain",
+        "customer_concentration"
+      ],
+      "gold_investment_stance": "bullish",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 1.0,
+        "gold_answer": "台积电CoWoS封装工艺是ABF载板的核心下游。台积电CoWoS产能扩张直接拉动ABF载板需求，CoWoS-L/CoWoS-S均需要高性能ABF载板作为基板。ABF载板厂商揖斐电和京瓷是台积电先进封装的关键供应商，两者形成深度绑定关系。",
+        "gold_contexts": [
+          "亚洲科技行业报告指出，台积电CoWoS-L及CoWoS-S均依赖高性能ABF载板，揖斐电和京瓷是台积电先进封装的关键基板供应商，台积电CoWoS产能扩张直接拉动两家公司订单。",
+          "台湾PCB覆铜板报告说明，ABF载板玻纱供应短缺对揖斐电产能形成制约，限制了对台积电的供货弹性。",
+          "SK海力士HBM供应给英伟达，HBM通过CoWoS封装集成到GPU中，形成HBM→CoWoS→ABF载板的完整供应链。",
+          "Palantir商业及政府超级周期信心增强，与先进封装供应链无关。"
+        ]
+      }
+    },
+    {
+      "id": "v2_cr_003",
+      "bucket": "company_relation",
+      "question_as_of_date": "2026-02-05",
+      "question": "阿里云在国内AI基础设施市场的竞争优势体现在哪些方面？",
+      "answer": "阿里云的核心优势在于全栈AI能力：自研芯片含光800、全球数据中心布局、以及与阿里电商/金融生态的深度整合。叠加AI驱动的推理需求增长，阿里云在token吞吐量、模型部署和生态绑定上均具备领先优势。",
+      "ground_truth": "阿里云凭借自研芯片、全球布局和生态整合，在国内AI基础设施市场具备全栈竞争优势。",
+      "ground_truth_en": "Alibaba Cloud's competitive edge lies in its full-stack AI capabilities: proprietary chips, global data center footprint, and deep ecosystem integration with Alibaba e-commerce and financial platforms.",
+      "contexts": [
+        "中金公司阿里云深度报告指出，阿里云在AI驱动下实现全栈布局与全球扩张，核心优势包括自研含光800芯片、遍布全球的数据中心网络，以及与阿里电商、蚂蚁金融生态的深度整合。AI推理需求增长为阿里云提供了最直接的受益逻辑。",
+        "中国互联网行业展望报告指出，阿里巴巴和百度是推理工作量增长的直接受益者，token消耗量复合增长支持云技术栈利用率提升。",
+        "Palantir商业超级周期研究显示，政府和商业AI采购向少数大平台集中，但主要针对美国市场。",
+        "IT服务CIO调研显示企业AI支出向少数供应商集中，但未具体提及阿里云。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/中金公司 _ 阿里云深度：AI驱动下的全栈布局与全球扩张机遇.md",
+          "evidence_span": "阿里云在AI驱动下实现全栈布局与全球扩张，核心优势包括自研含光800芯片、遍布全球的数据中心网络，以及与阿里电商、蚂蚁金融生态的深度整合",
+          "publish_date_iso": "2026-01-20",
+          "doc_type": "company_research",
+          "ticker": "9988.HK",
+          "sector": "china_cloud",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/中国互联网行业 2026 年展望.md",
+          "evidence_span": "阿里巴巴和百度是推理工作量增长的直接受益者，token消耗量复合增长支持云技术栈利用率提升",
+          "publish_date_iso": "2026-01-06",
+          "doc_type": "sector_outlook",
+          "ticker": "9988.HK",
+          "sector": "china_internet",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/Palantir ：商业及政府超级周期信心增强.md",
+          "evidence_span": "政府和商业AI采购向少数大平台集中",
+          "publish_date_iso": "2026-01-10",
+          "doc_type": "equity_research",
+          "ticker": "PLTR",
+          "sector": "software",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [],
+      "gold_entities": {
+        "tickers": [
+          "9988.HK"
+        ],
+        "companies": [
+          "阿里云",
+          "阿里巴巴",
+          "Alibaba"
+        ],
+        "sectors": [
+          "中国云",
+          "AI基础设施"
+        ]
+      },
+      "gold_risks": [
+        "competition",
+        "policy_regulatory"
+      ],
+      "gold_investment_stance": "bullish",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 1.0,
+        "gold_answer": "阿里云的核心优势在于全栈AI能力：自研芯片含光800、全球数据中心布局、以及与阿里电商/金融生态的深度整合。叠加AI驱动的推理需求增长，阿里云在token吞吐量、模型部署和生态绑定上均具备领先优势。",
+        "gold_contexts": [
+          "中金公司阿里云深度报告指出，阿里云在AI驱动下实现全栈布局与全球扩张，核心优势包括自研含光800芯片、遍布全球的数据中心网络，以及与阿里电商、蚂蚁金融生态的深度整合。AI推理需求增长为阿里云提供了最直接的受益逻辑。",
+          "中国互联网行业展望报告指出，阿里巴巴和百度是推理工作量增长的直接受益者，token消耗量复合增长支持云技术栈利用率提升。",
+          "Palantir商业超级周期研究显示，政府和商业AI采购向少数大平台集中，但主要针对美国市场。",
+          "IT服务CIO调研显示企业AI支出向少数供应商集中，但未具体提及阿里云。"
+        ]
+      }
+    },
+    {
+      "id": "v2_cr_004",
+      "bucket": "company_relation",
+      "question_as_of_date": "2026-01-25",
+      "question": "全球存储行业中，三星和SK海力士在HBM市场的竞争格局如何？",
+      "answer": "SK海力士在HBM市场占据领先地位，HBM3E市占率全球第一；三星HBM4量产进度相对滞后，在英伟达认证环节存在延迟。美光也在积极追赶。SK海力士凭借先发优势和英伟达深度绑定维持竞争优势。",
+      "ground_truth": "SK海力士HBM3E市占率全球第一，三星认证进度滞后，SK海力士凭借与英伟达的深度绑定维持竞争优势。",
+      "ground_truth_en": "SK Hynix leads the HBM market with #1 HBM3E share; Samsung faces certification delays at NVIDIA, and SK Hynix maintains its lead via deep NVIDIA partnership.",
+      "contexts": [
+        "SK海力士上行催化研报指出，SK海力士在HBM3E市场市占率全球第一，与英伟达的深度绑定形成护城河，三星HBM4认证进度滞后，使SK海力士在2026年上半年继续保持份额领先。",
+        "三星电子研报指出，虽然三星HBM4研发进度未完全达到客户预期，但2026年下半年有望完成认证，届时HBM市场格局将趋于均衡。",
+        "全球存储周度更新指出，DRAM现货价格走弱，但HBM价格维持高位，供需结构与消费级DRAM明显不同。",
+        "亚马逊AWS扩产能报告与HBM市场格局无关联。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/SK 海力士：上行催化显现，开启存储新时代，估值倍数迎新变化.md",
+          "evidence_span": "SK海力士在HBM3E市场市占率全球第一，与英伟达的深度绑定形成护城河，三星HBM4认证进度滞后",
+          "publish_date_iso": "2026-01-22",
+          "doc_type": "sector_note",
+          "ticker": "000660.KS",
+          "sector": "hbm",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/三星电子：存储芯片供应短缺加剧，上调 2026 年价格预期，目标价升至 24 万韩元.md",
+          "evidence_span": "三星HBM4研发进度未完全达到客户预期，2026年下半年有望完成认证",
+          "publish_date_iso": "2026-02-01",
+          "doc_type": "equity_research",
+          "ticker": "005930.KS",
+          "sector": "hbm",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/亚马逊-云服务龙头全力扩产能，给予买入评级.md",
+          "evidence_span": "AWS 2026年全球新增约15个可用区",
+          "publish_date_iso": "2026-01-30",
+          "doc_type": "company_research",
+          "ticker": "AMZN",
+          "sector": "cloud",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [],
+      "gold_entities": {
+        "tickers": [
+          "000660.KS",
+          "005930.KS"
+        ],
+        "companies": [
+          "SK海力士",
+          "三星",
+          "SK Hynix",
+          "Samsung"
+        ],
+        "sectors": [
+          "HBM",
+          "存储"
+        ]
+      },
+      "gold_risks": [
+        "competition",
+        "technology"
+      ],
+      "gold_investment_stance": "neutral",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 0.5,
+        "gold_answer": "SK海力士在HBM市场占据领先地位，HBM3E市占率全球第一；三星HBM4量产进度相对滞后，在英伟达认证环节存在延迟。美光也在积极追赶。SK海力士凭借先发优势和英伟达深度绑定维持竞争优势。",
+        "gold_contexts": [
+          "SK海力士上行催化研报指出，SK海力士在HBM3E市场市占率全球第一，与英伟达的深度绑定形成护城河，三星HBM4认证进度滞后，使SK海力士在2026年上半年继续保持份额领先。",
+          "三星电子研报指出，虽然三星HBM4研发进度未完全达到客户预期，但2026年下半年有望完成认证，届时HBM市场格局将趋于均衡。",
+          "全球存储周度更新指出，DRAM现货价格走弱，但HBM价格维持高位，供需结构与消费级DRAM明显不同。",
+          "亚马逊AWS扩产能报告与HBM市场格局无关联。"
+        ]
+      }
+    },
+    {
+      "id": "v2_cr_005",
+      "bucket": "company_relation",
+      "question_as_of_date": "2026-02-15",
+      "question": "中国互联网行业AI竞争中，腾讯和网易在AI游戏内容方面的受益逻辑是什么？",
+      "answer": "AI有助于压缩游戏内容创作的「创意到市场」周期，使腾讯和网易能够以更快节奏发布更多内容，提高研发投资回报率。两者具备规模、储备深度和AI工具应用能力，叠加有利的游戏版号节奏，形成AI赋能内容生产力的双重受益。",
+      "ground_truth": "AI压缩「创意到市场」周期，提高研发回报率，腾讯和网易凭借规模和储备深度成为AI游戏内容的直接受益者。",
+      "ground_truth_en": "AI compresses the 'creative to market' cycle and improves R&D ROI; Tencent and NetEase benefit directly via their scale, pipeline depth, and AI tool adoption.",
+      "contexts": [
+        "中国互联网行业展望报告指出，通过加快内容创作、迭代和常态化运营来压缩'创意到市场'周期，AI有助于发行商以更快节奏发布更多的内容，并有望提高研发投资回报率。腾讯和网易具备规模、储备深度以及AI工具应用能力，受益于有利的游戏版号发放节奏。",
+        "快手科技受益于AI平台竞争中的营销支出增加，属于间接受益，与游戏内容生产逻辑不同。",
+        "中国在线娱乐软件行业综合数据显示，2025年Q4移动游戏收入同比增长约8%，版号审批节奏加快。",
+        "IT服务CIO调研显示企业游戏行业AI预算有所增加，但未区分腾讯和网易。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/中国互联网行业 2026 年展望.md",
+          "evidence_span": "通过加快内容创作、迭代和常态化运营来压缩'创意到市场'周期，AI有助于发行商以更快节奏发布更多的内容，并有望提高研发投资回报率",
+          "publish_date_iso": "2026-01-06",
+          "doc_type": "sector_outlook",
+          "ticker": "0700.HK",
+          "sector": "china_gaming",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/中国在线娱乐与软件行业提取结果.md",
+          "evidence_span": "2025年Q4移动游戏收入同比增长约8%，版号审批节奏加快",
+          "publish_date_iso": "2025-12-15",
+          "doc_type": "sector_data",
+          "ticker": null,
+          "sector": "china_gaming",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/IT 服务 - 2025 年第四季度 CIO 调研.md",
+          "evidence_span": "企业游戏行业AI预算有所增加",
+          "publish_date_iso": "2026-01-22",
+          "doc_type": "cio_survey",
+          "ticker": null,
+          "sector": "it_services",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [],
+      "gold_entities": {
+        "tickers": [
+          "0700.HK"
+        ],
+        "companies": [
+          "腾讯",
+          "网易",
+          "Tencent",
+          "NetEase"
+        ],
+        "sectors": [
+          "游戏",
+          "AI内容"
+        ]
+      },
+      "gold_risks": [
+        "competition",
+        "policy_regulatory"
+      ],
+      "gold_investment_stance": "bullish",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 1.0,
+        "gold_answer": "AI有助于压缩游戏内容创作的「创意到市场」周期，使腾讯和网易能够以更快节奏发布更多内容，提高研发投资回报率。两者具备规模、储备深度和AI工具应用能力，叠加有利的游戏版号节奏，形成AI赋能内容生产力的双重受益。",
+        "gold_contexts": [
+          "中国互联网行业展望报告指出，通过加快内容创作、迭代和常态化运营来压缩'创意到市场'周期，AI有助于发行商以更快节奏发布更多的内容，并有望提高研发投资回报率。腾讯和网易具备规模、储备深度以及AI工具应用能力，受益于有利的游戏版号发放节奏。",
+          "快手科技受益于AI平台竞争中的营销支出增加，属于间接受益，与游戏内容生产逻辑不同。",
+          "中国在线娱乐软件行业综合数据显示，2025年Q4移动游戏收入同比增长约8%，版号审批节奏加快。",
+          "IT服务CIO调研显示企业游戏行业AI预算有所增加，但未区分腾讯和网易。"
+        ]
+      }
+    },
+    {
+      "id": "v2_td_001",
+      "bucket": "trading_desk",
+      "question_as_of_date": "2026-01-29",
+      "question": "当前SK海力士（000660.KS）的核心利多和潜在利空分别是什么？",
+      "answer": "核心利多：HBM3E出货量持续提升，AI服务器需求旺盛，2026年DRAM价格预期上行。潜在利空：三星HBM4认证完成后市占率压力、传统DRAM需求疲软、以及估值已处于历史高位。",
+      "ground_truth": "SK海力士利多在于HBM需求强劲和DRAM价格上行；利空在于三星认证追赶、传统DRAM疲软和高估值。",
+      "ground_truth_en": "Bull case for SK Hynix: strong HBM demand + DRAM price recovery. Bear case: Samsung HBM4 certification catch-up, weak legacy DRAM, and stretched valuation.",
+      "contexts": [
+        "SK海力士研报指出，HBM3E出货量持续攀升，2026年DRAM价格预期同比上行，AI服务器采购密集期形成强劲需求支撑，公司当前估值倍数处于历史区间上限。",
+        "三星电子研报指出，HBM4研发进度有望2026年下半年完成英伟达认证，届时SK海力士的HBM市场份额将面临压力。",
+        "全球存储周度报告显示，传统DRAM现货价格走弱，消费端复苏节奏低于预期，对SK海力士传统存储业务有负面影响。",
+        "Palantir商业超级周期报告与SK海力士无关联。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/SK 海力士：存储上行周期中勿逆势操作；上调目标价.md",
+          "evidence_span": "HBM3E出货量持续攀升，2026年DRAM价格预期同比上行，AI服务器采购密集期形成强劲需求支撑",
+          "publish_date_iso": "2026-01-20",
+          "doc_type": "sector_note",
+          "ticker": "000660.KS",
+          "sector": "hbm",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/三星电子：存储芯片供应短缺加剧，上调 2026 年价格预期，目标价升至 24 万韩元.md",
+          "evidence_span": "三星HBM4研发进度有望2026年下半年完成英伟达认证，届时SK海力士的HBM市场份额将面临压力",
+          "publish_date_iso": "2026-02-01",
+          "doc_type": "equity_research",
+          "ticker": "000660.KS",
+          "sector": "hbm",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/全球存储- 本周主题：存储行业模型更新，DRAM 现货价格走弱.md",
+          "evidence_span": "传统DRAM现货价格走弱，消费端复苏节奏低于预期",
+          "publish_date_iso": "2026-01-25",
+          "doc_type": "weekly_update",
+          "ticker": "000660.KS",
+          "sector": "dram",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/Palantir ：商业及政府超级周期信心增强.md",
+          "evidence_span": "商业及政府超级周期信心增强",
+          "publish_date_iso": "2026-01-10",
+          "doc_type": "equity_research",
+          "ticker": "PLTR",
+          "sector": "software",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [],
+      "gold_entities": {
+        "tickers": [
+          "000660.KS"
+        ],
+        "companies": [
+          "SK海力士",
+          "SK Hynix"
+        ],
+        "sectors": [
+          "HBM",
+          "存储"
+        ]
+      },
+      "gold_risks": [
+        "competition",
+        "valuation",
+        "inventory"
+      ],
+      "gold_investment_stance": "neutral",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 0.6666666666666666,
+        "gold_answer": "核心利多：HBM3E出货量持续提升，AI服务器需求旺盛，2026年DRAM价格预期上行。潜在利空：三星HBM4认证完成后市占率压力、传统DRAM需求疲软、以及估值已处于历史高位。",
+        "gold_contexts": [
+          "SK海力士研报指出，HBM3E出货量持续攀升，2026年DRAM价格预期同比上行，AI服务器采购密集期形成强劲需求支撑，公司当前估值倍数处于历史区间上限。",
+          "三星电子研报指出，HBM4研发进度有望2026年下半年完成英伟达认证，届时SK海力士的HBM市场份额将面临压力。",
+          "全球存储周度报告显示，传统DRAM现货价格走弱，消费端复苏节奏低于预期，对SK海力士传统存储业务有负面影响。",
+          "Palantir商业超级周期报告与SK海力士无关联。"
+        ]
+      }
+    },
+    {
+      "id": "v2_td_002",
+      "bucket": "trading_desk",
+      "question_as_of_date": "2026-02-10",
+      "question": "黄金牛市当前的主要风险催化剂是什么？BofA Hartnett认为哪类事件才能终结黄金牛市？",
+      "answer": "根据BofA Hartnett的观点，需要更大规模的「事件」才能终结黄金牛市，例如美联储大幅转鹰、美元显著走强、或地缘政治风险解除。当前黄金牛市受益于通胀预期、央行购金和避险需求，短期内结束条件尚未满足。",
+      "ground_truth": "Hartnett认为只有更大规模的宏观事件（美联储转鹰、美元走强、地缘风险解除）才能终结黄金牛市，当前结束条件未满足。",
+      "ground_truth_en": "Hartnett argues only a major macro event (Fed hawkish pivot, significant USD strength, or geopolitical risk resolution) could end the gold bull market; current conditions do not satisfy those triggers.",
+      "contexts": [
+        "BofA Hartnett报告指出，更大的事件才能终结黄金牛市，例如美联储大幅加息转向、美元指数显著升值超过105，或重大地缘政治紧张局势快速解除，这三类事件都是黄金牛市的终结条件，但当前时点均未出现。",
+        "BofA另一篇Hartnett报告指出「特朗普热潮」引发了新的全球牛市，但该牛市的终结条件依然是通胀失控或衰退信号出现。",
+        "跨商品展望2026年更新显示，战术性看多原油与贵金属，黄金在通胀预期和央行购金驱动下表现强劲。",
+        "中国高净值人群财富管理报告显示，2025年国内高净值人群对黄金配置比例上升约3个百分点，主要出于保值需求。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/Bofa Hartnett 更大的事件才能终结黄金牛市.md",
+          "evidence_span": "更大的事件才能终结黄金牛市，例如美联储大幅加息转向、美元指数显著升值超过105，或重大地缘政治紧张局势快速解除",
+          "publish_date_iso": "2026-02-08",
+          "doc_type": "macro_strategy",
+          "ticker": null,
+          "sector": "precious_metals",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/Bofa_Hartnett_特朗普热潮引发了新的全球牛市，但如果发生这种情况，牛市就会结束.md",
+          "evidence_span": "牛市的终结条件依然是通胀失控或衰退信号出现",
+          "publish_date_iso": "2025-12-10",
+          "doc_type": "macro_strategy",
+          "ticker": null,
+          "sector": "global_macro",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/2026中国高净值人群财富管理白皮书.md",
+          "evidence_span": "国内高净值人群对黄金配置比例上升约3个百分点",
+          "publish_date_iso": "2026-01-20",
+          "doc_type": "wealth_management",
+          "ticker": null,
+          "sector": "wealth_management",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [],
+      "gold_entities": {
+        "tickers": [],
+        "companies": [
+          "BofA",
+          "Hartnett"
+        ],
+        "sectors": [
+          "黄金",
+          "贵金属",
+          "宏观策略"
+        ]
+      },
+      "gold_risks": [
+        "macro",
+        "policy_regulatory",
+        "fx_risk"
+      ],
+      "gold_investment_stance": "bullish",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 1.0,
+        "gold_answer": "根据BofA Hartnett的观点，需要更大规模的「事件」才能终结黄金牛市，例如美联储大幅转鹰、美元显著走强、或地缘政治风险解除。当前黄金牛市受益于通胀预期、央行购金和避险需求，短期内结束条件尚未满足。",
+        "gold_contexts": [
+          "BofA Hartnett报告指出，更大的事件才能终结黄金牛市，例如美联储大幅加息转向、美元指数显著升值超过105，或重大地缘政治紧张局势快速解除，这三类事件都是黄金牛市的终结条件，但当前时点均未出现。",
+          "BofA另一篇Hartnett报告指出「特朗普热潮」引发了新的全球牛市，但该牛市的终结条件依然是通胀失控或衰退信号出现。",
+          "跨商品展望2026年更新显示，战术性看多原油与贵金属，黄金在通胀预期和央行购金驱动下表现强劲。",
+          "中国高净值人群财富管理报告显示，2025年国内高净值人群对黄金配置比例上升约3个百分点，主要出于保值需求。"
+        ]
+      }
+    },
+    {
+      "id": "v2_td_003",
+      "bucket": "trading_desk",
+      "question_as_of_date": "2026-02-15",
+      "question": "当前Palantir（PLTR）的投资逻辑是否已从AI概念估值驱动转向业绩驱动？",
+      "answer": "是的。Palantir商业及政府超级周期研报表明，公司商业合同增速和政府大型项目落地使业绩驱动逻辑增强，评级上调至买入。但估值仍偏高，业绩超预期的持续性是核心风险点。",
+      "ground_truth": "是，Palantir商业和政府订单的持续落地使其投资逻辑从AI估值驱动转向业绩驱动，但高估值风险依然存在。",
+      "ground_truth_en": "Yes, Palantir's sustained commercial and government contract wins are shifting its investment thesis from AI valuation-driven to earnings-driven, though high valuation remains a key risk.",
+      "contexts": [
+        "Palantir研报指出，商业及政府超级周期信心增强，2026年评级上调至买入，公司商业合同和政府大型AI项目持续落地，使业绩驱动逻辑日益强化，但当前估值水平相对偏高，超预期持续性是关键风险。",
+        "AI价值链全景解析报告指出，部分AI软件平台已从纯概念转向业绩兑现阶段，Palantir是典型案例。",
+        "CoreWeave与英伟达联盟深化的研报与Palantir业务模式关联性有限。",
+        "中国互联网行业展望报告中的AI应用分析框架不适用于美股软件公司。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/Palantir ：商业及政府超级周期信心增强-2026 年评级上调至买入.md",
+          "evidence_span": "商业合同和政府大型AI项目持续落地，使业绩驱动逻辑日益强化，但当前估值水平相对偏高，超预期持续性是关键风险",
+          "publish_date_iso": "2026-01-15",
+          "doc_type": "equity_research",
+          "ticker": "PLTR",
+          "sector": "ai_software",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/AI 价值链全景解析-各标的实际 AI 上行空间几何？谁是被低估的赢家.md",
+          "evidence_span": "部分AI软件平台已从纯概念转向业绩兑现阶段，Palantir是典型案例",
+          "publish_date_iso": "2026-02-05",
+          "doc_type": "thematic_research",
+          "ticker": "PLTR",
+          "sector": "ai_software",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/CoreWeave- 深化联盟：CoreWeave 与英伟达扩大合作.md",
+          "evidence_span": "CoreWeave成为英伟达GPU的优先承接方",
+          "publish_date_iso": "2026-01-28",
+          "doc_type": "company_research",
+          "ticker": "CRWV",
+          "sector": "ai_cloud",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [],
+      "gold_entities": {
+        "tickers": [
+          "PLTR"
+        ],
+        "companies": [
+          "Palantir"
+        ],
+        "sectors": [
+          "AI软件",
+          "政府AI"
+        ]
+      },
+      "gold_risks": [
+        "valuation",
+        "earnings_miss"
+      ],
+      "gold_investment_stance": "bullish",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 1.0,
+        "gold_answer": "是的。Palantir商业及政府超级周期研报表明，公司商业合同增速和政府大型项目落地使业绩驱动逻辑增强，评级上调至买入。但估值仍偏高，业绩超预期的持续性是核心风险点。",
+        "gold_contexts": [
+          "Palantir研报指出，商业及政府超级周期信心增强，2026年评级上调至买入，公司商业合同和政府大型AI项目持续落地，使业绩驱动逻辑日益强化，但当前估值水平相对偏高，超预期持续性是关键风险。",
+          "AI价值链全景解析报告指出，部分AI软件平台已从纯概念转向业绩兑现阶段，Palantir是典型案例。",
+          "CoreWeave与英伟达联盟深化的研报与Palantir业务模式关联性有限。",
+          "中国互联网行业展望报告中的AI应用分析框架不适用于美股软件公司。"
+        ]
+      }
+    },
+    {
+      "id": "v2_td_004",
+      "bucket": "trading_desk",
+      "question_as_of_date": "2026-01-20",
+      "question": "在2026年跨商品配置中，原油和贵金属的战术观点是什么？是否与结构性观点一致？",
+      "answer": "战术上看多原油和贵金属，认为当前位置具备上行空间；结构上看多欧洲铝期货。战术与结构观点有所分化，原油和贵金属属于短期机会，欧洲铝才是结构性多头方向。",
+      "ground_truth": "战术性看多原油和贵金属；结构性看多欧洲铝。战术和结构观点不完全一致，铝是结构性核心方向。",
+      "ground_truth_en": "Tactically bullish on oil and precious metals from current levels; structurally bullish on European aluminium futures. The two views are directionally different — aluminium is the structural core.",
+      "contexts": [
+        "2026年跨商品展望更新报告指出，战术性看多原油与贵金属，从当前位置均有上行空间；但结构性看多欧洲铝期货，认为铝供需结构改善更具持续性，是跨周期配置的核心方向。",
+        "BofA Hartnett黄金牛市报告补充说明，贵金属短期看多背景下，通胀预期和央行购金是核心驱动。",
+        "中国金属活跃度追踪报告显示，2026年初中国铜、铝、锌库存均低于历史均值，铝库存偏低信号强于铜。",
+        "全球存储芯片行业报告与商品配置策略无关联。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/2026 年跨商品展望更新：当前位置战术性看多原油与贵金属，结构性看多欧洲铝期货.md",
+          "evidence_span": "战术性看多原油与贵金属，从当前位置均有上行空间；结构性看多欧洲铝期货，认为铝供需结构改善更具持续性",
+          "publish_date_iso": "2026-01-18",
+          "doc_type": "commodity_outlook",
+          "ticker": null,
+          "sector": "commodities",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/中国金属活跃度追踪：2026 年初中国铜、铝、锌库存评估.md",
+          "evidence_span": "铝库存偏低信号强于铜，支持铝结构性看多判断",
+          "publish_date_iso": "2026-01-15",
+          "doc_type": "metals_tracker",
+          "ticker": null,
+          "sector": "metals",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/全球存储、半导体设备与 AI 供应链展望.md",
+          "evidence_span": "全球AI供应链持续扩张",
+          "publish_date_iso": "2026-01-08",
+          "doc_type": "supply_chain",
+          "ticker": null,
+          "sector": "semiconductor",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [],
+      "gold_entities": {
+        "tickers": [],
+        "companies": [],
+        "sectors": [
+          "原油",
+          "贵金属",
+          "铝",
+          "跨商品"
+        ]
+      },
+      "gold_risks": [
+        "macro",
+        "fx_risk"
+      ],
+      "gold_investment_stance": "bullish",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 0.0,
+        "gold_answer": "战术上看多原油和贵金属，认为当前位置具备上行空间；结构上看多欧洲铝期货。战术与结构观点有所分化，原油和贵金属属于短期机会，欧洲铝才是结构性多头方向。",
+        "gold_contexts": [
+          "2026年跨商品展望更新报告指出，战术性看多原油与贵金属，从当前位置均有上行空间；但结构性看多欧洲铝期货，认为铝供需结构改善更具持续性，是跨周期配置的核心方向。",
+          "BofA Hartnett黄金牛市报告补充说明，贵金属短期看多背景下，通胀预期和央行购金是核心驱动。",
+          "中国金属活跃度追踪报告显示，2026年初中国铜、铝、锌库存均低于历史均值，铝库存偏低信号强于铜。",
+          "全球存储芯片行业报告与商品配置策略无关联。"
+        ]
+      }
+    },
+    {
+      "id": "v2_td_005",
+      "bucket": "trading_desk",
+      "question_as_of_date": "2026-02-01",
+      "question": "互联网行业投资者对中国AI应用的四大担忧是什么？研报如何逐一反驳？",
+      "answer": "四大担忧：①AI应用赢家格局过早定价；②竞争过于激烈导致利润摊薄；③货币化路径不清；④监管风险。研报反驳：①早期指标无法判断结构性份额；②竞争反而推高营销支出，广告平台受益；③推理消耗量增长是清晰的货币化路径；④监管在可管控范围内。",
+      "ground_truth": "四大担忧为：AI赢家过早定价、竞争利润摊薄、货币化路径不清、监管风险。研报逐一从分发节奏、广告受益、token消耗、监管可控角度反驳。",
+      "ground_truth_en": "The four concerns are: premature AI winner pricing, competition diluting profits, unclear monetization, and regulatory risk. The report rebuts each via distribution cadence, ad spend beneficiaries, token consumption growth, and manageable regulation.",
+      "contexts": [
+        "互联网行业展望报告专门梳理了投资者的四大担忧与反驳：第一，就AI应用赢家与输家进行交易为时过早，早期份额转移反映分发节奏而非坚实护城河；第二，大型平台竞争聊天机器人心智份额将增加营销支出，效果广告渠道受益；第三，日常多轮对话增长推动token消耗量复合增长，是清晰的货币化路径；第四，监管在可管控范围内，不构成结构性障碍。",
+        "中国在线娱乐软件行业报告补充，游戏和内容类公司AI化进程加速，印证了AI应用层面货币化提速的判断。",
+        "AI应用追踪2026年1月数据显示采用率升至17.7%，验证了担忧③（货币化路径）的反驳逻辑。",
+        "中国高净值人群财富管理白皮书与互联网AI竞争格局判断无直接关联。"
+      ],
+      "context_metadata": [
+        {
+          "source_file": "一体化Markdown/互联网行业：我们展望中投资者的四大担忧与反驳.md",
+          "evidence_span": "就AI应用赢家与输家进行交易为时过早；大型平台竞争聊天机器人心智份额将增加营销支出；日常多轮对话推动token消耗量复合增长；监管在可管控范围内",
+          "publish_date_iso": "2026-01-30",
+          "doc_type": "sector_outlook",
+          "ticker": null,
+          "sector": "china_internet",
+          "role": "strong"
+        },
+        {
+          "source_file": "一体化Markdown/AI 应用追踪-2026 年 1 月.md",
+          "evidence_span": "AI应用采用率升至17.7%，主要由企业端驱动",
+          "publish_date_iso": "2026-02-05",
+          "doc_type": "adoption_tracker",
+          "ticker": null,
+          "sector": "ai_applications",
+          "role": "weak"
+        },
+        {
+          "source_file": "一体化Markdown/2026中国高净值人群财富管理白皮书.md",
+          "evidence_span": "高净值人群资产配置趋向多元化",
+          "publish_date_iso": "2026-01-20",
+          "doc_type": "wealth_management",
+          "ticker": null,
+          "sector": "wealth_management",
+          "role": "distractor"
+        }
+      ],
+      "gold_numerics": [],
+      "gold_entities": {
+        "tickers": [],
+        "companies": [
+          "腾讯",
+          "阿里巴巴",
+          "百度"
+        ],
+        "sectors": [
+          "中国互联网",
+          "AI应用"
+        ]
+      },
+      "gold_risks": [
+        "competition",
+        "policy_regulatory",
+        "valuation"
+      ],
+      "gold_investment_stance": "bullish",
+      "ground_truth_mode": "bundle",
+      "e2e_metadata": {
+        "pipeline": "naive_rag",
+        "dry_run": true,
+        "retrieved_context_count": 4,
+        "evidence_overlap_vs_gold": 0.0,
+        "gold_answer": "四大担忧：①AI应用赢家格局过早定价；②竞争过于激烈导致利润摊薄；③货币化路径不清；④监管风险。研报反驳：①早期指标无法判断结构性份额；②竞争反而推高营销支出，广告平台受益；③推理消耗量增长是清晰的货币化路径；④监管在可管控范围内。",
+        "gold_contexts": [
+          "互联网行业展望报告专门梳理了投资者的四大担忧与反驳：第一，就AI应用赢家与输家进行交易为时过早，早期份额转移反映分发节奏而非坚实护城河；第二，大型平台竞争聊天机器人心智份额将增加营销支出，效果广告渠道受益；第三，日常多轮对话增长推动token消耗量复合增长，是清晰的货币化路径；第四，监管在可管控范围内，不构成结构性障碍。",
+          "中国在线娱乐软件行业报告补充，游戏和内容类公司AI化进程加速，印证了AI应用层面货币化提速的判断。",
+          "AI应用追踪2026年1月数据显示采用率升至17.7%，验证了担忧③（货币化路径）的反驳逻辑。",
+          "中国高净值人群财富管理白皮书与互联网AI竞争格局判断无直接关联。"
+        ]
+      }
+    }
+  ]
+}

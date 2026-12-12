@@ -1,0 +1,143 @@
+{
+    "company_focus": "Sustainable Investing / Goldman Sachs Global Investment Research",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Artificial Intelligence (AI)",
+            "type": "Sector"
+        },
+        {
+            "name": "Generative AI",
+            "type": "Sector"
+        },
+        {
+            "name": "Demographic Dilemma",
+            "type": "Macro"
+        },
+        {
+            "name": "Labor Force Participation",
+            "type": "Metric"
+        },
+        {
+            "name": "Labor Productivity",
+            "type": "Metric"
+        },
+        {
+            "name": "Aging Population",
+            "type": "Macro"
+        },
+        {
+            "name": "Automation",
+            "type": "Macro"
+        },
+        {
+            "name": "Dependency Ratio",
+            "type": "Metric"
+        },
+        {
+            "name": "Retirement Age",
+            "type": "Metric"
+        },
+        {
+            "name": "Care Economy",
+            "type": "Sector"
+        },
+        {
+            "name": "Emerging Markets",
+            "type": "Macro"
+        },
+        {
+            "name": "Developed Markets",
+            "type": "Macro"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Artificial Intelligence (AI)",
+            "target": "Labor Productivity",
+            "type": "IMPACT_DRIVERS",
+            "properties": {
+                "year": "2026-2035",
+                "value": "Significant uplift potential",
+                "logic": "AI 有望通过自动化任务和增强人类能力，抵消因人口老龄化导致的劳动力规模缩减对 GDP 的负面影响。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Aging Population",
+            "target": "Demographic Dilemma",
+            "type": "CORE_CHALLENGE",
+            "properties": {
+                "year": "2026",
+                "value": "Rising dependency ratios",
+                "logic": "全球主要经济体面临抚养比上升和劳动力短缺的挑战，这构成了所谓的人口困境。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Generative AI",
+            "target": "Automation",
+            "type": "TECHNOLOGY_APPLICATION",
+            "properties": {
+                "year": "2026",
+                "value": "Broad sector exposure",
+                "logic": "生成式 AI 在办公、法律和金融等白领领域的自动化潜力尤为显著。",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Artificial Intelligence (AI)",
+            "target": "Care Economy",
+            "type": "SECTOR_INFLUENCE",
+            "properties": {
+                "year": "2026-E",
+                "value": "Efficiency improvement",
+                "logic": "AI 技术在远程医疗、个性化护理和辅助设备中的应用，有助于缓解护理行业日益严重的劳动力缺口。",
+                "weight": 0.7,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Artificial Intelligence (AI)",
+            "target": "Retirement Age",
+            "type": "POLICY_INTERACTION",
+            "properties": {
+                "year": "2026",
+                "value": "Potential to extend work life",
+                "logic": "通过减轻体力负担和提供职业技能再培训，AI 能够支持员工在高龄阶段继续参与工作。",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Developed Markets",
+            "target": "Artificial Intelligence (AI)",
+            "type": "ADOPTION_PRIORITY",
+            "properties": {
+                "year": "2026",
+                "value": "High urgency",
+                "logic": "发达市场由于人口缩减压力更大，对通过 AI 提升生产力的需求和紧迫性最高。",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Emerging Markets",
+            "target": "Artificial Intelligence (AI)",
+            "type": "OPPORTUNITY_AND_RISK",
+            "properties": {
+                "year": "2026",
+                "value": "Digital dividend vs job displacement",
+                "logic": "新兴市场在利用 AI 跨越式发展的同时，也面临劳动力成本优势被自动化削弱的风险。",
+                "weight": 0.6,
+                "is_forecast": false
+            }
+        }
+    ]
+}

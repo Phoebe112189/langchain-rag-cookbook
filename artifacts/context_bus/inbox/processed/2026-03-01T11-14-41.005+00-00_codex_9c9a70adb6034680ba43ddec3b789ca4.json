@@ -1,0 +1,27 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "019c9422-5a95-7ea2-b0e2-11b029225890",
+  "thread_id": "019c9422-5a95-7ea2-b0e2-11b029225890",
+  "task_id": "legacy_migration_repair",
+  "run_id": null,
+  "source_app": "codex",
+  "ts": "2026-03-01T11:14:41.005+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "legacy",
+    "repair_reimport",
+    "codex",
+    "role_assistant"
+  ],
+  "excerpt": "assistant: v3.2 你给的建议已按准生产闭环落地，且已跑完 `Valid40` 验证。\n\n**已落地内容**\n1. 定向误杀补丁  \n- `logic_sentinel.py` 增加视觉占位豁免与评级模板豁免：  \n  - `_is_visual_element(...)`  \n  - `_is_rating_template(...)`  \n- `extract_report_metadata.py` 增加：  \n  - `is_visual_placeholder_sentence(...)` 直接豁免为 observation（不再触发 entity grounding 误杀）  \n  - 评级模板句在无主体时回落 `primary_ticker`  \n- 路径：  \n  - [logic_sentinel.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/logic_sentinel.py)  \n  - [extract_report_metadata.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/extract_report_metadata.py)\n\n2. Alias-Aware Sentinel + 冲突优先 `primary_ticker`  \n- 接入 `master_entities.json` 别名候选；跨标的冲突时优先 `primary_ticker`。  \n- 新增别名候选加载与匹配链路（main -> folder -> fact layer）。  \n- 路径：  \n  - [extract_report_metadata.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/extract_report_metadata.py)\n\n3. 审计可追溯  \n- `facts_v2",
+  "summary": "assistant: v3.2 你给的建议已按准生产闭环落地，且已跑完 `Valid40` 验证。\n\n**已落地内容**\n1. 定向误杀补丁  \n- `logic_sentinel.py` 增加视觉占位豁免与评级模板豁免：  \n  - `_is_visual_element(...)`  \n  - `_is_rating_template(...)`  \n- `extract_report_metadata.py` 增加：  \n  - `is_visual_placeholder_sentence(...)` 直接豁免为 observation（不再触发 entity grounding 误杀）  \n  - 评级模板句在无主体时回落 `primary_ticker`  \n- 路径：  \n  - [logic_sentinel.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/logic_sentinel.py)  \n  - [extract_report_metadata.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/extract_report_metadata.py)\n\n2. Alias-Aware Sentinel + 冲突优先 `primary_ticker`  \n- 接入 `master_entities.json` 别名候选；跨标的冲突时优先 `primary_ticker`。  \n- 新增别名候选加载与匹配链路（main -> folder -> fact layer）。  \n- 路径：  \n  - [extract_report_metadata.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/extract_report_metadata.py)\n\n3. 审计可追溯  \n- `facts_v2",
+  "payload": {
+    "role": "assistant",
+    "user_text_excerpt": "",
+    "assistant_text_excerpt": "v3.2 你给的建议已按准生产闭环落地，且已跑完 `Valid40` 验证。\n\n**已落地内容**\n1. 定向误杀补丁  \n- `logic_sentinel.py` 增加视觉占位豁免与评级模板豁免：  \n  - `_is_visual_element(...)`  \n  - `_is_rating_template(...)`  \n- `extract_report_metadata.py` 增加：  \n  - `is_visual_placeholder_sentence(...)` 直接豁免为 observation（不再触发 entity grounding 误杀）  \n  - 评级模板句在无主体时回落 `primary_ticker`  \n- 路径：  \n  - [logic_sentinel.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/logic_sentinel.py)  \n  - [extract_report_metadata.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/extract_report_metadata.py)\n\n2. Alias-Aware Sentinel + 冲突优先 `primary_ticker`  \n- 接入 `master_entities.json` 别名候选；跨标的冲突时优先 `primary_ticker`。  \n- 新增别名候选加载与匹配链路（main -> folder -> fact layer）。  \n- 路径：  \n  - [extract_report_metadata.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/extract_report_metadata.py)\n\n3. 审计可追溯  \n- `facts_v2` 新增 `literal_match: bool`（区分直连 vs 别名解析）。  \n- 路径：  \n  - [extract_report_metadata.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/extract_report_metadata.py)\n\n4. Shadow 转主轨（语义奖励 + 宏观 warn 提拔）  \n- 新增 run 级 shadow 分位：`p85/p95`。  \n- `p85` 命中给 `fact_quality +0.05`（评估阶段）。  \n- 宏观/策略 `warn` 且 `shadow >= p95` 的事实提拔到 `confidence.final >= 0.65`（提取后统一处理）。  \n- 路径：  \n  - [extract_report_metadata.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/extract_report_metadata.py)  \n  - [evaluate_v3.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/evaluate_v3.py)\n\n5. Shadow 热点图  \n- 文档级：`fact_stats.shadow_slot_hotspots`  \n- 运行级：`manifest.shadow_slot_hotspots_run`  \n- 已修复 `NONE` 污染。  \n- 路径：  \n  - [extract_report_metadata.py](/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/skills/report-metadata-agent/scripts/extract_report_metada",
+    "source_file": "/Users/phoebewong/.codex/sessions/2026/02/25/rollout-2026-02-25T17-30-05-019c9422-5a95-7ea2-b0e2-11b029225890.jsonl"
+  },
+  "need_raw": false,
+  "importance": 40
+}

@@ -1,0 +1,113 @@
+# 删除报告：InfiniBand_撼动不了以太网_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/InfiniBand_撼动不了以太网_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__InfiniBand__c6aa006f.md
+
+## 统计
+- 原始行数: 194
+- 正则后行数: 110
+- 最终行数: 110
+- 正则删除行数(估算): 47
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 47
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBDGOuX46vdZKaRX1M08LNjGTibeGWt9S8qTziar6Kbp956OTXvIdRZR5RZBB2hAFzVDknUhewuKIHw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBDGOuX46vdZKaRX1M08LNjt3xB8HfS1kibYUTcFUbs5ldMetpm2GMqw2Nv7y85hictekXqngGRjpsw/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- 关于HPC技术介绍，请参阅文章“[数据中心：CPU空间巨大，国内厂商份额却极低](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746381&idx=1&sn=8619095558577188f83ec04d8cc5d29d&chksm=83e8e86cb49f617a20ce61865e2a6a865c1225fdb13e3f8a1e50fcbbb0dadb1fd0b12012269c&scene=21#wechat_redirect)”、“[HPC市场2023年将达330亿美元，2026年超过500亿美元](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740749&idx=1&sn=31c8edcd0e91e3eded9407c8294c5ec5&chksm=83e8de6cb49f577a34ed98951c1b11459bca6579ee44adbd0aaa83a43251d24f5a3a00881db5&scene=21#wechat_redirect)”、“[收藏：从全球超算战略看ARM指令架构在HPC领域的发展](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736880&idx=1&sn=d504e7c6d365d2ac6e8bee43e942a8da&chksm=83e8ce91b49f47871be00311f65092c0e455fb55087dc8d69b3846a8f496fb5877488959e044&scene=21#wechat_redirect)”、“[浅析ISC22/SC22 HPC市场报告（2022）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736600&idx=1&sn=5fa545740c23616d5b79b7314ac6489b&chksm=83e8c1b9b49f48aff93030abed6caffab62714b141f50c327c1f44e5021bdf1de86c487572eb&scene=21#wechat_redirect)”、“[相比传统超算，云超算（HPC Cloud）有啥优势？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650735696&idx=1&sn=73d88d9fa7d6a40528725d6cd790e5df&chksm=83e8c231b49f4b27b78113975ac8db0f3b49fe26f49a89e82a57037b9352d7d39bc6b404dff3&scene=21#wechat_redirect)”、“[2021年HPC市场表现Update浅析（附报告）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650731157&idx=1&sn=b78945aca582b8e0f8a35f574247770d&chksm=83e934f4b49ebde2f35ecf309ed34dc7f8bcf8dbda54e6ed7c8e5c6384aa5ced1009665a4e4a&scene=21#wechat_redirect)”、“[数据密集型HPC产业趋势分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650730428&idx=2&sn=3c8aac29884f9a706df402d91f153220&chksm=83e929ddb49ea0cb663babef0a6408ffb94295dab91d51cf81823b0118dec899726c59b37c64&scene=21#wechat_redirect)”等等。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/CB90MLwUv2fnFEx3kkD0fZsh8LYJbxpYjWLvIduQc9plNxuF4ibbxng8IrlybX63Lwxn7jCX4LUUwrVwLQA8ZUw/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/CB90MLwUv2fnFEx3kkD0fZsh8LYJbxpYeCickShqiarYleWaK1WHzplzfA5q3KgMHyTqc9IpYsJKf1Bw1oJ6JnNQ/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/CB90MLwUv2fnFEx3kkD0fZsh8LYJbxpYqxONN7eamUojfDHqF0akGsIfH9T8g3Nb884C9Kas2FH552WH003JvA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/CB90MLwUv2fnFEx3kkD0fZsh8LYJbxpYDrpXJF7aB0YX7bMgZ79ZQYQvXl9ict7uI7WicW15MqbxOiaQLsSBJ8rpg/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/CB90MLwUv2fnFEx3kkD0fZsh8LYJbxpYtPc9gDCBnLbk4R0XQibgZT1pZUoicYCDicfem7P1ezlxticGz57IDOaKSA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/CB90MLwUv2fnFEx3kkD0fZsh8LYJbxpYKJJNT3MmCcsicMkicKGicVwqApkkkvhVxGhWCr3pJMyEXufS5qJmOALuQ/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- **算力篇：**  
+- *   [算力竞赛，开启AI芯片、光模块和光芯片需求](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515342&idx=1&sn=3574e8d9413cddd10b734c7dceaae241&chksm=faa244c4cdd5cdd2e5087ff7414554c3e13f5081bacf095ec9708950eddab0f4eb4b93058526&scene=21#wechat_redirect)  
+- *   [AI算力租赁行业深度研究（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515103&idx=2&sn=80b0ec94ee0ef23b2b88c2b001c97fbb&chksm=faa243d5cdd5cac3667c4cc5cfa0d66dd44ce8c3915360691620f4cf3ef447bfaa9ba87ef4e2&scene=21#wechat_redirect)  
+- *   [大模型算力：AI服务器行业（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514433&idx=1&sn=59c8e986d1d365ca8a35523fd5d861f9&chksm=faa2414bcdd5c85d5617d0a95ccf043ff41e5693fc87374092adff807f4299049f12fcb51706&scene=21#wechat_redirect)  
+- *   [计算设备算力报告（2023年）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514099&idx=1&sn=183e51944ecae12bd5d817faf62b963b&chksm=faa24ff9cdd5c6ef533f416a9ccc59fada36b3cbdf98d23f234d5c3a87eae0f1ef7812b9a204&scene=21#wechat_redirect)  
+- *   [UCIe封装与异构算力集成](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514055&idx=1&sn=62e6db55259bad9d1589e87cee3de47e&chksm=faa24fcdcdd5c6db1a2df496fa1f70a6a45de51ebb6ba909974d07c21c0e372a848e212aca2e&scene=21#wechat_redirect)  
+- *   [算力技术未来发展路径概述（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513900&idx=1&sn=587cad1b0cdc562720ff27aee302c7f8&chksm=faa24f26cdd5c630a1a01cf9e39efcf3e77e3cc9e35ffb8b6bc44a9032561d0099dc5135fd5c&scene=21#wechat_redirect)  
+- *   [AI算力研究框架：时势造英雄，谋定而后动（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513616&idx=1&sn=d461a47d0c89267e60019facaad7f6b6&chksm=faa24e1acdd5c70c427aa93bf587707b84d08c05357157a93d11f18d9d43bfb82356afeb787e&scene=21#wechat_redirect)  
+- *   [算力网络：在网计算（NACA）技术](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513467&idx=1&sn=592240970ec981bf59bfe3be985bace3&chksm=faa24d71cdd5c467a16e580aac0af20da98eaca6a3459f8b4c2b02d67bcd4bfdf892d9245793&scene=21#wechat_redirect)  
+- *   [一文理解“高广深”先进算力网络](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247512441&idx=1&sn=0ddebd208b46cf1250768e4f52541efc&chksm=faa24973cdd5c065aff5051e89d6768284a86c5d729be65ae6ac15e1422a4aa23de5e3b6a280&scene=21#wechat_redirect)  
+- *   [联邦学习算力加速方案（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247512385&idx=1&sn=8263f19cb0f4e328a115ba63a8bae0cc&chksm=faa2494bcdd5c05db42597e719bf06735ae22313ef27b07585ecaeaf2e46440621c9a5674d68&scene=21#wechat_redirect)  
+- *   [中国AI服务器算力市场规模及空间测算（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247512125&idx=1&sn=1482ec536081d2eda99ca7eae16407a7&chksm=faa24837cdd5c121059e6a4391d95a2f75f29ce9c37887f26a0b3f68d88d1b62412a09bede79&scene=21#wechat_redirect)  
+- *   [多样性算力：新一代超异构计算架构](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247511731&idx=1&sn=40fee5f1c9db10a9011ada8e66601ac0&chksm=faa256b9cdd5dfaf6dc39114bcd77722b55f5edd9f42ae01514e9cb5f6b633d6b59c6dc5a182&scene=21#wechat_redirect)  
+- *   [大模型AI算力剧增，谁来扛国产GPU大旗？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247511141&idx=1&sn=e5351c4da119b22bfae4f71684fe6006&chksm=faa2546fcdd5dd7964b2c7b29651561e98eed90c457690087c61cfdfebade5c5ff3d1bafb526&scene=21#wechat_redirect)  
+- *   [超级芯片GH200发布，AI算力是H100两倍](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510974&idx=1&sn=f222d48341ff892c7f5bafc87891e81c&chksm=faa253b4cdd5daa23d8f4dc915e5e7624f89cb9b260bf5d8fb7e837b8c1bd054de2a4a638df6&scene=21#wechat_redirect)  
+- *   [中国绿色算力发展研究报告（2023年）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510688&idx=1&sn=f056b5e9c75d27aa7964dad2d69eef21&chksm=faa252aacdd5dbbca8728af434633c6660f16e19f59e776d48df5f4e98273bab0f4e8181a3b1&scene=21#wechat_redirect)  
+- *   [详解：算力网络基础知识（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510656&idx=1&sn=05402646b35951c7dff469bdde8037f4&chksm=faa2528acdd5db9c5c74624fd10fd677ffa5f361958cf7bfac71cc45597e1de9ecb51913e1ac&scene=21#wechat_redirect)  
+- *   [AIGC算力全景与趋势报告（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510478&idx=1&sn=ae7557980eef690d4fb361f5ca6e3621&chksm=faa251c4cdd5d8d2aab04329842968689164a07ff4cad851b5413db50b09bef50489043a4c99&scene=21#wechat_redirect)  
+- *   [AI科普报告（2023）：算法、算力、数据和应用](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509528&idx=1&sn=ae3b97916008886e923dcf2d18dbd114&chksm=faa25e12cdd5d704839b2e6c6f23d5bcc35e062b603da04568e6525fe4457b2f52031d3fd359&scene=21#wechat_redirect)  
+- *   [国内外AI芯片、算力综合对比](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509458&idx=1&sn=48a7c63eda411253f0f0682a8d6a0b6f&chksm=faa25dd8cdd5d4ceaa1a068e2cc74549f6fbb9c44ab99e40c58d5292ff63545719af497e3914&scene=21#wechat_redirect)  
+- *   [华为算力编年史（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509448&idx=1&sn=fda4e35dea46150f4a8257718e390c1a&chksm=faa25dc2cdd5d4d430a557b5f46fe2b95dd175354ab640998959d8dea37922403f59fdbdf828&scene=21#wechat_redirect)  
+- *   [AI算力研究框架（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509385&idx=1&sn=22ed54b57074757a11538bbe112dc29e&chksm=faa25d83cdd5d495464596116ab37230a5aa1c8d387577037b4254d38e3cce31eb305d2bbc8b&scene=21#wechat_redirect)  
+- *   [大模型训练，英伟达Turing、Ampere和Hopper算力分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508159&idx=1&sn=22d1f54197c3f7239a75a514d5f2d6a7&chksm=faa258b5cdd5d1a342ec69a1f7a651241b7bd0ccd7e177bc2e30ef988ec38d2cdc479edb93be&scene=21#wechat_redirect)  
+- *   [大算力模型，HBM、Chiplet和CPO等技术打破技术瓶颈](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507557&idx=1&sn=b4b69bea6ab5b1379484e0416b682f21&chksm=faa2266fcdd5af79d60e95fc699ad1728fd975d2c39f1318bc78e6a823e972fc76d9522d8c62&scene=21#wechat_redirect)  
+- 更新提醒：“[**存储系统基础知识全解（终极版）**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”和“[**服务器基础知识全解(终极版)**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740144&idx=1&sn=8ab61c5124467332fed5f808ab18850c&chksm=83e8d3d1b49f5ac70927726b4c2e0f63a16204ec74ba056669b2425e02fea83793ffd10ca6d8&scene=21#wechat_redirect)”已经更新发布，还没有获取的读者，请在点击“原文链接”在微店留言获取（PDF阅读版本）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBDGOuX46vdZKaRX1M08LNjGTibeGWt9S8qTziar6Kbp956OTXvIdRZR5RZBB2hAFzVDknUhewuKIHw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBDGOuX46vdZKaRX1M08LNjt3xB8HfS1kibYUTcFUbs5ldMetpm2GMqw2Nv7y85hictekXqngGRjpsw/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- 关于HPC技术介绍，请参阅文章“[数据中心：CPU空间巨大，国内厂商份额却极低](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746381&idx=1&sn=8619095558577188f83ec04d8cc5d29d&chksm=83e8e86cb49f617a20ce61865e2a6a865c1225fdb13e3f8a1e50fcbbb0dadb1fd0b12012269c&scene=21#wechat_redirect)”、“[HPC市场2023年将达330亿美元，2026年超过500亿美元](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740749&idx=1&sn=31c8edcd0e91e3eded9407c8294c5ec5&chksm=83e8de6cb49f577a34ed98951c1b11459bca6579ee44adbd0aaa83a43251d24f5a3a00881db5&scene=21#wechat_redirect)”、“[收藏：从全球超算战略看ARM指令架构在HPC领域的发展](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736880&idx=1&sn=d504e7c6d365d2ac6e8bee43e942a8da&chksm=83e8ce91b49f47871be00311f65092c0e455fb55087dc8d69b3846a8f496fb5877488959e044&scene=21#wechat_redirect)”、“[浅析ISC22/SC22 HPC市场报告（2022）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736600&idx=1&sn=5fa545740c23616d5b79b7314ac6489b&chksm=83e8c1b9b49f48aff93030abed6caffab62714b141f50c327c1f44e5021bdf1de86c487572eb&scene=21#wechat_redirect)”、“[相比传统超算，云超算（HPC Cloud）有啥优势？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650735696&idx=1&sn=73d88d9fa7d6a40528725d6cd790e5df&chksm=83e8c231b49f4b27b78113975ac8db0f3b49fe26f49a89e82a57037b9352d7d39bc6b404dff3&scene=21#wechat_redirect)”、“[2021年HPC市场表现Update浅析（附报告）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650731157&idx=1&sn=b78945aca582b8e0f8a35f574247770d&chksm=83e934f4b49ebde2f35ecf309ed34dc7f8bcf8dbda54e6ed7c8e5c6384aa5ced1009665a4e4a&scene=21#wechat_redirect)”、“[数据密集型HPC产业趋势分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650730428&idx=2&sn=3c8aac29884f9a706df402d91f153220&chksm=83e929ddb49ea0cb663babef0a6408ffb94295dab91d51cf81823b0118dec899726c59b37c64&scene=21#wechat_redirect)”等等。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/CB90MLwUv2fnFEx3kkD0fZsh8LYJbxpYjWLvIduQc9plNxuF4ibbxng8IrlybX63Lwxn7jCX4LUUwrVwLQA8ZUw/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/CB90MLwUv2fnFEx3kkD0fZsh8LYJbxpYeCickShqiarYleWaK1WHzplzfA5q3KgMHyTqc9IpYsJKf1Bw1oJ6JnNQ/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/CB90MLwUv2fnFEx3kkD0fZsh8LYJbxpYqxONN7eamUojfDHqF0akGsIfH9T8g3Nb884C9Kas2FH552WH003JvA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/CB90MLwUv2fnFEx3kkD0fZsh8LYJbxpYDrpXJF7aB0YX7bMgZ79ZQYQvXl9ict7uI7WicW15MqbxOiaQLsSBJ8rpg/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/CB90MLwUv2fnFEx3kkD0fZsh8LYJbxpYtPc9gDCBnLbk4R0XQibgZT1pZUoicYCDicfem7P1ezlxticGz57IDOaKSA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/CB90MLwUv2fnFEx3kkD0fZsh8LYJbxpYKJJNT3MmCcsicMkicKGicVwqApkkkvhVxGhWCr3pJMyEXufS5qJmOALuQ/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- **算力篇：**  
+- *   [算力竞赛，开启AI芯片、光模块和光芯片需求](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515342&idx=1&sn=3574e8d9413cddd10b734c7dceaae241&chksm=faa244c4cdd5cdd2e5087ff7414554c3e13f5081bacf095ec9708950eddab0f4eb4b93058526&scene=21#wechat_redirect)  
+- *   [AI算力租赁行业深度研究（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515103&idx=2&sn=80b0ec94ee0ef23b2b88c2b001c97fbb&chksm=faa243d5cdd5cac3667c4cc5cfa0d66dd44ce8c3915360691620f4cf3ef447bfaa9ba87ef4e2&scene=21#wechat_redirect)  
+- *   [大模型算力：AI服务器行业（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514433&idx=1&sn=59c8e986d1d365ca8a35523fd5d861f9&chksm=faa2414bcdd5c85d5617d0a95ccf043ff41e5693fc87374092adff807f4299049f12fcb51706&scene=21#wechat_redirect)  
+- *   [计算设备算力报告（2023年）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514099&idx=1&sn=183e51944ecae12bd5d817faf62b963b&chksm=faa24ff9cdd5c6ef533f416a9ccc59fada36b3cbdf98d23f234d5c3a87eae0f1ef7812b9a204&scene=21#wechat_redirect)  
+- *   [UCIe封装与异构算力集成](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247514055&idx=1&sn=62e6db55259bad9d1589e87cee3de47e&chksm=faa24fcdcdd5c6db1a2df496fa1f70a6a45de51ebb6ba909974d07c21c0e372a848e212aca2e&scene=21#wechat_redirect)  
+- *   [算力技术未来发展路径概述（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513900&idx=1&sn=587cad1b0cdc562720ff27aee302c7f8&chksm=faa24f26cdd5c630a1a01cf9e39efcf3e77e3cc9e35ffb8b6bc44a9032561d0099dc5135fd5c&scene=21#wechat_redirect)  
+- *   [AI算力研究框架：时势造英雄，谋定而后动（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513616&idx=1&sn=d461a47d0c89267e60019facaad7f6b6&chksm=faa24e1acdd5c70c427aa93bf587707b84d08c05357157a93d11f18d9d43bfb82356afeb787e&scene=21#wechat_redirect)  
+- *   [算力网络：在网计算（NACA）技术](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247513467&idx=1&sn=592240970ec981bf59bfe3be985bace3&chksm=faa24d71cdd5c467a16e580aac0af20da98eaca6a3459f8b4c2b02d67bcd4bfdf892d9245793&scene=21#wechat_redirect)  
+- *   [一文理解“高广深”先进算力网络](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247512441&idx=1&sn=0ddebd208b46cf1250768e4f52541efc&chksm=faa24973cdd5c065aff5051e89d6768284a86c5d729be65ae6ac15e1422a4aa23de5e3b6a280&scene=21#wechat_redirect)  
+- *   [联邦学习算力加速方案（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247512385&idx=1&sn=8263f19cb0f4e328a115ba63a8bae0cc&chksm=faa2494bcdd5c05db42597e719bf06735ae22313ef27b07585ecaeaf2e46440621c9a5674d68&scene=21#wechat_redirect)  
+- *   [中国AI服务器算力市场规模及空间测算（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247512125&idx=1&sn=1482ec536081d2eda99ca7eae16407a7&chksm=faa24837cdd5c121059e6a4391d95a2f75f29ce9c37887f26a0b3f68d88d1b62412a09bede79&scene=21#wechat_redirect)  
+- *   [多样性算力：新一代超异构计算架构](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247511731&idx=1&sn=40fee5f1c9db10a9011ada8e66601ac0&chksm=faa256b9cdd5dfaf6dc39114bcd77722b55f5edd9f42ae01514e9cb5f6b633d6b59c6dc5a182&scene=21#wechat_redirect)  
+- *   [大模型AI算力剧增，谁来扛国产GPU大旗？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247511141&idx=1&sn=e5351c4da119b22bfae4f71684fe6006&chksm=faa2546fcdd5dd7964b2c7b29651561e98eed90c457690087c61cfdfebade5c5ff3d1bafb526&scene=21#wechat_redirect)  
+- *   [超级芯片GH200发布，AI算力是H100两倍](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510974&idx=1&sn=f222d48341ff892c7f5bafc87891e81c&chksm=faa253b4cdd5daa23d8f4dc915e5e7624f89cb9b260bf5d8fb7e837b8c1bd054de2a4a638df6&scene=21#wechat_redirect)  
+- *   [中国绿色算力发展研究报告（2023年）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510688&idx=1&sn=f056b5e9c75d27aa7964dad2d69eef21&chksm=faa252aacdd5dbbca8728af434633c6660f16e19f59e776d48df5f4e98273bab0f4e8181a3b1&scene=21#wechat_redirect)  
+- *   [详解：算力网络基础知识（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510656&idx=1&sn=05402646b35951c7dff469bdde8037f4&chksm=faa2528acdd5db9c5c74624fd10fd677ffa5f361958cf7bfac71cc45597e1de9ecb51913e1ac&scene=21#wechat_redirect)  
+- *   [AIGC算力全景与趋势报告（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510478&idx=1&sn=ae7557980eef690d4fb361f5ca6e3621&chksm=faa251c4cdd5d8d2aab04329842968689164a07ff4cad851b5413db50b09bef50489043a4c99&scene=21#wechat_redirect)  
+- *   [AI科普报告（2023）：算法、算力、数据和应用](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509528&idx=1&sn=ae3b97916008886e923dcf2d18dbd114&chksm=faa25e12cdd5d704839b2e6c6f23d5bcc35e062b603da04568e6525fe4457b2f52031d3fd359&scene=21#wechat_redirect)  
+- *   [国内外AI芯片、算力综合对比](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509458&idx=1&sn=48a7c63eda411253f0f0682a8d6a0b6f&chksm=faa25dd8cdd5d4ceaa1a068e2cc74549f6fbb9c44ab99e40c58d5292ff63545719af497e3914&scene=21#wechat_redirect)  
+- *   [华为算力编年史（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509448&idx=1&sn=fda4e35dea46150f4a8257718e390c1a&chksm=faa25dc2cdd5d4d430a557b5f46fe2b95dd175354ab640998959d8dea37922403f59fdbdf828&scene=21#wechat_redirect)  
+- *   [AI算力研究框架（2023）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247509385&idx=1&sn=22ed54b57074757a11538bbe112dc29e&chksm=faa25d83cdd5d495464596116ab37230a5aa1c8d387577037b4254d38e3cce31eb305d2bbc8b&scene=21#wechat_redirect)  
+- *   [大模型训练，英伟达Turing、Ampere和Hopper算力分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508159&idx=1&sn=22d1f54197c3f7239a75a514d5f2d6a7&chksm=faa258b5cdd5d1a342ec69a1f7a651241b7bd0ccd7e177bc2e30ef988ec38d2cdc479edb93be&scene=21#wechat_redirect)  
+- *   [大算力模型，HBM、Chiplet和CPO等技术打破技术瓶颈](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247507557&idx=1&sn=b4b69bea6ab5b1379484e0416b682f21&chksm=faa2266fcdd5af79d60e95fc699ad1728fd975d2c39f1318bc78e6a823e972fc76d9522d8c62&scene=21#wechat_redirect)  
+- 更新提醒：“[**存储系统基础知识全解（终极版）**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”和“[**服务器基础知识全解(终极版)**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740144&idx=1&sn=8ab61c5124467332fed5f808ab18850c&chksm=83e8d3d1b49f5ac70927726b4c2e0f63a16204ec74ba056669b2425e02fea83793ffd10ca6d8&scene=21#wechat_redirect)”已经更新发布，还没有获取的读者，请在点击“原文链接”在微店留言获取（PDF阅读版本）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)

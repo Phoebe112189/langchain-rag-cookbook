@@ -1,0 +1,211 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Metric"
+        },
+        {
+            "name": "MSCI Asia Pac ex Japan",
+            "type": "Metric"
+        },
+        {
+            "name": "STOXX Europe 600",
+            "type": "Metric"
+        },
+        {
+            "name": "TOPIX",
+            "type": "Metric"
+        },
+        {
+            "name": "10 yr. Gov. Bonds",
+            "type": "Metric"
+        },
+        {
+            "name": "Gold",
+            "type": "Metric"
+        },
+        {
+            "name": "Brent Oil Price",
+            "type": "Metric"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "AI Adoption",
+            "type": "Macro"
+        },
+        {
+            "name": "Global GDP Growth",
+            "type": "Macro"
+        },
+        {
+            "name": "Core Inflation",
+            "type": "Macro"
+        },
+        {
+            "name": "Equities",
+            "type": "Sector"
+        },
+        {
+            "name": "Credit",
+            "type": "Sector"
+        },
+        {
+            "name": "Commodities",
+            "type": "Sector"
+        },
+        {
+            "name": "Cash",
+            "type": "Sector"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "Equities",
+            "type": "ASSET_ALLOCATION",
+            "properties": {
+                "year": "2026-3m/12m",
+                "value": "Overweight (OW)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Friendly baseline of sturdy growth and falling inflation; earnings growth as primary driver.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "S&P 500",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-12/E",
+                "value": "7,600",
+                "numeric_value": 7600.0,
+                "unit": "index_point",
+                "logic": "Predicted 10.6% total return in local currency for the 12-month horizon.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Global GDP Growth",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "2.8%",
+                "numeric_value": 0.028,
+                "unit": "percentage",
+                "logic": "Above-consensus global growth expectation supporting a pro-risk stance.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Core Inflation",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026-12/E",
+                "value": "2.1%",
+                "numeric_value": 0.021,
+                "unit": "percentage",
+                "logic": "Global core inflation expected to decline to 2.1% by year-end 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Credit",
+            "type": "ASSET_ALLOCATION",
+            "properties": {
+                "year": "2026-3m/12m",
+                "value": "Underweight (UW)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Tight spreads limit upside; negative convexity risk in case of recession.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "MSCI Asia Pac ex Japan",
+            "type": "REGIONAL_PREFERENCE",
+            "properties": {
+                "year": "2026",
+                "value": "Overweight (↑)",
+                "numeric_value": 0.19,
+                "unit": "earnings_growth",
+                "logic": "Driven by superior earnings growth expectations of 19% for 2026.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Gold",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-12/E",
+                "value": "$4,900/oz",
+                "numeric_value": 4900.0,
+                "unit": "USD/oz",
+                "logic": "Bullish view supported by central bank demand and as a late-cycle diversifier.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Brent Oil Price",
+            "type": "PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$56/bbl average",
+                "numeric_value": 56.0,
+                "unit": "USD/bbl",
+                "logic": "Bearish near-term view due to a supply wave keeping the market in surplus.",
+                "weight": 0.7,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Adoption",
+            "target": "Equities",
+            "type": "PERFORMANCE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Broadening theme",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "AI tailwinds shifting from hardware capex to software adoption and productivity.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Cash",
+            "type": "ASSET_ALLOCATION",
+            "properties": {
+                "year": "2026",
+                "value": "Neutral (N)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Declining yields and reflation potential make cash an increased drag in real terms.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

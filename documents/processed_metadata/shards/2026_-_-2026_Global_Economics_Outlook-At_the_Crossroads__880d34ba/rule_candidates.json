@@ -1,0 +1,115 @@
+{
+  "status": "ok",
+  "doc_id": "efaf3fd549bd",
+  "content_hash": "efaf3fd549bdec128b0b135bfa1fcbd4afc8af924b08f5b6c2ff683cba2292f0",
+  "source_folder": "documents/研报/2026 年全球经济展望 - 站在十字路口-2026 Global Economics Outlook-At the Crossroads",
+  "source_files": {
+    "md": "documents/研报/2026 年全球经济展望 - 站在十字路口-2026 Global Economics Outlook-At the Crossroads/2026 年全球经济展望 - 站在十字路口-2026 Global Economics Outlook-At the Crossroads.md",
+    "content_list": "documents/研报/2026 年全球经济展望 - 站在十字路口-2026 Global Economics Outlook-At the Crossroads/2026 年全球经济展望 - 站在十字路口-2026 Global Economics Outlook-At the Crossroads+内容列表.json",
+    "layout": "documents/研报/2026 年全球经济展望 - 站在十字路口-2026 Global Economics Outlook-At the Crossroads/2026 年全球经济展望 - 站在十字路口-2026 Global Economics Outlook-At the Crossroads+布局.json",
+    "model": "documents/研报/2026 年全球经济展望 - 站在十字路口-2026 Global Economics Outlook-At the Crossroads/8dec3519-9c38-4aab-a7de-c67e398ca587_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "2026 Global Economics Outlook: At the Crossroads",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "November 16, 2025 06:00 PM GMT",
+  "publish_date_iso": "2025-11-16T18:00:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1763316000,
+  "ingest_time": 1771155544,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 111,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 795,
+      "image": 176,
+      "header": 341,
+      "list": 6,
+      "page_number": 110,
+      "footer": 56,
+      "table": 67
+    },
+    "table_count": 67,
+    "image_count": 176,
+    "text_count": 795,
+    "list_count": 6
+  },
+  "tickers": [
+    "AMP",
+    "AVGO",
+    "COP",
+    "MAR",
+    "MS",
+    "MSCI"
+  ],
+  "primary_ticker": "MS",
+  "causal_signals": [
+    "tco",
+    "capacity"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

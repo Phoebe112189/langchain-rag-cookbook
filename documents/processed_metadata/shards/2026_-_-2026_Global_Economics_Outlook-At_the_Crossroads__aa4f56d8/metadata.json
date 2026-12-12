@@ -1,0 +1,1610 @@
+{
+  "status": "ok",
+  "doc_id": "efaf3fd549bd",
+  "content_hash": "efaf3fd549bdec128b0b135bfa1fcbd4afc8af924b08f5b6c2ff683cba2292f0",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年全球经济展望 - 站在十字路口-2026 Global Economics Outlook-At the Crossroads",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年全球经济展望 - 站在十字路口-2026 Global Economics Outlook-At the Crossroads/2026 年全球经济展望 - 站在十字路口-2026 Global Economics Outlook-At the Crossroads.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年全球经济展望 - 站在十字路口-2026 Global Economics Outlook-At the Crossroads/2026 年全球经济展望 - 站在十字路口-2026 Global Economics Outlook-At the Crossroads+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年全球经济展望 - 站在十字路口-2026 Global Economics Outlook-At the Crossroads/2026 年全球经济展望 - 站在十字路口-2026 Global Economics Outlook-At the Crossroads+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/2026 年全球经济展望 - 站在十字路口-2026 Global Economics Outlook-At the Crossroads/8dec3519-9c38-4aab-a7de-c67e398ca587_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "2026 Global Economics Outlook: At the Crossroads",
+  "subtitle": null,
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "November 16, 2025 06:00 PM GMT",
+  "publish_date_iso": "2025-11-16T18:00:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1763316000,
+  "ingest_time": 1772363601,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 111,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 795,
+      "image": 176,
+      "header": 341,
+      "list": 6,
+      "page_number": 110,
+      "footer": 56,
+      "table": 67
+    },
+    "table_count": 67,
+    "image_count": 176,
+    "text_count": 795,
+    "list_count": 6
+  },
+  "tickers": [
+    "AMP",
+    "AVGO",
+    "COP",
+    "MAR",
+    "MS",
+    "MSCI"
+  ],
+  "primary_ticker": "MS",
+  "causal_signals": [
+    "tco",
+    "capacity"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_5c66ca77",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "MS",
+      "object": "scenario",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Global growth and inflation have an unusually wide range of outcomes in 2026, so we use scenarios to frame the picture. The base case sees continued disinflation and growth settling near potential in 2027... but potential itself might improve. We show two upside scenarios contrasting the forces of stronger spending and",
+      "evidence_span": {
+        "start": 54,
+        "end": 374
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.13,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "inflation have an unusually wide range of outcomes in 2026, so we use scenarios to frame the picture. The base case sees continued disinflation",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8456,
+        "calibrated": 0.8318,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_004_69c16170",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "MS",
+      "object": "scenario",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "rising productivity, while the downside scenario is mild.",
+      "evidence_span": {
+        "start": 374,
+        "end": 433
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7717,
+        "calibrated": 0.7608,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_006_cf7e3f04",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+      "evidence_span": {
+        "start": 517,
+        "end": 837
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "morgan stanley"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5518,
+        "calibrated": 0.5497,
+        "final": 0.5497
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_007_91962e53",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "making their investment decision.",
+      "evidence_span": {
+        "start": 837,
+        "end": 873
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.527,
+        "calibrated": 0.5259,
+        "final": 0.5259
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_008_c30b42c7",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "evidence_span": {
+        "start": 873,
+        "end": 1002
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5518,
+        "calibrated": 0.5497,
+        "final": 0.5497
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_010_ef3794e9",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MS",
+      "object": "inflation",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 2026 should bring moderate growth and disinflation, but uncertainty remains high and the range of outcomes is very wide. In 2027, inflation should be stable and growth turns sustainable.",
+      "evidence_span": {
+        "start": 1288,
+        "end": 1479
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "the range of outcomes is very wide. In 2027, inflation should be stable",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.65,
+        "shadow_promotion": {
+          "rule": "macro_warn_p95_raise_to_pass",
+          "p95": 0.1709,
+          "score": 0.1709
+        }
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_011_8a1f93ae",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "MS",
+      "object": "risk",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "- The US is the swing factor: To the upside, resilient consumption and AI-driven capex underpin growth and present upside risk;",
+      "evidence_span": {
+        "start": 1479,
+        "end": 1606
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.1911,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "AI-driven capex underpin growth",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7573,
+        "calibrated": 0.747,
+        "final": 0.65,
+        "shadow_promotion": {
+          "rule": "macro_warn_p95_raise_to_pass",
+          "p95": 0.1709,
+          "score": 0.1911
+        }
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_012_5b47b18a",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "MS",
+      "object": "risk_scenario",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "AI-driven productivity could also surprise to the upside. A miss to the downside would mean we underestimated the drags from policy.",
+      "evidence_span": {
+        "start": 1606,
+        "end": 1742
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1425,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "AI-driven productivity could also surprise to the upside. A miss to the downside would mean we underestimated the drags from policy.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7888,
+        "calibrated": 0.7773,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_013_caece77f",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MS",
+      "object": "inflation",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2027",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- The Fed accepts inflation risk to support employment, the ECB sees more disinflation, and the BoE gets confirmation of softening growth and employment. In contrast, the Bol very gradually normalizes policy toward neutral, with a hike this year and two more in 2027.",
+      "evidence_span": {
+        "start": 1742,
+        "end": 2012
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1569,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "The Fed accepts inflation risk to support employment, the ECB sees more disinflation,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8651,
+        "calibrated": 0.8505,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_014_407097d7",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MS",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2027",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Outside the US, growth converges toward potential: Euro area growth gains momentum from strong consumption, supportive monetary policy, and looser fiscal policy, exceeding potential in 2027. China remains subdued but refrlates gradually. Japan re-accelerates on capex and wages. India shows continued strength.",
+      "evidence_span": {
+        "start": 2012,
+        "end": 2327
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.18,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "refrlates gradually. Japan re-accelerates on capex",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_2da72a94",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MS",
+      "object": "inflation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "- Global disinflation generally continues: Tariffs and immigration frictions boost US core higher initially, but inflation trends down thereafter;",
+      "evidence_span": {
+        "start": 2327,
+        "end": 2473
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.2229,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "inflation trends down thereafter",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6214,
+        "calibrated": 0.6165,
+        "final": 0.65,
+        "shadow_promotion": {
+          "rule": "macro_warn_p95_raise_to_pass",
+          "p95": 0.1709,
+          "score": 0.2229
+        }
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_016_861f78da",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "TGT",
+      "object": "inflation",
+      "value": "$2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2027",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "euro area likely undershoots  $2\\%$ Y, while Japan's inflation trends to target but with some wobbles. China's deflation only gradually recedes over 2027.",
+      "evidence_span": {
+        "start": 2473,
+        "end": 2629
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "euro area likely undershoots  $2\\%$ Y, while Japan's inflation trends to target",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_89f10d63",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "MS",
+      "object": "scenario",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "the forecast, the US remains the most likely economy to drive material upside to global growth. Conversely, if there were to be a material slowdown, it probably has to come from a miscalculation about US growth. Consequently, our global scenarios are driven by US-led shocks.",
+      "evidence_span": {
+        "start": 2950,
+        "end": 3226
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "the forecast, the US remains the most likely economy to drive material upside to global growth. Conversely, if there were to be a material slowdown, it probably has to come from a miscalculation about",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7987,
+        "calibrated": 0.7867,
+        "final": 0.7867
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_62f79b46",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "MS",
+      "object": "forecast",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "The same factors that have driven US resilience should continue to underpin a constructive baseline for growth across the forecast horizon, though the sequential path is unlikely to be linear. In 1Q25, US GDP printed negative growth, followed by an exceptionally strong print in 2Q. This volatility came from swings in t",
+      "evidence_span": {
+        "start": 3227,
+        "end": 3547
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.0294,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "The same factors that have driven US resilience should continue to underpin a constructive baseline for growth across the forecast horizon, though the sequential path is unlikely to be linear. In 1Q25",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_e0d7c1a4",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "MS",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "rade, inventories, and supply chains;",
+      "evidence_span": {
+        "start": 3547,
+        "end": 3584
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7237,
+        "calibrated": 0.7148,
+        "final": 0.7148
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_98b0b9c5",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MS",
+      "object": "pe",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "we expect this noise to persist for a couple more quarters, amplified by the government shutdown, which could distort 4Q25 and 1Q26 data further. After absorbing trade and government-linked impulses, we expect growth to pick up and move toward an improving growth rate of potential output. The exact path depends on the",
+      "evidence_span": {
+        "start": 3584,
+        "end": 3904
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.2467,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "move toward an improving growth rate of potential output. The exact path depends on the",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_ba9b84d4",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MS",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "strength of the consumer amid a slowing labor market and when AI adoption increases productivity gains meaningfully.",
+      "evidence_span": {
+        "start": 3904,
+        "end": 4022
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "when AI adoption increases productivity gains meaningfully.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5518,
+        "calibrated": 0.5497,
+        "final": 0.65,
+        "shadow_promotion": {
+          "rule": "macro_warn_p95_raise_to_pass",
+          "p95": 0.1709,
+          "score": 0.1709
+        }
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_023_9a270410",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "MS",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "For now, the Fed's conundrum is whether to take a signal from the slowing labor market or solid spending. Our baseline forecasts take elements from both, with the Fed cutting to neutral on rising unemployment, but the economy recovering smartly in the second half. We use scenarios to frame key tensions in the Fed's dec",
+      "evidence_span": {
+        "start": 4023,
+        "end": 4343
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "key",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "For now, the Fed's conundrum is whether to take a signal from the slowing labor market or solid spending. Our baseline forecasts take elements from both, with the Fed cutting to neutral on rising unem",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7433,
+        "calibrated": 0.7335,
+        "final": 0.7335
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_bdd88c01",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "MS",
+      "object": "scenario",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "ision-making process. Our two upside scenarios contrast stronger demand and productivity. Both have faster growth than the baseline, but in the first, the Fed shifts",
+      "evidence_span": {
+        "start": 4343,
+        "end": 4509
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "in the first, the Fed shifts",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7888,
+        "calibrated": 0.7773,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_025_1f762779",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MS",
+      "object": "inflation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "from policy easing to eventual rate hikes as jobs catch up to aggregate demand and inflation never abates. In the second, productivity drives disinflation, so the Fed can eventually cut despite solid growth. In contrast, the downside scenario reflects the possibility that lags from past monetary policy depress growth f",
+      "evidence_span": {
+        "start": 4510,
+        "end": 4830
+      },
+      "source_provenance": {
+        "source": "MS",
+        "publish_date_iso": "2025-11-16T18:00:00+00:00",
+        "observation_time": 1763316000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1569,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "from policy easing to eventual rate hikes as jobs catch up to aggregate demand",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 1.0,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8046,
+        "calibrated": 0.7924,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/e1876858b73b3deee12cb502ddce32ccb67ef52571b3767553c35e459d000af8.jpg)",
+      "evidence_span": {
+        "start": 435,
+        "end": 517
+      }
+    },
+    {
+      "observation_id": "obs_009",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "+ = Analysts employed by non-U.S. affiliates are not registered with FINRA, may not be associated persons of the member and may not be subject to FINRA restrictions on communications with a subject company, public appearances and trading securities held by a research analyst account.",
+      "evidence_span": {
+        "start": 1002,
+        "end": 1287
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "In the US, growth has been strong because of resilient consumption, boosted by healthy balance sheets and rising wealth, and because of business spending, especially AI-driven capex. Indeed, these two factors were why we never called for a recession earlier this year when markets pulled back on trade policy fears. For",
+      "evidence_span": {
+        "start": 2630,
+        "end": 2950
+      },
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPEX_ALLOCATION",
+        "best_score": 0.1157,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "because of business spending, especially AI-driven capex. Indeed, these two factors were why we never called for a recession earlier this year when markets pulled back on trade policy fears. For",
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "RISK_SCENARIO_FACT": 6,
+      "EVIDENCE_ONLY_FACT": 4,
+      "MACRO_POLICY_FACT": 5,
+      "VALUATION_FACT": 2,
+      "FORECAST_FACT": 1,
+      "SUPPLY_CHAIN_FACT": 1,
+      "RATING_RECOMMENDATION_FACT": 1
+    },
+    "avg_fact_confidence": 0.6444,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 11,
+    "low_confidence_count": 9,
+    "observation_count": 3,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 13,
+    "fact_candidate_count": 162,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 71,
+      "pattern_counts": {
+        "analyst_identity": 25,
+        "phone": 23,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 23,
+        "email": 23
+      }
+    },
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 11,
+    "shadow_scored_observation_count": 2,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "INFLATION_EXPECTATION": 5,
+      "RATE_PATH": 5,
+      "CAPEX_ALLOCATION": 3,
+      "AI_ROI": 3
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "2026 Global Economics Outlook: At the Crossroads",
+    "subtitle": null,
+    "source": "MS",
+    "source_full_name": "Morgan Stanley",
+    "publish_date_iso": "2025-11-16T18:00:00+00:00",
+    "publish_timezone": "GMT",
+    "observation_time": 1763316000,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "llm_fact_review": {
+    "status": "error",
+    "reason": "scnet:http_error:429:{\"error\":{\"message\":\"Request Rate Reaches Maximum Limit\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"429\"},\"request_id\":\"0c1b6e8cd5eb9503\"} | deepseek:http_error:402:{\"error\":{\"message\":\"Insufficient Balance\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}}",
+    "sampled": true
+  }
+}

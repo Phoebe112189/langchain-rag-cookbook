@@ -1,0 +1,123 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "LME Copper Price",
+            "type": "Metric"
+        },
+        {
+            "name": "US Tariffs",
+            "type": "Macro"
+        },
+        {
+            "name": "AI Datacenters",
+            "type": "Sector"
+        },
+        {
+            "name": "US Stockpiling",
+            "type": "Macro"
+        },
+        {
+            "name": "US Mid-term Elections",
+            "type": "Macro"
+        },
+        {
+            "name": "China Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "Eoin Dinsmore",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "LME Copper Price",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "$13,000/t (Average)",
+                "numeric_value": 13000.0,
+                "unit": "USD/t",
+                "logic": "Driven by speculative inflows, AI datacenter buzz, and the 'run it hot' US macro narrative.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "LME Copper Price",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-H1",
+                "value": "$12,750/t",
+                "numeric_value": 12750.0,
+                "unit": "USD/t",
+                "logic": "Upgraded from $11,525/t as US tariff expectations pull metal into the US, creating a scarcity premium.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "LME Copper Price",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-Q4",
+                "value": "$11,200/t",
+                "numeric_value": 11200.0,
+                "unit": "USD/t",
+                "logic": "Anticipated correction triggered by a US tariff decision signaling the end of stockpiling and return to global surplus.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "US Tariffs",
+            "target": "LME Copper Price",
+            "type": "PRICE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Negative Catalyst (Q2)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Tariff announcement expected in Q2 likely signals the end of US stockbuilding.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Datacenters",
+            "target": "LME Copper Price",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Positive Inflows",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Continued AI 'buzz' attracts investment into copper despite high price levels.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "US Mid-term Elections",
+            "target": "US Tariffs",
+            "type": "POLICY_RISK",
+            "properties": {
+                "year": "2026",
+                "value": "Delay Potential",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Tariff decision might be delayed due to focus on affordability leading up to elections.",
+                "weight": 0.6,
+                "is_forecast": true
+            }
+        }
+    ]
+}

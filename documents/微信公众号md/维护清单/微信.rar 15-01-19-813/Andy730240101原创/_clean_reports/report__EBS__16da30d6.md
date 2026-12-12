@@ -1,0 +1,107 @@
+# 删除报告：阿里云弹性块存储（EBS）演进与经验总结（演讲_论文）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/阿里云弹性块存储（EBS）演进与经验总结（演讲_论文）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__EBS__16da30d6.md
+
+## 统计
+- 原始行数: 631
+- 正则后行数: 566
+- 最终行数: 566
+- 正则删除行数(估算): 44
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 44
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9aGII57gib73THR3rqswjTYJiaz4DyqHvNdhicGgbs9MnJgGAGH1JbWOuO9FXfBibj0dHUV20BQ9IB8g/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYkVSPbHcAPrksZtuKtJ8FtXW49CqGssIhpABKBaAkwXN1RC1GuXl3aw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYuMgdnqSibrWOg1UcucXeicuCQG9vuApjKLLy1w7VgNLBPf7xZqS9AVibA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYGicFHRcIXnIHJFIHC7G4Lzons6bCYPpicVZFpX0hKsIAPA5bPTWwwPgw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYRsdsibJxQsdX0Ds4newdqxH4yVtn66PxpiaRuSRsexqicDfHovWXkI7CA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYblSMtOKSibLzyKNaaVnTGNKXP3Kq8pUGByu23KHicGGB5Ae27G3Kt1fA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYMicHYibFt2C9XXu4GnPx9fib9nvLprYPge7XNSm4C1RYGBMgmBzOww5Pg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYUe2180xKO4pzjicZXicialv2oGibJGbKoLCb3BwmsMC6sXEdUfzLjuzMfw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTY5sytM3ZcUiabEezmprOTWRDvx56oSqC2zmibc5oX6Eeq0HDrbpKM3Fibw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYPFicIaIer8lp2U5ZUvu7QZbVZsnSplfgqhwH6WQsFmTr3QwP0g3YEOg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYMWYhLibic8KOw0k3AC26egbGtYq36DSTNNP72tiaFGLP9duc1I6bHoxYw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYM14wKibic1M0kHGdEbyzBK7MBHWu63Y3yexaMWbiaeNzBOn4ibKD43ias9Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYhGo2hp6CayiarQkhMBr2dmnvZbl2ylFhmricMoiby5DDn4cTL9CzVPnPw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYcPXPMPMh9D2OjpWiaiaclqhukckXSWFYicjC9JCQaopK6c7Io1kJiaEv3w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYovdwUKKVCJ5u0bSsdIfk4sY3W3xF5kGzV3qhqfDJUTSBO4PygL0Wiaw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTY5ANQIgQxqPSqxL4NXWH800XfD8QoBdiaIWzumBk7GzCoXw5EPHHINGQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYUHRzDq9ciciabwjoTbiacm05QW1A4a5paQQGG5ODzPmdA8MCJpM4iazL8g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTY7yAHypnc0zN4SJbTJ9bGOt4AkqSPaEdXzyvXUcfSMnrzm9xVHvArvA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYBMJ2xfHRicicdkib80ozbkIqaBHIdAp3hTstI5E84dvHb0hVLHicVQibxYw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYQw4OPHMPawxa9cKwZnhbP0PSpyiaicmSj64a0icgH1gjzurJC1873PTDA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYUIWibaMBBlxYyaebY6N9JIENI0X5UaLVyz3pIKgqWZVekGz4O4aLsmw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYXBQOyZwDmofMNGwjaHSGEbxibLl5I5MuAuUYASPCuSzaBQZhibZpAjcA/640?wx_fmt=png&from=appmsg)图1：阿里巴巴EBS时间线
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYW2V37zkXUB7m3TwL8xVNedzqmf2xlibJ8y5YVgI3qogd5KaWEpUoueQ/640?wx_fmt=png&from=appmsg)图2：EBS1的系统架构（§2.1）。VD：虚拟磁盘。VM：虚拟机。BlockManagers和ChunkManagers均运行三个实例的Paxos组。每个VM可以托管多个VD
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYTlHSs3sL51SiaIf4McVFrCibL81Vs6QdGuuhewdfUGSwJ63CYNmj7Vdg/640?wx_fmt=png&from=appmsg)图3：EBS2的概述。LSBD：日志结构块设备。REP.DataFile：具有三重复制的DataFile。EC.DataFile：使用EC(8,3)编码的DataFile
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYiagzyYJzF9nVRGiboaibXN1FkF18M9YY0SCaCqd9pJhAqxHvHUOpUmmjg/640?wx_fmt=png&from=appmsg)图4：EBS2的磁盘分段设计（§2.2）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYjn4OsibGk3ib6NEd3qPlpnl45GD2LiabnVFj5qFYiaARmkD3h89Qtjniacw/640?wx_fmt=png&from=appmsg)图5：LSBD的数据组织和持久化格式。TxnFile：事务文件。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYl7ZYbZ8GsLtjEngv2uX1T7jnB9MGFSPGPZaL3rDCOLleicyoHL5TsLQ/640?wx_fmt=png&from=appmsg)图6：EBS2中的垃圾回收。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTY6oICaaybrqYS7jILBpicO8SpMTvicP1IlJ44w93up93UibOfNJ8iayDfGw/640?wx_fmt=png&from=appmsg)图7：EBS3的架构和I/O流。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYSDLRxajjtxJwqDKQY62ibbiafPxBLJN8OdQyXGF2puQib6ibjw2Bfy7NCA/640?wx_fmt=png&from=appmsg)图8：基于Silesia压缩语料库的FPGA卸载和仅CPU（8核）压缩的压缩性能比较。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYMiaykOsE64QicD7aDaFbNXkK8U11e6vhGYbz1l9p7ychMYyQUTkmI76w/640?wx_fmt=png&from=appmsg)图9：各代EBS在多个线程和4KiB大小I/O下的随机写入/读取延迟。线程到核心绑定意味着每个线程独占一个CPU核心。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYnbZqF8PmKEI72CzjNkcaAgib5q36FkI02tLcor3jPWskCze1jputHkA/640?wx_fmt=png&from=appmsg)图10：吞吐量比较（以EBS1为基准）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYib4pbcCn15Wibwfs6Z5bSyIf0c5OXJeMYzcIJmFaKXYtmPEHNTjIkiaog/640?wx_fmt=png&from=appmsg)图11：EBS的8KiB大小平均和尾延迟细分。第一跳：计算到存储端的网络延迟。第二跳：从BlockServer到Pangu的网络延迟。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYMedAJWcY4SzrwCVX1Ruqkg8khdwrchVuKKNNmjIcdLiatuyGJVCQwhg/640?wx_fmt=png&from=appmsg)图12：BlockClient在不同HT数量下的最大吞吐量和IOPS变化。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYlhOcOWicLHFzP01I2KW52YliaOLkTBgjhpoPCPbqdE0Y2iaictt4giaE1Ww/640?wx_fmt=png&from=appmsg)图13：联合BlockManager的架构。
+- **Q1：如果从未采用日志结构设计，会怎样？**  
+- **Q2：如果我们用开源软件构建EBS，会怎样？**  
+- **Q3：如果Pangu和EBS从未分开，会怎样？**  
+- 参考资料：
+- *   Zhang, W., et al. (2024). What’s the Story in EBS Glory: Evolutions and Lessons in Building Cloud Block Store. In Proceedings of the 22nd USENIX Conference on File and Storage Technologies (pp. 277-290). Santa Clara, CA: USENIX Association. Retrieved from https://www.usenix.org/system/files/fast24-zhang-weidong.pdf
+- *   FAST '24 - What's the Story in EBS Glory: Evolutions and Lessons in Building Cloud Block Store. (2024, March 28). YouTube. Retrieved from https://www.youtube.com/watch?v=37X8vCuLDRg
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9aGII57gib73THR3rqswjTYJiaz4DyqHvNdhicGgbs9MnJgGAGH1JbWOuO9FXfBibj0dHUV20BQ9IB8g/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYkVSPbHcAPrksZtuKtJ8FtXW49CqGssIhpABKBaAkwXN1RC1GuXl3aw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYuMgdnqSibrWOg1UcucXeicuCQG9vuApjKLLy1w7VgNLBPf7xZqS9AVibA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYGicFHRcIXnIHJFIHC7G4Lzons6bCYPpicVZFpX0hKsIAPA5bPTWwwPgw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYRsdsibJxQsdX0Ds4newdqxH4yVtn66PxpiaRuSRsexqicDfHovWXkI7CA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYblSMtOKSibLzyKNaaVnTGNKXP3Kq8pUGByu23KHicGGB5Ae27G3Kt1fA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYMicHYibFt2C9XXu4GnPx9fib9nvLprYPge7XNSm4C1RYGBMgmBzOww5Pg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYUe2180xKO4pzjicZXicialv2oGibJGbKoLCb3BwmsMC6sXEdUfzLjuzMfw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTY5sytM3ZcUiabEezmprOTWRDvx56oSqC2zmibc5oX6Eeq0HDrbpKM3Fibw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYPFicIaIer8lp2U5ZUvu7QZbVZsnSplfgqhwH6WQsFmTr3QwP0g3YEOg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYMWYhLibic8KOw0k3AC26egbGtYq36DSTNNP72tiaFGLP9duc1I6bHoxYw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYM14wKibic1M0kHGdEbyzBK7MBHWu63Y3yexaMWbiaeNzBOn4ibKD43ias9Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYhGo2hp6CayiarQkhMBr2dmnvZbl2ylFhmricMoiby5DDn4cTL9CzVPnPw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYcPXPMPMh9D2OjpWiaiaclqhukckXSWFYicjC9JCQaopK6c7Io1kJiaEv3w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYovdwUKKVCJ5u0bSsdIfk4sY3W3xF5kGzV3qhqfDJUTSBO4PygL0Wiaw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTY5ANQIgQxqPSqxL4NXWH800XfD8QoBdiaIWzumBk7GzCoXw5EPHHINGQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYUHRzDq9ciciabwjoTbiacm05QW1A4a5paQQGG5ODzPmdA8MCJpM4iazL8g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTY7yAHypnc0zN4SJbTJ9bGOt4AkqSPaEdXzyvXUcfSMnrzm9xVHvArvA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYBMJ2xfHRicicdkib80ozbkIqaBHIdAp3hTstI5E84dvHb0hVLHicVQibxYw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYQw4OPHMPawxa9cKwZnhbP0PSpyiaicmSj64a0icgH1gjzurJC1873PTDA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYUIWibaMBBlxYyaebY6N9JIENI0X5UaLVyz3pIKgqWZVekGz4O4aLsmw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYXBQOyZwDmofMNGwjaHSGEbxibLl5I5MuAuUYASPCuSzaBQZhibZpAjcA/640?wx_fmt=png&from=appmsg)图1：阿里巴巴EBS时间线
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYW2V37zkXUB7m3TwL8xVNedzqmf2xlibJ8y5YVgI3qogd5KaWEpUoueQ/640?wx_fmt=png&from=appmsg)图2：EBS1的系统架构（§2.1）。VD：虚拟磁盘。VM：虚拟机。BlockManagers和ChunkManagers均运行三个实例的Paxos组。每个VM可以托管多个VD
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYTlHSs3sL51SiaIf4McVFrCibL81Vs6QdGuuhewdfUGSwJ63CYNmj7Vdg/640?wx_fmt=png&from=appmsg)图3：EBS2的概述。LSBD：日志结构块设备。REP.DataFile：具有三重复制的DataFile。EC.DataFile：使用EC(8,3)编码的DataFile
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYiagzyYJzF9nVRGiboaibXN1FkF18M9YY0SCaCqd9pJhAqxHvHUOpUmmjg/640?wx_fmt=png&from=appmsg)图4：EBS2的磁盘分段设计（§2.2）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYjn4OsibGk3ib6NEd3qPlpnl45GD2LiabnVFj5qFYiaARmkD3h89Qtjniacw/640?wx_fmt=png&from=appmsg)图5：LSBD的数据组织和持久化格式。TxnFile：事务文件。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYl7ZYbZ8GsLtjEngv2uX1T7jnB9MGFSPGPZaL3rDCOLleicyoHL5TsLQ/640?wx_fmt=png&from=appmsg)图6：EBS2中的垃圾回收。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTY6oICaaybrqYS7jILBpicO8SpMTvicP1IlJ44w93up93UibOfNJ8iayDfGw/640?wx_fmt=png&from=appmsg)图7：EBS3的架构和I/O流。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYSDLRxajjtxJwqDKQY62ibbiafPxBLJN8OdQyXGF2puQib6ibjw2Bfy7NCA/640?wx_fmt=png&from=appmsg)图8：基于Silesia压缩语料库的FPGA卸载和仅CPU（8核）压缩的压缩性能比较。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYMiaykOsE64QicD7aDaFbNXkK8U11e6vhGYbz1l9p7ychMYyQUTkmI76w/640?wx_fmt=png&from=appmsg)图9：各代EBS在多个线程和4KiB大小I/O下的随机写入/读取延迟。线程到核心绑定意味着每个线程独占一个CPU核心。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYnbZqF8PmKEI72CzjNkcaAgib5q36FkI02tLcor3jPWskCze1jputHkA/640?wx_fmt=png&from=appmsg)图10：吞吐量比较（以EBS1为基准）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYib4pbcCn15Wibwfs6Z5bSyIf0c5OXJeMYzcIJmFaKXYtmPEHNTjIkiaog/640?wx_fmt=png&from=appmsg)图11：EBS的8KiB大小平均和尾延迟细分。第一跳：计算到存储端的网络延迟。第二跳：从BlockServer到Pangu的网络延迟。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYMedAJWcY4SzrwCVX1Ruqkg8khdwrchVuKKNNmjIcdLiatuyGJVCQwhg/640?wx_fmt=png&from=appmsg)图12：BlockClient在不同HT数量下的最大吞吐量和IOPS变化。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p9aGII57gib73THR3rqswjTYlhOcOWicLHFzP01I2KW52YliaOLkTBgjhpoPCPbqdE0Y2iaictt4giaE1Ww/640?wx_fmt=png&from=appmsg)图13：联合BlockManager的架构。
+- **Q1：如果从未采用日志结构设计，会怎样？**  
+- **Q2：如果我们用开源软件构建EBS，会怎样？**  
+- **Q3：如果Pangu和EBS从未分开，会怎样？**  
+- 参考资料：
+- *   Zhang, W., et al. (2024). What’s the Story in EBS Glory: Evolutions and Lessons in Building Cloud Block Store. In Proceedings of the 22nd USENIX Conference on File and Storage Technologies (pp. 277-290). Santa Clara, CA: USENIX Association. Retrieved from https://www.usenix.org/system/files/fast24-zhang-weidong.pdf
+- *   FAST '24 - What's the Story in EBS Glory: Evolutions and Lessons in Building Cloud Block Store. (2024, March 28). YouTube. Retrieved from https://www.youtube.com/watch?v=37X8vCuLDRg
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

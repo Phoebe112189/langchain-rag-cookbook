@@ -1,0 +1,189 @@
+{
+    "company_focus": "Goldman Sachs (Global Macro Outlook)",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "Bank of England",
+            "type": "Company"
+        },
+        {
+            "name": "Bank of Japan",
+            "type": "Company"
+        },
+        {
+            "name": "USA",
+            "type": "Macro"
+        },
+        {
+            "name": "China",
+            "type": "Macro"
+        },
+        {
+            "name": "Germany",
+            "type": "Macro"
+        },
+        {
+            "name": "Europe",
+            "type": "Macro"
+        },
+        {
+            "name": "GDP Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "CPI",
+            "type": "Metric"
+        },
+        {
+            "name": "USD",
+            "type": "Macro"
+        },
+        {
+            "name": "Current Account Surplus",
+            "type": "Metric"
+        },
+        {
+            "name": "Productivity",
+            "type": "Metric"
+        },
+        {
+            "name": "Policy Rate",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "USA",
+            "type": "GDP_GROWTH_FORECAST",
+            "properties": {
+                "year": "2026-Q4",
+                "value": "2.5%",
+                "numeric_value": 0.025,
+                "unit": "percentage",
+                "logic": "高盛预测美国2026年四季度GDP增速为2.5%，主要支撑因素包括关税影响减弱、减税政策及降息",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "China",
+            "type": "GDP_GROWTH_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "Higher than market consensus",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "高盛预计中国2026年经济增长将高于市场共识，出口增长将抵消房地产行业的负面影响",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "China",
+            "target": "Current Account Surplus",
+            "type": "MACRO_METRIC_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "~1% of global GDP",
+                "numeric_value": 0.01,
+                "unit": "percentage",
+                "logic": "经常账户盈余预计扩大至全球GDP的1%左右，利好商品生产和出口导向型行业",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "USD",
+            "type": "CURRENCY_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "Weakening",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "预计2026年美元将持续走弱，因美联储可能比其他发达市场降息幅度更大",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "USA",
+            "target": "Productivity",
+            "type": "MACRO_METRIC",
+            "properties": {
+                "year": "2026-E",
+                "value": "2%左右",
+                "numeric_value": 0.02,
+                "unit": "percentage",
+                "logic": "美国生产率已从疫情前约1.5%回升至2%左右，未来可能进一步加速",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Federal Reserve",
+            "target": "Policy Rate",
+            "type": "POLICY_EXPECTATION",
+            "properties": {
+                "year": "2026-E",
+                "value": "Further rate cuts",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "有理由相信2026年内会出现更多降息，降息很大程度取决于近期数据走势",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Bank of Japan",
+            "target": "Policy Rate",
+            "type": "POLICY_EXPECTATION",
+            "properties": {
+                "year": "2026-E",
+                "value": "+50 bps every 6 months",
+                "numeric_value": 0.005,
+                "unit": "percentage",
+                "logic": "日本政策利率每六个月左右会上调50个基点",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Germany",
+            "type": "MACRO_INFLUENCE",
+            "properties": {
+                "year": "2026-E",
+                "value": "Economic drag",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "中国经常账户盈余扩大将对欧洲经济构成拖累，尤其是德国",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "CPI",
+            "type": "INFLATION_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "Close to target",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "高盛预计2026年底前发达国家通胀将接近央行目标",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        }
+    ]
+}

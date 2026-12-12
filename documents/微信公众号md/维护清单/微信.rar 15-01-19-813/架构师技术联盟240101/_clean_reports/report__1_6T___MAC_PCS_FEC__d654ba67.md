@@ -1,0 +1,111 @@
+# 删除报告：1_6T以太网_深入了解MAC_PCS和FEC机制.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/1_6T以太网_深入了解MAC_PCS和FEC机制.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__1_6T___MAC_PCS_FEC__d654ba67.md
+
+## 统计
+- 原始行数: 358
+- 正则后行数: 176
+- 最终行数: 176
+- 正则删除行数(估算): 46
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 46
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZC6er2hUWYApJtycc9OqsdrkjxnkwoCyjMfC0QNzc5WtOla15mFATIiac9oS3DBkMIutCDb3QRYVNA/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZC6er2hUWYApJtycc9OqsdrLVq2T1jFMl5nOUBwQvnhSspqT9jkVCwVgudRJRibHicPUAQGtuNUHg5w/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- 自20世纪80年代以来，以太网一直是一项基础技术。早期，工作站和个人电脑使用同轴电缆以10Mbps速率的共享局域网连接到现场服务器。此后，以太网不断发展，不仅支持双绞线和光纤布线，速率也从100Mbps发展到100Gbps，甚至是最新的1.6Tbps标准。  
+- **相关阅读：**  
+- *   [InfiniBand，撼动不了以太网？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745867&idx=1&sn=301ca0629cc23bd26b7c80a4f4112da5&chksm=83e8ea6ab49f637c5e51dc9814abf97e1f2ea1c81de2c838d8e64e5e3d89598a1cfede82712c&scene=21#wechat_redirect)  
+- *   [什么是“以太网交换机”？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745756&idx=1&sn=457e3205604f31d15230c38fed38eefb&chksm=83e8edfdb49f64ebb60e6e8bb3254ba7f9c0887f54613c36d5178cefb73ad3ad493ccb3b25a7&scene=21#wechat_redirect)  
+- *   [2023年以太网交换芯片行业报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745243&idx=1&sn=75c3034d8d525420d9ebc06e603e72ac&chksm=83e8effab49f66ec3399e884b20b5c5bff8e493ad2759e2251710736f345124faff29891f05e&scene=21#wechat_redirect)  
+- *   [企业万兆以太网交换技术概述和应用](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736445&idx=1&sn=fd04a051596d463190900d534f72cb3f&chksm=83e8c15cb49f484aef4877cc997356bd375a92190f12e243831aae6be8c2bd1d4b735d9e1bae&scene=21#wechat_redirect)  
+- *   [以太网交换机技术及行业分析（2022）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736347&idx=1&sn=bcddc493fdde0c0176dd13e9ef9489ed&chksm=83e8c0bab49f49acc088b292bcfb4c71f3bdd89aef24e45b5b34ceec562e19f850c78cbdb804&scene=21#wechat_redirect)  
+- *   [VXLAN与MPLS：从数据中心到城域以太网](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650734044&idx=1&sn=7f80d5a75aa980444aaf3c5c04f7639d&chksm=83e93bbdb49eb2ab139cb507ade822401c09bfdf086a2885f9283a5664df0ffc5187efa64063&scene=21#wechat_redirect)  
+- *   [1.6T以太网来袭，IP挑战如何破？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650732107&idx=1&sn=f95572d536fd1a60e208bfb59c78759e&chksm=83e9302ab49eb93cdd9498ecd0793ef6d2f12669be967e1cf494bfe445d3522242afdedffdb2&scene=21#wechat_redirect)  
+- *   [800G以太网来了，设计挑战如何破？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650731855&idx=1&sn=fbe6149df19318fc66588635b3d12e77&chksm=83e9332eb49eba3888ef3d6ac74713bd77683942c4bd76dba9672b0e8413fe85a8b2a593edf1&scene=21#wechat_redirect)  
+- *   [收藏：全解以太网交换机知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650728122&idx=2&sn=71ed30382482cf04ad01feb1eb4be9ee&chksm=83e920dbb49ea9cdf2e3f800e1d0ac30d37ea1922fc0c2bb02fd9490975c9bd5d24bfba255e0&scene=21#wechat_redirect)  
+- *   [详解数据中心的增强型以太网](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650719520&idx=1&sn=929245c3bc713fcde96280945fb5d547&chksm=83e90341b49e8a575dea4bbed40fddac4eacb4c9075bcbaafd61205fc6e5f289655e11ea48e6&scene=21#wechat_redirect)  
+- *   [详解以太网介质技术发展史](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650719494&idx=1&sn=12fdc26a91f29d0f3619cd9bc47a2081&chksm=83e90367b49e8a71e35f1a9c59f2e0bb37325f0a4e256ee0a9e6197d799d03c69404cd0b74e8&scene=21#wechat_redirect)  
+- *   [400G以太网采用PAM-4新信令编码技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650721025&idx=1&sn=01995022fa48886ee2d6c4f9a49bb61f&chksm=83e90d60b49e8476b82aa19c6b3f148eceade89881e6898843dfa24793f0fda58cdee038ed52&scene=21#wechat_redirect)  
+- **我们为什么需要如此高的传输速度？**
+- 以太网的发展主要有两个维度：
+- 1.
+- 传输和存储海量数据的性能得到了提升；
+- 2.
+- 网络的可预测性和可靠性得到了提高，即使是要求最苛刻的控制系统也能被满足。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/CB90MLwUv2eriaHR5EymvzCicSBLicexDiamQpic6YR6kuIzB79b5XmJEG7J9q7Mhzm290bOEZ2oOw0iawPcAtmswIDQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- _图1：以太网的巨大世界（以太网联盟）_
+- 预计该标准将于2026年春季确定。不过，我们预计2024年底即可完成基线功能。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/CB90MLwUv2eriaHR5EymvzCicSBLicexDiamemkTYWufR8EpY5H9QFsEKHiaGSgVa1OicBTreqNhyZxmLbRnnibpH3z7Q/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/CB90MLwUv2eriaHR5EymvzCicSBLicexDiamze6OBfHh9tGG3OffiaxrOFEtzURicK59kDoQVsTrtKxxCZq0de9qqvcA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/CB90MLwUv2eriaHR5EymvzCicSBLicexDiamEprTRDG1KTh1vZOXI40wlg1uiaVicFw9HibeTaG9QAhRbyQdZAgQ3z6qA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/CB90MLwUv2eriaHR5EymvzCicSBLicexDiamvKHSZr0rXyMtQT0LWqxFhBrb8gOyIl1fjmicdEqzzegmf3HXVK3FqzQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/CB90MLwUv2eriaHR5EymvzCicSBLicexDiamicrfdrxZqicwMKnzAciawIsicfPEMxJ6DKaZWQr1v8ib8D2O9kYIf5Ov7QA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/CB90MLwUv2eriaHR5EymvzCicSBLicexDiamPpBHUVmR6C30TyRYPjJskxrWAMqdElKiazGsFGe1yDWpghTBNGSJaKA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+-  **总结** 
+- 来源：半导体行业观察
+- 更新提醒：“[**存储系统基础知识全解（终极版）**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”和“[**服务器基础知识全解(终极版)**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740144&idx=1&sn=8ab61c5124467332fed5f808ab18850c&chksm=83e8d3d1b49f5ac70927726b4c2e0f63a16204ec74ba056669b2425e02fea83793ffd10ca6d8&scene=21#wechat_redirect)”已经更新发布，还没有获取的读者，请在点击“原文链接”在微店留言获取（PDF阅读版本）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZC6er2hUWYApJtycc9OqsdrkjxnkwoCyjMfC0QNzc5WtOla15mFATIiac9oS3DBkMIutCDb3QRYVNA/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZC6er2hUWYApJtycc9OqsdrLVq2T1jFMl5nOUBwQvnhSspqT9jkVCwVgudRJRibHicPUAQGtuNUHg5w/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- 自20世纪80年代以来，以太网一直是一项基础技术。早期，工作站和个人电脑使用同轴电缆以10Mbps速率的共享局域网连接到现场服务器。此后，以太网不断发展，不仅支持双绞线和光纤布线，速率也从100Mbps发展到100Gbps，甚至是最新的1.6Tbps标准。  
+- **相关阅读：**  
+- *   [InfiniBand，撼动不了以太网？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745867&idx=1&sn=301ca0629cc23bd26b7c80a4f4112da5&chksm=83e8ea6ab49f637c5e51dc9814abf97e1f2ea1c81de2c838d8e64e5e3d89598a1cfede82712c&scene=21#wechat_redirect)  
+- *   [什么是“以太网交换机”？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745756&idx=1&sn=457e3205604f31d15230c38fed38eefb&chksm=83e8edfdb49f64ebb60e6e8bb3254ba7f9c0887f54613c36d5178cefb73ad3ad493ccb3b25a7&scene=21#wechat_redirect)  
+- *   [2023年以太网交换芯片行业报告](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745243&idx=1&sn=75c3034d8d525420d9ebc06e603e72ac&chksm=83e8effab49f66ec3399e884b20b5c5bff8e493ad2759e2251710736f345124faff29891f05e&scene=21#wechat_redirect)  
+- *   [企业万兆以太网交换技术概述和应用](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736445&idx=1&sn=fd04a051596d463190900d534f72cb3f&chksm=83e8c15cb49f484aef4877cc997356bd375a92190f12e243831aae6be8c2bd1d4b735d9e1bae&scene=21#wechat_redirect)  
+- *   [以太网交换机技术及行业分析（2022）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736347&idx=1&sn=bcddc493fdde0c0176dd13e9ef9489ed&chksm=83e8c0bab49f49acc088b292bcfb4c71f3bdd89aef24e45b5b34ceec562e19f850c78cbdb804&scene=21#wechat_redirect)  
+- *   [VXLAN与MPLS：从数据中心到城域以太网](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650734044&idx=1&sn=7f80d5a75aa980444aaf3c5c04f7639d&chksm=83e93bbdb49eb2ab139cb507ade822401c09bfdf086a2885f9283a5664df0ffc5187efa64063&scene=21#wechat_redirect)  
+- *   [1.6T以太网来袭，IP挑战如何破？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650732107&idx=1&sn=f95572d536fd1a60e208bfb59c78759e&chksm=83e9302ab49eb93cdd9498ecd0793ef6d2f12669be967e1cf494bfe445d3522242afdedffdb2&scene=21#wechat_redirect)  
+- *   [800G以太网来了，设计挑战如何破？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650731855&idx=1&sn=fbe6149df19318fc66588635b3d12e77&chksm=83e9332eb49eba3888ef3d6ac74713bd77683942c4bd76dba9672b0e8413fe85a8b2a593edf1&scene=21#wechat_redirect)  
+- *   [收藏：全解以太网交换机知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650728122&idx=2&sn=71ed30382482cf04ad01feb1eb4be9ee&chksm=83e920dbb49ea9cdf2e3f800e1d0ac30d37ea1922fc0c2bb02fd9490975c9bd5d24bfba255e0&scene=21#wechat_redirect)  
+- *   [详解数据中心的增强型以太网](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650719520&idx=1&sn=929245c3bc713fcde96280945fb5d547&chksm=83e90341b49e8a575dea4bbed40fddac4eacb4c9075bcbaafd61205fc6e5f289655e11ea48e6&scene=21#wechat_redirect)  
+- *   [详解以太网介质技术发展史](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650719494&idx=1&sn=12fdc26a91f29d0f3619cd9bc47a2081&chksm=83e90367b49e8a71e35f1a9c59f2e0bb37325f0a4e256ee0a9e6197d799d03c69404cd0b74e8&scene=21#wechat_redirect)  
+- *   [400G以太网采用PAM-4新信令编码技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650721025&idx=1&sn=01995022fa48886ee2d6c4f9a49bb61f&chksm=83e90d60b49e8476b82aa19c6b3f148eceade89881e6898843dfa24793f0fda58cdee038ed52&scene=21#wechat_redirect)  
+- **我们为什么需要如此高的传输速度？**
+- 以太网的发展主要有两个维度：
+- 1.
+- 传输和存储海量数据的性能得到了提升；
+- 2.
+- 网络的可预测性和可靠性得到了提高，即使是要求最苛刻的控制系统也能被满足。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/CB90MLwUv2eriaHR5EymvzCicSBLicexDiamQpic6YR6kuIzB79b5XmJEG7J9q7Mhzm290bOEZ2oOw0iawPcAtmswIDQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- _图1：以太网的巨大世界（以太网联盟）_
+- 预计该标准将于2026年春季确定。不过，我们预计2024年底即可完成基线功能。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/CB90MLwUv2eriaHR5EymvzCicSBLicexDiamemkTYWufR8EpY5H9QFsEKHiaGSgVa1OicBTreqNhyZxmLbRnnibpH3z7Q/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/CB90MLwUv2eriaHR5EymvzCicSBLicexDiamze6OBfHh9tGG3OffiaxrOFEtzURicK59kDoQVsTrtKxxCZq0de9qqvcA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/CB90MLwUv2eriaHR5EymvzCicSBLicexDiamEprTRDG1KTh1vZOXI40wlg1uiaVicFw9HibeTaG9QAhRbyQdZAgQ3z6qA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/CB90MLwUv2eriaHR5EymvzCicSBLicexDiamvKHSZr0rXyMtQT0LWqxFhBrb8gOyIl1fjmicdEqzzegmf3HXVK3FqzQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/CB90MLwUv2eriaHR5EymvzCicSBLicexDiamicrfdrxZqicwMKnzAciawIsicfPEMxJ6DKaZWQr1v8ib8D2O9kYIf5Ov7QA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/CB90MLwUv2eriaHR5EymvzCicSBLicexDiamPpBHUVmR6C30TyRYPjJskxrWAMqdElKiazGsFGe1yDWpghTBNGSJaKA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+-  **总结** 
+- 来源：半导体行业观察
+- 更新提醒：“[**存储系统基础知识全解（终极版）**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”和“[**服务器基础知识全解(终极版)**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740144&idx=1&sn=8ab61c5124467332fed5f808ab18850c&chksm=83e8d3d1b49f5ac70927726b4c2e0f63a16204ec74ba056669b2425e02fea83793ffd10ca6d8&scene=21#wechat_redirect)”已经更新发布，还没有获取的读者，请在点击“原文链接”在微店留言获取（PDF阅读版本）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)

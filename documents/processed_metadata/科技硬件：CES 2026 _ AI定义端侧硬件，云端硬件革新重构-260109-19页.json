@@ -1,0 +1,183 @@
+{
+    "company_focus": "Global Technology Hardware & Infrastructure / Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "CES 2026",
+            "type": "Event"
+        },
+        {
+            "name": "Nvidia",
+            "type": "Company"
+        },
+        {
+            "name": "Apple",
+            "type": "Company"
+        },
+        {
+            "name": "Microsoft",
+            "type": "Company"
+        },
+        {
+            "name": "Qualcomm",
+            "type": "Company"
+        },
+        {
+            "name": "Intel",
+            "type": "Company"
+        },
+        {
+            "name": "AMD",
+            "type": "Company"
+        },
+        {
+            "name": "Samsung",
+            "type": "Company"
+        },
+        {
+            "name": "Lenovo",
+            "type": "Company"
+        },
+        {
+            "name": "Dell",
+            "type": "Company"
+        },
+        {
+            "name": "HP",
+            "type": "Company"
+        },
+        {
+            "name": "Broadcom",
+            "type": "Company"
+        },
+        {
+            "name": "Marvell",
+            "type": "Company"
+        },
+        {
+            "name": "AI PCs",
+            "type": "Product"
+        },
+        {
+            "name": "AI Smartphones",
+            "type": "Product"
+        },
+        {
+            "name": "Edge AI",
+            "type": "Sector"
+        },
+        {
+            "name": "Cloud Hardware",
+            "type": "Sector"
+        },
+        {
+            "name": "Semiconductors",
+            "type": "Sector"
+        },
+        {
+            "name": "CPO (Co-Packaged Optics)",
+            "type": "Product"
+        },
+        {
+            "name": "HBM (High Bandwidth Memory)",
+            "type": "Product"
+        },
+        {
+            "name": "Revenue Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "Penetration Rate",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "AI PCs",
+            "target": "Penetration Rate",
+            "type": "MARKET_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "Significant increase",
+                "logic": "高盛预计 2026 年将成为 AI PC 大规模普及的关键年份，端侧 AI 能力将定义下一代 PC 体验。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Nvidia",
+            "target": "Cloud Hardware",
+            "type": "MARKET_LEADERSHIP",
+            "properties": {
+                "year": "2026",
+                "value": "Dominant supplier",
+                "logic": "英伟达在 CES 2026 展示了其最新的云端 AI 加速芯片，继续重构数据中心硬件标准。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Apple",
+            "target": "AI Smartphones",
+            "type": "PRODUCT_STRATEGY",
+            "properties": {
+                "year": "2026",
+                "value": "On-device AI integration",
+                "logic": "苹果通过深度整合自研芯片与 AI 功能，旨在 2026 年进一步提升智能手机的交互智能化水平。",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "CPO (Co-Packaged Optics)",
+            "target": "Cloud Hardware",
+            "type": "TECHNOLOGY_TREND",
+            "properties": {
+                "year": "2026",
+                "value": "Critical for interconnects",
+                "logic": "共封装光学（CPO）技术被视为解决云端硬件功耗与带宽瓶颈的核心革新。",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Qualcomm",
+            "target": "Edge AI",
+            "type": "MARKET_EXPANSION",
+            "properties": {
+                "year": "2026",
+                "value": "Diversifying beyond mobile",
+                "logic": "高通在 CES 2026 展示了其在汽车、工业等领域端侧 AI 的广泛应用前景。",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "HBM (High Bandwidth Memory)",
+            "target": "Semiconductors",
+            "type": "SUPPLY_CONSTRAINT",
+            "properties": {
+                "year": "2026",
+                "value": "Persistent demand-supply gap",
+                "logic": "尽管产能扩张，高盛认为 2026 年高带宽内存（HBM）仍将处于供需紧平衡状态。",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Samsung",
+            "target": "AI Smartphones",
+            "type": "MARKET_COMPETITION",
+            "properties": {
+                "year": "2026",
+                "value": "Leading ecosystem rollout",
+                "logic": "三星通过 Galaxy 系列全线产品的 AI 化，试图在 2026 年的全球端侧硬件竞争中占据主动。",
+                "weight": 0.6,
+                "is_forecast": false
+            }
+        }
+    ]
+}

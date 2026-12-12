@@ -1,0 +1,56 @@
+{
+  "total": 36,
+  "primary_distribution": {
+    "graph": 18,
+    "hybrid": 12,
+    "vector": 3,
+    "fts5": 3
+  },
+  "route_target_distribution": {
+    "global": 18,
+    "local": 18
+  },
+  "retry_distribution": {
+    "ok": 30,
+    "retry": 6
+  },
+  "canary_distribution": {
+    "control": 34,
+    "canary": 2
+  },
+  "low_conf_rate": 0.1667,
+  "low_conf_count": 6,
+  "top_entities": [
+    [
+      "AAPL",
+      6
+    ],
+    [
+      "NVDA",
+      6
+    ],
+    [
+      "MSFT",
+      3
+    ],
+    [
+      "META",
+      3
+    ],
+    [
+      "AMD",
+      3
+    ],
+    [
+      "AMZN",
+      3
+    ]
+  ],
+  "avg_confidence_by_primary": {
+    "graph": 0.7047,
+    "hybrid": 0.6985,
+    "vector": 0.6671,
+    "fts5": 0.5491
+  },
+  "trace_path": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/artifacts/router_trace.jsonl"
+}

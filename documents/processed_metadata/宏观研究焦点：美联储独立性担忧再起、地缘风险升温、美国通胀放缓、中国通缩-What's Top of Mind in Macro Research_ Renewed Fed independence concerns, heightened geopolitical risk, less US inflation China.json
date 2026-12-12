@@ -1,0 +1,243 @@
+{
+    "company_focus": "Goldman Sachs (Global Macro Research)",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "US Dollar",
+            "type": "Macro"
+        },
+        {
+            "name": "CHF",
+            "type": "Macro"
+        },
+        {
+            "name": "Gold",
+            "type": "Product"
+        },
+        {
+            "name": "Brent Oil",
+            "type": "Product"
+        },
+        {
+            "name": "US Core CPI",
+            "type": "Metric"
+        },
+        {
+            "name": "Fed Policy Rate",
+            "type": "Metric"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Macro"
+        },
+        {
+            "name": "AI Transition",
+            "type": "Sector"
+        },
+        {
+            "name": "Donald Trump",
+            "type": "Person"
+        },
+        {
+            "name": "Fannie Mae",
+            "type": "Company"
+        },
+        {
+            "name": "Freddie Mac",
+            "type": "Company"
+        },
+        {
+            "name": "China",
+            "type": "Macro"
+        },
+        {
+            "name": "Japan",
+            "type": "Macro"
+        },
+        {
+            "name": "US GDP Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "Labor Productivity",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "Gold",
+            "type": "PRICE_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "$4,900/toz",
+                "numeric_value": 4900.0,
+                "unit": "USD/toz",
+                "logic": "Goldman Sachs sees significant upside risk to its end-2026 gold price forecast of $4,900/toz.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Brent Oil",
+            "type": "PRICE_FORECAST",
+            "properties": {
+                "year": "2027",
+                "value": "$58/bbl",
+                "numeric_value": 58.0,
+                "unit": "USD/bbl",
+                "logic": "Higher expected US and Russian production led GS to lower its 2027 Brent oil price forecast to $58/bbl.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "US Core CPI",
+            "type": "INFLATION_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "2.0%",
+                "numeric_value": 0.02,
+                "unit": "percentage",
+                "logic": "GS expects year-over-year core CPI likely to fall to 2.0% by December 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Federal Reserve",
+            "target": "Fed Policy Rate",
+            "type": "POLICY_EXPECTATION",
+            "properties": {
+                "year": "2026-YE",
+                "value": "3.13%",
+                "numeric_value": 0.0313,
+                "unit": "percentage",
+                "logic": "GS expects two 25bp rate cuts in June and September to a terminal rate of 3.0-3.25% (Table shows 3.13%).",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "S&P 500",
+            "type": "EQUITY_FORECAST",
+            "properties": {
+                "year": "2026-YE",
+                "value": "7,600",
+                "numeric_value": 7600.0,
+                "unit": "points",
+                "logic": "Goldman Sachs target price for S&P 500 at the end of 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "S&P 500",
+            "type": "EPS_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "$305",
+                "numeric_value": 305.0,
+                "unit": "USD",
+                "logic": "GS forecast for S&P 500 EPS in 2026 is $305.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Transition",
+            "target": "Labor Productivity",
+            "type": "IMPACT_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "+15%",
+                "numeric_value": 0.15,
+                "unit": "percentage",
+                "logic": "Baseline forecast of a 15% AI-driven uplift to US labor productivity.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Transition",
+            "target": "Employment",
+            "type": "IMPACT_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "6-7% job displacement",
+                "numeric_value": 0.065,
+                "unit": "percentage",
+                "logic": "AI-driven productivity uplift implies displacement of 6-7% of jobs as AI is widely adopted.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Fannie Mae",
+            "target": "Mortgage Bonds",
+            "type": "ASSET_PURCHASE",
+            "properties": {
+                "year": "2026",
+                "value": "$200bn",
+                "numeric_value": 200.0,
+                "unit": "USD billion",
+                "logic": "Trump instructed Fannie Mae and Freddie Mac to purchase $200bn of mortgage bonds.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Donald Trump",
+            "target": "Credit Card Rate",
+            "type": "POLICY_PROPOSAL",
+            "properties": {
+                "year": "2026",
+                "value": "10% cap",
+                "numeric_value": 0.1,
+                "unit": "percentage",
+                "logic": "Trump's proposal to cap credit card interest rates at 10% for one year.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "US GDP Growth",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "2.9%",
+                "numeric_value": 0.029,
+                "unit": "percentage",
+                "logic": "GS forecast for US CY2026 GDP growth is 2.9%.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "China",
+            "type": "GDP_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "4.8%",
+                "numeric_value": 0.048,
+                "unit": "percentage",
+                "logic": "GS forecast for China CY2026 GDP growth is 4.8%.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        }
+    ]
+}

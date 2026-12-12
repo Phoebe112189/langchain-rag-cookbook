@@ -1,0 +1,233 @@
+{
+    "company_focus": "Semiconductor Capital Equipment & Storage / Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Applied Materials",
+            "type": "Company"
+        },
+        {
+            "name": "Lam Research",
+            "type": "Company"
+        },
+        {
+            "name": "KLA Corp",
+            "type": "Company"
+        },
+        {
+            "name": "Teradyne",
+            "type": "Company"
+        },
+        {
+            "name": "Entegris",
+            "type": "Company"
+        },
+        {
+            "name": "MKS Instruments",
+            "type": "Company"
+        },
+        {
+            "name": "Micron",
+            "type": "Company"
+        },
+        {
+            "name": "WDC",
+            "type": "Company"
+        },
+        {
+            "name": "Seagate",
+            "type": "Company"
+        },
+        {
+            "name": "TSMC",
+            "type": "Company"
+        },
+        {
+            "name": "WFE",
+            "type": "Metric"
+        },
+        {
+            "name": "HBM4",
+            "type": "Product"
+        },
+        {
+            "name": "NAND",
+            "type": "Product"
+        },
+        {
+            "name": "SSD",
+            "type": "Product"
+        },
+        {
+            "name": "Target Price",
+            "type": "Metric"
+        },
+        {
+            "name": "EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Revenue",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "WFE",
+            "type": "MARKET_SIZE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "11% YoY growth",
+                "numeric_value": 0.11,
+                "unit": "percentage",
+                "logic": "WFE growth led by node transitions in logic and DRAM for AI datacenters",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Applied Materials",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "$250",
+                "numeric_value": 250.0,
+                "unit": "USD",
+                "logic": "12-month target price based on 22X P/E on normalized EPS",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Lam Research",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "$100",
+                "numeric_value": 100.0,
+                "unit": "USD",
+                "logic": "12-month target price based on 22X P/E on normalized EPS",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Micron",
+            "type": "EQUITY_VALUATION",
+            "properties": {
+                "year": "2026",
+                "value": "$235",
+                "numeric_value": 235.0,
+                "unit": "USD",
+                "logic": "12-month target price based on 15X P/E on normalized EPS",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "HBM4",
+            "target": "WFE",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026-2H",
+                "value": "Volume ramp",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "HBM4 volumes expected to ramp in 2H26, providing spending visibility",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "NAND",
+            "target": "Pricing",
+            "type": "PRICING_TREND",
+            "properties": {
+                "year": "2026-E",
+                "value": "Sequential increases",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Tightening S/D dynamics drive sequential price increases through 2026",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "SSD",
+            "target": "Micron",
+            "type": "REVENUE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Incremental tailwinds",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "SSD demand from hyperscalers adds incremental tailwinds for memory players",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Applied Materials",
+            "target": "EPS",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$11.35",
+                "numeric_value": 11.35,
+                "unit": "USD",
+                "logic": "Goldman Sachs estimate for AMAT 2026 EPS (excl. SBC)",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Lam Research",
+            "target": "EPS",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$4.55",
+                "numeric_value": 4.55,
+                "unit": "USD",
+                "logic": "Goldman Sachs estimate for LRCX 2026 EPS (excl. SBC)",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "WDC",
+            "target": "EPS",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$15.65",
+                "numeric_value": 15.65,
+                "unit": "USD",
+                "logic": "Goldman Sachs estimate for WDC 2026 EPS (excl. SBC)",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "TSMC",
+            "target": "WFE",
+            "type": "DEMAND_DRIVER",
+            "properties": {
+                "year": "2026-1Q/2Q",
+                "value": "N2 initial volumes",
+                "numeric_value": 2.0,
+                "unit": "nm",
+                "logic": "Initial volumes of N2 in major customers expected in 1Q-2Q26",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        }
+    ]
+}

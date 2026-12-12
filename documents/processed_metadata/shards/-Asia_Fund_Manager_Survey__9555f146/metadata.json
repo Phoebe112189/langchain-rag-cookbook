@@ -1,0 +1,1733 @@
+{
+  "status": "ok",
+  "doc_id": "33cd44867573",
+  "doc_id_v2": "083409faaf88816485c4",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "33cd44867573122b5ec574632645524f800db753eb1ed66b6dca0f41e96fba2e",
+  "source_path_canonical": "documents/研报/ah股/美银:亚洲基金经理调查-asia fund manager survey/美银:亚洲基金经理调查-asia fund manager survey.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/美银：亚洲基金经理调查-Asia Fund Manager Survey",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/美银：亚洲基金经理调查-Asia Fund Manager Survey/美银：亚洲基金经理调查-Asia Fund Manager Survey.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/美银：亚洲基金经理调查-Asia Fund Manager Survey/美银：亚洲基金经理调查-Asia Fund Manager Survey+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/美银：亚洲基金经理调查-Asia Fund Manager Survey/美银：亚洲基金经理调查-Asia Fund Manager Survey+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/美银：亚洲基金经理调查-Asia Fund Manager Survey/b5fe9808-f83b-4443-bb81-7cef9f783b87_model.json"
+  },
+  "source": "BOFA",
+  "source_full_name": "BofA Securities",
+  "source_account": "BOFA",
+  "title": "Asia Fund Manager Survey: Bulled up",
+  "subtitle": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "20 January 2026",
+  "publish_date_iso": "2026-01-20T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1768867200,
+  "ingest_time": 1776854878,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 13,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 105,
+      "image": 23,
+      "header": 29,
+      "footer": 25,
+      "page_number": 12,
+      "table": 2
+    },
+    "table_count": 2,
+    "image_count": 23,
+    "text_count": 105,
+    "list_count": 0
+  },
+  "tickers": [],
+  "primary_ticker": null,
+  "causal_signals": [
+    "performance",
+    "better"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_81ba4e00",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "forecast",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2021",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Persistent goldilocks. Global growth expectations strengthened again in January, hitting their highest level since October 2021. APAC ex-Japan outlook surged to a two-year high, while Japan's growth view stayed near its survey peak. With inflation forecasts subdued, Asia ex-Japan central banks retain room to maintain a",
+      "evidence_span": {
+        "start": 41,
+        "end": 361
+      },
+      "section_path": "Bulled up",
+      "section_heading": "Bulled up",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INFLATION_EXPECTATION",
+        "best_score": 0.1056,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Persistent goldilocks. Global growth expectations strengthened again in January, hitting their highest level since October 2021. APAC ex-Japan outlook surged to a two-year high, while Japan's growth v",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7207,
+        "calibrated": 0.7119,
+        "final": 0.7119
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_125b50cd",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "n easing bias.",
+      "evidence_span": {
+        "start": 361,
+        "end": 376
+      },
+      "section_path": "Bulled up",
+      "section_heading": "Bulled up",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.4,
+          "entity": 0.45,
+          "grounding": 0.55,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.2067,
+        "calibrated": 0.2184,
+        "final": 0.2184
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_005_e3023997",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "NOW",
+      "object": "valuation",
+      "value": "$92",
+      "numeric_value": 92.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Buoyant expectations. Market return expectations now sit in the  $92^{\\text{nd}}$  percentile of survey history, supported by a robust profit rebound, currently in the top historical quintile and valuations seen as broadly fair.",
+      "evidence_span": {
+        "start": 377,
+        "end": 606
+      },
+      "section_path": "Bulled up",
+      "section_heading": "Bulled up",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "valuations seen as broadly fair.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8324,
+        "calibrated": 0.8191,
+        "final": 0.8191
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_89113f4c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ARE",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2023",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The perennial favorite. Japan continues to dominate investor preference, maintaining its position as the region's top pick every month since its October 2023 inclusion. Participants are upgrading market return expectations as focus intensifies on the Takaichi administration's potential productivity-enhancing policies (",
+      "evidence_span": {
+        "start": 607,
+        "end": 927
+      },
+      "section_path": "Bulled up",
+      "section_heading": "Bulled up",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "The perennial favorite. Japan continues to dominate investor preference, maintaining its position as the region's top pick every month since its October 2023 inclusion. Participants are upgrading mark",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8128,
+        "calibrated": 0.8002,
+        "final": 0.8002
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_4cd7d863",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "KEY",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "a key beneficiary of higher interest rates, continue to remain investor favorites in Japan.",
+      "evidence_span": {
+        "start": 1247,
+        "end": 1339
+      },
+      "section_path": "Bulled up",
+      "section_heading": "Bulled up",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "key"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "a key beneficiary of higher interest rates, continue to remain investor favorites in Japan.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5518,
+        "calibrated": 0.5497,
+        "final": 0.5497
+      },
+      "industry_context": {
+        "ticker": "KEY",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_009_56e88e5d",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": null,
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "Gaining rhythm. China's growth momentum is stabilizing and gradually improving. The long-term structural narrative is no longer uniformly bleak, and household risk appetite is beginning to recover, with a shift away from savings and toward investment. AI and semiconductors remain the most dominant themes in China as we",
+      "evidence_span": {
+        "start": 1340,
+        "end": 1660
+      },
+      "section_path": "Bulled up",
+      "section_heading": "Bulled up",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.2229,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "toward investment. AI",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5861,
+        "calibrated": 0.5827,
+        "final": 0.5827
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_469eb106",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "ll, with bullish sentiment toward AI at new survey highs.",
+      "evidence_span": {
+        "start": 1660,
+        "end": 1718
+      },
+      "section_path": "Bulled up",
+      "section_heading": "Bulled up",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1633,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "ll, with bullish sentiment toward AI at new survey highs.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3527,
+        "calibrated": 0.3586,
+        "final": 0.3586
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_011_3da8d954",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": null,
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "Korea up, India down. India, which had climbed back to a mild overweight last month after its August lows, has now fallen to a mild underweight, likely reflecting frustration over delays in its trade agreement with the US. In contrast, alongside Japan, investors remain constructive on Taiwan and Korea, supported by fir",
+      "evidence_span": {
+        "start": 1719,
+        "end": 2039
+      },
+      "section_path": "Bulled up",
+      "section_heading": "Bulled up",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "has",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Korea up, India down. India, which had climbed back to a mild overweight last month after its August lows, has now fallen to a mild underweight, likely reflecting frustration over delays in its trade ",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5861,
+        "calibrated": 0.5827,
+        "final": 0.5827
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_5335b5f6",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "% FMS investors with AI/ Semis as their favorite theme in China",
+      "evidence_span": {
+        "start": 2244,
+        "end": 2308
+      },
+      "section_path": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+      "section_heading": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1709,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "% FMS investors with AI/ Semis as their favorite theme in China",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3527,
+        "calibrated": 0.3586,
+        "final": 0.3586
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_016_37753058",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "BofA GLOBAL RESEARCH",
+      "evidence_span": {
+        "start": 2390,
+        "end": 2411
+      },
+      "section_path": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+      "section_heading": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3005,
+        "calibrated": 0.3085,
+        "final": 0.3085
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_018_4221d38e",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": ">> Employed by a non-US affiliate of BofAS and is not registered/qualified as a research analyst under the FINRA rules.",
+      "evidence_span": {
+        "start": 2695,
+        "end": 2815
+      },
+      "section_path": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+      "section_heading": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3759,
+        "calibrated": 0.3809,
+        "final": 0.3809
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_019_ce800d83",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Refer to \"Other Important Disclosures\" for information on certain BofA Securities entities that take responsibility for the information herein in particular jurisdictions.",
+      "evidence_span": {
+        "start": 2816,
+        "end": 2988
+      },
+      "section_path": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+      "section_heading": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Refer to \"Other Important Disclosures\" for information on certain BofA Securities entities that take responsibility for the information herein in particular jurisdictions.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3759,
+        "calibrated": 0.3809,
+        "final": 0.3809
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_020_e5a411c8",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "BofA Securities does and seeks to do business with issuers covered in its research reports. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of this report. Investors should consider this report as only a single factor in making their investment deci",
+      "evidence_span": {
+        "start": 2989,
+        "end": 3309
+      },
+      "section_path": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+      "section_heading": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3759,
+        "calibrated": 0.3809,
+        "final": 0.3809
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_021_ed14cefd",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "11",
+      "numeric_value": 11.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Refer to important disclosures on page 11 to 13.",
+      "evidence_span": {
+        "start": 3316,
+        "end": 3365
+      },
+      "section_path": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+      "section_heading": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6532,
+        "calibrated": 0.647,
+        "final": 0.647
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_8dedd375",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Ritesh Samadihiya, CFA >>",
+      "evidence_span": {
+        "start": 3424,
+        "end": 3450
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3005,
+        "calibrated": 0.3085,
+        "final": 0.3085
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_025_cc3a2b2c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Merrill Lynch (Hong Kong)",
+      "evidence_span": {
+        "start": 3452,
+        "end": 3478
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3005,
+        "calibrated": 0.3085,
+        "final": 0.3085
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_028_7c28e5cc",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Gina Wu >>",
+      "evidence_span": {
+        "start": 3512,
+        "end": 3523
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.4,
+          "entity": 0.45,
+          "grounding": 0.55,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.2067,
+        "calibrated": 0.2184,
+        "final": 0.2184
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_030_cc3a2b2c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Merrill Lynch (Hong Kong)",
+      "evidence_span": {
+        "start": 3536,
+        "end": 3562
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3005,
+        "calibrated": 0.3085,
+        "final": 0.3085
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_032_cc3a2b2c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Merrill Lynch (Hong Kong)",
+      "evidence_span": {
+        "start": 3580,
+        "end": 3606
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3005,
+        "calibrated": 0.3085,
+        "final": 0.3085
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_033_81cf68bf",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": null,
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "FMS: Fund Manager Survey",
+      "evidence_span": {
+        "start": 3608,
+        "end": 3633
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-20T00:00:00+00:00",
+        "observation_time": 1768867200
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.6,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.3005,
+        "calibrated": 0.3085,
+        "final": 0.3085
+      },
+      "industry_context": {
+        "ticker": null,
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "see note, Likely early dissolution of Lower House) through aggressive investment in growth sectors, aimed at delivering economic growth and fiscal consolidation. Monetary policy normalization is a secondary concern for now, with two-thirds expecting the next BoJ hike only in June. Semiconductors, an AI play and banks,",
+      "evidence_span": {
+        "start": 927,
+        "end": 1247
+      },
+      "section_path": "Bulled up",
+      "section_heading": "Bulled up",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.1235,
+        "aligned": true,
+        "slice_count": 2,
+        "best_slice": "fiscal consolidation. Monetary policy normalization is a secondary concern for now, with two-thirds expecting the next BoJ hike only in June. Semiconductors, an AI play",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "m expectations of a strengthening semiconductor cycle. The share of respondents anticipating a better semis cycle is now near a three-year high.",
+      "evidence_span": {
+        "start": 2039,
+        "end": 2184
+      },
+      "section_path": "Bulled up",
+      "section_heading": "Bulled up",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "INVENTORY_CYCLE",
+        "best_score": 0.0588,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "m expectations of a strengthening semiconductor cycle. The share of respondents anticipating a better semis cycle is now near a three-year high.",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/c5cdd0943b2ad5b061514c31dd2dd51bf45b6343588c3de6fa760e8b4ed5ddbd.jpg)",
+      "evidence_span": {
+        "start": 2310,
+        "end": 2390
+      },
+      "section_path": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+      "section_heading": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Trading ideas and investment strategies discussed herein may give rise to significant risk and are not suitable for all investors. Investors should have experience in relevant markets and the financial resources to absorb any losses arising from applying these ideas or strategies.",
+      "evidence_span": {
+        "start": 2412,
+        "end": 2694
+      },
+      "section_path": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+      "section_heading": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "investment strategies discussed herein may give rise to significant risk",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Masashi Akutsu >>",
+      "evidence_span": {
+        "start": 3480,
+        "end": 3498
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Strategist",
+      "evidence_span": {
+        "start": 3499,
+        "end": 3510
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Strategist",
+      "evidence_span": {
+        "start": 3524,
+        "end": 3535
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_031",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "Winnie Wu >>",
+      "evidence_span": {
+        "start": 3565,
+        "end": 3578
+      },
+      "section_path": "Analytics",
+      "section_heading": "Analytics",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "FORECAST_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 14,
+      "VALUATION_FACT": 2,
+      "RATING_RECOMMENDATION_FACT": 2,
+      "OBSERVED_METRIC_FACT": 1
+    },
+    "avg_fact_confidence": 0.4421,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 3,
+    "low_confidence_count": 17,
+    "observation_count": 8,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 14,
+    "fact_candidate_count": 342,
+    "shadow_scored_fact_count": 19,
+    "shadow_high_alignment_fact_count": 3,
+    "shadow_scored_observation_count": 4,
+    "shadow_high_alignment_observation_count": 1,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 9,
+      "INFLATION_EXPECTATION": 1,
+      "INVENTORY_CYCLE": 1,
+      "RATE_PATH": 1
+    },
+    "section_index_count": 11,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 42,
+      "pattern_counts": {
+        "analyst_identity": 14,
+        "phone": 17,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 8,
+        "email": 8,
+        "disclaimer": 4,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 2
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Asia Fund Manager Survey: Bulled up",
+    "subtitle": "Exhibit 1: China's Al/Semis theme breaks to fresh highs",
+    "source": "BOFA",
+    "source_full_name": "BofA Securities",
+    "publish_date_iso": "2026-01-20T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1768867200,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [
+    "missing_tickers"
+  ],
+  "quality_score": 0.75,
+  "quality_action": "pass"
+}

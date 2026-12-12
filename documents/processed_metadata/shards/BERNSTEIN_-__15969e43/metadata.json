@@ -1,0 +1,1486 @@
+{
+  "status": "ok",
+  "doc_id": "9f4cffb52b87",
+  "content_hash": "9f4cffb52b8762d3e34e0bd9a6ab2035da32eb028393e0a0a2c191c6991cf4da",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/BERNSTEIN：美国半导体 - 从关税低迷中觉醒之时",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/BERNSTEIN：美国半导体 - 从关税低迷中觉醒之时/BERNSTEIN：美国半导体 - 从关税低迷中觉醒之时.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/BERNSTEIN：美国半导体 - 从关税低迷中觉醒之时/BERNSTEIN：美国半导体 - 从关税低迷中觉醒之时+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/BERNSTEIN：美国半导体 - 从关税低迷中觉醒之时/BERNSTEIN：美国半导体 - 从关税低迷中觉醒之时+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/BERNSTEIN：美国半导体 - 从关税低迷中觉醒之时/b2d0c785-4191-48ff-8a15-2834c8e91f26_model.json"
+  },
+  "source": "BERNSTEIN",
+  "source_full_name": "Bernstein",
+  "source_account": "BERNSTEIN",
+  "title": "U.S. Semiconductors and Semiconductor Capital Equipment",
+  "subtitle": "U.S. Semiconductors - Time to awaken from tariff slumber?",
+  "analyst_names": [],
+  "analyst_emails": [
+    "stacy.rasgon@bernsteinsg.com",
+    "alrick.shaw@bernsteinsg.com",
+    "arpad.vonnemes@bernsteinsg.com"
+  ],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "7 Jul 2025",
+  "publish_date_iso": "2025-07-07T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1751846400,
+  "ingest_time": 1772363620,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 17,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 108,
+      "image": 19,
+      "header": 52,
+      "footer": 36,
+      "table": 3,
+      "page_number": 16,
+      "list": 8
+    },
+    "table_count": 3,
+    "image_count": 19,
+    "text_count": 108,
+    "list_count": 8
+  },
+  "tickers": [
+    "AAPL",
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AVGO",
+    "INTC",
+    "LRCX",
+    "MAR",
+    "NVDA",
+    "NXPI",
+    "QCOM",
+    "TXN"
+  ],
+  "primary_ticker": "TXN",
+  "causal_signals": [
+    "performance"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_006_482ec4ef",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TXN",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Yesterday Trump sent (almost identical) letters to the leadership of a number of countries, first Japan and South Korea, followed by Thailand, Malaysia, Indonesia, and others, detailing his latest plans to impose new tariffs on \"any and all products sent into the United States\" beginning on August 1 (Exhibit 1) as well",
+      "evidence_span": {
+        "start": 317,
+        "end": 637
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "all",
+        "well"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "TXN",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_8cfdd97d",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ARE",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "as guarding against transshipments, though we note the new rates are mostly in the ballpark of the prior reciprocal rates (which are also nominally supposed to be back in force on the same date) (Exhibit 2). The letters admittedly left room to maneuver so we shall see what happens, but it seems that tariffs are on the",
+      "evidence_span": {
+        "start": 637,
+        "end": 957
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_fd2789fa",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TXN",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2024",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Japan and South Korea are the US's largest trading partners in the group. In 2024 the US imported  $148B in goods from Japan (~5% of total imports), and$ 132B from South Korea (~4%) (Exhibit 3). The largest (broad) categories of goods imported into the US from Japan and South Korea are \"semi-heavy,\" namely vehicles, ma",
+      "evidence_span": {
+        "start": 997,
+        "end": 1317
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "broad"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.821,
+        "calibrated": 0.8081,
+        "final": 0.8081
+      },
+      "industry_context": {
+        "ticker": "TXN",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_e7d0153c",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ARE",
+      "object": "observed_metric",
+      "value": "70%",
+      "numeric_value": 70.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "chinery, and electrical equipment, with the three accounting for ~70%± of total US imports for both countries (Exhibit 4, Exhibit 5). Passenger vehicles are by far the largest single category here, totaling $40B from Japan and $37B from South Korea (Exhibit 6, Exhibit 7), comprising more than a third of total US vehicl",
+      "evidence_span": {
+        "start": 1317,
+        "end": 1637
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_093f0bea",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TXN",
+      "object": "observed_metric",
+      "value": "8",
+      "numeric_value": 8.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "however, the US does import a fair amount of PC/computer parts from South Korea (Exhibit 8, Exhibit 9). In the electrical equipment group battery imports are sizeable (~$3B from both Korea and Japan), and Korea is an important source of semiconductors, including \\)5B+ in NAND/SSD imports as well as ICs and photovoltai",
+      "evidence_span": {
+        "start": 1803,
+        "end": 2123
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "well"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "TXN",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_2516d010",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ARE",
+      "object": "observed_metric",
+      "value": "10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "cs (Exhibit 10, Exhibit 11). Among the other countries, the US imports large amounts of electrical and mechanical goods from both Thailand and Malaysia (Exhibit 12, Exhibit 13). Malaysia semi imports are substantial (\\(10B) given the packaging activity in the country (Exhibit 14), while Thailand is an important source",
+      "evidence_span": {
+        "start": 2123,
+        "end": 2443
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_37871fd2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TXN",
+      "object": "observed_metric",
+      "value": "15",
+      "numeric_value": 15.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "for hard drives (Exhibit 15).",
+      "evidence_span": {
+        "start": 2443,
+        "end": 2473
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7622,
+        "calibrated": 0.7518,
+        "final": 0.7518
+      },
+      "industry_context": {
+        "ticker": "TXN",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_23ea3450",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TXN",
+      "object": "observed_metric",
+      "value": "232",
+      "numeric_value": 232.0,
+      "unit": null,
+      "currency": null,
+      "period": "2024",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "we note that we are still awaiting potential 232 tariffs on semiconductors. On April 1 Commerce initiated a section 232 investigation into semiconductor imports and we are now actively awaiting the results. The US imported \\(\\sim\\)45B in semiconductors in 2024 as currently classified (\\(82B) if we include NAND/SSDs an",
+      "evidence_span": {
+        "start": 2542,
+        "end": 2862
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.821,
+        "calibrated": 0.8081,
+        "final": 0.8081
+      },
+      "industry_context": {
+        "ticker": "TXN",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_547b9573",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TXN",
+      "object": "observed_metric",
+      "value": "16",
+      "numeric_value": 16.0,
+      "unit": null,
+      "currency": null,
+      "period": "2024",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d PV though we note that the US currently does not call these semiconductors for the purposes of tariff exemptions) (Exhibit 16). For what it is worth, the US imported \\)10B in ICs from Malaysia and \\(\\sim\\)2-\\(3B from both South Korea and Japan in 2024 (with an additional \\)\\sim$7B in NAND/SSDs coming from Korea and M",
+      "evidence_span": {
+        "start": 2862,
+        "end": 3182
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.821,
+        "calibrated": 0.8081,
+        "final": 0.8081
+      },
+      "industry_context": {
+        "ticker": "TXN",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_466046c9",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ARE",
+      "object": "observed_metric",
+      "value": "10B",
+      "numeric_value": 10.0,
+      "unit": "B",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "alaysia, and \\)10B in photovoltaics from Malaysia and Thailand) (Exhibit 17). These are not enormous numbers;",
+      "evidence_span": {
+        "start": 3182,
+        "end": 3291
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_f148cb0a",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ARE",
+      "object": "observed_metric",
+      "value": "232",
+      "numeric_value": 232.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "nevertheless we believe 232 tariffs on the group are likely to come soon, and resulting headlines remain something to watch for given investors may have become somewhat numb to the topic in recent months.",
+      "evidence_span": {
+        "start": 3291,
+        "end": 3497
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_7ab65b69",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "TGT",
+      "object": "pe",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td></td><td></td><td colspan=\"4\">7 Jul 2025</td><td>TTM</td><td colspan=\"4\">Adjusted EPS</td><td colspan=\"3\">Adjusted P/E (x)</td></tr><tr><td></td><td></td><td></td><td rowspan=\"2\">Closing Price</td><td rowspan=\"2\">Price Target</td><td rowspan=\"2\">Rel.</td><td rowspan=\"2\">Perf.</td><td rowspan=\"2\">Cur</td>",
+      "evidence_span": {
+        "start": 4030,
+        "end": 4350
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8902,
+        "calibrated": 0.8746,
+        "final": 0.8746
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_c0897c44",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMD",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<td rowspan=\"2\">2024A</td><td rowspan=\"2\">2025E</td><td rowspan=\"2\">2026E</td><td rowspan=\"2\">2024A</td><td rowspan=\"2\">2025E</td><td rowspan=\"2\">2026E</td></tr><tr><td>Ticker</td><td>Rating</td><td>Cur</td></tr><tr><td>AMD</td><td>M</td><td>USD</td><td>134.80</td><td>95.00</td><td>(33.5)%</td><td>USD</td><td>3.31</td>",
+      "evidence_span": {
+        "start": 4350,
+        "end": 4670
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amd"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AMD",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_13abf6bc",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TXN",
+      "object": "observed_metric",
+      "value": "3.71",
+      "numeric_value": 3.71,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<td>3.71</td><td>4.60</td><td>40.7</td><td>36.3</td><td>29.3</td><td></td></tr><tr><td>ADI</td><td>M</td><td>USD</td><td>241.81</td><td>220.00</td><td>(7.2)%</td><td>USD</td><td>6.38</td><td>7.37</td><td>8.03</td><td>37.9</td><td>32.8</td><td>30.1</td><td></td></tr><tr><td>AVGO</td><td>O</td><td>USD</td><td>274.18</td>",
+      "evidence_span": {
+        "start": 4670,
+        "end": 4990
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "adi",
+        "avgo"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "TXN",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_135ee297",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "INTC",
+      "object": "observed_metric",
+      "value": "295.00",
+      "numeric_value": 295.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<td>295.00</td><td>49.1%</td><td>USD</td><td>4.86</td><td>6.56</td><td>7.97</td><td>56.4</td><td>41.8</td><td>34.4</td><td></td></tr><tr><td>INTC</td><td>M</td><td>USD</td><td>22.00</td><td>21.00</td><td>(43.2)%</td><td>USD</td><td>(0.13)</td><td>0.38</td><td>0.95</td><td>(166.4)</td><td>58.6</td><td>23.1</td><td></td>",
+      "evidence_span": {
+        "start": 4990,
+        "end": 5310
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "intc"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "INTC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_b6e0216d",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TXN",
+      "object": "observed_metric",
+      "value": "158.24",
+      "numeric_value": 158.24,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "</tr><tr><td>NVDA</td><td>O</td><td>USD</td><td>158.24</td><td>185.00</td><td>13.9%</td><td>USD</td><td>2.99</td><td>4.11</td><td>5.36</td><td>52.9</td><td>38.5</td><td>29.5</td><td></td></tr><tr><td>NXPI</td><td>M</td><td>USD</td><td>226.00</td><td>200.00</td><td>(29.3)%</td><td>USD</td><td>13.08</td><td>11.57</td><td",
+      "evidence_span": {
+        "start": 5310,
+        "end": 5630
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "nvda",
+        "nxpi"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "TXN",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_5669e1d1",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TXN",
+      "object": "observed_metric",
+      "value": "12.70",
+      "numeric_value": 12.7,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ">12.70</td><td>17.3</td><td>19.5</td><td>17.8</td><td></td></tr><tr><td>QCOM</td><td>O</td><td>USD</td><td>158.09</td><td>185.00</td><td>(35.1)%</td><td>USD</td><td>10.21</td><td>11.71</td><td>11.92</td><td>15.5</td><td>13.5</td><td>13.3</td><td></td></tr><tr><td>TXN</td><td>M</td><td>USD</td><td>213.41</td><td>180.00<",
+      "evidence_span": {
+        "start": 5630,
+        "end": 5950
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "qcom",
+        "txn"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "TXN",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_e274151f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMAT",
+      "object": "observed_metric",
+      "value": "4.6",
+      "numeric_value": 4.6,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "/td><td>(4.6)%</td><td>USD</td><td>5.20</td><td>5.55</td><td>6.01</td><td>41.1</td><td>38.4</td><td>35.5</td><td></td></tr><tr><td>AMAT</td><td>O</td><td>USD</td><td>190.78</td><td>210.00</td><td>(33.3)%</td><td>USD</td><td>8.65</td><td>9.51</td><td>10.28</td><td>22.1</td><td>20.1</td><td>18.6</td><td></td></tr><tr><td",
+      "evidence_span": {
+        "start": 5950,
+        "end": 6270
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "amat"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AMAT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_d8c4d328",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "LRCX",
+      "object": "observed_metric",
+      "value": "98.14",
+      "numeric_value": 98.14,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ">LRCX</td><td>O</td><td>USD</td><td>98.14</td><td>95.00</td><td>(21.7)%</td><td>USD</td><td>3.03</td><td>4.01</td><td>4.45</td><td>32.4</td><td>24.5</td><td>22.0</td><td></td></tr><tr><td>SPX</td><td></td><td></td><td>6,229.98</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td",
+      "evidence_span": {
+        "start": 6270,
+        "end": 6590
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "lrcx"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "LRCX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_dace970e",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "TXN",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "O - Outperform, M - Market-Perform, U - Underperform, NR - Not Rated, CS - Coverage Suspended",
+      "evidence_span": {
+        "start": 6606,
+        "end": 6702
+      },
+      "source_provenance": {
+        "source": "BERNSTEIN",
+        "publish_date_iso": "2025-07-07T00:00:00+00:00",
+        "observation_time": 1751846400
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7591,
+        "calibrated": 0.7488,
+        "final": 0.7488
+      },
+      "industry_context": {
+        "ticker": "TXN",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/b4de0221c9d44de3ca408459a9b76c0cf6d1c1a6d74af9c38a68bb7c769a9243.jpg)",
+      "evidence_span": {
+        "start": 121,
+        "end": 201
+      }
+    },
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Stacy A. Rasgon, Ph.D.",
+      "evidence_span": {
+        "start": 202,
+        "end": 225
+      },
+      "reflow_candidate": true,
+      "subject_hint": "TXN"
+    },
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/5bfb97d41f1170907e95d717d705cb1aafe64177bacee58dbb5fbdf0a998da2b.jpg)",
+      "evidence_span": {
+        "start": 233,
+        "end": 313
+      }
+    },
+    {
+      "observation_id": "obs_008",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "cusp of coming back as a controversy.",
+      "evidence_span": {
+        "start": 957,
+        "end": 996
+      },
+      "reflow_candidate": true,
+      "subject_hint": "TXN"
+    },
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "e imports. Japan and Korea machinery imports are more varied, encompassing categories from bulldozers and forklifts to engines, semiconductor equipment, and printers;",
+      "evidence_span": {
+        "start": 1637,
+        "end": 1803
+      },
+      "reflow_candidate": true,
+      "subject_hint": "TXN"
+    },
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "These tariffs, if applied, are to be separate from sectoral tariffs;",
+      "evidence_span": {
+        "start": 2474,
+        "end": 2542
+      },
+      "reflow_candidate": true,
+      "subject_hint": "TXN"
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Overall it remains hard to determine the impact of these new tariffs given we have no idea if they will actually go into effect, how long they will be in effect if they are implemented, or any further changes or alterations to policy that might come down the pipe. Nevertheless it seems prudent to at least flag that, af",
+      "evidence_span": {
+        "start": 3498,
+        "end": 3818
+      }
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "ter the last several months of (relative) slumber amid liberation day walkbacks it might be time to wake up as we potentially start gearing up once again for tariff-induced volatility.",
+      "evidence_span": {
+        "start": 3818,
+        "end": 4003
+      },
+      "reflow_candidate": true,
+      "subject_hint": "TXN",
+      "alias_ambiguity": true,
+      "matched_aliases": [
+        "day",
+        "ter"
+      ]
+    },
+    {
+      "observation_id": "obs_022",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "BERNSTEIN TICKER TABLE",
+      "evidence_span": {
+        "start": 4004,
+        "end": 4029
+      },
+      "reflow_candidate": true,
+      "subject_hint": "TXN"
+    },
+    {
+      "observation_id": "obs_031",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "></tr></table>",
+      "evidence_span": {
+        "start": 6590,
+        "end": 6605
+      },
+      "reflow_candidate": true,
+      "subject_hint": "TXN"
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 17,
+      "VALUATION_FACT": 2,
+      "RATING_RECOMMENDATION_FACT": 1
+    },
+    "avg_fact_confidence": 0.7934,
+    "high_confidence_count": 1,
+    "medium_confidence_count": 19,
+    "low_confidence_count": 0,
+    "observation_count": 10,
+    "sentinel_block_count": 7,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 264,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 40,
+      "pattern_counts": {
+        "phone": 22,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 21,
+        "email": 21,
+        "analyst_identity": 6,
+        "disclaimer": 3
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "U.S. Semiconductors and Semiconductor Capital Equipment",
+    "subtitle": "U.S. Semiconductors - Time to awaken from tariff slumber?",
+    "source": "BERNSTEIN",
+    "source_full_name": "Bernstein",
+    "publish_date_iso": "2025-07-07T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1751846400,
+    "analyst_names": [],
+    "analyst_emails": [
+      "stacy.rasgon@bernsteinsg.com",
+      "alrick.shaw@bernsteinsg.com",
+      "arpad.vonnemes@bernsteinsg.com"
+    ],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

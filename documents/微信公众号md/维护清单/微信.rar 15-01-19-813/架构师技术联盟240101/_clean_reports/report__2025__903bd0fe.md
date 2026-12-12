@@ -1,0 +1,107 @@
+# 删除报告：大模型一体机_分层设计与多元分类（2025）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/大模型一体机_分层设计与多元分类（2025）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__2025__903bd0fe.md
+
+## 统计
+- 原始行数: 198
+- 正则后行数: 136
+- 最终行数: 136
+- 正则删除行数(估算): 44
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 44
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCw1klU8PMOJr14vCibm4u90ibbtwLLPgcv85qY4icNfxicVJ5icdaJHv8iawuhEhp46ylYaTaR0C7dkCXA/0?wx_fmt=jpeg)
+- 原创 Hardy Hardy [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCw1klU8PMOJr14vCibm4u90v527pibsq3DtN2sh4TLO71bXgdgqqZWssRJ8HibFr069S0P1ERj1gUoA/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=1)
+- ###   
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCw1klU8PMOJr14vCibm4u90lVx9ym2eUCmia4EDDKN5gNvvPHDTsgUz49QLdslgfXw1u3r1MLdZ7Ng/640?wx_fmt=png&from=appmsg)
+- ####   
+- ####   
+- ####   
+- ###   
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCw1klU8PMOJr14vCibm4u90DFXfviaorm14n2ib8MicUDVgb9SlibGUt07BgqnzC1SFQ3ibiccF6zsRnL3g/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCw1klU8PMOJr14vCibm4u906Aax4VCDhhnexbjDwFdZdO1WNBmh5hKfmjIVviarGy2Lv4J7LjXAfKQ/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- ###   
+- ###   
+- ###   
+- ###   
+- ###   
+- ###   
+- 相关阅读：
+- [面向新型智算的光计算技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650762768&idx=1&sn=376d6ca5e42afa5919d3fe34e7e4d911&scene=21#wechat_redirect)
+- [2025英伟达GPU架构技术选型指南](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650762668&idx=1&sn=58132d8a3712201c3210cf0babcb6745&scene=21#wechat_redirect)
+- [2025年大模型一体机服务商实践研究](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650759934&idx=1&sn=f76c08be2783d85fd356f56ef234d251&scene=21#wechat_redirect)
+- [DeepSeek大模型一体机：本地私有化部署完全解析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650759009&idx=1&sn=5963d16ddd5d525dadb22968465890b5&scene=21#wechat_redirect)
+- [DeepSeek大模型一体机及私有化部署](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650758824&idx=1&sn=52c9ef08e6bf940d67c8219850335a23&scene=21#wechat_redirect)
+- [DeepSeek大模型及私有化部署一体机](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650758203&idx=1&sn=6b2afac30b98aec0513e8a4bec85beba&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=5)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前48本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=6)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=7)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**48本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=8)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCw1klU8PMOJr14vCibm4u90ibbtwLLPgcv85qY4icNfxicVJ5icdaJHv8iawuhEhp46ylYaTaR0C7dkCXA/0?wx_fmt=jpeg)
+- 原创 Hardy Hardy [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCw1klU8PMOJr14vCibm4u90v527pibsq3DtN2sh4TLO71bXgdgqqZWssRJ8HibFr069S0P1ERj1gUoA/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=1)
+- ###   
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCw1klU8PMOJr14vCibm4u90lVx9ym2eUCmia4EDDKN5gNvvPHDTsgUz49QLdslgfXw1u3r1MLdZ7Ng/640?wx_fmt=png&from=appmsg)
+- ####   
+- ####   
+- ####   
+- ###   
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCw1klU8PMOJr14vCibm4u90DFXfviaorm14n2ib8MicUDVgb9SlibGUt07BgqnzC1SFQ3ibiccF6zsRnL3g/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCw1klU8PMOJr14vCibm4u906Aax4VCDhhnexbjDwFdZdO1WNBmh5hKfmjIVviarGy2Lv4J7LjXAfKQ/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- ###   
+- ###   
+- ###   
+- ###   
+- ###   
+- ###   
+- 相关阅读：
+- [面向新型智算的光计算技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650762768&idx=1&sn=376d6ca5e42afa5919d3fe34e7e4d911&scene=21#wechat_redirect)
+- [2025英伟达GPU架构技术选型指南](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650762668&idx=1&sn=58132d8a3712201c3210cf0babcb6745&scene=21#wechat_redirect)
+- [2025年大模型一体机服务商实践研究](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650759934&idx=1&sn=f76c08be2783d85fd356f56ef234d251&scene=21#wechat_redirect)
+- [DeepSeek大模型一体机：本地私有化部署完全解析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650759009&idx=1&sn=5963d16ddd5d525dadb22968465890b5&scene=21#wechat_redirect)
+- [DeepSeek大模型一体机及私有化部署](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650758824&idx=1&sn=52c9ef08e6bf940d67c8219850335a23&scene=21#wechat_redirect)
+- [DeepSeek大模型及私有化部署一体机](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650758203&idx=1&sn=6b2afac30b98aec0513e8a4bec85beba&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=5)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前48本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=6)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=7)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**48本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=8)
+- [阅读原文](javascript:;)

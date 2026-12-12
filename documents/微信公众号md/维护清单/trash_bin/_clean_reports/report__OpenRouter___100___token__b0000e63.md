@@ -1,0 +1,153 @@
+# 删除报告：人工智能现状____使用_OpenRouter_对_100_万亿_token_进行实证研究.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/人工智能现状____使用_OpenRouter_对_100_万亿_token_进行实证研究.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__OpenRouter___100___token__b0000e63.md
+
+## 统计
+- 原始行数: 1020
+- 正则后行数: 905
+- 最终行数: 905
+- 正则删除行数(估算): 67
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 67
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0CECIVwmWRGolrVJ0IEick10SqsX9ycqWs6R0ezTtNdTmFUKstN8J8gw/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- *   **用户留存模式：**我们分析了最常用模型的长期用户留存情况，识别出定义持久、粘性更强_的用户群体_。我们将其定义为_“灰姑娘的水晶鞋”_效应，即用户需求与模型特征的早期匹配能够建立持久的契合度，从而维持用户的长期参与度。  
+- *     
+- *   **其他：**指当没有主要映射关系时出现的大量提示信息。（注：我们在下文的大多数分析中省略了这一类别。）  
+- ###   
+- *   _提示词与完成词：_我们区分**提示词**和完成词。提示词代表提供给模型的输入文本，而**完成词**则代表模型生成的输出。**总词数**等于提示词和完成词之和。**推理词**代表具有原生推理能力的模型中的内部推理步骤，并包含在**完成词**中。  
+- ![开源与闭源模式的划分](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0feiarnge6LmibYFGTdywoIedicJU5ZLdOgiabODmUOcMqk23uLScUNsWYA/640?wx_fmt=png&from=appmsg)
+- ![按模型类型划分的每周代币交易量](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0x6QQ2uNxk3bZJghIjoiaibhJVGPCPvhXyGUX0txWmdxAYwsKRHs4JpvQ/640?wx_fmt=png&from=appmsg)
+- ![历年来排名前 15 的开源软件模型](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0ua1iaCrcOHpwlrd3gE4Lrr4xfJK4n53RGfDZH68wBHcqcfRWLH3oH3A/640?wx_fmt=png&from=appmsg)
+- *   **迭代优势：** DeepSeek 长期保持领先地位，凸显了持续改进的重要性。DeepSeek 的连续版本发布（Chat-V3、R1等）使其即使在竞争对手出现的情况下也能保持竞争力。停滞不前的开源软件模式往往会被那些频繁更新、走在技术前沿或针对特定领域进行微调的模式所取代。  
+- ###   
+- ![开源软件模型大小与使用情况](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD04BpJzBdlwQXE8ReicrPSvDdNOsQ8NNWhtwMDlptIonSLZzDhqr4MqNA/640?wx_fmt=png&from=appmsg)
+- *   **大型：**参数数量达到 700 亿或以上的模型。  
+- ![按规模划分的开源软件模型数量随时间的变化](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0726hDeuxiaRV0mialJftgByAlYQqHHOfQb8kt9V45yic5iaYkpOX9RgQJw/640?wx_fmt=png&from=appmsg)
+- ![开源软件模型类别趋势](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0ia8aejJwyyahYwo3uRjVpL0r1t2XibichUeGicFx1f7U2uS3FczUJzJ7CQ/640?wx_fmt=png&from=appmsg)
+- ![中国开源软件类别趋势](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD02VuIMWAKDJm9GibwIFnEqeFiclkN4jNjW0KdxedCovmHKUbiaibdx02SqQ/640?wx_fmt=png&from=appmsg)
+- ![按模型源进行编程查询](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0uQpvKjic9QhdriaFEsj3KmAgQu7Mo9ibFSluNO0sRl9nVfSLt2R5ufqJQ/640?wx_fmt=png&from=appmsg)
+- ![角色扮演查询（按模型来源）](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0VIOsFseOIHia6cg5djKQn64AaynVl3REBjRfQyTouIe8T7LA1jKQdPg/640?wx_fmt=png&from=appmsg)
+- ![推理型代币与非推理型代币趋势](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0Ak9A3AEsucLJMBJEqficc18dLYVIy7nm6e8QWPzZozRC3F3JszSTDZg/640?wx_fmt=png&from=appmsg)
+- ![按代币数量排名的前几名推理模型](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0HeEGvNlGb7qvvoF0j0BVBXPH8ibicwlU5XPAehjvWDFZwXiaiciarK5Vhqg/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![工具调用](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0xZpvRqiaTMucQoFMKUZwX0Eo4GDvd4KnpCLficmXicFIL2ibra8Os0VabQ/640?wx_fmt=png&from=appmsg)
+- ![按工具提供量排名的前几名](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0hoRmBxudryBxTGF5AJoJNzE1UtiaRbZqTkfd9dMLS7ANfIzxoib0WWIw/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![提示令牌数量正在上升](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0q64q4Ir5ybCFwmPSeQVsEiahNslL15pI55eaicVcxoOng02qfiaNpbxhQ/640?wx_fmt=png&from=appmsg)
+- ![完成代币数量几乎翻了三倍](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0xZkGwB7ZlF5x1SK8xXsyszQx9eXcU0bEgkg2PaPcCljmwyOOD6ibtCg/640?wx_fmt=png&from=appmsg)
+- ![编程是推动代币快速增长的主要动力](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0umbgxsWcicl6PIBqBkEtXDZvjxMSRCAqhnYrgpczLYLzqk689geia1og/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![序列平均长度随时间的变化](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0iajWSOpJaYBXkNHkwpwgve21SvGicicQBSTkEK39ibDdWG4y1qnTu0F4sg/640?wx_fmt=png&from=appmsg)
+- ![编程中的序列长度与整体长度](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0ibWvLRXzp8QBSiaLqKzQx72vUra56ouViaeodLpQmNswPtkcS243kdDpg/640?wx_fmt=png&from=appmsg)
+- ![编程作为一个主导且不断增长的类别](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0ItaQKZb0jVvkF4xicyHOazWMSWy7sdXjwW4jiaicqS9Eic5qSKSTic5sUgQ/640?wx_fmt=png&from=appmsg)
+- ![模型提供商的编程请求份额](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0QtTuKibmZQShtbFaBHchYoTaMTdYVYlvfusccXe4TQM5GRUno6VVc7g/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![按代币总份额排名的前 6 个类别](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0Nmj1wm194Hmfe69YNIC2ZcDl5NKmvfQxlLlNvnEoYaEBzuoSsXHPeg/640?wx_fmt=png&from=appmsg)
+- ![接下来按代币份额划分的 6 个类别](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0mSicXPH5Nicjboc40Y0NhF72B1WflHZqgrlns1REs8T8iaagIvDUhNEdA/640?wx_fmt=png&from=appmsg)
+- ![人类学热门标签](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0iaMf3OX5ibdC3e091yhtoR4iaBd8vQwrdqMd0f1tL12APlQrz5kibYfBOw/640?wx_fmt=png&from=appmsg)
+- ![Google热门标签](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0Ajd8lFiaYGjLevkgBmfxaUIQrtaOy4AULdeHxplHsWdQbEXm8aqTRmA/640?wx_fmt=png&from=appmsg)
+- ![xAI 热门标签](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0AHv6XeGXyJtQcXKFCtmREXNNyc2JRZpwicIIvKWdDaa2Oibnicn8q4rDA/640?wx_fmt=png&from=appmsg)
+- ![OpenAI热门标签](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0FLKKeTGErHlLMH1lnAQkGCqSc9R7w6bosB6oX2icG5D0HZ4sUkYNZVw/640?wx_fmt=png&from=appmsg)
+- ![DeepSeek热门标签](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0jBbUBmoPJ1V3bUAXBwS4VgB2ziajXfv2nRYY6Jkyvo0eia9lEsGUPm6g/640?wx_fmt=png&from=appmsg)
+- ![Qwen 热门标签](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD00r8omGLOxEIzicvd38xLwhFbicib3iahundNXqXIhotN1qBPNuK9Sn07IA/640?wx_fmt=png&from=appmsg)
+- ![世界各地区消费量随时间的变化](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0GNqHayVQllXJWkiaQZqkTHTQOvXc202c8WJBCkXsN1O3gBKOVzcPBwg/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- ![克劳德 4 十四行诗保留](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD09hicek3B9juSic1cg1kRFw0qTdYF9KxSmPwcD3FQL0eXCiazN4DDL3pPQ/640?wx_fmt=png&from=appmsg)
+- ![Gemini 2.5 Pro 的保留](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD024ZQjeIGWKClu3CWxGvUPvKdtIe7IRWWHoiaJb41kXxbhxeXeXj0Lbw/640?wx_fmt=png&from=appmsg)
+- ![Gemini 2.5 闪光灯保持](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0ia0DUNAfICPhawOHebmxIibfx8qiaW8gVfhr6oQSloic7SGfal79DeLGVg/640?wx_fmt=png&from=appmsg)
+- ![OpenAI GPT-4o 迷你保留](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0frOBpPl13KEpNF8jDz1VxVL25icicL0OFhibPyNB8jz9z3mD3HdLYfDew/640?wx_fmt=png&from=appmsg)
+- ![Llama 4 Maverick 保留](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0ZDdEMqngwX0TkEycEtfiaBUGQ4dqBgdLN2BncGO63mgfZE82FkcmVQQ/640?wx_fmt=png&from=appmsg)
+- ![Gemini 2.0 闪存保持](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0eRYrckk1Cb2IORlY2GJxjc2lBicXC2JLYZHdR62QqyiaO20ib4Ert43Kg/640?wx_fmt=png&from=appmsg)
+- ![DeepSeek R1 留存率](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD08iafpcwyoVCTYZGdNsZicriczjsHRK1cO3hmInP4oNSU92O4icvwWMiaRLw/640?wx_fmt=png&from=appmsg)
+- ![DeepSeek 聊天 V3-0324 保留](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0szibzpC5yn9pLjEhuVQVeiaM9iaaYmAWu9z9ARicU1fCu0XdnjriaH9bFdg/640?wx_fmt=png&from=appmsg)
+- *   **前沿窗口的时间限制。**竞争格局决定了模型能够吸引基础用户群的时间窗口非常狭窄。随着后续模型不断缩小能力差距，形成新的基础用户群的概率急剧下降。因此，模型与工作负载完美匹配的“灰姑娘时刻”虽然短暂，但对长期的用户采纳动态至关重要。  
+- ###   
+- ![按类别划分的日志成本与日志使用量](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0snajFGynPzZbXpd7EL6Y4vEqHwSGROkxYkiaYO7IXtMDhzSQjJPts4g/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![开源与闭源模式对比：成本与使用情况](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0dI9iamf8gHDr2xUQG2VRqMp4XBT0NEK3MIEd8ibvvqqa5b5gxXl43d9Q/640?wx_fmt=png&from=appmsg)
+- ![人工智能模型市场地图：成本与使用情况](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0yC6H81KRNx4ibvgMVgvfT73gkJ8KriaGGicoDbGISUxPhGS3Ntia0PNo7w/640?wx_fmt=png&from=appmsg)
+- 每百万元价格
+- 上图与前图类似，但显示了模型作者。图中呈现了四种使用成本原型。_高端领导者_，例如 Anthropic 的Claude 3.7 Sonnet和Claude Sonnet 4，每百万代币的价格约为 2 美元，但仍保持着很高的使用率，这表明用户愿意为卓越的推理能力和大规模可靠性付费。_高效巨头_，例如 Google 的Gemini 2.0 Flash和DeepSeek V3 0324，兼具强大的性能和低于每百万代币 0.40 美元的价格，并达到了类似的使用水平，使其成为高容量或长上下文工作负载的理想选择。_长尾_模型，包括Qwen 2 7B Instruct和 IBM Granite 4.0 Micro，每百万代币的价格仅为几美分，但总使用量却高达 10^2.9，这反映了性能较弱、可见性有限或集成较少等限制因素。最后，像 OpenAI 的 GPT-4 和GPT-5 Pro这样_的高级专家_占据了高成本、低使用率的象限：每 100 万个代币大约 35 美元，使用量接近 10^3.4，它们很少用于小众、高风险的工作负载，在这些工作负载中，输出质量远比边际代币成本重要。
+- *   反之，仅仅价格低廉是不够的，模型还必须具备**可区分性和足够的功能**。许多开源模型的价格仍然接近于零，因为它们只是勉强够用，但找不到_合适的工作负载模型_，或者可靠性不够高，因此开发者不愿将其深度集成。  
+- 数据显示，LLM生态系统在结构上呈现多元化特征。没有单一模型或供应商占据主导地位；相反，用户会根据具体情况，从功能、延迟、价格和信任度等多个维度选择系统。这种异质性并非暂时现象，而是市场的根本属性。它促进了快速迭代，并降低了系统对任何单一模型或技术栈的依赖。
+- ![角色扮演类别细分](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0BpVVicxzInWTNMNxRiabcNVRQdYiawQzIBYTdEAdKccnNjOLUlBVXA2Ng/640?wx_fmt=png&from=appmsg)
+- ![编程类别细分](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0icW2HZjibcX88wTzEY4kibKCCjInLu02V3E0YSvbAFk0IaFyA1U45k6Rg/640?wx_fmt=png&from=appmsg)
+- ![技术类别细分](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD064ZX3t7GIwnUNcm3mYf4wrCaRfqZ0fpsAibrzQEXE7dIFQdia4yqnKzQ/640?wx_fmt=png&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0CECIVwmWRGolrVJ0IEick10SqsX9ycqWs6R0ezTtNdTmFUKstN8J8gw/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- *   **用户留存模式：**我们分析了最常用模型的长期用户留存情况，识别出定义持久、粘性更强_的用户群体_。我们将其定义为_“灰姑娘的水晶鞋”_效应，即用户需求与模型特征的早期匹配能够建立持久的契合度，从而维持用户的长期参与度。  
+- *     
+- *   **其他：**指当没有主要映射关系时出现的大量提示信息。（注：我们在下文的大多数分析中省略了这一类别。）  
+- ###   
+- *   _提示词与完成词：_我们区分**提示词**和完成词。提示词代表提供给模型的输入文本，而**完成词**则代表模型生成的输出。**总词数**等于提示词和完成词之和。**推理词**代表具有原生推理能力的模型中的内部推理步骤，并包含在**完成词**中。  
+- ![开源与闭源模式的划分](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0feiarnge6LmibYFGTdywoIedicJU5ZLdOgiabODmUOcMqk23uLScUNsWYA/640?wx_fmt=png&from=appmsg)
+- ![按模型类型划分的每周代币交易量](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0x6QQ2uNxk3bZJghIjoiaibhJVGPCPvhXyGUX0txWmdxAYwsKRHs4JpvQ/640?wx_fmt=png&from=appmsg)
+- ![历年来排名前 15 的开源软件模型](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0ua1iaCrcOHpwlrd3gE4Lrr4xfJK4n53RGfDZH68wBHcqcfRWLH3oH3A/640?wx_fmt=png&from=appmsg)
+- *   **迭代优势：** DeepSeek 长期保持领先地位，凸显了持续改进的重要性。DeepSeek 的连续版本发布（Chat-V3、R1等）使其即使在竞争对手出现的情况下也能保持竞争力。停滞不前的开源软件模式往往会被那些频繁更新、走在技术前沿或针对特定领域进行微调的模式所取代。  
+- ###   
+- ![开源软件模型大小与使用情况](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD04BpJzBdlwQXE8ReicrPSvDdNOsQ8NNWhtwMDlptIonSLZzDhqr4MqNA/640?wx_fmt=png&from=appmsg)
+- *   **大型：**参数数量达到 700 亿或以上的模型。  
+- ![按规模划分的开源软件模型数量随时间的变化](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0726hDeuxiaRV0mialJftgByAlYQqHHOfQb8kt9V45yic5iaYkpOX9RgQJw/640?wx_fmt=png&from=appmsg)
+- ![开源软件模型类别趋势](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0ia8aejJwyyahYwo3uRjVpL0r1t2XibichUeGicFx1f7U2uS3FczUJzJ7CQ/640?wx_fmt=png&from=appmsg)
+- ![中国开源软件类别趋势](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD02VuIMWAKDJm9GibwIFnEqeFiclkN4jNjW0KdxedCovmHKUbiaibdx02SqQ/640?wx_fmt=png&from=appmsg)
+- ![按模型源进行编程查询](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0uQpvKjic9QhdriaFEsj3KmAgQu7Mo9ibFSluNO0sRl9nVfSLt2R5ufqJQ/640?wx_fmt=png&from=appmsg)
+- ![角色扮演查询（按模型来源）](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0VIOsFseOIHia6cg5djKQn64AaynVl3REBjRfQyTouIe8T7LA1jKQdPg/640?wx_fmt=png&from=appmsg)
+- ![推理型代币与非推理型代币趋势](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0Ak9A3AEsucLJMBJEqficc18dLYVIy7nm6e8QWPzZozRC3F3JszSTDZg/640?wx_fmt=png&from=appmsg)
+- ![按代币数量排名的前几名推理模型](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0HeEGvNlGb7qvvoF0j0BVBXPH8ibicwlU5XPAehjvWDFZwXiaiciarK5Vhqg/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![工具调用](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0xZpvRqiaTMucQoFMKUZwX0Eo4GDvd4KnpCLficmXicFIL2ibra8Os0VabQ/640?wx_fmt=png&from=appmsg)
+- ![按工具提供量排名的前几名](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0hoRmBxudryBxTGF5AJoJNzE1UtiaRbZqTkfd9dMLS7ANfIzxoib0WWIw/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![提示令牌数量正在上升](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0q64q4Ir5ybCFwmPSeQVsEiahNslL15pI55eaicVcxoOng02qfiaNpbxhQ/640?wx_fmt=png&from=appmsg)
+- ![完成代币数量几乎翻了三倍](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0xZkGwB7ZlF5x1SK8xXsyszQx9eXcU0bEgkg2PaPcCljmwyOOD6ibtCg/640?wx_fmt=png&from=appmsg)
+- ![编程是推动代币快速增长的主要动力](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0umbgxsWcicl6PIBqBkEtXDZvjxMSRCAqhnYrgpczLYLzqk689geia1og/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![序列平均长度随时间的变化](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0iajWSOpJaYBXkNHkwpwgve21SvGicicQBSTkEK39ibDdWG4y1qnTu0F4sg/640?wx_fmt=png&from=appmsg)
+- ![编程中的序列长度与整体长度](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0ibWvLRXzp8QBSiaLqKzQx72vUra56ouViaeodLpQmNswPtkcS243kdDpg/640?wx_fmt=png&from=appmsg)
+- ![编程作为一个主导且不断增长的类别](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0ItaQKZb0jVvkF4xicyHOazWMSWy7sdXjwW4jiaicqS9Eic5qSKSTic5sUgQ/640?wx_fmt=png&from=appmsg)
+- ![模型提供商的编程请求份额](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0QtTuKibmZQShtbFaBHchYoTaMTdYVYlvfusccXe4TQM5GRUno6VVc7g/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![按代币总份额排名的前 6 个类别](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0Nmj1wm194Hmfe69YNIC2ZcDl5NKmvfQxlLlNvnEoYaEBzuoSsXHPeg/640?wx_fmt=png&from=appmsg)
+- ![接下来按代币份额划分的 6 个类别](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0mSicXPH5Nicjboc40Y0NhF72B1WflHZqgrlns1REs8T8iaagIvDUhNEdA/640?wx_fmt=png&from=appmsg)
+- ![人类学热门标签](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0iaMf3OX5ibdC3e091yhtoR4iaBd8vQwrdqMd0f1tL12APlQrz5kibYfBOw/640?wx_fmt=png&from=appmsg)
+- ![Google热门标签](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0Ajd8lFiaYGjLevkgBmfxaUIQrtaOy4AULdeHxplHsWdQbEXm8aqTRmA/640?wx_fmt=png&from=appmsg)
+- ![xAI 热门标签](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0AHv6XeGXyJtQcXKFCtmREXNNyc2JRZpwicIIvKWdDaa2Oibnicn8q4rDA/640?wx_fmt=png&from=appmsg)
+- ![OpenAI热门标签](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0FLKKeTGErHlLMH1lnAQkGCqSc9R7w6bosB6oX2icG5D0HZ4sUkYNZVw/640?wx_fmt=png&from=appmsg)
+- ![DeepSeek热门标签](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0jBbUBmoPJ1V3bUAXBwS4VgB2ziajXfv2nRYY6Jkyvo0eia9lEsGUPm6g/640?wx_fmt=png&from=appmsg)
+- ![Qwen 热门标签](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD00r8omGLOxEIzicvd38xLwhFbicib3iahundNXqXIhotN1qBPNuK9Sn07IA/640?wx_fmt=png&from=appmsg)
+- ![世界各地区消费量随时间的变化](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0GNqHayVQllXJWkiaQZqkTHTQOvXc202c8WJBCkXsN1O3gBKOVzcPBwg/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- ![克劳德 4 十四行诗保留](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD09hicek3B9juSic1cg1kRFw0qTdYF9KxSmPwcD3FQL0eXCiazN4DDL3pPQ/640?wx_fmt=png&from=appmsg)
+- ![Gemini 2.5 Pro 的保留](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD024ZQjeIGWKClu3CWxGvUPvKdtIe7IRWWHoiaJb41kXxbhxeXeXj0Lbw/640?wx_fmt=png&from=appmsg)
+- ![Gemini 2.5 闪光灯保持](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0ia0DUNAfICPhawOHebmxIibfx8qiaW8gVfhr6oQSloic7SGfal79DeLGVg/640?wx_fmt=png&from=appmsg)
+- ![OpenAI GPT-4o 迷你保留](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0frOBpPl13KEpNF8jDz1VxVL25icicL0OFhibPyNB8jz9z3mD3HdLYfDew/640?wx_fmt=png&from=appmsg)
+- ![Llama 4 Maverick 保留](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0ZDdEMqngwX0TkEycEtfiaBUGQ4dqBgdLN2BncGO63mgfZE82FkcmVQQ/640?wx_fmt=png&from=appmsg)
+- ![Gemini 2.0 闪存保持](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0eRYrckk1Cb2IORlY2GJxjc2lBicXC2JLYZHdR62QqyiaO20ib4Ert43Kg/640?wx_fmt=png&from=appmsg)
+- ![DeepSeek R1 留存率](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD08iafpcwyoVCTYZGdNsZicriczjsHRK1cO3hmInP4oNSU92O4icvwWMiaRLw/640?wx_fmt=png&from=appmsg)
+- ![DeepSeek 聊天 V3-0324 保留](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0szibzpC5yn9pLjEhuVQVeiaM9iaaYmAWu9z9ARicU1fCu0XdnjriaH9bFdg/640?wx_fmt=png&from=appmsg)
+- *   **前沿窗口的时间限制。**竞争格局决定了模型能够吸引基础用户群的时间窗口非常狭窄。随着后续模型不断缩小能力差距，形成新的基础用户群的概率急剧下降。因此，模型与工作负载完美匹配的“灰姑娘时刻”虽然短暂，但对长期的用户采纳动态至关重要。  
+- ###   
+- ![按类别划分的日志成本与日志使用量](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0snajFGynPzZbXpd7EL6Y4vEqHwSGROkxYkiaYO7IXtMDhzSQjJPts4g/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![开源与闭源模式对比：成本与使用情况](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0dI9iamf8gHDr2xUQG2VRqMp4XBT0NEK3MIEd8ibvvqqa5b5gxXl43d9Q/640?wx_fmt=png&from=appmsg)
+- ![人工智能模型市场地图：成本与使用情况](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0yC6H81KRNx4ibvgMVgvfT73gkJ8KriaGGicoDbGISUxPhGS3Ntia0PNo7w/640?wx_fmt=png&from=appmsg)
+- 每百万元价格
+- 上图与前图类似，但显示了模型作者。图中呈现了四种使用成本原型。_高端领导者_，例如 Anthropic 的Claude 3.7 Sonnet和Claude Sonnet 4，每百万代币的价格约为 2 美元，但仍保持着很高的使用率，这表明用户愿意为卓越的推理能力和大规模可靠性付费。_高效巨头_，例如 Google 的Gemini 2.0 Flash和DeepSeek V3 0324，兼具强大的性能和低于每百万代币 0.40 美元的价格，并达到了类似的使用水平，使其成为高容量或长上下文工作负载的理想选择。_长尾_模型，包括Qwen 2 7B Instruct和 IBM Granite 4.0 Micro，每百万代币的价格仅为几美分，但总使用量却高达 10^2.9，这反映了性能较弱、可见性有限或集成较少等限制因素。最后，像 OpenAI 的 GPT-4 和GPT-5 Pro这样_的高级专家_占据了高成本、低使用率的象限：每 100 万个代币大约 35 美元，使用量接近 10^3.4，它们很少用于小众、高风险的工作负载，在这些工作负载中，输出质量远比边际代币成本重要。
+- *   反之，仅仅价格低廉是不够的，模型还必须具备**可区分性和足够的功能**。许多开源模型的价格仍然接近于零，因为它们只是勉强够用，但找不到_合适的工作负载模型_，或者可靠性不够高，因此开发者不愿将其深度集成。  
+- 数据显示，LLM生态系统在结构上呈现多元化特征。没有单一模型或供应商占据主导地位；相反，用户会根据具体情况，从功能、延迟、价格和信任度等多个维度选择系统。这种异质性并非暂时现象，而是市场的根本属性。它促进了快速迭代，并降低了系统对任何单一模型或技术栈的依赖。
+- ![角色扮演类别细分](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0BpVVicxzInWTNMNxRiabcNVRQdYiawQzIBYTdEAdKccnNjOLUlBVXA2Ng/640?wx_fmt=png&from=appmsg)
+- ![编程类别细分](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD0icW2HZjibcX88wTzEY4kibKCCjInLu02V3E0YSvbAFk0IaFyA1U45k6Rg/640?wx_fmt=png&from=appmsg)
+- ![技术类别细分](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLPvYWsAzCLgo9lovDiacFD064ZX3t7GIwnUNcm3mYf4wrCaRfqZ0fpsAibrzQEXE7dIFQdia4yqnKzQ/640?wx_fmt=png&from=appmsg)

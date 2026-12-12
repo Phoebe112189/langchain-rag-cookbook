@@ -1,0 +1,157 @@
+{
+  "status": "ok",
+  "doc_id": "506778d13d15",
+  "content_hash": "506778d13d15e3fcb643f9af14ecd374aedcbdf1eab223a44c29c88f2fd7dd2e",
+  "source_folder": "documents/研报/伯恩斯坦半导体周期简表：何必复杂化？-Bernstein Semi Cycle Tearsheet Why overcomplicate it",
+  "source_files": {
+    "md": "documents/研报/伯恩斯坦半导体周期简表：何必复杂化？-Bernstein Semi Cycle Tearsheet Why overcomplicate it/伯恩斯坦半导体周期简表：何必复杂化？-Bernstein Semi Cycle Tearsheet Why overcomplicate it.md",
+    "content_list": "documents/研报/伯恩斯坦半导体周期简表：何必复杂化？-Bernstein Semi Cycle Tearsheet Why overcomplicate it/伯恩斯坦半导体周期简表：何必复杂化？-Bernstein Semi Cycle Tearsheet Why overcomplicate it+内容列表.json",
+    "layout": "documents/研报/伯恩斯坦半导体周期简表：何必复杂化？-Bernstein Semi Cycle Tearsheet Why overcomplicate it/伯恩斯坦半导体周期简表：何必复杂化？-Bernstein Semi Cycle Tearsheet Why overcomplicate it+布局.json",
+    "model": "documents/研报/伯恩斯坦半导体周期简表：何必复杂化？-Bernstein Semi Cycle Tearsheet Why overcomplicate it/94aa3285-b9fb-40db-b814-3bd23c2e14b9_model.json"
+  },
+  "source": "BERNSTEIN",
+  "source_full_name": "Bernstein",
+  "source_account": "BERNSTEIN",
+  "title": "U.S. Semiconductors and Semiconductor Capital Equipment Bernstein Semi Cycle Tears sheet: Why overcomplicate it?",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "16 Dec 2025",
+  "publish_date_iso": "2025-12-16T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1765843200,
+  "ingest_time": 1771155938,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 70,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 211,
+      "image": 56,
+      "header": 219,
+      "footer": 84,
+      "table": 78,
+      "page_number": 62,
+      "list": 21,
+      "aside_text": 76
+    },
+    "table_count": 78,
+    "image_count": 56,
+    "text_count": 211,
+    "list_count": 21
+  },
+  "tickers": [
+    "AAPL",
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AMP",
+    "AVGO",
+    "INTC",
+    "LRCX",
+    "MAR",
+    "MCHP",
+    "MPWR",
+    "MRVL",
+    "NVDA",
+    "NXPI",
+    "QCOM",
+    "SWKS",
+    "TXN"
+  ],
+  "primary_ticker": "TXN",
+  "causal_signals": [
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AAPL",
+      "ADI",
+      "AMAT",
+      "AMD",
+      "AVGO",
+      "INTC",
+      "LRCX",
+      "NVDA",
+      "NXPI",
+      "QCOM",
+      "TXN"
+    ],
+    "candidate_count": 1,
+    "relation_type_counts": {
+      "COMPETES_WITH": 1
+    },
+    "mapped_enum_counts": {
+      "COMPETES_WITH": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 1,
+        "accepted_candidate_count": 1,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "QCOM",
+        "target_eid_candidate": "AAPL",
+        "relation_type_candidate": "COMPETES_WITH",
+        "mapped_enum_type": "COMPETES_WITH",
+        "evidence": "QCOM (Outperform, $215.00): AAPL headwinds are now here but are known, the product portfolio is stronger than ever, option value exists, and the shares are very inexpensive.",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_compare_pair",
+        "observation_time": 1765843200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

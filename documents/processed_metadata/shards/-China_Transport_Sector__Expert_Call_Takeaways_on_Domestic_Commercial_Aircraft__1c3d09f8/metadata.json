@@ -1,0 +1,1661 @@
+{
+  "status": "ok",
+  "doc_id": "35926382c3b8",
+  "doc_id_v2": "b298040a7bb8d609d220",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "35926382c3b8fc86fd2055f69f8e0901a765e84a28861b30b109360c09736d60",
+  "source_path_canonical": "documents/研报/ah股/中国交通行业:国内商用飞机专家电话会议核心要点-china transport sector_ expert call takeaways on domestic commercial aircraft/中国交通行业:国内商用飞机专家电话会议核心要点-china transport sector_ expert call takeaways on domestic commercial aircraft.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国交通行业：国内商用飞机专家电话会议核心要点-China Transport Sector_ Expert Call Takeaways on Domestic Commercial Aircraft",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国交通行业：国内商用飞机专家电话会议核心要点-China Transport Sector_ Expert Call Takeaways on Domestic Commercial Aircraft/中国交通行业：国内商用飞机专家电话会议核心要点-China Transport Sector_ Expert Call Takeaways on Domestic Commercial Aircraft.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国交通行业：国内商用飞机专家电话会议核心要点-China Transport Sector_ Expert Call Takeaways on Domestic Commercial Aircraft/中国交通行业：国内商用飞机专家电话会议核心要点-China Transport Sector_ Expert Call Takeaways on Domestic Commercial Aircraft+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国交通行业：国内商用飞机专家电话会议核心要点-China Transport Sector_ Expert Call Takeaways on Domestic Commercial Aircraft/中国交通行业：国内商用飞机专家电话会议核心要点-China Transport Sector_ Expert Call Takeaways on Domestic Commercial Aircraft+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "First Read: China Transport Sector",
+  "subtitle": "Expert call takeaways on domestic commercial aircraft",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "13 March 2026 02:58 AM GMT",
+  "publish_date_iso": "2026-03-13T02:58:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1773370680,
+  "ingest_time": 1776855770,
+  "doc_type": "Conference Notes",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 11,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 117,
+      "header": 15,
+      "footer": 14,
+      "page_number": 7,
+      "table": 1,
+      "image": 2
+    },
+    "table_count": 1,
+    "image_count": 2,
+    "text_count": 117,
+    "list_count": 0
+  },
+  "tickers": [
+    "BA",
+    "LH"
+  ],
+  "primary_ticker": "BA",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "yield",
+    "capacity",
+    "performance"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_005_63b3a3c5",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "BA",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We hosted an industry expert call on the scale-up and supply chain development of China's domestic commercial aircraft. Key takeaways are: 1) large-scale deliveries of the C919 depend on the commissioning of its Phase II production line, with geopolitical supply chain risks being the core constraint on production ramp-",
+      "evidence_span": {
+        "start": 135,
+        "end": 455
+      },
+      "section_path": "Key takeaways from the expert call",
+      "section_heading": "Key takeaways from the expert call",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "key"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.0938,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "supply chain development of China's domestic commercial aircraft. Key takeaways are: 1) large-scale deliveries of the C919 depend on the commissioning of its Phase II production line, with geopolitica",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "BA",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_13f372a1",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "BA",
+      "object": "supply_chain",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2) The current localization rate of C919 is $c60\\%$ , with core bottlenecks concentrated in aero-engines, avionics and flight control systems, and high-end aviation materials. Localization is progressing in stages, starting with easier components, while aero-engines remain the most challenging hurdle;",
+      "evidence_span": {
+        "start": 458,
+        "end": 761
+      },
+      "section_path": "Key takeaways from the expert call",
+      "section_heading": "Key takeaways from the expert call",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1514,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "2) The current localization rate of C919 is $c60\\%$ , with core bottlenecks concentrated in aero-engines, avionics",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7312,
+        "calibrated": 0.7219,
+        "final": 0.7219
+      },
+      "industry_context": {
+        "ticker": "BA",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_46ffe057",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "BA",
+      "object": "pe",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "and 3) Compared with Boeing and Airbus peers, the C919 benefits from late-mover advantages in technology and cost, but lags in international airworthiness certification. Supported by government policy, especially the 15th Five-Year Plan, the program is expected to drive long-term upgrading of China's high-end aviation",
+      "evidence_span": {
+        "start": 761,
+        "end": 1081
+      },
+      "section_path": "Key takeaways from the expert call",
+      "section_heading": "Key takeaways from the expert call",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "boeing",
+        "cost"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "Airbus peers, the C919 benefits from late-mover advantages in technology",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "BA",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_a5833800",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "BA",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "manufacturing supply chain.",
+      "evidence_span": {
+        "start": 1081,
+        "end": 1110
+      },
+      "section_path": "Key takeaways from the expert call",
+      "section_heading": "Key takeaways from the expert call",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.1818,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "manufacturing supply chain.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6094,
+        "calibrated": 0.6051,
+        "final": 0.6051
+      },
+      "industry_context": {
+        "ticker": "BA",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_403e90ac",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "BA",
+      "object": "pe",
+      "value": "919",
+      "numeric_value": 919.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The expert noted that the C919 deliveries have been steadily increasing over the past years, but large-scale volume ramp-up still faces near-term challenges. The Phase II production line is scheduled to complete construction in 2026 and the two production lines can reach a full annual capacity of 150 units at full oper",
+      "evidence_span": {
+        "start": 1163,
+        "end": 1483
+      },
+      "section_path": "C919 production ramp-up and commercial operation",
+      "section_heading": "C919 production ramp-up and commercial operation",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.0714,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "the two production lines can reach a full annual capacity of 150 units at full oper",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7717,
+        "calibrated": 0.7608,
+        "final": 0.7608
+      },
+      "industry_context": {
+        "ticker": "BA",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_e7c441ec",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "BA",
+      "object": "pe",
+      "value": "919",
+      "numeric_value": 919.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ation. However, tightening core supply chains amid geopolitical tensions may limit actual deliveries, according to the expert. Currently, China Eastern Airlines operates the largest C919 fleet among China airlines, mainly focusing on domestic routes.",
+      "evidence_span": {
+        "start": 1483,
+        "end": 1734
+      },
+      "section_path": "C919 production ramp-up and commercial operation",
+      "section_heading": "C919 production ramp-up and commercial operation",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "ation. However, tightening core supply chains amid geopolitical tensions may limit actual deliveries, according to the expert. Currently, China Eastern Airlines operates the largest C919 fleet among C",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "BA",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_cf64c533",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ARE",
+      "object": "pe",
+      "value": "919",
+      "numeric_value": 919.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The expert estimates the overall localization rate of the C919 is $60\\%$ , with airframe structure localization already exceeding $90\\%$ . The main bottlenecks are concentrated in three areas: 1) aero-engines, still heavily reliant on US imports and representing the biggest shortfall in the independent development of d",
+      "evidence_span": {
+        "start": 1780,
+        "end": 2100
+      },
+      "section_path": "Localization progress and key bottlenecks",
+      "section_heading": "Localization progress and key bottlenecks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.117,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "The expert estimates the overall localization rate of the C919 is $60\\%$ , with airframe structure localization already exceeding $90\\%$ . The main bottlenecks are concentrated in three areas: 1) aero",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_990f838e",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "KEY",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2) avionics and flight control systems, limited independence in core algorithms and underlying source code remains the key barrier;",
+      "evidence_span": {
+        "start": 2128,
+        "end": 2260
+      },
+      "section_path": "Localization progress and key bottlenecks",
+      "section_heading": "Localization progress and key bottlenecks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "key"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "underlying source code remains the key barrier",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7146,
+        "calibrated": 0.706,
+        "final": 0.706
+      },
+      "industry_context": {
+        "ticker": "KEY",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_9c262c37",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "BA",
+      "object": "pe",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "and 3) basic aviation materials, including high-end titanium alloys, and carbon fiber composites, which still have high import dependence. The expert expects the airframe structure to be the first segment to reach full localization. Avionics and flight control systems may progress relatively faster due to strong domes",
+      "evidence_span": {
+        "start": 2260,
+        "end": 2580
+      },
+      "section_path": "Localization progress and key bottlenecks",
+      "section_heading": "Localization progress and key bottlenecks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "carbon fiber composites, which still have high import dependence. The expert expects the airframe structure to be the first segment to reach full localization. Avionics",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "BA",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_9013a8c2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "BA",
+      "object": "observed_metric",
+      "value": "-100",
+      "numeric_value": -100.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "tic talent and access to global technical resources. The most important breakthrough would be the large-scale adoption of domestic CJ-1000A Engine.",
+      "evidence_span": {
+        "start": 2580,
+        "end": 2728
+      },
+      "section_path": "Localization progress and key bottlenecks",
+      "section_heading": "Localization progress and key bottlenecks",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "BA",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_d56e6b85",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "BA",
+      "object": "pe",
+      "value": "737",
+      "numeric_value": 737.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Compared with Boeing 737 and Airbus A320 series, the expert noted that fuel consumption of the C919 is estimated to be $c10\\%$ lower than competitors, while offering competitive cabin comfort and pricing. However, certifications from the US FAA and the European EASA remain highly sensitive to geopolitical factors. The",
+      "evidence_span": {
+        "start": 2795,
+        "end": 3115
+      },
+      "section_path": "Competitive positioning and long-term supply chain development",
+      "section_heading": "Competitive positioning and long-term supply chain development",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "boeing"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "Airbus A320 series, the expert noted that fuel consumption of the C919 is estimated to be $c10\\%$ lower than competitors, while offering competitive cabin comfort",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "BA",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_b10954ca",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "BA",
+      "object": "pe",
+      "value": "919",
+      "numeric_value": 919.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "expert expects C919 to prioritize the expansion into markets in Southeast Asia, the Middle East and Belt and Road countries through bilateral airworthiness agreements in the near term. In the long run, the domestic commercial aircraft program, supported by the 15th Five-Year Plan and strong policy backing, will acceler",
+      "evidence_span": {
+        "start": 3115,
+        "end": 3435
+      },
+      "section_path": "Competitive positioning and long-term supply chain development",
+      "section_heading": "Competitive positioning and long-term supply chain development",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "POLICY_EXPECTATION_GAP",
+        "best_score": 0.1,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "strong policy backing, will acceler",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7499,
+        "calibrated": 0.7399,
+        "final": 0.7399
+      },
+      "industry_context": {
+        "ticker": "BA",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_8e1d53b1",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "BA",
+      "object": "risk",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "In our view the downside risks for China's transport sector include: 1) persistent Chinese and global economic sluggishness;",
+      "evidence_span": {
+        "start": 3707,
+        "end": 3831
+      },
+      "section_path": "Valuation Method and Risk Statement",
+      "section_heading": "Valuation Method and Risk Statement",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7783,
+        "calibrated": 0.7671,
+        "final": 0.7671
+      },
+      "industry_context": {
+        "ticker": "BA",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_b46db269",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "BA",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2) intensified US-China trade friction;",
+      "evidence_span": {
+        "start": 3831,
+        "end": 3871
+      },
+      "section_path": "Valuation Method and Risk Statement",
+      "section_heading": "Valuation Method and Risk Statement",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7146,
+        "calibrated": 0.706,
+        "final": 0.706
+      },
+      "industry_context": {
+        "ticker": "BA",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_f95030a0",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "BA",
+      "object": "pe",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "3) slower-than-expected growth in peak season tourist traffic;",
+      "evidence_span": {
+        "start": 3871,
+        "end": 3934
+      },
+      "section_path": "Valuation Method and Risk Statement",
+      "section_heading": "Valuation Method and Risk Statement",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7146,
+        "calibrated": 0.706,
+        "final": 0.706
+      },
+      "industry_context": {
+        "ticker": "BA",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_559c4920",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "BA",
+      "object": "observed_metric",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "4) bad weather affecting travel;",
+      "evidence_span": {
+        "start": 3934,
+        "end": 3967
+      },
+      "section_path": "Valuation Method and Risk Statement",
+      "section_heading": "Valuation Method and Risk Statement",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7146,
+        "calibrated": 0.706,
+        "final": 0.706
+      },
+      "industry_context": {
+        "ticker": "BA",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_e8a66856",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "BA",
+      "object": "observed_metric",
+      "value": "5",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "5) earthquakes, air accidents, epidemics and other disasters.",
+      "evidence_span": {
+        "start": 3967,
+        "end": 4030
+      },
+      "section_path": "Valuation Method and Risk Statement",
+      "section_heading": "Valuation Method and Risk Statement",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "5) earthquakes, air accidents, epidemics",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7146,
+        "calibrated": 0.706,
+        "final": 0.706
+      },
+      "industry_context": {
+        "ticker": "BA",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_887e5637",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "BA",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "This document has been prepared by UBS Securities Asia Limited, an affiliate of UBS AG. UBS AG, its subsidiaries, branches and affiliates, including former Credit Suisse AG and its subsidiaries, branches and affiliates are referred to herein as \"UBS\".",
+      "evidence_span": {
+        "start": 4055,
+        "end": 4307
+      },
+      "section_path": "Required Disclosures",
+      "section_heading": "Required Disclosures",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.477,
+        "calibrated": 0.4779,
+        "final": 0.4779
+      },
+      "industry_context": {
+        "ticker": "BA",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_033_4bfde791",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "BA",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "certain additional disclosures concerning UBS Global Research recommendations;",
+      "evidence_span": {
+        "start": 4465,
+        "end": 4544
+      },
+      "section_path": "Required Disclosures",
+      "section_heading": "Required Disclosures",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "certain additional disclosures concerning UBS Global Research recommendations",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4571,
+        "calibrated": 0.4588,
+        "final": 0.4588
+      },
+      "industry_context": {
+        "ticker": "BA",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_034_6113786c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "ARE",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "and terms and conditions for certain third party data used in research report, please visit https://www.ubs.com/disclosures. Unless otherwise indicated, information and data in this report are based on company disclosures including but not limited to annual, interim, quarterly reports and other company announcements.",
+      "evidence_span": {
+        "start": 4544,
+        "end": 4864
+      },
+      "section_path": "Required Disclosures",
+      "section_heading": "Required Disclosures",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-03-13T02:58:00+00:00",
+        "observation_time": 1773370680
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "conditions for certain third party data used in research report, please visit https://www.ubs.com/disclosures. Unless otherwise indicated, information",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.477,
+        "calibrated": 0.4779,
+        "final": 0.4779
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "omestic commercial aircraft;",
+      "evidence_span": {
+        "start": 2100,
+        "end": 2128
+      },
+      "section_path": "Localization progress and key bottlenecks",
+      "section_heading": "Localization progress and key bottlenecks",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "omestic commercial aircraft",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "ate the upgrading of China's high-end aviation manufacturing industry, especially in composite materials, high-end structural components, and aviation standard parts.",
+      "evidence_span": {
+        "start": 3435,
+        "end": 3602
+      },
+      "section_path": "Competitive positioning and long-term supply chain development",
+      "section_heading": "Competitive positioning and long-term supply chain development",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_031",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "For information on the ways in which UBS manages conflicts and maintains independence of its UBS Global Research product;",
+      "evidence_span": {
+        "start": 4308,
+        "end": 4429
+      },
+      "section_path": "Required Disclosures",
+      "section_heading": "Required Disclosures",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "maintains independence of its UBS Global Research product",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_032",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "historical performance information;",
+      "evidence_span": {
+        "start": 4429,
+        "end": 4465
+      },
+      "section_path": "Required Disclosures",
+      "section_heading": "Required Disclosures",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 10,
+      "SUPPLY_CHAIN_FACT": 2,
+      "OBSERVED_METRIC_FACT": 4,
+      "RISK_SCENARIO_FACT": 1,
+      "EVIDENCE_ONLY_FACT": 3
+    },
+    "avg_fact_confidence": 0.6859,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 16,
+    "low_confidence_count": 4,
+    "observation_count": 4,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 3,
+    "fact_candidate_count": 241,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 2,
+    "shadow_scored_observation_count": 4,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 10,
+      "SUPPLY_CHAIN_CONSTRAINT": 2,
+      "RATE_PATH": 2,
+      "CAPACITY_BOTTLENECK": 1,
+      "POLICY_EXPECTATION_GAP": 1
+    },
+    "section_index_count": 11,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 21,
+      "pattern_counts": {
+        "analyst_identity": 8,
+        "phone": 8,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 4,
+        "email": 4,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 1,
+        "disclaimer": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "First Read: China Transport Sector",
+    "subtitle": "Expert call takeaways on domestic commercial aircraft",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-03-13T02:58:00+00:00",
+    "publish_timezone": "GMT",
+    "observation_time": 1773370680,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

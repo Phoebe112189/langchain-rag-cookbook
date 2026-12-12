@@ -1,0 +1,118 @@
+{
+  "status": "ok",
+  "doc_id": "46ad2f146ac9",
+  "content_hash": "46ad2f146ac94310a64df62d57d96d42754c5f9d2afd8c7ea4e3e9cd70980793",
+  "source_folder": "documents/研报/全球跨资产策略_摩根士丹利研究_关键预测",
+  "source_files": {
+    "md": "documents/研报/全球跨资产策略_摩根士丹利研究_关键预测/全球跨资产策略_摩根士丹利研究_关键预测.md",
+    "content_list": "documents/研报/全球跨资产策略_摩根士丹利研究_关键预测/全球跨资产策略_摩根士丹利研究_关键预测+内容列表.json",
+    "layout": "documents/研报/全球跨资产策略_摩根士丹利研究_关键预测/全球跨资产策略_摩根士丹利研究_关键预测+布局.json",
+    "model": "documents/研报/全球跨资产策略_摩根士丹利研究_关键预测/09a27335-e8d2-4bd1-b5d6-5fdc3c8fea9c_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Morgan Stanley Research: Key Forecasts: Next 12-Months Outlook: Our High-Conviction Calls",
+  "subtitle": "Equities: US > RoW",
+  "language": "en",
+  "publish_date_raw": "22 Aug 2025",
+  "publish_date_iso": "2025-08-22T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1755820800,
+  "ingest_time": 1771156075,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 7,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 98,
+      "table": 8,
+      "image": 4,
+      "header": 20,
+      "footer": 4,
+      "page_number": 6
+    },
+    "table_count": 8,
+    "image_count": 4,
+    "text_count": 98,
+    "list_count": 0
+  },
+  "tickers": [
+    "AMP",
+    "MS",
+    "MSCI",
+    "TEL"
+  ],
+  "primary_ticker": "MSCI",
+  "causal_signals": [
+    "benefit",
+    "tco",
+    "yield",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "MSCI"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

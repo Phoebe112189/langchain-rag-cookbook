@@ -1,0 +1,175 @@
+{
+    "company_focus": "Global Nuclear Reactor Tracker / Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Constellation",
+            "type": "Company"
+        },
+        {
+            "name": "Meta",
+            "type": "Company"
+        },
+        {
+            "name": "Fortum",
+            "type": "Company"
+        },
+        {
+            "name": "Microsoft",
+            "type": "Company"
+        },
+        {
+            "name": "CGN",
+            "type": "Company"
+        },
+        {
+            "name": "CNNC",
+            "type": "Company"
+        },
+        {
+            "name": "Great Plains New Nuclear Consortium",
+            "type": "Company"
+        },
+        {
+            "name": "US Nuclear Regulatory Commission",
+            "type": "Company"
+        },
+        {
+            "name": "Southwest Power Pool",
+            "type": "Macro"
+        },
+        {
+            "name": "Uranium",
+            "type": "Product"
+        },
+        {
+            "name": "Small Modular Reactors",
+            "type": "Product"
+        },
+        {
+            "name": "Clinton Unit 1",
+            "type": "Product"
+        },
+        {
+            "name": "Dresden Unit 2",
+            "type": "Product"
+        },
+        {
+            "name": "Dresden Unit 3",
+            "type": "Product"
+        },
+        {
+            "name": "Loviisa Nuclear Power Plant",
+            "type": "Product"
+        },
+        {
+            "name": "Zhaoyuan Unit 1",
+            "type": "Product"
+        },
+        {
+            "name": "Zhaoyuan Unit 2",
+            "type": "Product"
+        },
+        {
+            "name": "Taipingling Unit 3",
+            "type": "Product"
+        },
+        {
+            "name": "Spot Price",
+            "type": "Metric"
+        },
+        {
+            "name": "Capacity",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "US Nuclear Regulatory Commission",
+            "target": "Clinton Unit 1",
+            "type": "LICENSE_EXTENSION",
+            "properties": {
+                "year": "2025-12",
+                "value": "20-year extension",
+                "numeric_value": 20.0,
+                "unit": "years",
+                "logic": "The US NRC granted a 20-year license extension for Constellation's Clinton unit 1.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Meta",
+            "target": "Clinton Unit 1",
+            "type": "FINANCIAL_AGREEMENT",
+            "properties": {
+                "year": "2025-12",
+                "value": "20-year agreement",
+                "numeric_value": 20.0,
+                "unit": "years",
+                "logic": "Clinton's financial viability is secured by a 20-year agreement with Meta.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Great Plains New Nuclear Consortium",
+            "target": "Capacity",
+            "type": "PLANNED_DEPLOYMENT",
+            "properties": {
+                "year": "2025-12",
+                "value": "1,000 to 2,000 MW",
+                "numeric_value": 1500.0,
+                "unit": "MW",
+                "logic": "Consortium signed an MoU to explore feasibility of deploying 1,000 to 2,000 MW of new nuclear capacity in Nebraska.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Uranium",
+            "target": "Spot Price",
+            "type": "PRICE_TREND",
+            "properties": {
+                "year": "2025-YE",
+                "value": "Year-end strength",
+                "numeric_value": null,
+                "unit": "USD/lb",
+                "logic": "The report touches upon the year-end strength in uranium spot prices.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Constellation",
+            "target": "Dresden Unit 2",
+            "type": "LICENSE_EXTENSION",
+            "properties": {
+                "year": "2025-12",
+                "value": "Subsequent renewal",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "NRC granted license extensions for Dresden units 2 and 3, supported by over $370 million in upgrades.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "China",
+            "target": "Nuclear Reactors",
+            "type": "CONSTRUCTION_START",
+            "properties": {
+                "year": "2025-12",
+                "value": "Several new reactors",
+                "numeric_value": null,
+                "unit": "count",
+                "logic": "Several new reactors have begun construction in China over the past month.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        }
+    ]
+}

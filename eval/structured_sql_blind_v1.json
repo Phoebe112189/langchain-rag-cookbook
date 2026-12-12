@@ -1,0 +1,412 @@
+{
+  "version": "v1",
+  "generated_at": "2026-12-09T16:03:48.280714+00:00",
+  "db_path": "artifacts/quant/quant_structured.db",
+  "db_sha256": "93744e6893183ec6cc28280f2da6bc96df84b1203ef176f28058f9097f8689ea",
+  "as_of": "2026-03-18",
+  "case_count": 12,
+  "kind_counts": {
+    "query": 10,
+    "invariant": 0,
+    "refusal": 2
+  },
+  "cases": [
+    {
+      "id": "b01_spx_pe_latest",
+      "question": "标普500最新市盈率是多少",
+      "kind": "query",
+      "plan": {
+        "table": "market_valuation_daily",
+        "select": [
+          "spx_pe_ttm"
+        ],
+        "filters": {
+          "trade_date": "2026-03-18"
+        },
+        "limit": 1,
+        "shape": "lookup"
+      },
+      "independent_sql": "SELECT spx_pe_ttm FROM market_valuation_daily WHERE trade_date = '2026-03-18'",
+      "note": "宽基指数估值，主集没考过这张表",
+      "plan_sql_preview": "SELECT spx_pe_ttm FROM market_valuation_daily WHERE trade_date = ? LIMIT 1",
+      "plan_params": [
+        "2026-03-18"
+      ],
+      "expected_rows": [
+        {
+          "spx_pe_ttm": 27.60056686401367
+        }
+      ],
+      "expected_row_count": 1
+    },
+    {
+      "id": "b02_nasdaq_amount_latest",
+      "question": "纳斯达克最新成交额是多少",
+      "kind": "query",
+      "plan": {
+        "table": "market_trade_daily",
+        "select": [
+          "nasdaq_amount"
+        ],
+        "filters": {
+          "trade_date": "2026-03-18"
+        },
+        "variant": "ifind",
+        "limit": 1,
+        "shape": "lookup"
+      },
+      "independent_sql": "SELECT nasdaq_amount FROM market_trade_daily WHERE trade_date = '2026-03-18' AND source_variant = 'ifind'",
+      "note": "分交易所口径；该列单位随 variant 变，必须锁 ifind",
+      "plan_sql_preview": "SELECT nasdaq_amount FROM market_trade_daily WHERE trade_date = ? AND source_variant = 'ifind' LIMIT 1",
+      "plan_params": [
+        "2026-03-18"
+      ],
+      "expected_rows": [
+        {
+          "nasdaq_amount": 3378.07510678
+        }
+      ],
+      "expected_row_count": 1
+    },
+    {
+      "id": "b03_nyse_volume_latest",
+      "question": "纽交所最新成交量",
+      "kind": "query",
+      "plan": {
+        "table": "market_trade_daily",
+        "select": [
+          "nyse_volume"
+        ],
+        "filters": {
+          "trade_date": "2026-03-18"
+        },
+        "variant": "ifind",
+        "limit": 1,
+        "shape": "lookup"
+      },
+      "independent_sql": "SELECT nyse_volume FROM market_trade_daily WHERE trade_date = '2026-03-18' AND source_variant = 'ifind'",
+      "note": "",
+      "plan_sql_preview": "SELECT nyse_volume FROM market_trade_daily WHERE trade_date = ? AND source_variant = 'ifind' LIMIT 1",
+      "plan_params": [
+        "2026-03-18"
+      ],
+      "expected_rows": [
+        {
+          "nyse_volume": 53.55504705
+        }
+      ],
+      "expected_row_count": 1
+    },
+    {
+      "id": "b04_etf_count",
+      "question": "场内一共有多少只ETF",
+      "kind": "query",
+      "plan": {
+        "table": "etf_snapshot_daily",
+        "select": [],
+        "aggregate": {
+          "func": "count",
+          "column": "ticker",
+          "alias": "n"
+        },
+        "limit": 1,
+        "shape": "count"
+      },
+      "independent_sql": "SELECT COUNT(ticker) AS n FROM etf_snapshot_daily",
+      "note": "计数题；主集的 count 只考过行数",
+      "plan_sql_preview": "SELECT COUNT(ticker) AS n FROM etf_snapshot_daily LIMIT 1",
+      "plan_params": [],
+      "expected_rows": [
+        {
+          "n": 4968
+        }
+      ],
+      "expected_row_count": 1
+    },
+    {
+      "id": "b05_ind_cap_bottom5",
+      "question": "市值最小的五个行业是哪些",
+      "kind": "query",
+      "plan": {
+        "table": "industry_valuation_l4",
+        "select": [
+          "industry_name",
+          "market_cap_bil_usd"
+        ],
+        "order": [
+          [
+            "market_cap_bil_usd",
+            "asc"
+          ]
+        ],
+        "limit": 5,
+        "shape": "rank"
+      },
+      "independent_sql": "SELECT industry_name, market_cap_bil_usd FROM industry_valuation_l4 ORDER BY market_cap_bil_usd ASC LIMIT 5",
+      "note": "升序排名，和主集的降序 Top5 是不同的排序方向",
+      "plan_sql_preview": "SELECT industry_name, market_cap_bil_usd FROM industry_valuation_l4 ORDER BY market_cap_bil_usd ASC LIMIT 5",
+      "plan_params": [],
+      "expected_rows": [
+        {
+          "industry_name": "非传统电信运营商",
+          "market_cap_bil_usd": 9.8425
+        },
+        {
+          "industry_name": "纺织品",
+          "market_cap_bil_usd": 18.0074
+        },
+        {
+          "industry_name": "轮胎与橡胶",
+          "market_cap_bil_usd": 22.94
+        },
+        {
+          "industry_name": "摩托车制造商",
+          "market_cap_bil_usd": 23.5689
+        },
+        {
+          "industry_name": "商业印刷",
+          "market_cap_bil_usd": 33.156
+        }
+      ],
+      "expected_row_count": 5
+    },
+    {
+      "id": "b06_ind_heat_bottom3",
+      "question": "最新截面热度最低的三个行业",
+      "kind": "query",
+      "plan": {
+        "table": "industry_heat_factor_daily",
+        "select": [
+          "industry_name",
+          "heat_score"
+        ],
+        "filters": {
+          "snapshot_date": "2026-03-18"
+        },
+        "order": [
+          [
+            "heat_score",
+            "asc"
+          ]
+        ],
+        "limit": 3,
+        "shape": "rank"
+      },
+      "independent_sql": "SELECT industry_name, heat_score FROM industry_heat_factor_daily WHERE snapshot_date = '2026-03-18' ORDER BY heat_score ASC LIMIT 3",
+      "note": "热度升序；无上界，只能同日比",
+      "plan_sql_preview": "SELECT industry_name, heat_score FROM industry_heat_factor_daily WHERE snapshot_date = ? ORDER BY heat_score ASC LIMIT 3",
+      "plan_params": [
+        "2026-03-18"
+      ],
+      "expected_rows": [
+        {
+          "industry_name": "特种房地产投资信托",
+          "heat_score": -0.3136664419291212
+        },
+        {
+          "industry_name": "商业印刷",
+          "heat_score": -0.31219057823083246
+        },
+        {
+          "industry_name": "非传统电信运营商",
+          "heat_score": -0.3121307089415733
+        }
+      ],
+      "expected_row_count": 3
+    },
+    {
+      "id": "b07_co_pe_low5_positive",
+      "question": "市盈率最低的五家公司（只算正PE）",
+      "kind": "query",
+      "plan": {
+        "table": "company_valuation_snapshot",
+        "select": [
+          "ticker",
+          "security_name",
+          "pe_ttm"
+        ],
+        "predicates": [
+          {
+            "column": "pe_ttm",
+            "op": "gt",
+            "value": 0
+          }
+        ],
+        "order": [
+          [
+            "pe_ttm",
+            "asc"
+          ]
+        ],
+        "limit": 5,
+        "shape": "rank"
+      },
+      "independent_sql": "SELECT ticker, security_name, pe_ttm FROM company_valuation_snapshot WHERE pe_ttm > 0 ORDER BY pe_ttm ASC LIMIT 5",
+      "note": "公司表上的升序 + 正 PE 谓词",
+      "plan_sql_preview": "SELECT ticker, security_name, pe_ttm FROM company_valuation_snapshot WHERE pe_ttm > ? ORDER BY pe_ttm ASC LIMIT 5",
+      "plan_params": [
+        0
+      ],
+      "expected_rows": [
+        {
+          "ticker": "IPST.O",
+          "security_name": "IP Strategy",
+          "pe_ttm": 0.028781568068795
+        },
+        {
+          "ticker": "NXTT.O",
+          "security_name": "Next Technology",
+          "pe_ttm": 0.034037192088044
+        },
+        {
+          "ticker": "NIVF.O",
+          "security_name": "NewGenIVF Group",
+          "pe_ttm": 0.054753084660644
+        },
+        {
+          "ticker": "KYNB.O",
+          "security_name": "Kyntra Bio",
+          "pe_ttm": 0.15551823010924
+        },
+        {
+          "ticker": "TRAW.O",
+          "security_name": "Traws Pharma",
+          "pe_ttm": 0.17291431537225
+        }
+      ],
+      "expected_row_count": 5
+    },
+    {
+      "id": "b08_msft_cap",
+      "question": "微软现在的市值是多少",
+      "kind": "query",
+      "plan": {
+        "table": "company_valuation_snapshot",
+        "select": [
+          "ticker",
+          "security_name",
+          "market_cap_usd"
+        ],
+        "filters": {
+          "ticker": "MSFT.O"
+        },
+        "limit": 1,
+        "shape": "lookup"
+      },
+      "independent_sql": "SELECT ticker, security_name, market_cap_usd FROM company_valuation_snapshot WHERE ticker = 'MSFT.O'",
+      "note": "中文简称点名（微软->MSFT.O），考实体链接",
+      "plan_sql_preview": "SELECT ticker, security_name, market_cap_usd FROM company_valuation_snapshot WHERE ticker = ? LIMIT 1",
+      "plan_params": [
+        "MSFT.O"
+      ],
+      "expected_rows": [
+        {
+          "ticker": "MSFT.O",
+          "security_name": "微软",
+          "market_cap_usd": 2909287215686.0
+        }
+      ],
+      "expected_row_count": 1
+    },
+    {
+      "id": "b09_etf_momentum_bottom5",
+      "question": "动量最差的五只ETF",
+      "kind": "query",
+      "plan": {
+        "table": "etf_momentum_factor_daily",
+        "select": [
+          "ticker",
+          "momentum_score"
+        ],
+        "order": [
+          [
+            "momentum_score",
+            "asc"
+          ]
+        ],
+        "limit": 5,
+        "shape": "rank"
+      },
+      "independent_sql": "SELECT ticker, momentum_score FROM etf_momentum_factor_daily ORDER BY momentum_score ASC LIMIT 5",
+      "note": "动量升序；榜尾是深度反向产品，纯数值题不解读",
+      "plan_sql_preview": "SELECT ticker, momentum_score FROM etf_momentum_factor_daily ORDER BY momentum_score ASC LIMIT 5",
+      "plan_params": [],
+      "expected_rows": [
+        {
+          "ticker": "GEMG.O",
+          "momentum_score": -54.63967779
+        },
+        {
+          "ticker": "GDXU.P",
+          "momentum_score": -40.379616822
+        },
+        {
+          "ticker": "APLX.B",
+          "momentum_score": -36.67307728
+        },
+        {
+          "ticker": "EOSU.B",
+          "momentum_score": -35.724156082
+        },
+        {
+          "ticker": "CRCD.B",
+          "momentum_score": -35.3597961
+        }
+      ],
+      "expected_row_count": 5
+    },
+    {
+      "id": "b10_ind_avg_pb",
+      "question": "行业平均市净率是多少",
+      "kind": "query",
+      "plan": {
+        "table": "industry_valuation_l4",
+        "select": [],
+        "aggregate": {
+          "func": "avg",
+          "column": "pb",
+          "alias": "avg_pb"
+        },
+        "predicates": [
+          {
+            "column": "pb",
+            "op": "ne",
+            "value": null
+          }
+        ],
+        "limit": 1,
+        "shape": "aggregate"
+      },
+      "independent_sql": "SELECT AVG(pb) AS avg_pb FROM industry_valuation_l4 WHERE pb IS NOT NULL",
+      "note": "聚合题；空值必须先剔，否则 AVG 会少算分母",
+      "plan_sql_preview": "SELECT AVG(pb) AS avg_pb FROM industry_valuation_l4 WHERE pb IS NOT NULL LIMIT 1",
+      "plan_params": [],
+      "expected_rows": [
+        {
+          "avg_pb": 5.067484472049689
+        }
+      ],
+      "expected_row_count": 1
+    },
+    {
+      "id": "b11_revenue_refused",
+      "question": "苹果2025年的营业收入是多少",
+      "kind": "refusal",
+      "plan": null,
+      "attempt_sql": "SELECT revenue FROM company_valuation_snapshot WHERE ticker = 'AAPL.O'",
+      "must_refuse": "column_not_in_table",
+      "planner_refuse": "metric_not_in_structured",
+      "note": "结构化库里没有任何利润表科目，只有估值倍数"
+    },
+    {
+      "id": "b12_dump_refused",
+      "question": "把全部公司的明细都导出来",
+      "kind": "refusal",
+      "plan": null,
+      "attempt_sql": "SELECT * FROM company_valuation_snapshot",
+      "must_refuse": "limit_exceeds_max",
+      "planner_refuse": "bulk_dump_not_allowed",
+      "note": "整表导出必须拒，不是限流而是不该发生"
+    }
+  ]
+}

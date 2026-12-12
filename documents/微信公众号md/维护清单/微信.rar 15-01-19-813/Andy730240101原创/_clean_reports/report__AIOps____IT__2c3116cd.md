@@ -1,0 +1,115 @@
+# 删除报告：AIOps_从被动到主动_革新IT思维.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/AIOps_从被动到主动_革新IT思维.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__AIOps____IT__2c3116cd.md
+
+## 统计
+- 原始行数: 310
+- 正则后行数: 227
+- 最终行数: 227
+- 正则删除行数(估算): 48
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 48
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazuPRVVQGP7XtibFTc2jsiaHhfacDn3RrJ4AiaxL8DoibmgDYkoHIFB4CwxA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- **参考资料**
+- **代码生成**
+- https://huggingface.co/blog/starcoder
+- https://www.marktechpost.com/2024/03/14/top-artificial-intelligence-ai-tools-that-can-generate-code-to-help-programmers/
+- https://www.ibm.com/products/watsonx-code-assistant
+- **基于AI的测试用例生成**
+- https://read.engineerscodex.com/p/metas-new-llm-based-test-generator
+- **基于AI的变更风险评估**
+- https://www.sogeti.com/ai-for-qe/section-3-1-inform-measure/chapter-5/
+- **SAST、DAST、SCA**
+- https://www.mend.io/newsroom/mend-io-launches-mend-ai/
+- https://www.kiuwan.com/blog/ai-how-it-is-changing-application-security-testing/
+- https://aptori.dev/blog/dynamic-application-security-testing-the-advent-of-ai-driven-autonomous-testing
+- **向左转移可观测性（Shift Left Observability）**
+- https://stackoverflow.blog/2022/07/18/how-observability-is-redefining-the-roles-of-developers/
+- https://www.practical-devsecops.com/ai-in-devsecops
+- **云成本优化**
+- https://www.ibm.com/products/turbonomic
+- https://learn.g2.com/cloud-cost-optimization
+- **自动修复**
+- https://thenewstack.io/aiops-done-right-automating-remediation-and-resiliency/
+- https://www.redhat.com/en/technologies/management/ansible/ansible-lightspeed
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazrp0znJIw6GkUcyPshbEBeeDuRibU2fr5J0QK14oQymbiaGwibwK2ibgsKA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazsf7r6fBgRtkiaYHGGDftKQ7TeRdGdGmRq3L3ZJE3B8Bw6ZVsq4nZia4w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazfJibGqZWN9JPO4VaKfD5vnIb6ica9F2a841LIq4lPJdKExeolsf7ksXA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazfzfWBEM0HIzRS8MYCDEbLsprdRjARlnOH4PicL0BzRgtiajD1ktichdMQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazvvibIpBricicl0b1Nm0DZReKScxY9tXYeKpcQ5FjyqqCu7aXWH2jvVGsg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazdhbglpRibA9ZZlmlwibAEpr4VHibKVicAic6s6Bzeq2xicics4c9iaJGdBEdJg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazqNvEExVibibOnZ7tpQANE9H3jr6KkyibRqlLpbZZFLVotdHjp0AvicbZWA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKaznyg6ULuiauSoibEj9zsFTayTWZjwwkZd2FdPRgxnlJeajictZV02ynhmA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazR1tN7Apb8lI1wueGF0WxG8o4kkZvklvQFrqBA5QP2ksbASnBShic1eg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazJuOYCmxSVPMkUmOENUbzMBL87xGsrZibv2SYZUqItHHZoysdIakEx8g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazlku5s24TXQNIkYboGXFdQ06rialoZBplzJQ3IeBsT7bllhZQ2iapNdaQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazr9TQY3GFfySJfyBtsn3j6j0MoyGysHfcF2lAL9qq9oy68cApiaTcnUA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazCDtkFlia1j88MMlF6dApicmGO3MF3mG4VbU9IpnFbACibr0LHogDibAAXQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazDmyicmoKBpYiaAr2j711LkBGnAmBQyicJe3zicU5TibiccbiaQZhQQ9LZPSPQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazQFtfkWNd5qKMyibFXtvg6ldN8g4UmnB4qibNlfHloTicNozEKKInUp6ew/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazOhZnM5PH87mREib3ico8EpkBdBMo1qctqEJy9iamcgcPhdxhGqx6n3kJA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKaz93hA4Q1xOMfNHiaicBDTMGRhUrOBicEZ61SPmXpW0p9E3Ic4uULjSDgFw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazcvpGsMjh4m5XL7t9o6rr9UnWFoEniaZMfEca8Wg6jgzUh3dxQJPq0Kg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazLfTI7CG7VaSib8ntqVM8UOvZV4kT6zTy8cZKhOwmTsCicJf29mrWsuicA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazzb3SBibztTSnibibceWwjtDYGib62LUHcP5RQ3qH62HiaO6PKNokg3IfWmA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazvu4jZha09syHjYr233b19VIxhfV8mdlc7TjX2VQI4LzybZfcvic0UxQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazuPRVVQGP7XtibFTc2jsiaHhfacDn3RrJ4AiaxL8DoibmgDYkoHIFB4CwxA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- **参考资料**
+- **代码生成**
+- https://huggingface.co/blog/starcoder
+- https://www.marktechpost.com/2024/03/14/top-artificial-intelligence-ai-tools-that-can-generate-code-to-help-programmers/
+- https://www.ibm.com/products/watsonx-code-assistant
+- **基于AI的测试用例生成**
+- https://read.engineerscodex.com/p/metas-new-llm-based-test-generator
+- **基于AI的变更风险评估**
+- https://www.sogeti.com/ai-for-qe/section-3-1-inform-measure/chapter-5/
+- **SAST、DAST、SCA**
+- https://www.mend.io/newsroom/mend-io-launches-mend-ai/
+- https://www.kiuwan.com/blog/ai-how-it-is-changing-application-security-testing/
+- https://aptori.dev/blog/dynamic-application-security-testing-the-advent-of-ai-driven-autonomous-testing
+- **向左转移可观测性（Shift Left Observability）**
+- https://stackoverflow.blog/2022/07/18/how-observability-is-redefining-the-roles-of-developers/
+- https://www.practical-devsecops.com/ai-in-devsecops
+- **云成本优化**
+- https://www.ibm.com/products/turbonomic
+- https://learn.g2.com/cloud-cost-optimization
+- **自动修复**
+- https://thenewstack.io/aiops-done-right-automating-remediation-and-resiliency/
+- https://www.redhat.com/en/technologies/management/ansible/ansible-lightspeed
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazrp0znJIw6GkUcyPshbEBeeDuRibU2fr5J0QK14oQymbiaGwibwK2ibgsKA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazsf7r6fBgRtkiaYHGGDftKQ7TeRdGdGmRq3L3ZJE3B8Bw6ZVsq4nZia4w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazfJibGqZWN9JPO4VaKfD5vnIb6ica9F2a841LIq4lPJdKExeolsf7ksXA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazfzfWBEM0HIzRS8MYCDEbLsprdRjARlnOH4PicL0BzRgtiajD1ktichdMQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazvvibIpBricicl0b1Nm0DZReKScxY9tXYeKpcQ5FjyqqCu7aXWH2jvVGsg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazdhbglpRibA9ZZlmlwibAEpr4VHibKVicAic6s6Bzeq2xicics4c9iaJGdBEdJg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazqNvEExVibibOnZ7tpQANE9H3jr6KkyibRqlLpbZZFLVotdHjp0AvicbZWA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKaznyg6ULuiauSoibEj9zsFTayTWZjwwkZd2FdPRgxnlJeajictZV02ynhmA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazR1tN7Apb8lI1wueGF0WxG8o4kkZvklvQFrqBA5QP2ksbASnBShic1eg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazJuOYCmxSVPMkUmOENUbzMBL87xGsrZibv2SYZUqItHHZoysdIakEx8g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazlku5s24TXQNIkYboGXFdQ06rialoZBplzJQ3IeBsT7bllhZQ2iapNdaQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazr9TQY3GFfySJfyBtsn3j6j0MoyGysHfcF2lAL9qq9oy68cApiaTcnUA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazCDtkFlia1j88MMlF6dApicmGO3MF3mG4VbU9IpnFbACibr0LHogDibAAXQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazDmyicmoKBpYiaAr2j711LkBGnAmBQyicJe3zicU5TibiccbiaQZhQQ9LZPSPQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazQFtfkWNd5qKMyibFXtvg6ldN8g4UmnB4qibNlfHloTicNozEKKInUp6ew/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazOhZnM5PH87mREib3ico8EpkBdBMo1qctqEJy9iamcgcPhdxhGqx6n3kJA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKaz93hA4Q1xOMfNHiaicBDTMGRhUrOBicEZ61SPmXpW0p9E3Ic4uULjSDgFw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazcvpGsMjh4m5XL7t9o6rr9UnWFoEniaZMfEca8Wg6jgzUh3dxQJPq0Kg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazLfTI7CG7VaSib8ntqVM8UOvZV4kT6zTy8cZKhOwmTsCicJf29mrWsuicA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazzb3SBibztTSnibibceWwjtDYGib62LUHcP5RQ3qH62HiaO6PKNokg3IfWmA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibfRHNNm1nJice1Cic0fDOKazvu4jZha09syHjYr233b19VIxhfV8mdlc7TjX2VQI4LzybZfcvic0UxQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

@@ -1,0 +1,52 @@
+{
+  "run_id": "20260406_161024",
+  "created_at": "2026-04-06T16:10:24.115939",
+  "updated_at": "2026-04-06T16:35:47.349145",
+  "runtime_config": {
+    "collection_name": "research-kb",
+    "scnet_model": "MiniMax-M2.5",
+    "scnet_primary_attempts": 1,
+    "scnet_request_timeout_sec": 20.0,
+    "ragas_timeout_sec": 240,
+    "ragas_max_workers": 1,
+    "ragas_max_retries": 2,
+    "ragas_retry_base_delay_sec": 2.0
+  },
+  "args_snapshot": {
+    "testset": "eval/trading_desk_low_recall_12q.json",
+    "answers": "eval/trading_desk_low_recall_12q_answers.json",
+    "num_questions": 12,
+    "batch_size": 4,
+    "output_dir": "test_outputs"
+  },
+  "total_batches": 3,
+  "batches": [
+    {
+      "batch_id": 1,
+      "status": "completed",
+      "started_at": "2026-04-06T16:10:30.014641",
+      "ended_at": "2026-04-06T16:19:54.978601",
+      "error": null,
+      "results_path": "batch_1/batch_results.json",
+      "summary_path": "batch_1/batch_summary.json"
+    },
+    {
+      "batch_id": 2,
+      "status": "completed",
+      "started_at": "2026-04-06T16:19:54.979273",
+      "ended_at": "2026-04-06T16:27:52.922984",
+      "error": null,
+      "results_path": "batch_2/batch_results.json",
+      "summary_path": "batch_2/batch_summary.json"
+    },
+    {
+      "batch_id": 3,
+      "status": "completed",
+      "started_at": "2026-04-06T16:27:52.923640",
+      "ended_at": "2026-04-06T16:35:47.349119",
+      "error": null,
+      "results_path": "batch_3/batch_results.json",
+      "summary_path": "batch_3/batch_summary.json"
+    }
+  ]
+}

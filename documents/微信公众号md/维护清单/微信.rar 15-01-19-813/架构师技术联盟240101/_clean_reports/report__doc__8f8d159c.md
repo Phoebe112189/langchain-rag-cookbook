@@ -1,0 +1,243 @@
+# 删除报告：一文全面掌握超融合技术.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/一文全面掌握超融合技术.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__doc__8f8d159c.md
+
+## 统计
+- 原始行数: 473
+- 正则后行数: 245
+- 最终行数: 245
+- 正则删除行数(估算): 112
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 112
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZA5icrbEMtqekgLJNH5GPEia0P8mibEEpv9JxUsfXPtWYLemP1F7bRYjaibGwiaxwIvNp9PL2ppmJNagGg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKf5wGiauXibMAohb3Mu7YPGgZ3ZSold1nQVDqEYuXsicf41Af8QL9yKBPw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 更多内容请参考“[**超融合和传统 “VMware + FC SAN” 架构对比**](https://mp.weixin.qq.com/s?__biz=MzU1NzQ0NjQ3NA==&mid=2247510368&idx=1&sn=32e2556a72efca6fc5627e3a3aed2cb4&scene=21#wechat_redirect)”，“[《**62+份超融合技术及报告合集**》](https://mp.weixin.qq.com/s?__biz=MzU1NzQ0NjQ3NA==&mid=2247510368&idx=1&sn=32e2556a72efca6fc5627e3a3aed2cb4&scene=21#wechat_redirect)”。
+- **相关链接：  
+- **
+- *   **[一文掌握中间件技术基础](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748579&idx=1&sn=144f56f2b106514e803e43b813bc4e6a&chksm=83e8f0c2b49f79d46f10ceec320af6bc34facc0a0c4acca7457a25a45df62aec0716e8803122&scene=21#wechat_redirect)**
+- *   **[一文掌握微服务技术：概念、架构与实现](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748534&idx=1&sn=7fd1a9fc5216983e5e90cff0354b506b&chksm=83e8f017b49f7901ac4b12d13b02fb445063d6842acebf0daa81b90176828b0bfb984b696e6b&scene=21#wechat_redirect)**
+- *   **[一文详解信创技术（软件篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746937&idx=1&sn=4113d2bdb523c64942d52ff8a463fff3&chksm=83e8f658b49f7f4e61fd67d8433ec3996242b43c0ef76b5d31b1f0fdac91e713375eff8b9e1a&scene=21#wechat_redirect)**
+- *   **[一文通俗理解国产CPU指令集](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746632&idx=1&sn=b811501f6cafa9864bb58269fdb373f2&chksm=83e8e969b49f607fab770f7dafe973e51de664dff8037b278c5e8d857427da9291794df986f2&scene=21#wechat_redirect)**
+- *   **[一文掌握企业存储磁盘阵列技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746594&idx=1&sn=01145c30d46d8cce8753368247a7cb8e&chksm=83e8e883b49f6195c17082578fc88af5722b305e87352b463a67cfc281ef06d0fe7e50e654d1&scene=21#wechat_redirect)**
+- *   **[一文掌握DPDK技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746489&idx=1&sn=59cb8c9e28051ff3f7f7d98fb610ec67&chksm=83e8e818b49f610e061378f7ee091e9fdc60b237bb2e6d635d5b9b59ec1e4ece617fe07eda4c&scene=21#wechat_redirect)**
+- *   **[一文掌握ASIC半导体芯片知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746464&idx=1&sn=fdfd1625a5ebad1d203df5904892ade5&chksm=83e8e801b49f611702599cd9393eaf3386703a77d384a34f4781709a5b8a5ea4196be427ade7&scene=21#wechat_redirect)**
+- *   **[一文了解InfiniBand和RoCE网络技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746445&idx=1&sn=f323ccd4c68aef2243f930207ad87411&chksm=83e8e82cb49f613a7bcd235ac3f155d6d40853fe0df8a2e1fe37f014cc4a95fb755679557cb1&scene=21#wechat_redirect)**
+- *   **[一文详解信创技术（软件篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746304&idx=1&sn=0c9182b5be68b49f32eb65270044f9d6&chksm=83e8eba1b49f62b7ea3841bc9f74ffc2f9151d34610cae0d0b00064131750e8cd4cb98404cad&scene=21#wechat_redirect)**
+- *   **[一文详解信创技术（硬件篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746025&idx=1&sn=2065ed780a8cf9dba1fbaf4a2de85c20&chksm=83e8eac8b49f63dec74b79f4e41791d16ec0d0fdcf893d28254ab446fddc886144022de5a6e8&scene=21#wechat_redirect)**
+- *   **[一文看懂国产AI芯片玩家](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745238&idx=1&sn=f6ddda6c951199616eaa889b8ff743ee&chksm=83e8eff7b49f66e1e7cd1d41e304ad12b30535928fbdcda545c36f9c3a88343649621189b7ae&scene=21#wechat_redirect)**
+- *   **[一文掌握信创SAN存储转型路线](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744880&idx=1&sn=a11deea3264add699dc8185318363c06&chksm=83e8ee51b49f6747e81710be81e9e6257177f1a486463c7cb246a4ba917fce9de11439d8e714&scene=21#wechat_redirect)**
+- *   **[一文掌握RDMA、NVMe和NVMe-oF](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744040&idx=1&sn=94f7d32e8d4d6fdb38be9a18416678ca&chksm=83e8e289b49f6b9f65bcc62988ef550cb02a36f956c63b6edbb31558fdf7b24d569f77ae8cb2&scene=21#wechat_redirect)**
+- *   **[一文详解云计算基础知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742888&idx=1&sn=aad8a2ddcf4416c7e57bb20adc098a8b&chksm=83e8e609b49f6f1f395744e4a2a90a974c5d56fa502808672da597e50f3683d1c75f3183682f&scene=21#wechat_redirect)**
+- *   **[一文介绍存储基础技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742250&idx=1&sn=4d2db702568a156fc516c873b0e97691&scene=21#wechat_redirect)  
+-     **
+- *   **[一文详解信创基础知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742057&idx=1&sn=ade93c131eaddf84ea2ded266c7901bb&scene=21#wechat_redirect)  
+-     **
+- *   **[一文掌握网络技术发展趋势](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743759&idx=1&sn=024df0da580835321f971aee63d17c32&scene=21#wechat_redirect)  
+-     **
+- *   **[一文掌握数据存储技术趋势](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744069&idx=1&sn=768c0da6e76fa6e05349a0a5e5619f3d&scene=21#wechat_redirect)  
+-     **
+- *   **[一文全解5G基础入门知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741015&idx=1&sn=e8342b9d41cfe957d5ce9186e4197866&scene=21#wechat_redirect)  
+-     **
+- *   [一文掌握RDMA/NVMe和NVMe-oF](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744040&idx=1&sn=94f7d32e8d4d6fdb38be9a18416678ca&scene=21#wechat_redirect)
+- *   **[一文掌握算力技术发展趋势](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743343&idx=1&sn=acd167d8b6d3ad905b2c37f3e6250960&scene=21#wechat_redirect)  
+-     **
+- *   **[一文掌握DMA技术原理](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736426&idx=1&sn=bdfae8bfbf0d7653f85346b095106a31&scene=21#wechat_redirect)  
+-     **
+- *   **[一文读懂Dragonfly网络拓扑](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738945&idx=1&sn=ec60a1000a181a7ca941500607cd980e&scene=21#wechat_redirect)  
+-     **
+- *   **[一文读懂胖树(Fat-Tree)拓扑结构](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650730046&idx=2&sn=eb3ddc8e9dc21f4537977d8d03060a4e&scene=21#wechat_redirect)  
+-     **
+- *   **[一文最全科普FPGA技术知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650724013&idx=1&sn=cd44ae4e22c790f898cf1a140b67a7f3&scene=21#wechat_redirect)  
+-     **
+- *   **[一文全面梳理PCIe技术原理](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650726458&idx=1&sn=d249947b911ee2e311381e32194d0747&scene=21#wechat_redirect)  
+-     **
+- *   [一文详解备份解决方案知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650721815&idx=1&sn=ba00a8ed086eb29a8d216d650bf5c83b&scene=21#wechat_redirect)
+- *   **[一文详解微服务架构知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650720420&idx=1&sn=6dcb4654a7da6f440085d77c5c4a3c25&scene=21#wechat_redirect)  
+-     **
+- *   [一文读懂边缘计算和业务场景](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650720395&idx=1&sn=f053f931d657161971c079510d3c1e7d&scene=21#wechat_redirect)
+- *   **[一文详解各类DDR系列内存技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650721689&idx=1&sn=06c25e129a50e532633b3637dfef47e2&scene=21#wechat_redirect)  
+-     **
+- *   **[一文深入理解快照技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650720215&idx=1&sn=309ca444bfb9e0e0ec9bacdc8aa42988&scene=21#wechat_redirect)  
+-     **
+- *   **[一文快速理解NVMe SSD I/O处理流程](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650721100&idx=1&sn=108da33db8b7a952baf2c4b21382ebb6&scene=21#wechat_redirect)  
+-     **
+- *   **[一文详解微服务架构的数据设计](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650718009&idx=1&sn=1c52a2ddb675afa6db54e559900e646b&scene=21#wechat_redirect)  
+-     **
+- *   **[一文掌握InfiniBand技术和架构](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650719252&idx=1&sn=83d786b7719632c66244b4f17417fad0&scene=21#wechat_redirect)  
+-     **
+- *   [一文解析IO端到端流程和性能调优](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650716237&idx=1&sn=9cd21a814e16bbb50a05fa3a9ad396bd&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKf5wGiauXibMAohb3Mu7YPGgZ3ZSold1nQVDqEYuXsicf41Af8QL9yKBPw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKUUhhYIcGR6LxPqwQHZAUk56vxbNv2LibPjdBrJaQtFKMkXicibT9TXDDA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKfx2mQwAia2Oe7BibXQgA9PlXzSmtpciaptU6szbw68pvF0pMRtzPMO8Bw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKcMR0EDW2XzgRg59FG8jeMtxHJHV5uULnzsEKibaForXurQ6Lnzs2ib5A/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKic9cN52SKP4KN1YmZNP2sRky8OeQtUETcYyE7ldUtYMKK0u01Z9ciazA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKJkejb6ZfdnUeKBc4N7eASYUibQQMcDl5mTONnF7FmxDvwta2oOoC9GQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKwNUaAyg0KANYsOiafTIQ6ic0CaEZoIChVTTR6S84O3BaB8slwjIhsf1A/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKiakKRNgK9hdvhFHYibYJWx7j3ic9tmXxcfOj8kXPNTDwan7OIUtx7MxZw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKjFS8U0JLmfQibhVFrwkIuhWpjEdpTHwMSJwxe0opfbng2NKpqD2iaocQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKqOqagEMxbwB2dPwwpKrKXasGl7gBHfZwriaUVnyLc9bSTvKXjVqg3xg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKdO3JrfrrPecKRWDmwJQexbKKvMO1NhfosLEnmMDLPYh6mDN90TEicPA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WK8pGy6Ey3bFuseiacK8iaZJcc44VSBj8iaHaPfibcHOlnPkZVeibq1uJcEsg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKTbk4eyiaiclm3AEe4AUoF2g27qh7xgZSHKhtcKQUFppMEne8ulKpvK0A/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKXTAnQmnNM6eMNDr0iaLia9dhFytfN6U0odt9Al6xx8ZtoLAP9beCf9wg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WK7wES826XaEA22x9LOZg35Ld6QnvhriarJf6HfcfLnwHJer6ow83kllQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKs5NkdeqcNibO1LBlo5T4QZgLMGicGgdluvz08thBQqOK5OwHTwcgXJibA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKGibs3RnKpFIw170A7bibkoXaiaicIwibsA0KetbT3QjBKib31WUyjaTCw6rg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKvQxiaZR7M7NWRacsDm1PQiaWb0zQM6D2omax6PmtbvzT7je2Ria1RYk7A/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKQWrWiba94Orxp6NSyfVx6bfsfKq0jTqOfXA7OJKSdwe0w0LqSJPW7AQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- **相关阅读：**  
+- *   [超融合HCI基础设施市场报告（2023Q4）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744376&idx=1&sn=7226a58dbf2d11b205decf63c0463be3&chksm=83e8e059b49f694fecbb7d6df9bf9828d4e1d700ee2d3af0658cb79eb57d30460a214843bca3&scene=21#wechat_redirect)
+- *   [市场分析：分布式存储、软件定义存储、超融合存储（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742949&idx=1&sn=efa1a755988b8548e09aea74099d8a46&chksm=83e8e6c4b49f6fd2f649a48c2f867cf10a896bf972e5332f1336efa4ac5140ab747a05b1723c&scene=21#wechat_redirect)
+- *   [数据中心超融合以太技术（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742845&idx=1&sn=6676be13c53e715db723f78ad431860f&chksm=83e8e65cb49f6f4a5e9c3f9a9df83cd084ea0b2fd8944d0930fd449cf50383318cbe3ec475c0&scene=21#wechat_redirect)
+- *   [超融合技术方案建议及实践](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740040&idx=1&sn=7cd86e40a8090c1a647c05bbc2554ccc&chksm=83e8d329b49f5a3f1b817902a957416f18e03609ebf4c9e152671c12460d82f91a4cbd4b0afe&scene=21#wechat_redirect)
+- *   [超融合数据中心网络发展及趋势](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739852&idx=1&sn=633648e451f5c01ccd7e3d487f097b4c&chksm=83e8d2edb49f5bfbfe2a3e7b73e1355989262059614fb26dbb5d3eb2d6ce2526d0f20e9e66f1&scene=21#wechat_redirect)
+- *   [超融合架构与云、传统架构对比](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739693&idx=1&sn=e42ee41db88c18cb9f29fb4b768e76c8&chksm=83e8d58cb49f5c9aec14d8e12d02053feb00c11c194488f6acb3b745f11b7a31fa8da63ddd8e&scene=21#wechat_redirect)
+- *   [超融合数据中心网络解决方案](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736883&idx=1&sn=dd67c7d2321257ad5974bf7fdf6709a6&chksm=83e8ce92b49f478496d13ef801db639c04099921711c827047de948539321c865443d9010f70&scene=21#wechat_redirect)
+- *   **[一文掌握中间件技术基础](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748579&idx=1&sn=144f56f2b106514e803e43b813bc4e6a&chksm=83e8f0c2b49f79d46f10ceec320af6bc34facc0a0c4acca7457a25a45df62aec0716e8803122&scene=21#wechat_redirect)**
+- *   **[一文掌握微服务技术：概念、架构与实现](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748534&idx=1&sn=7fd1a9fc5216983e5e90cff0354b506b&chksm=83e8f017b49f7901ac4b12d13b02fb445063d6842acebf0daa81b90176828b0bfb984b696e6b&scene=21#wechat_redirect)**
+- *   **[一文详解信创技术（软件篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746937&idx=1&sn=4113d2bdb523c64942d52ff8a463fff3&chksm=83e8f658b49f7f4e61fd67d8433ec3996242b43c0ef76b5d31b1f0fdac91e713375eff8b9e1a&scene=21#wechat_redirect)**
+- *   **[一文通俗理解国产CPU指令集](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746632&idx=1&sn=b811501f6cafa9864bb58269fdb373f2&chksm=83e8e969b49f607fab770f7dafe973e51de664dff8037b278c5e8d857427da9291794df986f2&scene=21#wechat_redirect)**
+- *   **[一文掌握企业存储磁盘阵列技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746594&idx=1&sn=01145c30d46d8cce8753368247a7cb8e&chksm=83e8e883b49f6195c17082578fc88af5722b305e87352b463a67cfc281ef06d0fe7e50e654d1&scene=21#wechat_redirect)**
+- *   **[一文掌握DPDK技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746489&idx=1&sn=59cb8c9e28051ff3f7f7d98fb610ec67&chksm=83e8e818b49f610e061378f7ee091e9fdc60b237bb2e6d635d5b9b59ec1e4ece617fe07eda4c&scene=21#wechat_redirect)**
+- *   **[一文掌握ASIC半导体芯片知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746464&idx=1&sn=fdfd1625a5ebad1d203df5904892ade5&chksm=83e8e801b49f611702599cd9393eaf3386703a77d384a34f4781709a5b8a5ea4196be427ade7&scene=21#wechat_redirect)**
+- *   **[一文了解InfiniBand和RoCE网络技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746445&idx=1&sn=f323ccd4c68aef2243f930207ad87411&chksm=83e8e82cb49f613a7bcd235ac3f155d6d40853fe0df8a2e1fe37f014cc4a95fb755679557cb1&scene=21#wechat_redirect)**
+- *   **[一文详解信创技术（软件篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746304&idx=1&sn=0c9182b5be68b49f32eb65270044f9d6&chksm=83e8eba1b49f62b7ea3841bc9f74ffc2f9151d34610cae0d0b00064131750e8cd4cb98404cad&scene=21#wechat_redirect)**
+- *   **[一文详解信创技术（硬件篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746025&idx=1&sn=2065ed780a8cf9dba1fbaf4a2de85c20&chksm=83e8eac8b49f63dec74b79f4e41791d16ec0d0fdcf893d28254ab446fddc886144022de5a6e8&scene=21#wechat_redirect)**
+- *   **[一文看懂国产AI芯片玩家](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745238&idx=1&sn=f6ddda6c951199616eaa889b8ff743ee&chksm=83e8eff7b49f66e1e7cd1d41e304ad12b30535928fbdcda545c36f9c3a88343649621189b7ae&scene=21#wechat_redirect)**
+- *   **[一文掌握信创SAN存储转型路线](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744880&idx=1&sn=a11deea3264add699dc8185318363c06&chksm=83e8ee51b49f6747e81710be81e9e6257177f1a486463c7cb246a4ba917fce9de11439d8e714&scene=21#wechat_redirect)**
+- *   **[一文掌握RDMA、NVMe和NVMe-oF](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744040&idx=1&sn=94f7d32e8d4d6fdb38be9a18416678ca&chksm=83e8e289b49f6b9f65bcc62988ef550cb02a36f956c63b6edbb31558fdf7b24d569f77ae8cb2&scene=21#wechat_redirect)**
+- *   **[一文详解云计算基础知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742888&idx=1&sn=aad8a2ddcf4416c7e57bb20adc098a8b&chksm=83e8e609b49f6f1f395744e4a2a90a974c5d56fa502808672da597e50f3683d1c75f3183682f&scene=21#wechat_redirect)**
+- _更新提醒：“[**存储系统基础知识全解（终极版）**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”和“[**服务器基础知识全解(终极版)**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740144&idx=1&sn=8ab61c5124467332fed5f808ab18850c&chksm=83e8d3d1b49f5ac70927726b4c2e0f63a16204ec74ba056669b2425e02fea83793ffd10ca6d8&scene=21#wechat_redirect)__”已经更新发布，还没有获取的读者，请在点击“原文链接”在微店留言获取（PDF阅读版本）。_
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZA5icrbEMtqekgLJNH5GPEia0P8mibEEpv9JxUsfXPtWYLemP1F7bRYjaibGwiaxwIvNp9PL2ppmJNagGg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKf5wGiauXibMAohb3Mu7YPGgZ3ZSold1nQVDqEYuXsicf41Af8QL9yKBPw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 更多内容请参考“[**超融合和传统 “VMware + FC SAN” 架构对比**](https://mp.weixin.qq.com/s?__biz=MzU1NzQ0NjQ3NA==&mid=2247510368&idx=1&sn=32e2556a72efca6fc5627e3a3aed2cb4&scene=21#wechat_redirect)”，“[《**62+份超融合技术及报告合集**》](https://mp.weixin.qq.com/s?__biz=MzU1NzQ0NjQ3NA==&mid=2247510368&idx=1&sn=32e2556a72efca6fc5627e3a3aed2cb4&scene=21#wechat_redirect)”。
+- **相关链接：  
+- **
+- *   **[一文掌握中间件技术基础](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748579&idx=1&sn=144f56f2b106514e803e43b813bc4e6a&chksm=83e8f0c2b49f79d46f10ceec320af6bc34facc0a0c4acca7457a25a45df62aec0716e8803122&scene=21#wechat_redirect)**
+- *   **[一文掌握微服务技术：概念、架构与实现](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748534&idx=1&sn=7fd1a9fc5216983e5e90cff0354b506b&chksm=83e8f017b49f7901ac4b12d13b02fb445063d6842acebf0daa81b90176828b0bfb984b696e6b&scene=21#wechat_redirect)**
+- *   **[一文详解信创技术（软件篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746937&idx=1&sn=4113d2bdb523c64942d52ff8a463fff3&chksm=83e8f658b49f7f4e61fd67d8433ec3996242b43c0ef76b5d31b1f0fdac91e713375eff8b9e1a&scene=21#wechat_redirect)**
+- *   **[一文通俗理解国产CPU指令集](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746632&idx=1&sn=b811501f6cafa9864bb58269fdb373f2&chksm=83e8e969b49f607fab770f7dafe973e51de664dff8037b278c5e8d857427da9291794df986f2&scene=21#wechat_redirect)**
+- *   **[一文掌握企业存储磁盘阵列技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746594&idx=1&sn=01145c30d46d8cce8753368247a7cb8e&chksm=83e8e883b49f6195c17082578fc88af5722b305e87352b463a67cfc281ef06d0fe7e50e654d1&scene=21#wechat_redirect)**
+- *   **[一文掌握DPDK技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746489&idx=1&sn=59cb8c9e28051ff3f7f7d98fb610ec67&chksm=83e8e818b49f610e061378f7ee091e9fdc60b237bb2e6d635d5b9b59ec1e4ece617fe07eda4c&scene=21#wechat_redirect)**
+- *   **[一文掌握ASIC半导体芯片知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746464&idx=1&sn=fdfd1625a5ebad1d203df5904892ade5&chksm=83e8e801b49f611702599cd9393eaf3386703a77d384a34f4781709a5b8a5ea4196be427ade7&scene=21#wechat_redirect)**
+- *   **[一文了解InfiniBand和RoCE网络技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746445&idx=1&sn=f323ccd4c68aef2243f930207ad87411&chksm=83e8e82cb49f613a7bcd235ac3f155d6d40853fe0df8a2e1fe37f014cc4a95fb755679557cb1&scene=21#wechat_redirect)**
+- *   **[一文详解信创技术（软件篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746304&idx=1&sn=0c9182b5be68b49f32eb65270044f9d6&chksm=83e8eba1b49f62b7ea3841bc9f74ffc2f9151d34610cae0d0b00064131750e8cd4cb98404cad&scene=21#wechat_redirect)**
+- *   **[一文详解信创技术（硬件篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746025&idx=1&sn=2065ed780a8cf9dba1fbaf4a2de85c20&chksm=83e8eac8b49f63dec74b79f4e41791d16ec0d0fdcf893d28254ab446fddc886144022de5a6e8&scene=21#wechat_redirect)**
+- *   **[一文看懂国产AI芯片玩家](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745238&idx=1&sn=f6ddda6c951199616eaa889b8ff743ee&chksm=83e8eff7b49f66e1e7cd1d41e304ad12b30535928fbdcda545c36f9c3a88343649621189b7ae&scene=21#wechat_redirect)**
+- *   **[一文掌握信创SAN存储转型路线](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744880&idx=1&sn=a11deea3264add699dc8185318363c06&chksm=83e8ee51b49f6747e81710be81e9e6257177f1a486463c7cb246a4ba917fce9de11439d8e714&scene=21#wechat_redirect)**
+- *   **[一文掌握RDMA、NVMe和NVMe-oF](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744040&idx=1&sn=94f7d32e8d4d6fdb38be9a18416678ca&chksm=83e8e289b49f6b9f65bcc62988ef550cb02a36f956c63b6edbb31558fdf7b24d569f77ae8cb2&scene=21#wechat_redirect)**
+- *   **[一文详解云计算基础知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742888&idx=1&sn=aad8a2ddcf4416c7e57bb20adc098a8b&chksm=83e8e609b49f6f1f395744e4a2a90a974c5d56fa502808672da597e50f3683d1c75f3183682f&scene=21#wechat_redirect)**
+- *   **[一文介绍存储基础技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742250&idx=1&sn=4d2db702568a156fc516c873b0e97691&scene=21#wechat_redirect)  
+-     **
+- *   **[一文详解信创基础知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742057&idx=1&sn=ade93c131eaddf84ea2ded266c7901bb&scene=21#wechat_redirect)  
+-     **
+- *   **[一文掌握网络技术发展趋势](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743759&idx=1&sn=024df0da580835321f971aee63d17c32&scene=21#wechat_redirect)  
+-     **
+- *   **[一文掌握数据存储技术趋势](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744069&idx=1&sn=768c0da6e76fa6e05349a0a5e5619f3d&scene=21#wechat_redirect)  
+-     **
+- *   **[一文全解5G基础入门知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741015&idx=1&sn=e8342b9d41cfe957d5ce9186e4197866&scene=21#wechat_redirect)  
+-     **
+- *   [一文掌握RDMA/NVMe和NVMe-oF](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744040&idx=1&sn=94f7d32e8d4d6fdb38be9a18416678ca&scene=21#wechat_redirect)
+- *   **[一文掌握算力技术发展趋势](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743343&idx=1&sn=acd167d8b6d3ad905b2c37f3e6250960&scene=21#wechat_redirect)  
+-     **
+- *   **[一文掌握DMA技术原理](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736426&idx=1&sn=bdfae8bfbf0d7653f85346b095106a31&scene=21#wechat_redirect)  
+-     **
+- *   **[一文读懂Dragonfly网络拓扑](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650738945&idx=1&sn=ec60a1000a181a7ca941500607cd980e&scene=21#wechat_redirect)  
+-     **
+- *   **[一文读懂胖树(Fat-Tree)拓扑结构](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650730046&idx=2&sn=eb3ddc8e9dc21f4537977d8d03060a4e&scene=21#wechat_redirect)  
+-     **
+- *   **[一文最全科普FPGA技术知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650724013&idx=1&sn=cd44ae4e22c790f898cf1a140b67a7f3&scene=21#wechat_redirect)  
+-     **
+- *   **[一文全面梳理PCIe技术原理](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650726458&idx=1&sn=d249947b911ee2e311381e32194d0747&scene=21#wechat_redirect)  
+-     **
+- *   [一文详解备份解决方案知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650721815&idx=1&sn=ba00a8ed086eb29a8d216d650bf5c83b&scene=21#wechat_redirect)
+- *   **[一文详解微服务架构知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650720420&idx=1&sn=6dcb4654a7da6f440085d77c5c4a3c25&scene=21#wechat_redirect)  
+-     **
+- *   [一文读懂边缘计算和业务场景](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650720395&idx=1&sn=f053f931d657161971c079510d3c1e7d&scene=21#wechat_redirect)
+- *   **[一文详解各类DDR系列内存技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650721689&idx=1&sn=06c25e129a50e532633b3637dfef47e2&scene=21#wechat_redirect)  
+-     **
+- *   **[一文深入理解快照技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650720215&idx=1&sn=309ca444bfb9e0e0ec9bacdc8aa42988&scene=21#wechat_redirect)  
+-     **
+- *   **[一文快速理解NVMe SSD I/O处理流程](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650721100&idx=1&sn=108da33db8b7a952baf2c4b21382ebb6&scene=21#wechat_redirect)  
+-     **
+- *   **[一文详解微服务架构的数据设计](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650718009&idx=1&sn=1c52a2ddb675afa6db54e559900e646b&scene=21#wechat_redirect)  
+-     **
+- *   **[一文掌握InfiniBand技术和架构](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650719252&idx=1&sn=83d786b7719632c66244b4f17417fad0&scene=21#wechat_redirect)  
+-     **
+- *   [一文解析IO端到端流程和性能调优](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650716237&idx=1&sn=9cd21a814e16bbb50a05fa3a9ad396bd&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKf5wGiauXibMAohb3Mu7YPGgZ3ZSold1nQVDqEYuXsicf41Af8QL9yKBPw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKUUhhYIcGR6LxPqwQHZAUk56vxbNv2LibPjdBrJaQtFKMkXicibT9TXDDA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKfx2mQwAia2Oe7BibXQgA9PlXzSmtpciaptU6szbw68pvF0pMRtzPMO8Bw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKcMR0EDW2XzgRg59FG8jeMtxHJHV5uULnzsEKibaForXurQ6Lnzs2ib5A/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKic9cN52SKP4KN1YmZNP2sRky8OeQtUETcYyE7ldUtYMKK0u01Z9ciazA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKJkejb6ZfdnUeKBc4N7eASYUibQQMcDl5mTONnF7FmxDvwta2oOoC9GQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKwNUaAyg0KANYsOiafTIQ6ic0CaEZoIChVTTR6S84O3BaB8slwjIhsf1A/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKiakKRNgK9hdvhFHYibYJWx7j3ic9tmXxcfOj8kXPNTDwan7OIUtx7MxZw/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKjFS8U0JLmfQibhVFrwkIuhWpjEdpTHwMSJwxe0opfbng2NKpqD2iaocQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKqOqagEMxbwB2dPwwpKrKXasGl7gBHfZwriaUVnyLc9bSTvKXjVqg3xg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKdO3JrfrrPecKRWDmwJQexbKKvMO1NhfosLEnmMDLPYh6mDN90TEicPA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WK8pGy6Ey3bFuseiacK8iaZJcc44VSBj8iaHaPfibcHOlnPkZVeibq1uJcEsg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKTbk4eyiaiclm3AEe4AUoF2g27qh7xgZSHKhtcKQUFppMEne8ulKpvK0A/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKXTAnQmnNM6eMNDr0iaLia9dhFytfN6U0odt9Al6xx8ZtoLAP9beCf9wg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WK7wES826XaEA22x9LOZg35Ld6QnvhriarJf6HfcfLnwHJer6ow83kllQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKs5NkdeqcNibO1LBlo5T4QZgLMGicGgdluvz08thBQqOK5OwHTwcgXJibA/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKGibs3RnKpFIw170A7bibkoXaiaicIwibsA0KetbT3QjBKib31WUyjaTCw6rg/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKvQxiaZR7M7NWRacsDm1PQiaWb0zQM6D2omax6PmtbvzT7je2Ria1RYk7A/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3Smlgiczp26vDber0AAR7x8WKQWrWiba94Orxp6NSyfVx6bfsfKq0jTqOfXA7OJKSdwe0w0LqSJPW7AQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- **相关阅读：**  
+- *   [超融合HCI基础设施市场报告（2023Q4）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744376&idx=1&sn=7226a58dbf2d11b205decf63c0463be3&chksm=83e8e059b49f694fecbb7d6df9bf9828d4e1d700ee2d3af0658cb79eb57d30460a214843bca3&scene=21#wechat_redirect)
+- *   [市场分析：分布式存储、软件定义存储、超融合存储（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742949&idx=1&sn=efa1a755988b8548e09aea74099d8a46&chksm=83e8e6c4b49f6fd2f649a48c2f867cf10a896bf972e5332f1336efa4ac5140ab747a05b1723c&scene=21#wechat_redirect)
+- *   [数据中心超融合以太技术（2023）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742845&idx=1&sn=6676be13c53e715db723f78ad431860f&chksm=83e8e65cb49f6f4a5e9c3f9a9df83cd084ea0b2fd8944d0930fd449cf50383318cbe3ec475c0&scene=21#wechat_redirect)
+- *   [超融合技术方案建议及实践](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740040&idx=1&sn=7cd86e40a8090c1a647c05bbc2554ccc&chksm=83e8d329b49f5a3f1b817902a957416f18e03609ebf4c9e152671c12460d82f91a4cbd4b0afe&scene=21#wechat_redirect)
+- *   [超融合数据中心网络发展及趋势](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739852&idx=1&sn=633648e451f5c01ccd7e3d487f097b4c&chksm=83e8d2edb49f5bfbfe2a3e7b73e1355989262059614fb26dbb5d3eb2d6ce2526d0f20e9e66f1&scene=21#wechat_redirect)
+- *   [超融合架构与云、传统架构对比](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650739693&idx=1&sn=e42ee41db88c18cb9f29fb4b768e76c8&chksm=83e8d58cb49f5c9aec14d8e12d02053feb00c11c194488f6acb3b745f11b7a31fa8da63ddd8e&scene=21#wechat_redirect)
+- *   [超融合数据中心网络解决方案](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736883&idx=1&sn=dd67c7d2321257ad5974bf7fdf6709a6&chksm=83e8ce92b49f478496d13ef801db639c04099921711c827047de948539321c865443d9010f70&scene=21#wechat_redirect)
+- *   **[一文掌握中间件技术基础](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748579&idx=1&sn=144f56f2b106514e803e43b813bc4e6a&chksm=83e8f0c2b49f79d46f10ceec320af6bc34facc0a0c4acca7457a25a45df62aec0716e8803122&scene=21#wechat_redirect)**
+- *   **[一文掌握微服务技术：概念、架构与实现](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748534&idx=1&sn=7fd1a9fc5216983e5e90cff0354b506b&chksm=83e8f017b49f7901ac4b12d13b02fb445063d6842acebf0daa81b90176828b0bfb984b696e6b&scene=21#wechat_redirect)**
+- *   **[一文详解信创技术（软件篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746937&idx=1&sn=4113d2bdb523c64942d52ff8a463fff3&chksm=83e8f658b49f7f4e61fd67d8433ec3996242b43c0ef76b5d31b1f0fdac91e713375eff8b9e1a&scene=21#wechat_redirect)**
+- *   **[一文通俗理解国产CPU指令集](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746632&idx=1&sn=b811501f6cafa9864bb58269fdb373f2&chksm=83e8e969b49f607fab770f7dafe973e51de664dff8037b278c5e8d857427da9291794df986f2&scene=21#wechat_redirect)**
+- *   **[一文掌握企业存储磁盘阵列技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746594&idx=1&sn=01145c30d46d8cce8753368247a7cb8e&chksm=83e8e883b49f6195c17082578fc88af5722b305e87352b463a67cfc281ef06d0fe7e50e654d1&scene=21#wechat_redirect)**
+- *   **[一文掌握DPDK技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746489&idx=1&sn=59cb8c9e28051ff3f7f7d98fb610ec67&chksm=83e8e818b49f610e061378f7ee091e9fdc60b237bb2e6d635d5b9b59ec1e4ece617fe07eda4c&scene=21#wechat_redirect)**
+- *   **[一文掌握ASIC半导体芯片知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746464&idx=1&sn=fdfd1625a5ebad1d203df5904892ade5&chksm=83e8e801b49f611702599cd9393eaf3386703a77d384a34f4781709a5b8a5ea4196be427ade7&scene=21#wechat_redirect)**
+- *   **[一文了解InfiniBand和RoCE网络技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746445&idx=1&sn=f323ccd4c68aef2243f930207ad87411&chksm=83e8e82cb49f613a7bcd235ac3f155d6d40853fe0df8a2e1fe37f014cc4a95fb755679557cb1&scene=21#wechat_redirect)**
+- *   **[一文详解信创技术（软件篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746304&idx=1&sn=0c9182b5be68b49f32eb65270044f9d6&chksm=83e8eba1b49f62b7ea3841bc9f74ffc2f9151d34610cae0d0b00064131750e8cd4cb98404cad&scene=21#wechat_redirect)**
+- *   **[一文详解信创技术（硬件篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650746025&idx=1&sn=2065ed780a8cf9dba1fbaf4a2de85c20&chksm=83e8eac8b49f63dec74b79f4e41791d16ec0d0fdcf893d28254ab446fddc886144022de5a6e8&scene=21#wechat_redirect)**
+- *   **[一文看懂国产AI芯片玩家](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745238&idx=1&sn=f6ddda6c951199616eaa889b8ff743ee&chksm=83e8eff7b49f66e1e7cd1d41e304ad12b30535928fbdcda545c36f9c3a88343649621189b7ae&scene=21#wechat_redirect)**
+- *   **[一文掌握信创SAN存储转型路线](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744880&idx=1&sn=a11deea3264add699dc8185318363c06&chksm=83e8ee51b49f6747e81710be81e9e6257177f1a486463c7cb246a4ba917fce9de11439d8e714&scene=21#wechat_redirect)**
+- *   **[一文掌握RDMA、NVMe和NVMe-oF](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744040&idx=1&sn=94f7d32e8d4d6fdb38be9a18416678ca&chksm=83e8e289b49f6b9f65bcc62988ef550cb02a36f956c63b6edbb31558fdf7b24d569f77ae8cb2&scene=21#wechat_redirect)**
+- *   **[一文详解云计算基础知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650742888&idx=1&sn=aad8a2ddcf4416c7e57bb20adc098a8b&chksm=83e8e609b49f6f1f395744e4a2a90a974c5d56fa502808672da597e50f3683d1c75f3183682f&scene=21#wechat_redirect)**
+- _更新提醒：“[**存储系统基础知识全解（终极版）**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”和“[**服务器基础知识全解(终极版)**](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650740144&idx=1&sn=8ab61c5124467332fed5f808ab18850c&chksm=83e8d3d1b49f5ac70927726b4c2e0f63a16204ec74ba056669b2425e02fea83793ffd10ca6d8&scene=21#wechat_redirect)__”已经更新发布，还没有获取的读者，请在点击“原文链接”在微店留言获取（PDF阅读版本）。_
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

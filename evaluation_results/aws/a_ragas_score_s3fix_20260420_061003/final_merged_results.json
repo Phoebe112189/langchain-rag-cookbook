@@ -1,0 +1,487 @@
+{
+  "run_id": "a_ragas_score_s3fix_20260420_061003",
+  "generated_at": "2026-04-19T22:20:12.639403",
+  "total_items": 20,
+  "detailed_results": [
+    {
+      "id": "a_stock_001",
+      "question": "若2026年一季度某A股算力服务器公司营收同比+42%、净利同比+31%，该公司当前处于业绩驱动还是估值驱动阶段？",
+      "answer": "以业绩驱动为主。营收和净利同步高增长，且净利增速没有明显掉队，说明基本面兑现而非单纯估值扩张。",
+      "ground_truth": "业绩驱动为主，因为营收同比+42%、净利同比+31%体现了基本面兑现。",
+      "ground_truth_en": "It is primarily earnings-driven because both revenue (+42% YoY) and net profit (+31% YoY) indicate fundamental delivery.",
+      "contexts": [
+        "策略样本显示该公司2026Q1营收同比+42%，净利润同比+31%，订单兑现节奏符合此前指引。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "earnings_note"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.16666666666666666,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.253776589997193,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_002",
+      "question": "在先进封装产业链里，若ABF载板价格维持平稳但稼动率从72%提升到86%，更能支持哪种投资逻辑？",
+      "answer": "更支持量增逻辑而非价格弹性逻辑。价格平稳、稼动率提升说明需求修复主要体现在出货量和产能利用率。",
+      "ground_truth": "支持量增逻辑，因为价格平稳而稼动率提升体现需求拉动的数量改善。",
+      "ground_truth_en": "It supports volume-growth logic, since stable pricing with higher utilization reflects demand-led volume improvement.",
+      "contexts": [
+        "样本中ABF载板价格环比基本持平，稼动率由72%升至86%，出货量提升是核心变化。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "industry_chain"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 1.0,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.23299095921118776,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_003",
+      "question": "若某GPU相关A股公司海外收入占比从18%提升至33%，其汇率敏感性是上升还是下降？",
+      "answer": "上升。海外收入占比提高后，美元结算敞口更大，汇率波动对收入折算和毛利都会更敏感。",
+      "ground_truth": "上升，因为海外收入占比提升意味着更高的外币敞口和汇率敏感度。",
+      "ground_truth_en": "It rises, because a higher overseas revenue mix increases FX exposure and sensitivity.",
+      "contexts": [
+        "公司披露海外收入占比由18%提升到33%，主要结算币种为美元，财务提示汇率波动影响增强。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "fx_exposure"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.75,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.31523216535301757,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_004",
+      "question": "某交换芯片企业库存周转天数从95天下降到68天，这对其经营质量是正向还是负向信号？",
+      "answer": "正向信号。库存周转天数下降通常意味着库存效率提升、渠道去化更顺畅，经营质量改善。",
+      "ground_truth": "正向信号，库存周转天数由95天下降到68天表示库存效率改善。",
+      "ground_truth_en": "Positive signal, as inventory days falling from 95 to 68 indicates improved inventory efficiency.",
+      "contexts": [
+        "样本财务表中库存周转天数由95天降至68天，管理层将其归因于渠道去化与交付节奏优化。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "working_capital"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.0,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.20708375657115105,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_005",
+      "question": "若光模块龙头订单能见度由1.5个月提升到3个月，这更偏向景气反弹还是景气见顶？",
+      "answer": "更偏向景气反弹或景气延续，而不是见顶。订单能见度拉长说明下游需求确定性在增强。",
+      "ground_truth": "偏景气反弹/延续，因为订单能见度从1.5个月提升到3个月意味着需求确定性增强。",
+      "ground_truth_en": "It points to recovery/continuation rather than a peak, as visibility extends from 1.5 to 3 months.",
+      "contexts": [
+        "渠道调研显示该龙头订单能见度从1.5个月提高到3个月，下游客户拉货节奏更稳定。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "channel_check"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.3333333333333333,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.2759471309802562,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_006",
+      "question": "若同一产业链中，设备商毛利率提升而材料商毛利率下滑，最可能指向什么链条变化？",
+      "answer": "可能指向资本开支前置、设备环节先受益，而上游材料仍受价格竞争或成本压力影响。",
+      "ground_truth": "指向设备环节先受益、材料环节承压的分化格局。",
+      "ground_truth_en": "It suggests a divergence where equipment vendors benefit earlier while material suppliers remain under pressure.",
+      "contexts": [
+        "样本中设备商毛利率同比+3.2pct，材料商毛利率同比-1.1pct，显示链条利润分配分化。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "margin_split"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.25,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_007",
+      "question": "若某A股AI软件公司合同负债同比+58%，但当期收入增速仅+22%，这说明了什么？",
+      "answer": "说明在手订单增长快于收入确认节奏，后续收入释放具备一定前瞻性，但还要跟踪交付转化率。",
+      "ground_truth": "说明订单前置、收入后置，后续收入释放潜力提升但需观察转化。",
+      "ground_truth_en": "It implies order intake is leading revenue recognition, with improved forward revenue potential but conversion risk remains.",
+      "contexts": [
+        "公司合同负债同比+58%，收入同比+22%，管理层称主要因项目验收节奏后移。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "software_orders"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.6,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_008",
+      "question": "若某云基础设施公司资本开支同比+64%，但自由现金流同比下降，是否必然是负面？",
+      "answer": "不必然。若资本开支用于高回报扩产，短期自由现金流承压是常见阶段性现象，需要结合ROI与订单兑现判断。",
+      "ground_truth": "不必然负面，需结合资本开支回报与订单兑现评估，短期FCF下滑可能是扩产阶段特征。",
+      "ground_truth_en": "Not necessarily negative; capex-led FCF pressure can be transitional if returns and order conversion are strong.",
+      "contexts": [
+        "样本指出公司资本开支同比+64%，自由现金流同比下滑，管理层强调新增产线对应长期客户订单。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "capex_fcf"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.0,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.29162270457146044,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_009",
+      "question": "若A股算力链在过去一个月中上游涨幅显著高于下游应用，市场在交易什么预期？",
+      "answer": "市场更偏向交易供给侧紧张与硬件景气，而下游应用商业化兑现节奏相对慢，资金先集中在上游。",
+      "ground_truth": "交易的是上游供给与硬件景气预期，下游商业化节奏暂时滞后。",
+      "ground_truth_en": "The market is pricing upstream supply tightness and hardware-cycle strength, with slower downstream monetization.",
+      "contexts": [
+        "板块复盘显示上游算力硬件涨幅明显领先下游应用，资金风格偏向景气确定性资产。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "style_rotation"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 1.0,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_010",
+      "question": "若同一公司研发费用率从15%升至19%，同时销售费用率保持稳定，应如何解读？",
+      "answer": "通常解读为技术投入加码而非营销扩张，若对应新品发布与订单增长，属于中长期正向投入。",
+      "ground_truth": "可解读为研发加码，重点在技术与产品投入，前提是后续有新品与订单验证。",
+      "ground_truth_en": "It indicates increased R&D intensity rather than marketing expansion, potentially positive if product/order validation follows.",
+      "contexts": [
+        "公司财务显示研发费用率15%升至19%，销售费用率基本稳定，投入重点转向技术路线升级。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "r_and_d"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.5,
+      "context_recall": 0.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_011",
+      "question": "若A股半导体设备公司新增订单同比+48%，但当期收入只增长+17%，主要原因可能是什么？",
+      "answer": "订单到收入存在确认时滞，设备交付和验收周期较长，因此收入通常滞后于订单增速。",
+      "ground_truth": "主要是订单确认与收入确认之间的交付时滞，导致收入增速低于订单增速。",
+      "ground_truth_en": "The key reason is delivery and acceptance lag between order intake and revenue recognition.",
+      "contexts": [
+        "样本中新增订单同比+48%，收入同比+17%，公司说明设备交付周期和验收节奏导致收入滞后。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "order_to_revenue_lag"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.4,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.2826938939325034,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_012",
+      "question": "如果某公司应收账款周转天数上升，同时经营性现金流转弱，最需要优先跟踪哪项风险？",
+      "answer": "优先跟踪回款与信用风险。应收周转变慢叠加经营现金流走弱，可能反映下游回款压力。",
+      "ground_truth": "应优先关注回款风险和信用风险，因为应收周转天数上升且经营现金流转弱。",
+      "ground_truth_en": "Receivables collection and credit risk should be prioritized when DSO rises and operating cash flow weakens.",
+      "contexts": [
+        "样本中应收周转天数上升且经营现金流同比下滑，财务注释提示部分客户回款延期。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "receivables_risk"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.75,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.30871809476015916,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_013",
+      "question": "某A股AI应用公司毛利率提升2.8pct，但净利率仅提升0.4pct，最可能的拖累项是什么？",
+      "answer": "最可能是期间费用率上升，例如研发投入、股权激励或渠道扩张费用，吞噬了部分毛利改善。",
+      "ground_truth": "毛利改善未充分传导至净利，通常由期间费用率上升所拖累。",
+      "ground_truth_en": "The likely drag is higher operating expenses, which prevents gross margin gains from flowing through to net margin.",
+      "contexts": [
+        "样本显示毛利率+2.8pct但净利率仅+0.4pct，费用端主要增量来自研发与股权激励。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "expense_pressure"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.8571428571428571,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.39308537392318427,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_014",
+      "question": "若同板块中龙头公司估值溢价扩大，但成交额占比下降，这更像趋势强化还是分歧加大？",
+      "answer": "更像分歧加大。估值溢价扩大但成交占比下降，说明资金并未一致追价，交易拥挤度可能下降。",
+      "ground_truth": "分歧加大，因为估值抬升未被成交占比同步确认。",
+      "ground_truth_en": "It suggests widening divergence, as valuation expansion is not confirmed by turnover share.",
+      "contexts": [
+        "样本复盘中龙头估值溢价扩大，但板块成交额占比回落，显示资金分歧仍在。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "valuation_flow"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.6666666666666666,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_015",
+      "question": "若某公司表示新增产线将在两个季度后达产，当前季度利润弹性应如何预期？",
+      "answer": "当前季度利润弹性通常有限，真正释放更可能在达产后两个季度附近体现，需分阶段看业绩。",
+      "ground_truth": "当前季度利润弹性有限，利润释放更可能在达产后逐步体现。",
+      "ground_truth_en": "Near-term earnings elasticity is limited; the main profit release is more likely after ramp-up completion.",
+      "contexts": [
+        "管理层口径为新增产线预计两季度后达产，短期以费用投放为主，利润贡献递延。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "capacity_ramp"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.75,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.0,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_016",
+      "question": "当上游算力硬件价格下行而下游应用渗透率提升时，A股投资主线可能如何切换？",
+      "answer": "主线可能从纯硬件景气逐步切向应用兑现，市场会更关注下游付费转化和商业化效率。",
+      "ground_truth": "主线可能由硬件景气向应用兑现切换，关注点转向下游变现能力。",
+      "ground_truth_en": "The theme may rotate from hardware cycle to application monetization, focusing on downstream conversion efficiency.",
+      "contexts": [
+        "样本策略提到硬件价格回落会压缩上游弹性，但有利于下游应用渗透和商业化落地。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "theme_rotation"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.2,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.27742865585495136,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_017",
+      "question": "如果两家A股公司都受益算力需求，但A公司订单集中度更高、B公司客户更分散，谁的波动风险更高？",
+      "answer": "A公司波动风险更高。订单集中度高意味着对单一客户或少数客户依赖更强，业绩弹性和波动都更大。",
+      "ground_truth": "A公司风险更高，因为高订单集中度通常对应更高客户依赖与业绩波动。",
+      "ground_truth_en": "Company A has higher volatility risk due to greater customer concentration.",
+      "contexts": [
+        "样本比较中A公司前五大客户收入占比显著高于B公司，客户结构更集中。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "customer_concentration"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.6666666666666666,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.3186399620086811,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_018",
+      "question": "若某A股公司管理层将全年指引从“增长20%-25%”上调至“增长30%-35%”，应优先验证什么？",
+      "answer": "优先验证订单可见度和产能兑现约束。指引上修是否可信，关键在可交付订单和供应链匹配能力。",
+      "ground_truth": "优先验证订单与产能两端的兑现能力，以确认上调指引的可实现性。",
+      "ground_truth_en": "Validate order visibility and capacity delivery first to assess whether upgraded guidance is achievable.",
+      "contexts": [
+        "管理层上修全年指引后，会议纪要强调依据是新增订单和扩产节奏可验证。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "guidance_revision"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.75,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.2555915469529615,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_019",
+      "question": "若某细分赛道CR3持续提升，同时行业均价保持稳定，龙头的竞争优势主要体现在哪里？",
+      "answer": "主要体现在份额提升与规模效率，而不是价格战。CR3提升且均价稳定说明头部通过产品与交付能力拿份额。",
+      "ground_truth": "竞争优势主要体现为份额和效率优势，而非降价竞争。",
+      "ground_truth_en": "The advantage is mainly share and scale efficiency gains rather than price-cut competition.",
+      "contexts": [
+        "样本显示赛道CR3连续提升，但行业均价波动不大，头部份额提升来源于交付和产品能力。"
+      ],
+      "context_metadata": [
+        {
+          "source": "a_stock_eval_bootstrap_v1.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "industry_concentration"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.8333333333333334,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.1976597827546997,
+      "entity_match": 1.0
+    },
+    {
+      "id": "a_stock_020",
+      "question": "在A股AI产业链评估中，若要同时覆盖“财务数据、行业趋势、公司关联”三维，最少应如何配置题型？",
+      "answer": "至少应包含三类题型并保持均衡：财务定量题、产业趋势判断题、跨公司关系题，各维度都要有可验证参考答案。",
+      "ground_truth": "应均衡覆盖三类题型：财务定量、行业趋势、公司关联，并为每题提供可验证参考答案。",
+      "ground_truth_en": "Use a balanced mix of financial-quant, industry-trend, and cross-company relation questions, each with verifiable ground truth.",
+      "contexts": [
+        "RAG评估蓝图要求测试集覆盖具体财务数据、行业趋势和公司关联三个维度，并提供参考答案与上下文。"
+      ],
+      "context_metadata": [
+        {
+          "source": "RAG_EVAL_PIPELINE.md",
+          "publish_date_iso": "2026-04-20",
+          "doc_type": "evaluation_design"
+        }
+      ],
+      "ground_truth_mode": "bundle",
+      "faithfulness": 0.8333333333333334,
+      "context_recall": 1.0,
+      "context_precision": 0.9999999999,
+      "context_entities_recall": null,
+      "answer_relevancy": 0.2837628305446702,
+      "entity_match": 1.0
+    }
+  ]
+}

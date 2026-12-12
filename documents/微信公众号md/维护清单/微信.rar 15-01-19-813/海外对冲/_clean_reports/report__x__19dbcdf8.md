@@ -1,0 +1,127 @@
+# 删除报告：世界的角度看中国__对话培风客x嬉笑创客.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/海外对冲/世界的角度看中国__对话培风客x嬉笑创客.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/海外对冲/_clean_reports/report__x__19dbcdf8.md
+
+## 统计
+- 原始行数: 287
+- 正则后行数: 283
+- 最终行数: 283
+- 正则删除行数(估算): 54
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 54
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/uELNJttk9dXtHHJFGV60DWndWKu86Hm0VLxzIRxWV0ia0qoMUpmMUMkCEGpwqBztwYKkBRY6ePnfze7rF0Ubibbg/0?wx_fmt=jpeg)
+- 原创 赤兔一哥 赤兔一哥 [海外对冲](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- \----正文开始----
+- 大鹏  
+- Bob  
+- Bob  
+- Mark  
+- 大鹏  
+- Mark  
+- Bob  
+- Mark  
+- Bob  
+- Mark  
+- 大鹏  
+- Mark  
+- 大鹏  
+- Mark  
+- Bob  
+- Mark  
+- Bob  
+- Mark  
+- 大鹏  
+- Mark  
+- Mark  
+- Bob  
+- Mark  
+- Bob  
+- Mark  
+- Bob  
+- Mark  
+- Bob  
+- Mark  
+- 大鹏  
+- Mark  
+- 大鹏  
+- Mark  
+- 大鹏  
+- Mark  
+- 大鹏  
+- Mark  
+- 大鹏  
+- Bob  
+- Mark  
+- 大鹏  
+- Mark  
+- Bob  
+- Mark  
+- 大鹏  
+- Mark  
+- Bob  
+- Mark  
+- 大鹏，Bob  
+- Mark  
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/uELNJttk9dXtHHJFGV60DWndWKu86Hm0VLxzIRxWV0ia0qoMUpmMUMkCEGpwqBztwYKkBRY6ePnfze7rF0Ubibbg/0?wx_fmt=jpeg)
+- 原创 赤兔一哥 赤兔一哥 [海外对冲](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- \----正文开始----
+- 大鹏  
+- Bob  
+- Bob  
+- Mark  
+- 大鹏  
+- Mark  
+- Bob  
+- Mark  
+- Bob  
+- Mark  
+- 大鹏  
+- Mark  
+- 大鹏  
+- Mark  
+- Bob  
+- Mark  
+- Bob  
+- Mark  
+- 大鹏  
+- Mark  
+- Mark  
+- Bob  
+- Mark  
+- Bob  
+- Mark  
+- Bob  
+- Mark  
+- Bob  
+- Mark  
+- 大鹏  
+- Mark  
+- 大鹏  
+- Mark  
+- 大鹏  
+- Mark  
+- 大鹏  
+- Mark  
+- 大鹏  
+- Bob  
+- Mark  
+- 大鹏  
+- Mark  
+- Bob  
+- Mark  
+- 大鹏  
+- Mark  
+- Bob  
+- Mark  
+- 大鹏，Bob  
+- Mark  

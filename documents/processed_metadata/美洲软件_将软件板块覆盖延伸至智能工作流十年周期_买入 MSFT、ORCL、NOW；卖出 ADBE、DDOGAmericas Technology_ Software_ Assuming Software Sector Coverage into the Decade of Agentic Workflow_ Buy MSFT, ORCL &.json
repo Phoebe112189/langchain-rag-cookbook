@@ -1,0 +1,211 @@
+{
+    "company_focus": "Goldman Sachs & Co. LLC",
+    "entities": [
+        {
+            "name": "Goldman Sachs & Co. LLC",
+            "type": "Company"
+        },
+        {
+            "name": "Dell Technologies Inc.",
+            "type": "Company"
+        },
+        {
+            "name": "HP Inc.",
+            "type": "Company"
+        },
+        {
+            "name": "Penguin Solutions Inc.",
+            "type": "Company"
+        },
+        {
+            "name": "Nvidia",
+            "type": "Company"
+        },
+        {
+            "name": "Microsoft",
+            "type": "Company"
+        },
+        {
+            "name": "PC Demand",
+            "type": "Metric"
+        },
+        {
+            "name": "Print EBIT Margin",
+            "type": "Metric"
+        },
+        {
+            "name": "AI Infrastructure",
+            "type": "Sector"
+        },
+        {
+            "name": "AI Servers",
+            "type": "Product"
+        },
+        {
+            "name": "XPS Lineup",
+            "type": "Product"
+        },
+        {
+            "name": "DRAM/NAND",
+            "type": "Product"
+        },
+        {
+            "name": "Big Tank",
+            "type": "Product"
+        },
+        {
+            "name": "Integrated Memory",
+            "type": "Product"
+        },
+        {
+            "name": "Tariffs",
+            "type": "Macro"
+        },
+        {
+            "name": "Michael Ng",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "Dell Technologies Inc.",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$185",
+                "numeric_value": 185.0,
+                "unit": "USD",
+                "logic": "Based on 14X NTM+1Y EPS; Buy-rated.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Dell Technologies Inc.",
+            "target": "PC Demand",
+            "type": "PERFORMANCE_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "Above market growth",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Dell expects to outperform the market on dollar growth even if industry units are down.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Dell Technologies Inc.",
+            "target": "AI Servers",
+            "type": "MARGIN_FORECAST",
+            "properties": {
+                "year": "Long-term",
+                "value": "Mid single digit EBIT",
+                "numeric_value": 0.05,
+                "unit": "percentage",
+                "logic": "Business expected to remain in the mid single digit EBIT margin range.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "HP Inc.",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$24",
+                "numeric_value": 24.0,
+                "unit": "USD",
+                "logic": "Based on 7.5X NTM+1Y revised EPS forecast; Neutral-rated.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "HP Inc.",
+            "target": "Print EBIT Margin",
+            "type": "PROFITABILITY_FORECAST",
+            "properties": {
+                "year": "F2026",
+                "value": "16-19% (High end)",
+                "numeric_value": 0.19,
+                "unit": "percentage",
+                "logic": "Supported by portfolio mix shift towards Big Tank and consumer subscriptions.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "HP Inc.",
+            "target": "Tariffs",
+            "type": "MARGIN_HEADWIND",
+            "properties": {
+                "year": "2026",
+                "value": "$700 mn",
+                "numeric_value": 700000000.0,
+                "unit": "USD",
+                "logic": "Estimated tariff-related headwind primarily in the Print business.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "Penguin Solutions Inc.",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$26",
+                "numeric_value": 26.0,
+                "unit": "USD",
+                "logic": "Based on 9.5X NTM+1Y P/E; Buy-rated.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Penguin Solutions Inc.",
+            "target": "Integrated Memory",
+            "type": "REVENUE_FORECAST",
+            "properties": {
+                "year": "F2026",
+                "value": "+20% to +35%",
+                "numeric_value": 0.275,
+                "unit": "percentage",
+                "logic": "Guidance raised from 10-20% prior due to higher ASPs and supply procurement.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Penguin Solutions Inc.",
+            "target": "Nvidia",
+            "type": "PARTNERSHIP",
+            "properties": {
+                "year": "2026",
+                "value": "Solutions integration partner",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "PENG is named as an Nvidia solutions integration partner & services provider.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "DRAM/NAND",
+            "target": "Dell Technologies Inc.",
+            "type": "MARGIN_HEADWIND",
+            "properties": {
+                "year": "2026",
+                "value": "Short-term pressure",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Honoring pricing on signed deals creates one-quarter headwinds from higher memory costs.",
+                "weight": 0.6,
+                "is_forecast": false
+            }
+        }
+    ]
+}

@@ -1,0 +1,109 @@
+# 删除报告：2027年_以太网将要超越InfiniBand_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/2027年_以太网将要超越InfiniBand_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__2027___InfiniBand__60cf0021.md
+
+## 统计
+- 原始行数: 162
+- 正则后行数: 62
+- 最终行数: 62
+- 正则删除行数(估算): 45
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 45
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCy7dERbHZRKNDdXF43F2RfrplgzGX4kAquY2NI29Qoc4JqEl1PmrpNWUPLiccIMtASQjdNbafe8Aw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCy7dERbHZRKNDdXF43F2RfD7zxxfia8VqADdJ6M8xazpmHcZicN4lVZTFnia3PSicccUdlXQyib12DPtg/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 提醒：已领读者请忽略！
+- 数据中心4件套姊妹篇已全部发布：可购买“架构师技术全店资料打包汇总(全)”，或单独购买《服务器基础知识全解(终极版 第二版)》、《存储系统基础知识全解（终极版）》，《SSD闪存技术基础知识全解（终极版）》和《数据中心网络基础知识全解（精编版）》获取完整版。
+- 之前购买过“架构师技术全店资料打包汇总(全)（已更新至48本）”的读者免费发放全店更新（请在发货的汇总链接下载），或请凭借购买记录在微店留言获取（PDF阅读版本）。
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/kfiaiar8iaaIIXUaJzRLlGsstJzJ0doOEMNJNBtAD3QzSKWs4yELZPGombbAib50BsYhOicUGYjkmmVXFzic6A8LvmzQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1)
+- ![image.png](https://mmbiz.qpic.cn/sz_mmbiz_png/kfiaiar8iaaIIXUaJzRLlGsstJzJ0doOEMNdIBjAns4fhsKBurgpuYhdet3lMD87mQsxLaiaRI5uwvQEseMpJ80L3A/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1)
+- ![image.png](https://mmbiz.qpic.cn/sz_mmbiz_png/kfiaiar8iaaIIXUaJzRLlGsstJzJ0doOEMN5n4ZsdgzGuAyticrka3EFsD6K5F43zNvl94Vv339ySQUeib5GMahKcUQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1)
+- ![image.png](https://mmbiz.qpic.cn/sz_mmbiz_png/kfiaiar8iaaIIXUaJzRLlGsstJzJ0doOEMN7oT73cvdoqWBknKeSXFSzpNh15ib3awTPyuRdxVRBIYAjN2Jqg5kANQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1)
+- 来源：SDNLAB
+- **相关链接：**  
+- **[英伟达InfiniBand：面向AIGC的技术优势分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748750&idx=1&sn=7d6a45b848c944f27611da46238a502b&scene=21#wechat_redirect)  
+- **
+- **[大模型时代，交换机技术演变、性能分析、衡量指标](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748747&idx=1&sn=4e3f1f6075887dc7beafdb1177c598fb&scene=21#wechat_redirect)  
+- **
+- **[英伟达Blackwell平台网络配置分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748746&idx=1&sn=f0bf1be81e12db4197764f5a83f8fef2&scene=21#wechat_redirect)  
+- **
+- **[CXL：破解AI时代“内存墙”新途径](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748745&idx=1&sn=27784ef0501629ecd005743d3ce11e18&scene=21#wechat_redirect)  
+- **
+- [InfiniBand，撼动不了以太网？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515681&idx=1&sn=48589a00763aa234e22f07424b513ff8&chksm=faa2462bcdd5cf3dbe7a117c2a5d73c5c3cec9d3e0f801c51d32ee28078edde141ff7ac8624a&scene=21#wechat_redirect)  
+- [英伟达Quantum-2 Infiniband平台技术A&Q](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510133&idx=1&sn=6fc630ae5c11d680f3c224a5db7d0571&chksm=faa2507fcdd5d969ca578b27a414a93da4ddde464efb7741514d109c655bb6ad9e4a6336899e&scene=21#wechat_redirect)  
+- [一颗Jericho3-AI芯片，用来替代InfiniBand？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508114&idx=1&sn=0119183534ceb14642a309a3bb854816&chksm=faa25898cdd5d18ed9bf725bc86bec470f94bf8cbd3f1c53eaa0e298d7bf883e1c799fe43ffc&scene=21#wechat_redirect)  
+- [RoCE技术在HPC中的应用分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247502818&idx=1&sn=098ea9fb709d23160862866739101a5a&chksm=faa233e8cdd5bafe29f8657943d4cb0ef2d1a58ed5096bae8a5d65f7c4dd4ee0f690b4f5f277&scene=21#wechat_redirect)
+- *   [GPU深度报告：英伟达GB200 NVL72全互联技术，铜缆方案或将成为未来趋势？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247517802&idx=1&sn=2e19cbf2cfea54915d67379285f17f3f&scene=21#wechat_redirect)
+- *   [国产AI算力行业报告：浪潮汹涌，势不可挡（2024）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247517836&idx=1&sn=071e0e34ec5ae6ba1f97faf4f7fe2644&scene=21#wechat_redirect)
+- *   [高性能GPU服务器AI网络架构（上篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748393&idx=1&sn=1f32d8cce582a38b2b7ebde8f4ef8ef0&chksm=83e8f388b49f7a9ec84db6868903aa39870bd1408ee9113a828b73fa0328634e439eeabb9af2&token=520391728&lang=zh_CN&scene=21#wechat_redirect)  
+- *   [高性能GPU服务器AI网络架构（下篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748413&idx=1&sn=1c7c3bb296f9b9348c90a180065ae3ab&chksm=83e8f39cb49f7a8a25a4c3a0916d2b1f24f565d8682a59c98042b9b401fbbecec1be1fe63e17&token=520391728&lang=zh_CN&scene=21#wechat_redirect)  
+- *   [英伟达AI服务器NVLink版与PCIe版的差异与选择](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747853&idx=1&sn=095694fe5022cbcad9b6cb16cae0d585&chksm=83e8f5acb49f7cbaa49f2684d5a21601f8c46e7ecd32670394297b495624f07dfb709e739b3d&token=520391728&lang=zh_CN&scene=21#wechat_redirect)  
+- *   [Nvidia AI芯片路线图分析与解读](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747559&idx=1&sn=5313ec3a1ee599961cf3ca15e99c4f5c&scene=21#wechat_redirect)、[Nvidia芯片工艺洞察和推演](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747604&idx=1&sn=de2583ab17f409dc42314599d420c32d&scene=21#wechat_redirect)、[Nvidia AI芯片架构分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747707&idx=1&sn=6d83c54cd3557fbeecb3d3d00d25f950&scene=21#wechat_redirect)
+- 推荐阅读：
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前48本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**48本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCy7dERbHZRKNDdXF43F2RfrplgzGX4kAquY2NI29Qoc4JqEl1PmrpNWUPLiccIMtASQjdNbafe8Aw/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZCy7dERbHZRKNDdXF43F2RfD7zxxfia8VqADdJ6M8xazpmHcZicN4lVZTFnia3PSicccUdlXQyib12DPtg/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- 提醒：已领读者请忽略！
+- 数据中心4件套姊妹篇已全部发布：可购买“架构师技术全店资料打包汇总(全)”，或单独购买《服务器基础知识全解(终极版 第二版)》、《存储系统基础知识全解（终极版）》，《SSD闪存技术基础知识全解（终极版）》和《数据中心网络基础知识全解（精编版）》获取完整版。
+- 之前购买过“架构师技术全店资料打包汇总(全)（已更新至48本）”的读者免费发放全店更新（请在发货的汇总链接下载），或请凭借购买记录在微店留言获取（PDF阅读版本）。
+- ![图片](https://mmbiz.qpic.cn/sz_mmbiz_png/kfiaiar8iaaIIXUaJzRLlGsstJzJ0doOEMNJNBtAD3QzSKWs4yELZPGombbAib50BsYhOicUGYjkmmVXFzic6A8LvmzQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1)
+- ![image.png](https://mmbiz.qpic.cn/sz_mmbiz_png/kfiaiar8iaaIIXUaJzRLlGsstJzJ0doOEMNdIBjAns4fhsKBurgpuYhdet3lMD87mQsxLaiaRI5uwvQEseMpJ80L3A/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1)
+- ![image.png](https://mmbiz.qpic.cn/sz_mmbiz_png/kfiaiar8iaaIIXUaJzRLlGsstJzJ0doOEMN5n4ZsdgzGuAyticrka3EFsD6K5F43zNvl94Vv339ySQUeib5GMahKcUQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1)
+- ![image.png](https://mmbiz.qpic.cn/sz_mmbiz_png/kfiaiar8iaaIIXUaJzRLlGsstJzJ0doOEMN7oT73cvdoqWBknKeSXFSzpNh15ib3awTPyuRdxVRBIYAjN2Jqg5kANQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1)
+- 来源：SDNLAB
+- **相关链接：**  
+- **[英伟达InfiniBand：面向AIGC的技术优势分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748750&idx=1&sn=7d6a45b848c944f27611da46238a502b&scene=21#wechat_redirect)  
+- **
+- **[大模型时代，交换机技术演变、性能分析、衡量指标](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748747&idx=1&sn=4e3f1f6075887dc7beafdb1177c598fb&scene=21#wechat_redirect)  
+- **
+- **[英伟达Blackwell平台网络配置分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748746&idx=1&sn=f0bf1be81e12db4197764f5a83f8fef2&scene=21#wechat_redirect)  
+- **
+- **[CXL：破解AI时代“内存墙”新途径](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748745&idx=1&sn=27784ef0501629ecd005743d3ce11e18&scene=21#wechat_redirect)  
+- **
+- [InfiniBand，撼动不了以太网？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247515681&idx=1&sn=48589a00763aa234e22f07424b513ff8&chksm=faa2462bcdd5cf3dbe7a117c2a5d73c5c3cec9d3e0f801c51d32ee28078edde141ff7ac8624a&scene=21#wechat_redirect)  
+- [英伟达Quantum-2 Infiniband平台技术A&Q](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247510133&idx=1&sn=6fc630ae5c11d680f3c224a5db7d0571&chksm=faa2507fcdd5d969ca578b27a414a93da4ddde464efb7741514d109c655bb6ad9e4a6336899e&scene=21#wechat_redirect)  
+- [一颗Jericho3-AI芯片，用来替代InfiniBand？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247508114&idx=1&sn=0119183534ceb14642a309a3bb854816&chksm=faa25898cdd5d18ed9bf725bc86bec470f94bf8cbd3f1c53eaa0e298d7bf883e1c799fe43ffc&scene=21#wechat_redirect)  
+- [RoCE技术在HPC中的应用分析](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247502818&idx=1&sn=098ea9fb709d23160862866739101a5a&chksm=faa233e8cdd5bafe29f8657943d4cb0ef2d1a58ed5096bae8a5d65f7c4dd4ee0f690b4f5f277&scene=21#wechat_redirect)
+- *   [GPU深度报告：英伟达GB200 NVL72全互联技术，铜缆方案或将成为未来趋势？](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247517802&idx=1&sn=2e19cbf2cfea54915d67379285f17f3f&scene=21#wechat_redirect)
+- *   [国产AI算力行业报告：浪潮汹涌，势不可挡（2024）](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247517836&idx=1&sn=071e0e34ec5ae6ba1f97faf4f7fe2644&scene=21#wechat_redirect)
+- *   [高性能GPU服务器AI网络架构（上篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748393&idx=1&sn=1f32d8cce582a38b2b7ebde8f4ef8ef0&chksm=83e8f388b49f7a9ec84db6868903aa39870bd1408ee9113a828b73fa0328634e439eeabb9af2&token=520391728&lang=zh_CN&scene=21#wechat_redirect)  
+- *   [高性能GPU服务器AI网络架构（下篇）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650748413&idx=1&sn=1c7c3bb296f9b9348c90a180065ae3ab&chksm=83e8f39cb49f7a8a25a4c3a0916d2b1f24f565d8682a59c98042b9b401fbbecec1be1fe63e17&token=520391728&lang=zh_CN&scene=21#wechat_redirect)  
+- *   [英伟达AI服务器NVLink版与PCIe版的差异与选择](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747853&idx=1&sn=095694fe5022cbcad9b6cb16cae0d585&chksm=83e8f5acb49f7cbaa49f2684d5a21601f8c46e7ecd32670394297b495624f07dfb709e739b3d&token=520391728&lang=zh_CN&scene=21#wechat_redirect)  
+- *   [Nvidia AI芯片路线图分析与解读](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747559&idx=1&sn=5313ec3a1ee599961cf3ca15e99c4f5c&scene=21#wechat_redirect)、[Nvidia芯片工艺洞察和推演](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747604&idx=1&sn=de2583ab17f409dc42314599d420c32d&scene=21#wechat_redirect)、[Nvidia AI芯片架构分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650747707&idx=1&sn=6d83c54cd3557fbeecb3d3d00d25f950&scene=21#wechat_redirect)
+- 推荐阅读：
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前48本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&tp=webp)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**48本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

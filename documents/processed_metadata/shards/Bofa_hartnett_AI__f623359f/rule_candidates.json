@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "doc_id": "8376fa2fe1e1",
+  "content_hash": "8376fa2fe1e13bd125e3dd95e8ff33fa57cf53e572dfb9f81d11bed01c6bd6ad",
+  "source_folder": "documents/研报/Bofa hartnett AI 泡沫 “警惕信号” 已触发",
+  "source_files": {
+    "md": "documents/研报/Bofa hartnett AI 泡沫 “警惕信号” 已触发/Bofa hartnett AI 泡沫 “警惕信号” 已触发.md",
+    "content_list": "documents/研报/Bofa hartnett AI 泡沫 “警惕信号” 已触发/Bofa hartnett AI 泡沫 “警惕信号” 已触发+内容列表.json",
+    "layout": "documents/研报/Bofa hartnett AI 泡沫 “警惕信号” 已触发/Bofa hartnett AI 泡沫 “警惕信号” 已触发+布局.json",
+    "model": "documents/研报/Bofa hartnett AI 泡沫 “警惕信号” 已触发/852b8de4-a662-4b22-93e3-a748ea025995_model.json"
+  },
+  "source": "BOFA",
+  "source_full_name": "BofA Securities",
+  "source_account": "BOFA",
+  "title": "Bofa Hartnett AI 泡沫“警惕信号”已触发",
+  "subtitle": null,
+  "language": "zh",
+  "publish_date_raw": "Sep 10, 1999",
+  "publish_date_iso": "1999-09-10T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 936921600,
+  "ingest_time": 1771155634,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 12,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 90,
+      "image": 13,
+      "header": 12,
+      "list": 3,
+      "table": 1
+    },
+    "table_count": 1,
+    "image_count": 13,
+    "text_count": 90,
+    "list_count": 3
+  },
+  "tickers": [
+    "ADP",
+    "AMZN",
+    "GOOGL",
+    "ICE",
+    "MAR",
+    "META",
+    "MS",
+    "MSFT",
+    "ORCL"
+  ],
+  "primary_ticker": "META",
+  "causal_signals": [
+    "better",
+    "vs",
+    "成本"
+  ],
+  "quality_flags": [
+    "observation_time_out_of_range"
+  ],
+  "quality_score": 0.9,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "ADP",
+      "AMZN",
+      "GOOGL",
+      "ICE",
+      "META",
+      "MSFT",
+      "ORCL"
+    ],
+    "candidate_count": 2,
+    "relation_type_counts": {
+      "SUPPLIES": 2
+    },
+    "mapped_enum_counts": {
+      "SUPPLIES": 2
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 2,
+        "accepted_candidate_count": 2,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "META",
+        "target_eid_candidate": "ORCL",
+        "relation_type_candidate": "SUPPLIES",
+        "mapped_enum_type": "SUPPLIES",
+        "evidence": "IG bond market supply from META ($30bn), ORCL ($18bn) and RPLDCI ($27bn) totaled $75bn, and that's not counting the $38bn loan tied to Oracle.",
+        "confidence_rule": 0.88,
+        "pattern_id": "sent_supply_directional_pair",
+        "observation_time": 936921600,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "MSFT",
+        "target_eid_candidate": "ORCL",
+        "relation_type_candidate": "SUPPLIES",
+        "mapped_enum_type": "SUPPLIES",
+        "evidence": "Source: BofA Global Investment Strategy, BofA Global Research, Bloomberg. Note: Bloomberg consensus estimates for 2025/2026 capex and cash flow. US IG bond market supply for 2025 is YTD for MSFT, ORCL, GOOGL, AMZN, META, RPLDCI",
+        "confidence_rule": 0.88,
+        "pattern_id": "sent_supply_directional_pair",
+        "observation_time": 936921600,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

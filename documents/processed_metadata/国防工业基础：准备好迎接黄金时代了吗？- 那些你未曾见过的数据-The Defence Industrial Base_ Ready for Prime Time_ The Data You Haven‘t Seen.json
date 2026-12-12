@@ -1,0 +1,223 @@
+{
+    "company_focus": "European & US Defence Industrial Base",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "AlphaWise",
+            "type": "Company"
+        },
+        {
+            "name": "Heavy industrial machinery",
+            "type": "Sector"
+        },
+        {
+            "name": "Weapons & ammunition",
+            "type": "Sector"
+        },
+        {
+            "name": "Transportation",
+            "type": "Sector"
+        },
+        {
+            "name": "Electronics",
+            "type": "Sector"
+        },
+        {
+            "name": "Raw materials & industrial chemicals",
+            "type": "Sector"
+        },
+        {
+            "name": "Capacity Utilization",
+            "type": "Metric"
+        },
+        {
+            "name": "R&D Spend",
+            "type": "Metric"
+        },
+        {
+            "name": "Inventory",
+            "type": "Metric"
+        },
+        {
+            "name": "Lead Times",
+            "type": "Metric"
+        },
+        {
+            "name": "Skilled Labour",
+            "type": "Macro"
+        },
+        {
+            "name": "USA",
+            "type": "Macro"
+        },
+        {
+            "name": "Germany",
+            "type": "Macro"
+        },
+        {
+            "name": "UK",
+            "type": "Macro"
+        },
+        {
+            "name": "France",
+            "type": "Macro"
+        },
+        {
+            "name": "Italy",
+            "type": "Macro"
+        },
+        {
+            "name": "Sweden",
+            "type": "Macro"
+        },
+        {
+            "name": "Poland",
+            "type": "Macro"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Skilled Labour",
+            "target": "European suppliers",
+            "type": "SUPPLY_CHAIN_BOTTLENECK",
+            "properties": {
+                "year": "2027-E",
+                "value": "Biggest bottleneck",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "In the next 2 years, a shortage of skilled labour is expected to be the biggest bottleneck for European suppliers.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "European suppliers",
+            "target": "Capacity Utilization",
+            "type": "METRIC_FORECAST",
+            "properties": {
+                "year": "2027-E",
+                "value": "Closing gap vs US",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "European suppliers' plans to expand capacity utilization in the next 2 years could potentially close the gap versus US suppliers.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Germany",
+            "target": "Capacity Utilization",
+            "type": "METRIC_FORECAST",
+            "properties": {
+                "year": "2027-E",
+                "value": "76%",
+                "numeric_value": 0.76,
+                "unit": "percentage",
+                "logic": "Suppliers in Germany expect to have the highest average capacity utilization in 2027 at 76%.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "UK",
+            "target": "Capacity Utilization",
+            "type": "METRIC_FORECAST",
+            "properties": {
+                "year": "2027-E",
+                "value": "64%",
+                "numeric_value": 0.64,
+                "unit": "percentage",
+                "logic": "Suppliers in the UK expect average capacity utilization of 64% in 2027.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Defence Sector",
+            "target": "R&D Spend",
+            "type": "METRIC_STABILITY",
+            "properties": {
+                "year": "2027-E",
+                "value": "10.2%",
+                "numeric_value": 0.102,
+                "unit": "percentage",
+                "logic": "R&D as a share of annual defence sales stands at 10.2%, expected to be unchanged in the next 2 years.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Heavy industrial machinery",
+            "target": "Inventory",
+            "type": "METRIC_FORECAST",
+            "properties": {
+                "year": "2027-E",
+                "value": "9 months",
+                "numeric_value": 9.0,
+                "unit": "month",
+                "logic": "Average inventory could increase the most among heavy industrial machinery suppliers to 9 months in 2027.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "European suppliers",
+            "target": "Lead Times",
+            "type": "MARKET_TREND",
+            "properties": {
+                "year": "2027-E",
+                "value": "Lengthening",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Lead times are expected to lengthen in the next 2 years as more suppliers move to cycles >6 months.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Defence suppliers",
+            "target": "Customer Guarantees",
+            "type": "FINANCING_STRATEGY",
+            "properties": {
+                "year": "2026-E",
+                "value": "94% request guarantees",
+                "numeric_value": 0.94,
+                "unit": "percentage",
+                "logic": "Of the 92% of suppliers planning expansion, 94% will request guarantees from customers to finance it.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Weapons & ammunition",
+            "target": "Order fulfilment",
+            "type": "SECTOR_CAPABILITY",
+            "properties": {
+                "year": "2026",
+                "value": "Leading in 75%/100% fulfilment",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "The weapons & ammunition and transportation sectors lead in the ability to fulfil 75% / 100% orders.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Smaller companies (<$1bn)",
+            "target": "Skilled Labour",
+            "type": "VULNERABILITY_ASSESSMENT",
+            "properties": {
+                "year": "2026",
+                "value": "Higher constraint",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Labour shortages are viewed as more of a constraint by smaller companies than by larger suppliers.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

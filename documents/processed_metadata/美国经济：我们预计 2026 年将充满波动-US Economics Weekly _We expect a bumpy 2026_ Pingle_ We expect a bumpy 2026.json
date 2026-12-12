@@ -1,0 +1,199 @@
+{
+    "company_focus": "UBS",
+    "entities": [
+        {
+            "name": "UBS",
+            "type": "Company"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "Jonathan Pingle",
+            "type": "Person"
+        },
+        {
+            "name": "Real GDP",
+            "type": "Macro"
+        },
+        {
+            "name": "Fed Funds Rate",
+            "type": "Metric"
+        },
+        {
+            "name": "Unemployment Rate",
+            "type": "Macro"
+        },
+        {
+            "name": "Nonfarm Payroll",
+            "type": "Metric"
+        },
+        {
+            "name": "OBBBA",
+            "type": "Macro"
+        },
+        {
+            "name": "AI Capex",
+            "type": "Metric"
+        },
+        {
+            "name": "ISM Manufacturing Index",
+            "type": "Metric"
+        },
+        {
+            "name": "Light Vehicle Sales",
+            "type": "Metric"
+        },
+        {
+            "name": "Pending Home Sales",
+            "type": "Metric"
+        },
+        {
+            "name": "S&P/Case-Shiller Home Price Index",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "UBS",
+            "target": "Real GDP",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "2%",
+                "numeric_value": 0.02,
+                "unit": "percentage",
+                "logic": "Forecasted real GDP growth next year (2026), on the low end of consensus but not bad.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "UBS",
+            "target": "Fed Funds Rate",
+            "type": "POLICY_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "0.5 pp cuts",
+                "numeric_value": 0.005,
+                "unit": "percentage",
+                "logic": "UBS expects 0.5 percentage point of rate cuts in 2026, with risks tilted to the downside.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "OBBBA",
+            "target": "Consumer Spending",
+            "type": "GROWTH_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Bumper tax refund season",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Fiscal thrust from OBBBA supports a bumper tax refund season, underpinning resilience.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "UBS",
+            "target": "Nonfarm Payroll",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2025-12",
+                "value": "90K",
+                "numeric_value": 90000.0,
+                "unit": "count",
+                "logic": "Expected nonfarm payroll employment expansion in December, held down by weather but supported by seasonality.",
+                "weight": 0.7,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "UBS",
+            "target": "Unemployment Rate",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2025-12",
+                "value": "4.5%",
+                "numeric_value": 0.045,
+                "unit": "percentage",
+                "logic": "Projected unemployment rate for the December employment report.",
+                "weight": 0.7,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Capex",
+            "target": "Real GDP",
+            "type": "GROWTH_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Unstoppable",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Seemingly unstoppable AI capex alongside resilient consumer spending supports macro optimism.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "UBS",
+            "target": "Light Vehicle Sales",
+            "type": "DATA_MONITORING",
+            "properties": {
+                "year": "2025-12",
+                "value": "15.8 million",
+                "numeric_value": 15800000.0,
+                "unit": "saar",
+                "logic": "December sales likely edged up 0.2 million to 15.8 million (saar).",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Pending Home Sales",
+            "target": "UBS",
+            "type": "DATA_MONITORING",
+            "properties": {
+                "year": "2025-11",
+                "value": "+3.3%",
+                "numeric_value": 0.033,
+                "unit": "percentage",
+                "logic": "Pending home sales rose 3.3% in November as part of the week in review.",
+                "weight": 0.6,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "S&P/Case-Shiller Home Price Index",
+            "target": "UBS",
+            "type": "DATA_MONITORING",
+            "properties": {
+                "year": "2025-10",
+                "value": "+0.33%",
+                "numeric_value": 0.0033,
+                "unit": "percentage",
+                "logic": "Existing home price index rose 0.33% in October.",
+                "weight": 0.6,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "UBS",
+            "target": "ISM Manufacturing Index",
+            "type": "DATA_MONITORING",
+            "properties": {
+                "year": "2025-12",
+                "value": "<50",
+                "numeric_value": 50.0,
+                "unit": "index_point",
+                "logic": "Expected ISM manufacturing composite to hover slightly below 50 in December.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        }
+    ]
+}

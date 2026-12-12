@@ -1,0 +1,211 @@
+{
+    "company_focus": "Goldman Sachs & Co. LLC",
+    "entities": [
+        {
+            "name": "Goldman Sachs & Co. LLC",
+            "type": "Company"
+        },
+        {
+            "name": "Microsoft",
+            "type": "Company"
+        },
+        {
+            "name": "Oracle",
+            "type": "Company"
+        },
+        {
+            "name": "ServiceNow",
+            "type": "Company"
+        },
+        {
+            "name": "Adobe",
+            "type": "Company"
+        },
+        {
+            "name": "Datadog",
+            "type": "Company"
+        },
+        {
+            "name": "Salesforce",
+            "type": "Company"
+        },
+        {
+            "name": "Workday",
+            "type": "Company"
+        },
+        {
+            "name": "Snowflake",
+            "type": "Company"
+        },
+        {
+            "name": "Agentic Workflow",
+            "type": "Product"
+        },
+        {
+            "name": "Generative AI",
+            "type": "Product"
+        },
+        {
+            "name": "Cloud Infrastructure",
+            "type": "Sector"
+        },
+        {
+            "name": "SaaS",
+            "type": "Sector"
+        },
+        {
+            "name": "Application Software",
+            "type": "Sector"
+        },
+        {
+            "name": "EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Revenue Growth",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "Microsoft",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026-E",
+                "value": "Buy (Top Pick)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Unique vertical integration across the stack (Azure + Copilot) positions it for the agentic workflow era.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "Oracle",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026-E",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "OCI (Oracle Cloud Infrastructure) share gains and database modernization tailwinds.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "ServiceNow",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026-E",
+                "value": "Buy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Strongest momentum in GenAI-to-revenue conversion through automated workflows.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "Adobe",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026-E",
+                "value": "Sell",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Structural headwinds from AI democratization in creative tools and heightened competition.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "Datadog",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026-E",
+                "value": "Sell",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Valuation premium at risk as hyperscalers improve native observability tools.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Agentic Workflow",
+            "target": "Application Software",
+            "type": "SECTOR_DRIVER",
+            "properties": {
+                "year": "2025-2035",
+                "value": "Decade of Productivity",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Shift from 'human-in-the-loop' to autonomous agents executing complex multi-step tasks.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Microsoft",
+            "target": "EPS",
+            "type": "GROWTH_FORECAST",
+            "properties": {
+                "year": "FY26-E",
+                "value": "+15-18%",
+                "numeric_value": 0.165,
+                "unit": "percentage",
+                "logic": "Driven by Azure scale and high-margin software renewals.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Oracle",
+            "target": "Revenue Growth",
+            "type": "GROWTH_FORECAST",
+            "properties": {
+                "year": "FY26-E",
+                "value": "Double-digit",
+                "numeric_value": 0.12,
+                "unit": "percentage",
+                "logic": "Transition of installed base to cloud and strategic partnerships with MSFT and GOOG.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Salesforce",
+            "target": "Agentic Workflow",
+            "type": "PRODUCT_STRATEGY",
+            "properties": {
+                "year": "2026",
+                "value": "Agentforce Ramp",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Key transition year to prove monetization of autonomous agents in CRM.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "Snowflake",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026-E",
+                "value": "Neutral",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Strong data moat but facing intensified storage pricing competition.",
+                "weight": 0.6,
+                "is_forecast": false
+            }
+        }
+    ]
+}

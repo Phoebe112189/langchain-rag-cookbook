@@ -1,0 +1,93 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Global GDP Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "US GDP Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "China GDP Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "AI Measured Capex Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "Euro Area Core Inflation",
+            "type": "Metric"
+        },
+        {
+            "name": "Bank of Japan",
+            "type": "Company"
+        },
+        {
+            "name": "PBOC",
+            "type": "Company"
+        },
+        {
+            "name": "Real Capex Growth",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Global GDP Growth",
+            "target": "Goldman Sachs",
+            "type": "Forecasted_By",
+            "properties": {
+                "year": "2025-E",
+                "value": "2.8%",
+                "logic": "Goldman Sachs current estimate stands above the 2.7% predicted a year ago."
+            }
+        },
+        {
+            "source": "US GDP Growth",
+            "target": "Goldman Sachs",
+            "type": "Forecasted_By",
+            "properties": {
+                "year": "2026-E",
+                "value": "2.6%",
+                "logic": "GS forecast is well above consensus driven by stronger job growth and fiscal boost."
+            }
+        },
+        {
+            "source": "Real Capex Growth",
+            "target": "Goldman Sachs",
+            "type": "Forecasted_By",
+            "properties": {
+                "year": "2026-E",
+                "value": "5.5%",
+                "logic": "Driven by investment incentives, AI investment, and easier financial conditions."
+            }
+        },
+        {
+            "source": "Bank of Japan",
+            "target": "Policy Rate",
+            "type": "Increased_To",
+            "properties": {
+                "year": "2025-Q4",
+                "value": "0.75%",
+                "logic": "BOJ raised the policy rate by 25bp to its highest level in 30 years in December."
+            }
+        },
+        {
+            "source": "AI Measured Capex Growth",
+            "target": "Goldman Sachs",
+            "type": "Estimated_Contribution",
+            "properties": {
+                "year": "2026-E",
+                "value": "+1.5pp",
+                "logic": "Actual demand for AI investment boosts capex by 2pp, but measurement issues limit it to 1.5pp."
+            }
+        }
+    ]
+}

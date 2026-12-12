@@ -1,0 +1,203 @@
+{
+    "company_focus": "Citi",
+    "entities": [
+        {
+            "name": "Citi",
+            "type": "Company"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Metric"
+        },
+        {
+            "name": "US EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "AI Infrastructure",
+            "type": "Sector"
+        },
+        {
+            "name": "Health Care",
+            "type": "Sector"
+        },
+        {
+            "name": "Financials",
+            "type": "Sector"
+        },
+        {
+            "name": "Information Technology",
+            "type": "Sector"
+        },
+        {
+            "name": "Consumer Discretionary",
+            "type": "Sector"
+        },
+        {
+            "name": "Consumer Staples",
+            "type": "Sector"
+        },
+        {
+            "name": "Banks",
+            "type": "Sector"
+        },
+        {
+            "name": "Semiconductors & Semi Equipment",
+            "type": "Sector"
+        },
+        {
+            "name": "Software & Services",
+            "type": "Sector"
+        },
+        {
+            "name": "P/E Multiple",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Citi",
+            "target": "S&P 500",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "7700 (Base Case)",
+                "numeric_value": 7700.0,
+                "unit": "index_point",
+                "logic": "Predicated on an aggressive $320 in index earnings and ~24x Trailing P/E.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citi",
+            "target": "S&P 500",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "8300 (Bull Case)",
+                "numeric_value": 8300.0,
+                "unit": "index_point",
+                "logic": "Incorporates even more aggressive earnings growth and slightly higher valuation (~25x).",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citi",
+            "target": "S&P 500",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "5700 (Bear Case)",
+                "numeric_value": 5700.0,
+                "unit": "index_point",
+                "logic": "Accounts for fundamental disappointment and multiple compression (~20x).",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citi",
+            "target": "US EPS",
+            "type": "GROWTH_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$320 (Base Case)",
+                "numeric_value": 320.0,
+                "unit": "USD",
+                "logic": "Aggressive index earnings growth projection as a base scenario.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citi",
+            "target": "Health Care",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Overweight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Sector recommended as OW for early 2026 positioning.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Citi",
+            "target": "Financials",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Overweight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Sector recommended as OW; supported by Banks industry group OW.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Citi",
+            "target": "Information Technology",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Overweight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Driven by Software & Services and Semiconductors & Semi Equipment OW ratings.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Citi",
+            "target": "Consumer Discretionary",
+            "type": "SECTOR_RATING",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Underweight",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Positioned as UW due to thematic concerns.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Federal Reserve",
+            "target": "Interest_Rate",
+            "type": "POLICY_PATH",
+            "properties": {
+                "year": "2026-E",
+                "value": "Neutral Policy",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Expected Fed rate trajectory implies a path to neutral policy.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Infrastructure",
+            "target": "S&P 500",
+            "type": "PERFORMANCE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Critical Participation",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Mega cap growth aligned with AI infrastructure build needs to participate to meet index targets.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        }
+    ]
+}

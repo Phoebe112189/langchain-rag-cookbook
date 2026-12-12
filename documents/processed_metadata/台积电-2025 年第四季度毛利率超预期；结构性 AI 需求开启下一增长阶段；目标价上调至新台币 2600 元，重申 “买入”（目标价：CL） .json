@@ -1,0 +1,197 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "AI Adoption",
+            "type": "Macro"
+        },
+        {
+            "name": "Job Elimination Rate",
+            "type": "Metric"
+        },
+        {
+            "name": "Non-backfill Rate",
+            "type": "Metric"
+        },
+        {
+            "name": "New Hire Volume",
+            "type": "Metric"
+        },
+        {
+            "name": "Net Job Loss",
+            "type": "Metric"
+        },
+        {
+            "name": "AI Value Creation TAM",
+            "type": "Metric"
+        },
+        {
+            "name": "Consumer Staples",
+            "type": "Sector"
+        },
+        {
+            "name": "Real Estate",
+            "type": "Sector"
+        },
+        {
+            "name": "Transport",
+            "type": "Sector"
+        },
+        {
+            "name": "Healthcare Equipment & Services",
+            "type": "Sector"
+        },
+        {
+            "name": "Autos",
+            "type": "Sector"
+        },
+        {
+            "name": "United Kingdom",
+            "type": "Macro"
+        },
+        {
+            "name": "United States",
+            "type": "Macro"
+        },
+        {
+            "name": "Stephen C Byrd",
+            "type": "Person"
+        },
+        {
+            "name": "Jens Eisenschmidt",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Morgan Stanley",
+            "target": "AI Adoption",
+            "type": "RESEARCH_THEME",
+            "properties": {
+                "year": "2025-2026",
+                "value": "AlphaWise AI Adoption Survey",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Morgan Stanley conducted the AlphaWise survey of corporate executives across US, UK, Germany, Japan, and Australia.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AI Adoption",
+            "target": "Job Elimination Rate",
+            "type": "IMPACT_STATISTIC",
+            "properties": {
+                "year": "2025",
+                "value": "11%",
+                "numeric_value": 0.11,
+                "unit": "percentage",
+                "logic": "Respondents reported that over the past 12 months, AI has contributed to the elimination of 11% of jobs.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AI Adoption",
+            "target": "Non-backfill Rate",
+            "type": "IMPACT_STATISTIC",
+            "properties": {
+                "year": "2025",
+                "value": "12%",
+                "numeric_value": 0.12,
+                "unit": "percentage",
+                "logic": "An additional 12% of positions were not backfilled due to AI adoption over the past 12 months.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AI Adoption",
+            "target": "New Hire Volume",
+            "type": "OFFSET_STATISTIC",
+            "properties": {
+                "year": "2025",
+                "value": "18%",
+                "numeric_value": 0.18,
+                "unit": "percentage",
+                "logic": "Negative dynamics were partially offset by an 18% new hire volume triggered by AI.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AI Adoption",
+            "target": "Net Job Loss",
+            "type": "NET_IMPACT",
+            "properties": {
+                "year": "2025",
+                "value": "4%",
+                "numeric_value": 0.04,
+                "unit": "percentage",
+                "logic": "Calculation from job eliminations (11%) and non-backfills (12%) vs. new hires (18%) results in 4% average net loss across 5 target sectors.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AI Adoption",
+            "target": "United Kingdom",
+            "type": "GEOGRAPHIC_IMPACT",
+            "properties": {
+                "year": "2025",
+                "value": "Highest loss",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Net loss of positions was reported as highest by survey country in the UK.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AI Adoption",
+            "target": "United States",
+            "type": "GEOGRAPHIC_IMPACT",
+            "properties": {
+                "year": "2025",
+                "value": "+2%",
+                "numeric_value": 0.02,
+                "unit": "percentage",
+                "logic": "In contrast to the average, US companies reported a 2% net gain in jobs over the last 12 months despite AI adoption.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AI Adoption",
+            "target": "Autos",
+            "type": "SECTOR_IMPACT",
+            "properties": {
+                "year": "2025",
+                "value": "Highest loss",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Among the five sectors surveyed, the Automobiles & Components sector reported the highest net loss of positions.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AI Adoption",
+            "target": "AI Value Creation TAM",
+            "type": "POTENTIAL_ANALYSIS",
+            "properties": {
+                "year": "2026-E",
+                "value": ">50%",
+                "numeric_value": 0.5,
+                "unit": "percentage_of_pretax_income",
+                "logic": "Survey targeted sectors where Morgan Stanley sees an AI value creation TAM of >50% of pretax income.",
+                "weight": 0.7,
+                "is_forecast": true
+            }
+        }
+    ]
+}

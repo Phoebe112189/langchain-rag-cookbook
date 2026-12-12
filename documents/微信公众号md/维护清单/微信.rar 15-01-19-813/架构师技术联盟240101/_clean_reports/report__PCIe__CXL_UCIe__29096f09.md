@@ -1,0 +1,113 @@
+# 删除报告：万亿参数模型下的存储革命_PCIe退场_CXL和UCIe异构协同.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/万亿参数模型下的存储革命_PCIe退场_CXL和UCIe异构协同.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__PCIe__CXL_UCIe__29096f09.md
+
+## 统计
+- 原始行数: 179
+- 正则后行数: 75
+- 最终行数: 75
+- 正则删除行数(估算): 47
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 47
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDbYhOQyMrJaoDdqiaHicFAlPeEbklYbWJBmvet9sv2o1SAS7MQ8rEnaZFtMOUr36TeV5PTa5GL9UdQ/0?wx_fmt=jpeg)
+- 原创 Hardy Hardy [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDbYhOQyMrJaoDdqiaHicFAlPE8NWW1gYnCHX23Iq68lsDrH3JGBAZ921NVLhUZyEXumzm6NicMVThMw/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=1)
+- 数据中心4件套（存储、网络、SSD、服务器）全解系列PPT和PDF姊妹篇已全部发布。请通过“架构师技术全店资料打包汇总(全)”获取（之前购买过的读者，从打包链接或微店留言免费获取）。
+- ——以下正文——
+- 相关阅读：
+- [破解AI超节点 “内存墙”：内存池化技术如何让千亿模型训练效率倍增？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650763920&idx=1&sn=9162cdb14ae8ca04b6ca019c789bdfc5&scene=21#wechat_redirect)
+- [超节点技术100个核心知识点（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650763679&idx=1&sn=32138503d20578afe80f753c4778135d&scene=21#wechat_redirect)
+- [具身智能：100个核心技术知识点（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650763666&idx=1&sn=7a656cf4022b94fd4717ad376e5ed426&scene=21#wechat_redirect)
+- [100个H20 GPU芯片关键知识（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760605&idx=1&sn=5bcd24b1280dc4d51e5222ae1acc7079&scene=21#wechat_redirect)  
+- [100个TPU关键知识（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760190&idx=1&sn=6687c462e7cdd8b36b403cb0dca530a7&scene=21#wechat_redirect)
+- [100个DPU关键知识点（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760099&idx=1&sn=4dd75156d766c872d35c291d9218e5a3&scene=21#wechat_redirect)
+- [100个网络技术基础知识（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760091&idx=1&sn=68402026fed033f8bdf465d22bd95876&scene=21#wechat_redirect)
+- [100个企业存储基础知识（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760048&idx=1&sn=d160e8e2ddb76231ef0f3f38d8e78687&scene=21#wechat_redirect)
+- [100个GPU核心知识概述（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760070&idx=1&sn=12ea28b21024892e33d6796194ac5ecb&scene=21#wechat_redirect)
+- [100个AI异构加速卡基础知识（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760037&idx=1&sn=9d7c99c4378c7d61e2f452b8642346d0&scene=21#wechat_redirect)
+- [100个服务器基础知识（收藏）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760026&idx=1&sn=46f88f4c30cb1c2ec188fd5e0d806211&scene=21#wechat_redirect)
+- [100个CPU基础知识（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760043&idx=1&sn=30ac87df7edee350f4f1be0314571b4d&scene=21#wechat_redirect)
+- [100个GPU基础技术（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760017&idx=1&sn=70751561a325fb91bb1f8944f2bff918&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZD04tRntqPIQwMIV8jV7On9jv20uxibkpyxvfibYw4DxDm302fuLhhbl8YucSs6d1Tiag1opnwEG5wWQ/640?wx_fmt=png&from=appmsg)
+- 相关阅读：
+- [超节点分析：ScaleX640、NVL72/144和Atlas 950/960](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650763456&idx=1&sn=1950ccf8ca69046c6c18dba668ce6402&scene=21#wechat_redirect)
+- [xPU Scale-Up网络技术演进和挑战](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650762424&idx=1&sn=93d2acee52b6695f28dcee87466d13b8&scene=21#wechat_redirect)
+- [阿里云UPN512架构设计和关键组件](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650762310&idx=1&sn=9082235e8eaf5694072d29684cdbf73c&scene=21#wechat_redirect)
+- [揭秘超节点数据中心设计，探索光互连、液冷、热管理等技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650762297&idx=1&sn=9a192ad3c9e2cae2c69bb1e9648e227b&scene=21#wechat_redirect)
+- [面向AI高性能网络关键技术：超节点（SuperPod）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650761695&idx=1&sn=e6741f20d9575509e4758406fcf94893&scene=21#wechat_redirect)
+- [详解华为超节点集群与其组网形式](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650761530&idx=1&sn=3d5b3b026bf2b4b702d39ce311605c90&scene=21#wechat_redirect)
+- [基于灵衢的超节点参考架构白皮书](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650761527&idx=1&sn=09bd82da414b7378459dcbd571a2c774&scene=21#wechat_redirect)
+- [华为昇腾AI芯片与超节点技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650761524&idx=1&sn=e023e0c9c5b052f0619802e6b367dcc8&scene=21#wechat_redirect)
+- [Atlas 950/960 SuperPoD超节点集群分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650761468&idx=1&sn=4774340abf71e15b0ae4da27acbf37bc&scene=21#wechat_redirect)
+- [华为CloudMatrix384超节点网络架构设计](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760660&idx=1&sn=565fb25a055b6fc1e990f36f8f89fbe7&scene=21#wechat_redirect)
+- [超节点+GPU爆发，国产算力“后劲”十足](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650763344&idx=1&sn=d09b0d54ad78e4cc2a8de00aa94284f0&scene=21#wechat_redirect)
+- [一文掌握超节点集群光互联技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650763153&idx=1&sn=152cc7d19dfd4e52c9b5729654b1c594&scene=21#wechat_redirect)
+- [一文解析Scale Up Ethernet（SUE）技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650763119&idx=1&sn=6dd3631d3d41c612d118e4421d39e2b0&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=5)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前48本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=6)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=7)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**48本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=8)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZDbYhOQyMrJaoDdqiaHicFAlPeEbklYbWJBmvet9sv2o1SAS7MQ8rEnaZFtMOUr36TeV5PTa5GL9UdQ/0?wx_fmt=jpeg)
+- 原创 Hardy Hardy [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDbYhOQyMrJaoDdqiaHicFAlPE8NWW1gYnCHX23Iq68lsDrH3JGBAZ921NVLhUZyEXumzm6NicMVThMw/640?wx_fmt=png&from=appmsg)
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=1)
+- 数据中心4件套（存储、网络、SSD、服务器）全解系列PPT和PDF姊妹篇已全部发布。请通过“架构师技术全店资料打包汇总(全)”获取（之前购买过的读者，从打包链接或微店留言免费获取）。
+- ——以下正文——
+- 相关阅读：
+- [破解AI超节点 “内存墙”：内存池化技术如何让千亿模型训练效率倍增？](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650763920&idx=1&sn=9162cdb14ae8ca04b6ca019c789bdfc5&scene=21#wechat_redirect)
+- [超节点技术100个核心知识点（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650763679&idx=1&sn=32138503d20578afe80f753c4778135d&scene=21#wechat_redirect)
+- [具身智能：100个核心技术知识点（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650763666&idx=1&sn=7a656cf4022b94fd4717ad376e5ed426&scene=21#wechat_redirect)
+- [100个H20 GPU芯片关键知识（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760605&idx=1&sn=5bcd24b1280dc4d51e5222ae1acc7079&scene=21#wechat_redirect)  
+- [100个TPU关键知识（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760190&idx=1&sn=6687c462e7cdd8b36b403cb0dca530a7&scene=21#wechat_redirect)
+- [100个DPU关键知识点（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760099&idx=1&sn=4dd75156d766c872d35c291d9218e5a3&scene=21#wechat_redirect)
+- [100个网络技术基础知识（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760091&idx=1&sn=68402026fed033f8bdf465d22bd95876&scene=21#wechat_redirect)
+- [100个企业存储基础知识（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760048&idx=1&sn=d160e8e2ddb76231ef0f3f38d8e78687&scene=21#wechat_redirect)
+- [100个GPU核心知识概述（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760070&idx=1&sn=12ea28b21024892e33d6796194ac5ecb&scene=21#wechat_redirect)
+- [100个AI异构加速卡基础知识（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760037&idx=1&sn=9d7c99c4378c7d61e2f452b8642346d0&scene=21#wechat_redirect)
+- [100个服务器基础知识（收藏）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760026&idx=1&sn=46f88f4c30cb1c2ec188fd5e0d806211&scene=21#wechat_redirect)
+- [100个CPU基础知识（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760043&idx=1&sn=30ac87df7edee350f4f1be0314571b4d&scene=21#wechat_redirect)
+- [100个GPU基础技术（收藏版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760017&idx=1&sn=70751561a325fb91bb1f8944f2bff918&scene=21#wechat_redirect)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZD04tRntqPIQwMIV8jV7On9jv20uxibkpyxvfibYw4DxDm302fuLhhbl8YucSs6d1Tiag1opnwEG5wWQ/640?wx_fmt=png&from=appmsg)
+- 相关阅读：
+- [超节点分析：ScaleX640、NVL72/144和Atlas 950/960](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650763456&idx=1&sn=1950ccf8ca69046c6c18dba668ce6402&scene=21#wechat_redirect)
+- [xPU Scale-Up网络技术演进和挑战](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650762424&idx=1&sn=93d2acee52b6695f28dcee87466d13b8&scene=21#wechat_redirect)
+- [阿里云UPN512架构设计和关键组件](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650762310&idx=1&sn=9082235e8eaf5694072d29684cdbf73c&scene=21#wechat_redirect)
+- [揭秘超节点数据中心设计，探索光互连、液冷、热管理等技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650762297&idx=1&sn=9a192ad3c9e2cae2c69bb1e9648e227b&scene=21#wechat_redirect)
+- [面向AI高性能网络关键技术：超节点（SuperPod）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650761695&idx=1&sn=e6741f20d9575509e4758406fcf94893&scene=21#wechat_redirect)
+- [详解华为超节点集群与其组网形式](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650761530&idx=1&sn=3d5b3b026bf2b4b702d39ce311605c90&scene=21#wechat_redirect)
+- [基于灵衢的超节点参考架构白皮书](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650761527&idx=1&sn=09bd82da414b7378459dcbd571a2c774&scene=21#wechat_redirect)
+- [华为昇腾AI芯片与超节点技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650761524&idx=1&sn=e023e0c9c5b052f0619802e6b367dcc8&scene=21#wechat_redirect)
+- [Atlas 950/960 SuperPoD超节点集群分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650761468&idx=1&sn=4774340abf71e15b0ae4da27acbf37bc&scene=21#wechat_redirect)
+- [华为CloudMatrix384超节点网络架构设计](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650760660&idx=1&sn=565fb25a055b6fc1e990f36f8f89fbe7&scene=21#wechat_redirect)
+- [超节点+GPU爆发，国产算力“后劲”十足](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650763344&idx=1&sn=d09b0d54ad78e4cc2a8de00aa94284f0&scene=21#wechat_redirect)
+- [一文掌握超节点集群光互联技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650763153&idx=1&sn=152cc7d19dfd4e52c9b5729654b1c594&scene=21#wechat_redirect)
+- [一文解析Scale Up Ethernet（SUE）技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650763119&idx=1&sn=6dd3631d3d41c612d118e4421d39e2b0&scene=21#wechat_redirect)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=5)
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前48本资料**）。
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=6)
+- ![图片](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=7)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**48本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![图片](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp#imgIndex=8)
+- [阅读原文](javascript:;)

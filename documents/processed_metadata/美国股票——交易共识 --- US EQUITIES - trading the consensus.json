@@ -1,0 +1,173 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Metric"
+        },
+        {
+            "name": "Information Technology",
+            "type": "Sector"
+        },
+        {
+            "name": "Consumer Discretionary",
+            "type": "Sector"
+        },
+        {
+            "name": "Financials",
+            "type": "Sector"
+        },
+        {
+            "name": "Energy",
+            "type": "Sector"
+        },
+        {
+            "name": "Utilities",
+            "type": "Sector"
+        },
+        {
+            "name": "NVIDIA",
+            "type": "Company"
+        },
+        {
+            "name": "Apple",
+            "type": "Company"
+        },
+        {
+            "name": "Microsoft",
+            "type": "Company"
+        },
+        {
+            "name": "Alphabet",
+            "type": "Company"
+        },
+        {
+            "name": "Amazon",
+            "type": "Company"
+        },
+        {
+            "name": "Meta",
+            "type": "Company"
+        },
+        {
+            "name": "Active Funds",
+            "type": "Sector"
+        },
+        {
+            "name": "Hedge Funds",
+            "type": "Sector"
+        },
+        {
+            "name": "Institutional Net Exposure",
+            "type": "Metric"
+        },
+        {
+            "name": "Crowding Index",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Active Funds",
+            "target": "Information Technology",
+            "type": "SECTOR_EXPOSURE",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Overweight (+320bps)",
+                "numeric_value": 320.0,
+                "unit": "basis_points",
+                "logic": "Active managers remain significantly overweight Tech despite high valuations.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Hedge Funds",
+            "target": "Institutional Net Exposure",
+            "type": "SENTIMENT_INDICATOR",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "72nd Percentile",
+                "numeric_value": 72.0,
+                "unit": "percentile",
+                "logic": "Hedge fund net leverage is at elevated levels, indicating high risk appetite.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "NVIDIA",
+            "type": "CROWDING_ANALYSIS",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Extremely Crowded",
+                "numeric_value": 0.95,
+                "unit": "score",
+                "logic": "NVIDIA remains the most widely held and 'crowded' stock in institutional portfolios.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Active Funds",
+            "target": "Financials",
+            "type": "SECTOR_EXPOSURE",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Underweight (-150bps)",
+                "numeric_value": -150.0,
+                "unit": "basis_points",
+                "logic": "Active funds have rotated out of Financials into Growth sectors.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "S&P 500",
+            "type": "MARKET_OUTLOOK",
+            "properties": {
+                "year": "2026-E",
+                "value": "Consensus Long",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Bullish sentiment is broad-based, which poses a tactical risk if data misses.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Institutional Net Exposure",
+            "target": "Consumer Discretionary",
+            "type": "SECTOR_SENTIMENT",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Neutral/Slightly OW",
+                "numeric_value": 0.1,
+                "unit": "percentage",
+                "logic": "Exposure driven by large-cap Internet Retail names like Amazon.",
+                "weight": 0.6,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Energy",
+            "target": "Crowding Index",
+            "type": "SENTIMENT_INDICATOR",
+            "properties": {
+                "year": "2026-Q1",
+                "value": "Multi-year Lows",
+                "numeric_value": 0.15,
+                "unit": "score",
+                "logic": "Energy is currently the least crowded sector among institutional investors.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        }
+    ]
+}

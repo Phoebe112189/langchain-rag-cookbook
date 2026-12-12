@@ -1,0 +1,167 @@
+# 删除报告：美国AI集群的_能源自治_之路_现场燃气发电技术与落地实践.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/美国AI集群的_能源自治_之路_现场燃气发电技术与落地实践.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__AI__859e0e99.md
+
+## 统计
+- 原始行数: 887
+- 正则后行数: 764
+- 最终行数: 764
+- 正则删除行数(估算): 74
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 74
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDKpWfjIE3FibHO4GuI1GWygicFGyicVrDwqyXuiapjuCjjvsrHoBeyjWZkw/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDNNQOmznngNE6eiaMyfibWfkMy4olGwU6HSlRK70ybD3OQ1XSKF2M3QfQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDBBMuLrpKnYrBDtricDxTVSdQa3DIAXvWGeS46ZZicKDjjibJaUibOLMz6w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDUf4CCP9q8Gpou29ezHK1ic76ib7icXiaNTPgqC7CBMgRt94W5mY4rIvh1g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDm09DfstLehdtJjibicEBhKgteicX2mZiaZpD5tO973g0DrH715TcBpjMqg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDh51eHVOQSUY2iaeFWuqnMdv9JG00HOe8ia5UKxVIdM9G77xjHribEIduw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDbyYHwV1WBOySGejCQrIvT58gF2tIRp6Mkxnk8My3ic2TG9PfXR4JkDQ/640?wx_fmt=png&from=appmsg)
+- 来源：ERCOT 2024 Large Flexible Load Task Force (LFLTF)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDRnwFkrXSVHmYaJHxjRZY3RQ7oonicvNPCOwhGCybuSBzLQxf9ru88ZQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis Datacenter Industry Model
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDAnogTtjpQyRy3dkQVBFAS2bTQ4GKphY7J6s9yteAo70Ardah53doSw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis Datacenter Industry Model
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDyxGcQxySrnktGaZ9selq48wqfQRnAST66BIiatI8D8icoa8zfdKCyX2w/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis Datacenter Industry Model
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDANbZ532WLopSa7ICAjwEUL2fwIib9zVBUD2otkhREVQFcezl4B9RJLQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis Datacenter Industry Model
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDYtukGN2UNF9FGSge2bhLicY9hbXBeer6gdUjyvJiazNLWUITpg5WyDfA/640?wx_fmt=png&from=appmsg)
+- 来源：2025 ITP portfolio
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDhLU4oIfjDbgcxv6Gicic6xVFEP3YibiarU2NsJCVdAJVMJibD0hwiaotRXZA/640?wx_fmt=png&from=appmsg)
+- 来源：PJM Load Analysis Subcommittee
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDIqOts2e6jA8sDF8wVNaUCQP5ic5hibvMATsG9GPbjJHUdDpqS0iaVQiclQ/640?wx_fmt=png&from=appmsg)
+- 来源：Lawrence Berkeley National Lab
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDHmicXGjibv0qkcaH6MtIBTSk7ibWCfWicAAWb2zC3wFjzCuHAWUaz3ImibQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLID6T7M5vf2U8EhGcmNdmYmToOWdae6RkLPviaia6yoAd047GXjKfPibV7Jg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDTWVQrrskF6IZEYKIvQtFRSu7FGsbO9hJUeMuAER3I2pAuUWNBznWYw/640?wx_fmt=png&from=appmsg)
+- 来源：Tom’s Hardware
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDof1lJA1dfiajMIvEkR6DzOQbu6ls26gFamuYYXx4LbY4nweEiaAbaA2Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDc8T00sJwSXupr4mGb4MwJeI35atpicrlHMyvL7aL5GOo9pmkNrwfNqQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDuDdvFq1SHVaHfJS8IkDDy8ibqV22FQAyJjDyR9HYrpdpLzXtciaEpqzg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDibibicMS5BWovMHBffjib0eVOXfGut9qcPoLibmp7mGv99MZsiaHNMpNtKvg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDp31bfyc6NVnOaxJkXxkTqrDXOaVls5efP5H4OeUBuMt6QQxocribaVQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDj5Uo32FXkfleVnKehVFtGw3WlXn30OGEAyFGLDdcrqX8c08Qo1XLgw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLID6T7M5vf2U8EhGcmNdmYmToOWdae6RkLPviaia6yoAd047GXjKfPibV7Jg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDOMibkKNMz5t2CKkAibrXjanOxb7EJnFt9uGadMdhfaMYibzrIfBE29ia3w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDTVRajV3HIiatkTS5P5CI972zF5zK0AMkl5a1vo4aicn1qxuby0kGibdsA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDvicAbQhJibNGeeX5E4JziaibUnEp0GfD2reF02RjmT2IOVdiaYfM5vicicW8w/640?wx_fmt=png&from=appmsg)
+- 来源：VoltaGrid
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDlA26WSmsK6qHRXWsnqXpLj3xtgCb1YJ6UGy8u4ib8PsKyPAgYcFreIg/640?wx_fmt=png&from=appmsg)
+- 来源：VoltaGrid
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDibQk33nW8xTORQzZnwjNFVD9UCzanvwKhSa5ZRErr7icdlHR3zPKJOpQ/640?wx_fmt=png&from=appmsg)
+- 来源：Power Engineering
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDn15xohx8hsh57gUB8bKeVagRqeDNIb0ERBZWoaAzZFeLaeBAlvuqCA/640?wx_fmt=png&from=appmsg)
+- 来源：Bloom Energy
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDx5MpjlvqI3LMuzGl5qKxmVpMPSbyda5eeIicLaHP3ePvM0ESfl4uGgQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDy8pT5PVx93LR4ecSkyR5gQLTRHibZGLewT9kFg1VNibWhcRWCTicmxbrA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDo28dTTJibY3V84uuMaHziapvNiaKP00ZOwiatbhbPrLs3vtia7mKS4P6WIQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDHpR1rP0MxOZKT4yyEN2A31FumCFhic5mibNiczEjNF6Kln0vibyW93hj1Q/640?wx_fmt=png&from=appmsg)
+- 来源：Bloom Energy Installation \[YouTube\]
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDx1jSn9Q4rb7Xfxgibhiadmovo0wHWjXYPWMBEefM1FvQWHDarwVAK3vw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDKDVxKpQCDwiaTECjaqiaoUJ8TbiaV9Mz6MxUyV9EpQvAn29UwspLS0icbw/640?wx_fmt=png&from=appmsg)
+- 来源：Bloom Energy
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDCwvFfUpgScxc0An9bHZGUwmvtn2QK8g43GxkvlFTBic8nXwrC3y68sw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDqJeuRwRcgcickMkkQHzVqDZLzyHf9A2TAtQ7ep5vaMebsubaqiaX4f6w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDLKAMN5gpt3rhnEYiaEU2JnBDN8N7yeue5GRPZqHriciaywUCFcVSgr52w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDBiaFOb7b5Z3icboYiciae0zLuPdwKyqKSib9bmRHNAV9L8rMUGSgqQibyY3g/640?wx_fmt=png&from=appmsg)
+- 来源：Citrini Research
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDof1lJA1dfiajMIvEkR6DzOQbu6ls26gFamuYYXx4LbY4nweEiaAbaA2Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDSI7NialDREcibguFy2HUZ9BibACQHB49hVHAdjjiaAQqppWz13eO0VoY5g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDjfvQB5N5q1UoSpjlfWTG5T41icxzOuOmlj7WmdNW7qSiblJ0TcD30e3A/640?wx_fmt=png&from=appmsg)
+- 来源：Baldor.com
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDrmTibqZaqhOTPKVtgHsRfMibibPP7nBXwibmykwc35pDA2WvskgicJo9ZtA/640?wx_fmt=png&from=appmsg)
+- 来源：Piller Power
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDN02dAd6uyVdyGCQxfCicJxI8NPciavuXia0cO0cxYepabk0fiaEFLZicRxA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDd0b7whfERzq15JQWogoDRaiaUlU0NNJrpTRbyGYWrUHeQSbuYNIHbeg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDH7TDDYUzickQYRicU8uAfklcKtZfUIZeIS8lbSKtrtjS1HwJicwJ374Gw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDSibcBh1H22w8QQPOcUlHJElND0sveAxue4KDOm9oBTPoAEW2oVC5fhg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDtcWaf3cwZTNh3FbCB68pmL1pywXt4qgxibWYibjIZHBu5WqKZzPFxRIQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDdbn29nU3qaicpEXSsY6MCBWE1r6gk43djCfjb54ibM1RamW6EmbX2Ryw/640?wx_fmt=png&from=appmsg)
+- 来源：@bscholl， Twitter
+- 首批1.2GW产量已被Crusoe预订，目标是2027年交付200MW，2028年交付1GW，2029年交付2GW。初始订单价格显示的硬件成本为1000美元/kW，但该数值不含外围配套设备、运输及调试费用，因此不应直接与全包成本进行比较。Boom Supersonic已实现叶片和导叶生产的垂直整合，但冶金原材料仍依赖外部供应商，这可能仍是潜在的供应链瓶颈。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDn2pakCNAtTL6TwUNyPkdttg3LHez3GmNuOE9llbXRYLrVQibDicia7ia6A/640?wx_fmt=png&from=appmsg)
+- 来源：https://newsletter.semianalysis.com/p/how-ai-labs-are-solving-the-power
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDKpWfjIE3FibHO4GuI1GWygicFGyicVrDwqyXuiapjuCjjvsrHoBeyjWZkw/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDNNQOmznngNE6eiaMyfibWfkMy4olGwU6HSlRK70ybD3OQ1XSKF2M3QfQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDBBMuLrpKnYrBDtricDxTVSdQa3DIAXvWGeS46ZZicKDjjibJaUibOLMz6w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDUf4CCP9q8Gpou29ezHK1ic76ib7icXiaNTPgqC7CBMgRt94W5mY4rIvh1g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDm09DfstLehdtJjibicEBhKgteicX2mZiaZpD5tO973g0DrH715TcBpjMqg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDh51eHVOQSUY2iaeFWuqnMdv9JG00HOe8ia5UKxVIdM9G77xjHribEIduw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDbyYHwV1WBOySGejCQrIvT58gF2tIRp6Mkxnk8My3ic2TG9PfXR4JkDQ/640?wx_fmt=png&from=appmsg)
+- 来源：ERCOT 2024 Large Flexible Load Task Force (LFLTF)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDRnwFkrXSVHmYaJHxjRZY3RQ7oonicvNPCOwhGCybuSBzLQxf9ru88ZQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis Datacenter Industry Model
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDAnogTtjpQyRy3dkQVBFAS2bTQ4GKphY7J6s9yteAo70Ardah53doSw/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis Datacenter Industry Model
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDyxGcQxySrnktGaZ9selq48wqfQRnAST66BIiatI8D8icoa8zfdKCyX2w/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis Datacenter Industry Model
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDANbZ532WLopSa7ICAjwEUL2fwIib9zVBUD2otkhREVQFcezl4B9RJLQ/640?wx_fmt=png&from=appmsg)
+- 来源：SemiAnalysis Datacenter Industry Model
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDYtukGN2UNF9FGSge2bhLicY9hbXBeer6gdUjyvJiazNLWUITpg5WyDfA/640?wx_fmt=png&from=appmsg)
+- 来源：2025 ITP portfolio
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDhLU4oIfjDbgcxv6Gicic6xVFEP3YibiarU2NsJCVdAJVMJibD0hwiaotRXZA/640?wx_fmt=png&from=appmsg)
+- 来源：PJM Load Analysis Subcommittee
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDIqOts2e6jA8sDF8wVNaUCQP5ic5hibvMATsG9GPbjJHUdDpqS0iaVQiclQ/640?wx_fmt=png&from=appmsg)
+- 来源：Lawrence Berkeley National Lab
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDHmicXGjibv0qkcaH6MtIBTSk7ibWCfWicAAWb2zC3wFjzCuHAWUaz3ImibQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLID6T7M5vf2U8EhGcmNdmYmToOWdae6RkLPviaia6yoAd047GXjKfPibV7Jg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDTWVQrrskF6IZEYKIvQtFRSu7FGsbO9hJUeMuAER3I2pAuUWNBznWYw/640?wx_fmt=png&from=appmsg)
+- 来源：Tom’s Hardware
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDof1lJA1dfiajMIvEkR6DzOQbu6ls26gFamuYYXx4LbY4nweEiaAbaA2Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDc8T00sJwSXupr4mGb4MwJeI35atpicrlHMyvL7aL5GOo9pmkNrwfNqQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDuDdvFq1SHVaHfJS8IkDDy8ibqV22FQAyJjDyR9HYrpdpLzXtciaEpqzg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDibibicMS5BWovMHBffjib0eVOXfGut9qcPoLibmp7mGv99MZsiaHNMpNtKvg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDp31bfyc6NVnOaxJkXxkTqrDXOaVls5efP5H4OeUBuMt6QQxocribaVQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDj5Uo32FXkfleVnKehVFtGw3WlXn30OGEAyFGLDdcrqX8c08Qo1XLgw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLID6T7M5vf2U8EhGcmNdmYmToOWdae6RkLPviaia6yoAd047GXjKfPibV7Jg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDOMibkKNMz5t2CKkAibrXjanOxb7EJnFt9uGadMdhfaMYibzrIfBE29ia3w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDTVRajV3HIiatkTS5P5CI972zF5zK0AMkl5a1vo4aicn1qxuby0kGibdsA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDvicAbQhJibNGeeX5E4JziaibUnEp0GfD2reF02RjmT2IOVdiaYfM5vicicW8w/640?wx_fmt=png&from=appmsg)
+- 来源：VoltaGrid
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDlA26WSmsK6qHRXWsnqXpLj3xtgCb1YJ6UGy8u4ib8PsKyPAgYcFreIg/640?wx_fmt=png&from=appmsg)
+- 来源：VoltaGrid
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDibQk33nW8xTORQzZnwjNFVD9UCzanvwKhSa5ZRErr7icdlHR3zPKJOpQ/640?wx_fmt=png&from=appmsg)
+- 来源：Power Engineering
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDn15xohx8hsh57gUB8bKeVagRqeDNIb0ERBZWoaAzZFeLaeBAlvuqCA/640?wx_fmt=png&from=appmsg)
+- 来源：Bloom Energy
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDx5MpjlvqI3LMuzGl5qKxmVpMPSbyda5eeIicLaHP3ePvM0ESfl4uGgQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDy8pT5PVx93LR4ecSkyR5gQLTRHibZGLewT9kFg1VNibWhcRWCTicmxbrA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDo28dTTJibY3V84uuMaHziapvNiaKP00ZOwiatbhbPrLs3vtia7mKS4P6WIQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDHpR1rP0MxOZKT4yyEN2A31FumCFhic5mibNiczEjNF6Kln0vibyW93hj1Q/640?wx_fmt=png&from=appmsg)
+- 来源：Bloom Energy Installation \[YouTube\]
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDx1jSn9Q4rb7Xfxgibhiadmovo0wHWjXYPWMBEefM1FvQWHDarwVAK3vw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDKDVxKpQCDwiaTECjaqiaoUJ8TbiaV9Mz6MxUyV9EpQvAn29UwspLS0icbw/640?wx_fmt=png&from=appmsg)
+- 来源：Bloom Energy
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDCwvFfUpgScxc0An9bHZGUwmvtn2QK8g43GxkvlFTBic8nXwrC3y68sw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDqJeuRwRcgcickMkkQHzVqDZLzyHf9A2TAtQ7ep5vaMebsubaqiaX4f6w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDLKAMN5gpt3rhnEYiaEU2JnBDN8N7yeue5GRPZqHriciaywUCFcVSgr52w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDBiaFOb7b5Z3icboYiciae0zLuPdwKyqKSib9bmRHNAV9L8rMUGSgqQibyY3g/640?wx_fmt=png&from=appmsg)
+- 来源：Citrini Research
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDof1lJA1dfiajMIvEkR6DzOQbu6ls26gFamuYYXx4LbY4nweEiaAbaA2Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDSI7NialDREcibguFy2HUZ9BibACQHB49hVHAdjjiaAQqppWz13eO0VoY5g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDjfvQB5N5q1UoSpjlfWTG5T41icxzOuOmlj7WmdNW7qSiblJ0TcD30e3A/640?wx_fmt=png&from=appmsg)
+- 来源：Baldor.com
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDrmTibqZaqhOTPKVtgHsRfMibibPP7nBXwibmykwc35pDA2WvskgicJo9ZtA/640?wx_fmt=png&from=appmsg)
+- 来源：Piller Power
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDN02dAd6uyVdyGCQxfCicJxI8NPciavuXia0cO0cxYepabk0fiaEFLZicRxA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDd0b7whfERzq15JQWogoDRaiaUlU0NNJrpTRbyGYWrUHeQSbuYNIHbeg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDH7TDDYUzickQYRicU8uAfklcKtZfUIZeIS8lbSKtrtjS1HwJicwJ374Gw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDSibcBh1H22w8QQPOcUlHJElND0sveAxue4KDOm9oBTPoAEW2oVC5fhg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDtcWaf3cwZTNh3FbCB68pmL1pywXt4qgxibWYibjIZHBu5WqKZzPFxRIQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDdbn29nU3qaicpEXSsY6MCBWE1r6gk43djCfjb54ibM1RamW6EmbX2Ryw/640?wx_fmt=png&from=appmsg)
+- 来源：@bscholl， Twitter
+- 首批1.2GW产量已被Crusoe预订，目标是2027年交付200MW，2028年交付1GW，2029年交付2GW。初始订单价格显示的硬件成本为1000美元/kW，但该数值不含外围配套设备、运输及调试费用，因此不应直接与全包成本进行比较。Boom Supersonic已实现叶片和导叶生产的垂直整合，但冶金原材料仍依赖外部供应商，这可能仍是潜在的供应链瓶颈。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibN0ic14hEOSzS5F0OgtpLIDn2pakCNAtTL6TwUNyPkdttg3LHez3GmNuOE9llbXRYLrVQibDicia7ia6A/640?wx_fmt=png&from=appmsg)
+- 来源：https://newsletter.semianalysis.com/p/how-ai-labs-are-solving-the-power

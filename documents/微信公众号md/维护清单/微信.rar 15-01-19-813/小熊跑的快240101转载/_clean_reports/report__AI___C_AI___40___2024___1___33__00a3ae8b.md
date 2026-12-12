@@ -1,0 +1,167 @@
+# 删除报告：AI_产品榜_C_AI_时长突破_40_分钟_2024_年_1_月_33_个榜单.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/小熊跑的快240101转载/AI_产品榜_C_AI_时长突破_40_分钟_2024_年_1_月_33_个榜单.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/小熊跑的快240101转载/_clean_reports/report__AI___C_AI___40___2024___1___33__00a3ae8b.md
+
+## 统计
+- 原始行数: 244
+- 正则后行数: 51
+- 最终行数: 51
+- 正则删除行数(估算): 74
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 74
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlZvu0YkUYCfAdUuUBOcUl4HYd07W12HhiaMTnKIVDYib7RK5jgNAuayaQ/0?wx_fmt=jpeg)
+- [小熊跑的快](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 以下文章来源于AIhackathon ，作者李榜主
+- [
+- ![](http://wx.qlogo.cn/mmhead/Q3auHgzwzM6dp19Ah51sW3Ba5Vv7M6Pp7ywRMfuuSl3ps1murlAqTQ/0)
+- **AIhackathon** .
+- 主导发布《AI产品榜》以产品&数据视角观察AI，主理人：李榜主。
+- ](#)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexK4NyqibcVc5MNLLaaj4bMLlJk5YsLU1e283PDblbEJZ8iblHBxj4cWT7ht0Q5Lb5x3jB3wsFdYANlQ/640?wx_fmt=png&from=appmsg)  
+- ****AI 产品榜（2024 年 1 月）**** 
+- **AI 产品榜（2024 年 1 月）** 
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexLbt6QJkqibIsUugEmhLnwOCEjib8rBCCqBVzMv4kiaIKRt0Qo8iaV0ekBytAgyxGcxicNbIff7t5rnpicA/640?wx_fmt=png&from=appmsg)
+- 总共包含 33 个重要榜单，更多榜单您可以在文末点击 “阅读原文 ” 免费访问 或 直接访问 AI 产品榜官网 aicpb.com。建议您仔细阅读榜单目录，查阅自己感兴趣的榜单，点击每个榜单可以查看大图。
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/AuuiaLm8bexLbt6QJkqibIsUugEmhLnwOCibibcN6Mns2seAztq7S9GqORLFUz4nodNEQGBuHa9t9o1kflcNvfQFrQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJRUs9e9EjxFpZfribFiaciaDcVoJYH790CRKpbSyQiccVcQEia0PMrZ1cXxdkrUDr9cSXmh0aRt9clHJg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJRUs9e9EjxFpZfribFiaciaDc71vkPaXOBf3Hu4eVzFp2fOgqKsTaqT7gu1OBJlLicwaSXZXkYjGiccJA/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJRUs9e9EjxFpZfribFiaciaDcicFDuZY3e6ObKGZZWAe7XWLPWUKMvIm0w7GpWFemaBT4Zq3pDgSXmcA/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJRUs9e9EjxFpZfribFiaciaDcnibo2abp6a4UA9vMhr1dUSLQicQoG3ylLt6yiaXCvJLNoCl1AO59iaVicmg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJRUs9e9EjxFpZfribFiaciaDcwVuSblzia2QiaLZXV2bVj1pWVibaq7icSaFlaxiaiahcIjXsFg3qIicXstn3w/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJRUs9e9EjxFpZfribFiaciaDcFLZanJUJFlGHmnQuI3ibKAKkViaw4JxmauR1QIQFamMmevEyL0pTFvfg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJib0vmpNH5X0NBe2Mut375hd4ZlJ6bmDsgb1P8qcxLqqYhugV5zyeu30YYicz0fOzibGan0Ee076NWw/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlFLmAIlw4kKcicH7Mez6z3UBN2pmnbibkhJvgqTgvClibk3E3tenqOFicIA/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlPJQlWN5pcYC64tGwWX4ZywpP89yyicQbzRyZa2aJvV8gA03jHVzZfJw/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInljMM4QzCANLaUWcdHMymofCf9ceAyPnDquGWq6QyueyBKXDZswvaggw/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJRUs9e9EjxFpZfribFiaciaDcjZqumer8kz41tNXQbDyMopuXYGLJcbcnwW9yvsmOVJ8YOjlbjgSvVA/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlHtvt4jZcfYIiaBySia30mib8qMKMxeoNcueHYP2ib1PwobibSQ5uu7NLs0Q/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJRUs9e9EjxFpZfribFiaciaDck7Yicd6O7WzZMHmEwlDSLTiaZL4jbcQQcgeLyAuz4AQufzp3QWcSYEhw/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInl4lXiaGHfz4aTib8gGEDqJL2DCcich5n7MoEDLr5rBC5tIhnL8LdsE1lTw/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlx9mZPyqauYwWiaRz93oQU2g2p6rYPYG6h6Z3qEicELZRGWSWljHKmrQg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlCJ4C00nnstnVB9oU9iaia9y9xBxCwGoMxKicglDG9YJiayZRJ71nv5zhcQ/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlkAHvmEws1QplCNkdQLt4O4vzv62FYv2MOiaiau33OOiaia2SE2sZfuFbicg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlw57Q3bL08ianz3x4cb77oib3WzSSRpVQ2KYrmHS6PlMOiadS9zR3Dm2Iw/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInl4ibnUIgr5icia7SuXns2jrTSZfeMgCR33EsGIlXEMVaicW1rkHF3oZesLQ/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlF8IsE43C5hVQOezIsG4seQ8GPhZDokiaPEQdGVKaxvDdnss78MEYekw/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlPLWsfgvCJsyiaheVG4zcawicqdMZ6ibYWapibES5e6c97HX2zvCS5xdcdA/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlMGo7vKVJwYTNd0Bn2XE37pLRI5RSRc5fRt9SoXiaTEOndfr9sf9wH9g/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInld0BvGHnIFqB5M0wSC2ZmBufNoGicZ2lJVQH8Npxh5HU5ObsXIqPKrdQ/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlCKeLnTOIyZgjswLhFibViaSOyIq32Du7xISopEQ6iaFbpRB3OClWmZDgg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlq9Zu6iblCl6iawG6UEVAINLELk9vic0vBrrYvFMwTDfE7ic9TaU4sQnQUA/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlhicykXB9ZPNFk36SHqRQPggpjcdNL7oSY4T22DpfSyuUeAOSZicAxEJg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlhLnuZ8mGQWib7mHwpZkNSmLCFZ4qIMtZBJfQQ1BvFL0mNKSdS1LBZvQ/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlt5ic3tFRgvFkGL3BguRIrouqNQiaiaeOchZzevBTaMr5icw01PqNfWv6kg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInl5k8sCBfEicK7ia9zibX02mO1XRrkt9nprLu9QBiaXFdibCzItXEJG9nTBRQ/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlX0mjEzljs6TLLgYp7Zlx5fB6DQdDRVVjCocV7K50icZohUxOI4RRFdg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexLbt6QJkqibIsUugEmhLnwOCiciatEADfWZFrTfG139ypWMib3E7od3uwqgzXse1wSQy1QaLz3OWMTATA/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlGtUfaExoyb64CweHyEdoAZsuiabP9VG51dLeLwibgUPK5BicY4crWvJeA/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInl2Ibib6yEU4LEzHicRPZaW3XVfIlD5tVh6Usknricmst6XqygMYDuEHMjg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- 可以在文末点击 “阅读原文” 免费访问 AI 产品榜的数据库，或直接访问 AI 产品榜官网 aicpb.com 了解更多 AI 产品。
+- 榜单数据说明：本榜单数据基于网络公开数据，如有侵权请联系我们删除。由于统计的局限性，数据可能存在包括但不限于分类不科学，数据不全面等问题。本榜单排名仅用于参考，不代表对任何上榜或非上榜产品的评价、褒贬，不代表上榜产品符合相关的政策法规，亦不代表任何投资、求职、建议，请谨慎使用。我们与榜单内产品没有推广关系，同时我们将在后续月份发布的榜单中优化，您可以关注 AI 产品榜的官网 aicpb.com，获得最新更新的 AI 产品榜单数据，或提交榜单未覆盖的AI产品，请在文末点击 “ 阅读原文”。  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/AuuiaLm8bexLbt6QJkqibIsUugEmhLnwOCibibcN6Mns2seAztq7S9GqORLFUz4nodNEQGBuHa9t9o1kflcNvfQFrQ/640?wx_fmt=jpeg&from=appmsg)
+- **鸣谢** 
+- 小熊跑的快 **·** 精彩原创推荐
+- [多模态Gemini 提前发布](https://mp.weixin.qq.com/s?__biz=MzU5NjY2MTcyNg==&mid=2247486154&idx=1&sn=ac6982eeadbd42fe26991c75248ba577&scene=21#wechat_redirect)  
+- [GPT-4V深度前瞻，以及行业应用](https://mp.weixin.qq.com/s?__biz=MzU5NjY2MTcyNg==&mid=2247486027&idx=1&sn=c2fdbb0d2497dc92ca3438e8b186082a&scene=21#wechat_redirect)  
+- 共识粉碎机 **·** 精彩原创推荐
+- [大模型未来三年的十个假设](https://mp.weixin.qq.com/s?__biz=MzI2MTM2MTgxNQ==&mid=2247486395&idx=1&sn=8856ac8d66efeab83683c528e3151cb2&scene=21#wechat_redirect)  
+- [EP09 如何突破英伟达垄断（万字长文）](https://mp.weixin.qq.com/s?__biz=MzI2MTM2MTgxNQ==&mid=2247486017&idx=1&sn=52397108a65999fd7656261302092943&scene=21#wechat_redirect)  
+- David的AI全景图 **·** 精彩原创推荐
+- [AI产品笔记#08 | 2023年最好的硬件产品不是Vision Pro](https://mp.weixin.qq.com/s?__biz=MzI4NDIxODE1NA==&mid=2654230002&idx=1&sn=344703acee0db914fa60c51383b6816b&scene=21#wechat_redirect)  
+- [关于AI大模型的10个暴论（上）](https://mp.weixin.qq.com/s?__biz=MzI4NDIxODE1NA==&mid=2654229312&idx=1&sn=0b116b13ec24903d3ddff60ddc4c2cb2&scene=21#wechat_redirect)
+- Mindcode **·** 精彩原创推荐
+- [每日一思：所谓AI就是一场模仿游戏](https://mp.weixin.qq.com/s?__biz=MzAxNTYwMzcyNw==&mid=2247484098&idx=1&sn=9e49221b32d501e30d5426d75b1e916e&scene=21#wechat_redirect)  
+- [什么是AI的“智能涌现”，以及为什么理解它对创业者、从业者、普通人都价值巨大](https://mp.weixin.qq.com/s?__biz=MzAxNTYwMzcyNw==&mid=2247484241&idx=1&sn=dfdc6e692f7669211b26fcd00dc5ce34&scene=21#wechat_redirect)
+- 风投十年 **·** 精彩原创推荐
+- [一个AI投资人的年终总结](https://mp.weixin.qq.com/s?__biz=Mzk0NzE4NzM3MQ==&mid=2247485708&idx=1&sn=f7f6b592ebb5971d50a95234dd86ee1c&scene=21#wechat_redirect)  
+- [卖不动的大模型](https://mp.weixin.qq.com/s?__biz=Mzk0NzE4NzM3MQ==&mid=2247484623&idx=1&sn=9fe6c58381a0be972b57eba4ed740ed2&scene=21#wechat_redirect)
+- 盖茨比和朋友们 **·** 精彩原创推荐
+- [1个人+AI开家公司，可能吗？（长文慎入）](https://mp.weixin.qq.com/s?__biz=MzI3MTAzODY2MA==&mid=2247484527&idx=1&sn=db3a9a3e401e378ad1bee7f664eacc71&scene=21#wechat_redirect)  
+- [务实理解ChatGPT指南（附20W字资料包）](https://mp.weixin.qq.com/s?__biz=MzI3MTAzODY2MA==&mid=2247484431&idx=1&sn=a7407ae7554b70107c100d02b837a59b&scene=21#wechat_redirect)  
+- * * *
+- 左下角点击阅读原文 进入AI 产品榜官网  aicpb.com，访问 AI 产品榜 50 + 榜单数据表格，后续月份榜单也会在这个文档更新，记住就行。  
+- 本榜单可能对AI产品覆盖不全面，欢迎您点击 阅读原文 提交AI产品。
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlZvu0YkUYCfAdUuUBOcUl4HYd07W12HhiaMTnKIVDYib7RK5jgNAuayaQ/0?wx_fmt=jpeg)
+- [小熊跑的快](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 以下文章来源于AIhackathon ，作者李榜主
+- [
+- ![](http://wx.qlogo.cn/mmhead/Q3auHgzwzM6dp19Ah51sW3Ba5Vv7M6Pp7ywRMfuuSl3ps1murlAqTQ/0)
+- **AIhackathon** .
+- 主导发布《AI产品榜》以产品&数据视角观察AI，主理人：李榜主。
+- ](#)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexK4NyqibcVc5MNLLaaj4bMLlJk5YsLU1e283PDblbEJZ8iblHBxj4cWT7ht0Q5Lb5x3jB3wsFdYANlQ/640?wx_fmt=png&from=appmsg)  
+- ****AI 产品榜（2024 年 1 月）**** 
+- **AI 产品榜（2024 年 1 月）** 
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexLbt6QJkqibIsUugEmhLnwOCEjib8rBCCqBVzMv4kiaIKRt0Qo8iaV0ekBytAgyxGcxicNbIff7t5rnpicA/640?wx_fmt=png&from=appmsg)
+- 总共包含 33 个重要榜单，更多榜单您可以在文末点击 “阅读原文 ” 免费访问 或 直接访问 AI 产品榜官网 aicpb.com。建议您仔细阅读榜单目录，查阅自己感兴趣的榜单，点击每个榜单可以查看大图。
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/AuuiaLm8bexLbt6QJkqibIsUugEmhLnwOCibibcN6Mns2seAztq7S9GqORLFUz4nodNEQGBuHa9t9o1kflcNvfQFrQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJRUs9e9EjxFpZfribFiaciaDcVoJYH790CRKpbSyQiccVcQEia0PMrZ1cXxdkrUDr9cSXmh0aRt9clHJg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJRUs9e9EjxFpZfribFiaciaDc71vkPaXOBf3Hu4eVzFp2fOgqKsTaqT7gu1OBJlLicwaSXZXkYjGiccJA/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJRUs9e9EjxFpZfribFiaciaDcicFDuZY3e6ObKGZZWAe7XWLPWUKMvIm0w7GpWFemaBT4Zq3pDgSXmcA/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJRUs9e9EjxFpZfribFiaciaDcnibo2abp6a4UA9vMhr1dUSLQicQoG3ylLt6yiaXCvJLNoCl1AO59iaVicmg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJRUs9e9EjxFpZfribFiaciaDcwVuSblzia2QiaLZXV2bVj1pWVibaq7icSaFlaxiaiahcIjXsFg3qIicXstn3w/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJRUs9e9EjxFpZfribFiaciaDcFLZanJUJFlGHmnQuI3ibKAKkViaw4JxmauR1QIQFamMmevEyL0pTFvfg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJib0vmpNH5X0NBe2Mut375hd4ZlJ6bmDsgb1P8qcxLqqYhugV5zyeu30YYicz0fOzibGan0Ee076NWw/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlFLmAIlw4kKcicH7Mez6z3UBN2pmnbibkhJvgqTgvClibk3E3tenqOFicIA/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlPJQlWN5pcYC64tGwWX4ZywpP89yyicQbzRyZa2aJvV8gA03jHVzZfJw/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInljMM4QzCANLaUWcdHMymofCf9ceAyPnDquGWq6QyueyBKXDZswvaggw/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJRUs9e9EjxFpZfribFiaciaDcjZqumer8kz41tNXQbDyMopuXYGLJcbcnwW9yvsmOVJ8YOjlbjgSvVA/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlHtvt4jZcfYIiaBySia30mib8qMKMxeoNcueHYP2ib1PwobibSQ5uu7NLs0Q/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJRUs9e9EjxFpZfribFiaciaDck7Yicd6O7WzZMHmEwlDSLTiaZL4jbcQQcgeLyAuz4AQufzp3QWcSYEhw/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInl4lXiaGHfz4aTib8gGEDqJL2DCcich5n7MoEDLr5rBC5tIhnL8LdsE1lTw/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlx9mZPyqauYwWiaRz93oQU2g2p6rYPYG6h6Z3qEicELZRGWSWljHKmrQg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlCJ4C00nnstnVB9oU9iaia9y9xBxCwGoMxKicglDG9YJiayZRJ71nv5zhcQ/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlkAHvmEws1QplCNkdQLt4O4vzv62FYv2MOiaiau33OOiaia2SE2sZfuFbicg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlw57Q3bL08ianz3x4cb77oib3WzSSRpVQ2KYrmHS6PlMOiadS9zR3Dm2Iw/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInl4ibnUIgr5icia7SuXns2jrTSZfeMgCR33EsGIlXEMVaicW1rkHF3oZesLQ/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlF8IsE43C5hVQOezIsG4seQ8GPhZDokiaPEQdGVKaxvDdnss78MEYekw/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlPLWsfgvCJsyiaheVG4zcawicqdMZ6ibYWapibES5e6c97HX2zvCS5xdcdA/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlMGo7vKVJwYTNd0Bn2XE37pLRI5RSRc5fRt9SoXiaTEOndfr9sf9wH9g/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInld0BvGHnIFqB5M0wSC2ZmBufNoGicZ2lJVQH8Npxh5HU5ObsXIqPKrdQ/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlCKeLnTOIyZgjswLhFibViaSOyIq32Du7xISopEQ6iaFbpRB3OClWmZDgg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlq9Zu6iblCl6iawG6UEVAINLELk9vic0vBrrYvFMwTDfE7ic9TaU4sQnQUA/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlhicykXB9ZPNFk36SHqRQPggpjcdNL7oSY4T22DpfSyuUeAOSZicAxEJg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlhLnuZ8mGQWib7mHwpZkNSmLCFZ4qIMtZBJfQQ1BvFL0mNKSdS1LBZvQ/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlt5ic3tFRgvFkGL3BguRIrouqNQiaiaeOchZzevBTaMr5icw01PqNfWv6kg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInl5k8sCBfEicK7ia9zibX02mO1XRrkt9nprLu9QBiaXFdibCzItXEJG9nTBRQ/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlX0mjEzljs6TLLgYp7Zlx5fB6DQdDRVVjCocV7K50icZohUxOI4RRFdg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexLbt6QJkqibIsUugEmhLnwOCiciatEADfWZFrTfG139ypWMib3E7od3uwqgzXse1wSQy1QaLz3OWMTATA/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInlGtUfaExoyb64CweHyEdoAZsuiabP9VG51dLeLwibgUPK5BicY4crWvJeA/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/AuuiaLm8bexJ8McfiaLE7OLcfIvXNFWInl2Ibib6yEU4LEzHicRPZaW3XVfIlD5tVh6Usknricmst6XqygMYDuEHMjg/640?wx_fmt=png&from=appmsg)点击榜单可以查看大图
+- 可以在文末点击 “阅读原文” 免费访问 AI 产品榜的数据库，或直接访问 AI 产品榜官网 aicpb.com 了解更多 AI 产品。
+- 榜单数据说明：本榜单数据基于网络公开数据，如有侵权请联系我们删除。由于统计的局限性，数据可能存在包括但不限于分类不科学，数据不全面等问题。本榜单排名仅用于参考，不代表对任何上榜或非上榜产品的评价、褒贬，不代表上榜产品符合相关的政策法规，亦不代表任何投资、求职、建议，请谨慎使用。我们与榜单内产品没有推广关系，同时我们将在后续月份发布的榜单中优化，您可以关注 AI 产品榜的官网 aicpb.com，获得最新更新的 AI 产品榜单数据，或提交榜单未覆盖的AI产品，请在文末点击 “ 阅读原文”。  
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/AuuiaLm8bexLbt6QJkqibIsUugEmhLnwOCibibcN6Mns2seAztq7S9GqORLFUz4nodNEQGBuHa9t9o1kflcNvfQFrQ/640?wx_fmt=jpeg&from=appmsg)
+- **鸣谢** 
+- 小熊跑的快 **·** 精彩原创推荐
+- [多模态Gemini 提前发布](https://mp.weixin.qq.com/s?__biz=MzU5NjY2MTcyNg==&mid=2247486154&idx=1&sn=ac6982eeadbd42fe26991c75248ba577&scene=21#wechat_redirect)  
+- [GPT-4V深度前瞻，以及行业应用](https://mp.weixin.qq.com/s?__biz=MzU5NjY2MTcyNg==&mid=2247486027&idx=1&sn=c2fdbb0d2497dc92ca3438e8b186082a&scene=21#wechat_redirect)  
+- 共识粉碎机 **·** 精彩原创推荐
+- [大模型未来三年的十个假设](https://mp.weixin.qq.com/s?__biz=MzI2MTM2MTgxNQ==&mid=2247486395&idx=1&sn=8856ac8d66efeab83683c528e3151cb2&scene=21#wechat_redirect)  
+- [EP09 如何突破英伟达垄断（万字长文）](https://mp.weixin.qq.com/s?__biz=MzI2MTM2MTgxNQ==&mid=2247486017&idx=1&sn=52397108a65999fd7656261302092943&scene=21#wechat_redirect)  
+- David的AI全景图 **·** 精彩原创推荐
+- [AI产品笔记#08 | 2023年最好的硬件产品不是Vision Pro](https://mp.weixin.qq.com/s?__biz=MzI4NDIxODE1NA==&mid=2654230002&idx=1&sn=344703acee0db914fa60c51383b6816b&scene=21#wechat_redirect)  
+- [关于AI大模型的10个暴论（上）](https://mp.weixin.qq.com/s?__biz=MzI4NDIxODE1NA==&mid=2654229312&idx=1&sn=0b116b13ec24903d3ddff60ddc4c2cb2&scene=21#wechat_redirect)
+- Mindcode **·** 精彩原创推荐
+- [每日一思：所谓AI就是一场模仿游戏](https://mp.weixin.qq.com/s?__biz=MzAxNTYwMzcyNw==&mid=2247484098&idx=1&sn=9e49221b32d501e30d5426d75b1e916e&scene=21#wechat_redirect)  
+- [什么是AI的“智能涌现”，以及为什么理解它对创业者、从业者、普通人都价值巨大](https://mp.weixin.qq.com/s?__biz=MzAxNTYwMzcyNw==&mid=2247484241&idx=1&sn=dfdc6e692f7669211b26fcd00dc5ce34&scene=21#wechat_redirect)
+- 风投十年 **·** 精彩原创推荐
+- [一个AI投资人的年终总结](https://mp.weixin.qq.com/s?__biz=Mzk0NzE4NzM3MQ==&mid=2247485708&idx=1&sn=f7f6b592ebb5971d50a95234dd86ee1c&scene=21#wechat_redirect)  
+- [卖不动的大模型](https://mp.weixin.qq.com/s?__biz=Mzk0NzE4NzM3MQ==&mid=2247484623&idx=1&sn=9fe6c58381a0be972b57eba4ed740ed2&scene=21#wechat_redirect)
+- 盖茨比和朋友们 **·** 精彩原创推荐
+- [1个人+AI开家公司，可能吗？（长文慎入）](https://mp.weixin.qq.com/s?__biz=MzI3MTAzODY2MA==&mid=2247484527&idx=1&sn=db3a9a3e401e378ad1bee7f664eacc71&scene=21#wechat_redirect)  
+- [务实理解ChatGPT指南（附20W字资料包）](https://mp.weixin.qq.com/s?__biz=MzI3MTAzODY2MA==&mid=2247484431&idx=1&sn=a7407ae7554b70107c100d02b837a59b&scene=21#wechat_redirect)  
+- * * *
+- 左下角点击阅读原文 进入AI 产品榜官网  aicpb.com，访问 AI 产品榜 50 + 榜单数据表格，后续月份榜单也会在这个文档更新，记住就行。  
+- 本榜单可能对AI产品覆盖不全面，欢迎您点击 阅读原文 提交AI产品。
+- [阅读原文](javascript:;)

@@ -1,0 +1,141 @@
+{
+    "company_focus": "Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Core PCE Inflation",
+            "type": "Metric"
+        },
+        {
+            "name": "CPI Inflation",
+            "type": "Metric"
+        },
+        {
+            "name": "Shelter Inflation",
+            "type": "Metric"
+        },
+        {
+            "name": "Wage Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "Tariffs",
+            "type": "Macro"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "BLS (Bureau of Labor Statistics)",
+            "type": "Company"
+        },
+        {
+            "name": "Ronnie Walker",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "Core PCE Inflation",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026-12",
+                "value": "2.1% YoY",
+                "numeric_value": 0.021,
+                "unit": "percentage",
+                "logic": "Disinflation expected to resume due to fading tariff impact, lower shelter inflation, and slowed wage growth.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Core PCE Inflation",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026-Q4/Q4",
+                "value": "2.2%",
+                "numeric_value": 0.022,
+                "unit": "percentage",
+                "logic": "Forecast is 30bp below Bloomberg consensus and FOMC projections.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "CPI Inflation",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026-Q4/Q4",
+                "value": "2.1%",
+                "numeric_value": 0.021,
+                "unit": "percentage",
+                "logic": "Likely to undershoot PCE due to higher shelter weight and declines in insurance categories.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Shelter Inflation",
+            "target": "Core PCE Inflation",
+            "type": "DISINFLATION_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "Fall to 2.3%",
+                "numeric_value": 0.023,
+                "unit": "percentage",
+                "logic": "Expected to fall from 3.7% YoY, moving below its pre-pandemic pace.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Tariffs",
+            "target": "Core PCE Inflation",
+            "type": "TEMPORARY_IMPULSE",
+            "properties": {
+                "year": "2026-H1",
+                "value": "0.8pp boost",
+                "numeric_value": 0.008,
+                "unit": "percentage_points",
+                "logic": "Tariff boost to inflation expected to peak in mid-2026 before falling to 0.2pp by year-end.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Wage Growth",
+            "target": "Core PCE Inflation",
+            "type": "COST_PRESSURE_MITIGANT",
+            "properties": {
+                "year": "2026",
+                "value": "Target-consistent",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Slowing wage growth will put downward pressure on nonhousing services inflation.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "BLS (Bureau of Labor Statistics)",
+            "target": "CPI Inflation",
+            "type": "DATA_QUALITY_RISK",
+            "properties": {
+                "year": "2026",
+                "value": "20% reduction in collection",
+                "numeric_value": -0.2,
+                "unit": "percentage",
+                "logic": "Resource constraints and smaller headcount at BLS could increase data variability.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        }
+    ]
+}

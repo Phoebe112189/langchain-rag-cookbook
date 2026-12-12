@@ -1,0 +1,175 @@
+# 删除报告：伦敦通勤代理_从概念到精美地图.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/伦敦通勤代理_从概念到精美地图.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__doc__da86c4d3.md
+
+## 统计
+- 原始行数: 500
+- 正则后行数: 426
+- 最终行数: 426
+- 正则删除行数(估算): 78
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 78
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKuqdqyASdibIaDYfkSiaackGbUHGUwkgB18NicM5ic0YWweFXpg8MQ6Dwiag/0?wx_fmt=jpeg)
+- 原创 安德斯·奥恩 安德斯·奥恩 [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsK9VHAkzqzibaSRiaMoF1wCSewyrq6TQB8wYvTIosS6gD4ceswWFTT8TCQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKib96PoFbaNCDWRciaaMItrMPSQ1icnasusHUpeibs6dOaibYxnqQe0G40DQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKysE1sv4aDpHYTic52ED8JB3EalTiaTYw1icZgREo5QHhGCjGIGZTozxJA/640?wx_fmt=gif&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsK74Y6Tqkia1HnibZt97M7Nx7KmeFfxI6DvbFQibsVI1byd6r7kSR9iblFUw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKicMECYJATmkkbYFOPaQH8jnN1w9aCY82vY44hIEWwY5ibhww6OM1YU3w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKRf5PskZg5zvpf2taP8YuDRiab8GCaF3wFqAFPvheSuK1TRAkk37FSkA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKDiaSHdHGQSJBc6HH4jBNw8wNiaPibxYwNZ49u0kNeibyzjA1D4PXN2ocrw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKMTrfib5BrEXNRoXgtDYHyKsGHQ3mH0dEyibkaib4iaAAKCGb7Ckmp7GGPA/640?wx_fmt=png&from=appmsg)
+-     system\_prompt\_template = Environment(  
+-         loader=FileSystemLoader(PROMPT\_FOLDER),  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKY7vQAJHMA5R3t4cxUczW8uUTaS4PicmTSswbwdk8Rz9IZJibAmxSsosQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsK1sl0K0vEBNticXO1CtrwVmtqvCGZVNBD73uFh1icFJEakzicouEVkCloA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKqJzL14ibk8TGwWxsruTzYxsoib646iczYMFqymrB6nWLm62via2uHo5NGw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKSrQpLZDT6ibic7oO2z5dxZ5n4hMgk66vbNfUZqlEibM1ZiajlInYxbDf4Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKBepKHd2rhgUDOr9yGGxFMQeq0JCvx2yhicZvRibLsOpuOIB2c7rm1uFA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKRz6mzkCAba5UesJFuBbSbNxD6DeYSGicHAke7zN8Y5u01Y9M7vDlKsQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKPqm43UH1ExvUYB1HgJoLefCs22QibfbWz3lpmaBYRRBuzs8uoqeqfVQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKRMLCekzTIEvPyvEgibibzjcpXm2Z46bRy2fxIPial5skSzibec7RdKar4Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsK7B8xqfNHj9siaEib80ve8wLKxWV0YMxnibacoMjwf6ejPswzgEwmmFJvQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsK8xbsk15N0kvRZNIcpuQ3emTaTgtFWIMCeMJWqMLjKuJrx5WsJzFTzw/640?wx_fmt=png&from=appmsg)
+-     def get\_computed\_journey\_plan(self, journey\_index: int, plan\_index: int) -> str:  
+-   {  
+-     "name": "output\_artefacts",  
+-     "description": "Generate the output artefacts for the journey planner, which communicate the journey plan to the user. Artefacts this tool can create are (1) map of London with the travel path drawn on it; (2) ICS file (a calendar file) that can be imported into the user's calendar; (3) detailed free text of the steps of the journey plan.",  
+-     "input\_schema": {  
+-       "type": "object",  
+-       "properties": {  
+-         "input\_prompt": {  
+-         "type": "string",  
+-         "description": "Free text prompt that contains the text relevant to the output artefact to create."  
+-         },  
+-         "input\_structured": {  
+-             "type": "object",  
+-             "properties": {  
+-                 "journey\_index": {  
+-                 "type": "integer",  
+-                 "description": "The index of the journey which plans to turn into one more more output artefacts"  
+-                 },  
+-                 "plan\_index": {  
+-                 "type": "integer",  
+-                 "description": "The index of the plan to turn into one more more output artefacts"  
+-                 }  
+-             },  
+-             "required": \["journey\_index", "plan\_index"\]  
+-         }  
+-       },  
+-       "required": \["input\_prompt","input\_structured"\]  
+-     }  
+-   {  
+-     "name": "draw\_map\_for\_plan",  
+-     "description": "Draw the map of London for one (and only one) specific journey plan, wherein the trajectory of longitude and latitude line segments are drawn, each leg of a plan with different colour. By default the tool opens the webbrowser to display the map.",  
+-     "input\_schema": {  
+-       "type": "object",  
+-       "properties": {  
+-         "journey\_index": {  
+-           "type": "integer",  
+-           "description": "The index of the journey which plans to retrieve"  
+-         },  
+-         "plan\_index": {  
+-           "type": "integer",  
+-           "description": "The index of the plan to retrieve and display on the map"  
+-         },  
+-         "browser\_display": {  
+-           "type": "boolean",  
+-           "description": "Whether to display the map in the web browser or only to save it as a file; by default it is true"  
+-         }  
+-       },  
+-       "required": \["journey\_index", "plan\_index"\]  
+-     }  
+- Draw a journey plan on the map of London as specified in the selected plan.  
+- \=== Variable values ===  
+- {  
+-   "journey\_index": 0,  
+-   "plan\_index": 3  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsK925KU4Ra8zFGsK5VGHibDeH2NvGcaWQgEoA5Gic3wNBCSyOIFHHhOSxA/640?wx_fmt=png&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKuqdqyASdibIaDYfkSiaackGbUHGUwkgB18NicM5ic0YWweFXpg8MQ6Dwiag/0?wx_fmt=jpeg)
+- 原创 安德斯·奥恩 安德斯·奥恩 [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsK9VHAkzqzibaSRiaMoF1wCSewyrq6TQB8wYvTIosS6gD4ceswWFTT8TCQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKib96PoFbaNCDWRciaaMItrMPSQ1icnasusHUpeibs6dOaibYxnqQe0G40DQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKysE1sv4aDpHYTic52ED8JB3EalTiaTYw1icZgREo5QHhGCjGIGZTozxJA/640?wx_fmt=gif&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsK74Y6Tqkia1HnibZt97M7Nx7KmeFfxI6DvbFQibsVI1byd6r7kSR9iblFUw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKicMECYJATmkkbYFOPaQH8jnN1w9aCY82vY44hIEWwY5ibhww6OM1YU3w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKRf5PskZg5zvpf2taP8YuDRiab8GCaF3wFqAFPvheSuK1TRAkk37FSkA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKDiaSHdHGQSJBc6HH4jBNw8wNiaPibxYwNZ49u0kNeibyzjA1D4PXN2ocrw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKMTrfib5BrEXNRoXgtDYHyKsGHQ3mH0dEyibkaib4iaAAKCGb7Ckmp7GGPA/640?wx_fmt=png&from=appmsg)
+-     system\_prompt\_template = Environment(  
+-         loader=FileSystemLoader(PROMPT\_FOLDER),  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKY7vQAJHMA5R3t4cxUczW8uUTaS4PicmTSswbwdk8Rz9IZJibAmxSsosQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsK1sl0K0vEBNticXO1CtrwVmtqvCGZVNBD73uFh1icFJEakzicouEVkCloA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKqJzL14ibk8TGwWxsruTzYxsoib646iczYMFqymrB6nWLm62via2uHo5NGw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKSrQpLZDT6ibic7oO2z5dxZ5n4hMgk66vbNfUZqlEibM1ZiajlInYxbDf4Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKBepKHd2rhgUDOr9yGGxFMQeq0JCvx2yhicZvRibLsOpuOIB2c7rm1uFA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKRz6mzkCAba5UesJFuBbSbNxD6DeYSGicHAke7zN8Y5u01Y9M7vDlKsQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKPqm43UH1ExvUYB1HgJoLefCs22QibfbWz3lpmaBYRRBuzs8uoqeqfVQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsKRMLCekzTIEvPyvEgibibzjcpXm2Z46bRy2fxIPial5skSzibec7RdKar4Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsK7B8xqfNHj9siaEib80ve8wLKxWV0YMxnibacoMjwf6ejPswzgEwmmFJvQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsK8xbsk15N0kvRZNIcpuQ3emTaTgtFWIMCeMJWqMLjKuJrx5WsJzFTzw/640?wx_fmt=png&from=appmsg)
+-     def get\_computed\_journey\_plan(self, journey\_index: int, plan\_index: int) -> str:  
+-   {  
+-     "name": "output\_artefacts",  
+-     "description": "Generate the output artefacts for the journey planner, which communicate the journey plan to the user. Artefacts this tool can create are (1) map of London with the travel path drawn on it; (2) ICS file (a calendar file) that can be imported into the user's calendar; (3) detailed free text of the steps of the journey plan.",  
+-     "input\_schema": {  
+-       "type": "object",  
+-       "properties": {  
+-         "input\_prompt": {  
+-         "type": "string",  
+-         "description": "Free text prompt that contains the text relevant to the output artefact to create."  
+-         },  
+-         "input\_structured": {  
+-             "type": "object",  
+-             "properties": {  
+-                 "journey\_index": {  
+-                 "type": "integer",  
+-                 "description": "The index of the journey which plans to turn into one more more output artefacts"  
+-                 },  
+-                 "plan\_index": {  
+-                 "type": "integer",  
+-                 "description": "The index of the plan to turn into one more more output artefacts"  
+-                 }  
+-             },  
+-             "required": \["journey\_index", "plan\_index"\]  
+-         }  
+-       },  
+-       "required": \["input\_prompt","input\_structured"\]  
+-     }  
+-   {  
+-     "name": "draw\_map\_for\_plan",  
+-     "description": "Draw the map of London for one (and only one) specific journey plan, wherein the trajectory of longitude and latitude line segments are drawn, each leg of a plan with different colour. By default the tool opens the webbrowser to display the map.",  
+-     "input\_schema": {  
+-       "type": "object",  
+-       "properties": {  
+-         "journey\_index": {  
+-           "type": "integer",  
+-           "description": "The index of the journey which plans to retrieve"  
+-         },  
+-         "plan\_index": {  
+-           "type": "integer",  
+-           "description": "The index of the plan to retrieve and display on the map"  
+-         },  
+-         "browser\_display": {  
+-           "type": "boolean",  
+-           "description": "Whether to display the map in the web browser or only to save it as a file; by default it is true"  
+-         }  
+-       },  
+-       "required": \["journey\_index", "plan\_index"\]  
+-     }  
+- Draw a journey plan on the map of London as specified in the selected plan.  
+- \=== Variable values ===  
+- {  
+-   "journey\_index": 0,  
+-   "plan\_index": 3  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLia8f7SUczLF1hlOSzrWcsK925KU4Ra8zFGsK5VGHibDeH2NvGcaWQgEoA5Gic3wNBCSyOIFHHhOSxA/640?wx_fmt=png&from=appmsg)

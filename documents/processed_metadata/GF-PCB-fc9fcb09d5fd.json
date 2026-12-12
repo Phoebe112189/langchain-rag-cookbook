@@ -1,0 +1,165 @@
+{
+    "company_focus": "GF Securities (Hong Kong)",
+    "entities": [
+        {
+            "name": "GF Securities (Hong Kong)",
+            "type": "Company"
+        },
+        {
+            "name": "NVIDIA",
+            "type": "Company"
+        },
+        {
+            "name": "AWS",
+            "type": "Company"
+        },
+        {
+            "name": "Meta",
+            "type": "Company"
+        },
+        {
+            "name": "Google",
+            "type": "Company"
+        },
+        {
+            "name": "EMC (台光电子)",
+            "type": "Company"
+        },
+        {
+            "name": "Co-tech (金居)",
+            "type": "Company"
+        },
+        {
+            "name": "Dtech (德安)",
+            "type": "Company"
+        },
+        {
+            "name": "AI PCB Market TAM",
+            "type": "Metric"
+        },
+        {
+            "name": "M9 CCL",
+            "type": "Product"
+        },
+        {
+            "name": "HVLP4 Copper",
+            "type": "Product"
+        },
+        {
+            "name": "VR200 (Rubin)",
+            "type": "Product"
+        },
+        {
+            "name": "VR300 (Kyber)",
+            "type": "Product"
+        },
+        {
+            "name": "M9 Drills",
+            "type": "Product"
+        },
+        {
+            "name": "Jeff Pu",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "GF Securities (Hong Kong)",
+            "target": "AI PCB Market TAM",
+            "type": "MARKET_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "RMB 89.8bn",
+                "numeric_value": 89800000000.0,
+                "unit": "RMB",
+                "logic": "TAM raised to RMB89.8bn in 2026 and RMB184.4bn in 2027 due to AI infrastructure demand.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "EMC (台光电子)",
+            "target": "M9 CCL",
+            "type": "MARKET_LEADERSHIP",
+            "properties": {
+                "year": "2026",
+                "value": "Sole Qualified Supplier",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "EMC is currently the only supplier qualified for M9 spec, which is critical for Rubin (VR200) platform.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "HVLP4 Copper",
+            "target": "Supply Shortfall",
+            "type": "SUPPLY_ANALYSIS",
+            "properties": {
+                "year": "2026-YE",
+                "value": "500-600 tons",
+                "numeric_value": 550.0,
+                "unit": "tons",
+                "logic": "Total demand of 1500-1600 tons vs. supply leading to a significant shortfall by end-2026.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "M9 Drills",
+            "target": "Dtech (德安)",
+            "type": "SHIPMENT_SURGE",
+            "properties": {
+                "year": "2026-01",
+                "value": "4x Increase",
+                "numeric_value": 4.0,
+                "unit": "multiplier",
+                "logic": "Orders from Victoria Giant to Dtech increased 4x in Jan vs Nov due to reduced drill lifespan on M9 material.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "NVIDIA",
+            "target": "VR300 (Kyber)",
+            "type": "PRODUCT_ROADMAP",
+            "properties": {
+                "year": "2026",
+                "value": "Backplane Adoption",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Backplane expected to be adopted in Kyber with Q-glass M9 solution.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Co-tech (金居)",
+            "target": "HVLP4 Copper",
+            "type": "PREFERRED_SUPPLIER",
+            "properties": {
+                "year": "2026",
+                "value": "Preferred over Mitsui",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Due to quality issues at competitors, Co-tech has become a preferred supplier for HVLP4 copper.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Dtech (德安)",
+            "target": "M9 Drills",
+            "type": "PRICE_HIKE",
+            "properties": {
+                "year": "2026-01",
+                "value": "15% increase",
+                "numeric_value": 0.15,
+                "unit": "percentage",
+                "logic": "Drill prices increased by 15% starting Jan due to tight capacity and rising costs.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        }
+    ]
+}

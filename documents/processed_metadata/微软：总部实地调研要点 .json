@@ -1,0 +1,145 @@
+{
+    "company_focus": "Goldman Sachs & Co. LLC",
+    "entities": [
+        {
+            "name": "Goldman Sachs & Co. LLC",
+            "type": "Company"
+        },
+        {
+            "name": "Microsoft",
+            "type": "Company"
+        },
+        {
+            "name": "Azure",
+            "type": "Product"
+        },
+        {
+            "name": "Copilot",
+            "type": "Product"
+        },
+        {
+            "name": "OpenAI",
+            "type": "Company"
+        },
+        {
+            "name": "EPS",
+            "type": "Metric"
+        },
+        {
+            "name": "Gross Margin",
+            "type": "Metric"
+        },
+        {
+            "name": "AI Compute Cycle",
+            "type": "Macro"
+        },
+        {
+            "name": "Gabriela Borges",
+            "type": "Person"
+        },
+        {
+            "name": "FY30 EPS",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "Microsoft",
+            "type": "STOCK_RATING",
+            "properties": {
+                "year": "2026",
+                "value": "BUY",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Positioned to benefit from compounding AI product cycles with significant growth visibility.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs & Co. LLC",
+            "target": "Microsoft",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "$655.00",
+                "numeric_value": 655.0,
+                "unit": "USD",
+                "logic": "12-month price target representing ~42.6% upside from current levels.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Microsoft",
+            "target": "FY30 EPS",
+            "type": "EARNINGS_FORECAST",
+            "properties": {
+                "year": "2030-FY/E",
+                "value": "~$35",
+                "numeric_value": 35.0,
+                "unit": "USD",
+                "logic": "Pathway to approximately $35 in EPS by FY30, implying a >20% growth rate.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Azure",
+            "target": "Gross Margin",
+            "type": "PROFITABILITY_FORECAST",
+            "properties": {
+                "year": "Long-term",
+                "value": "Expansion potential",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Margins expected to expand through scale, efficiency gains, and cost optimization despite server refresh cycles.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Microsoft",
+            "target": "OpenAI",
+            "type": "PARTNERSHIP_BENEFIT",
+            "properties": {
+                "year": "2026",
+                "value": "Gross margin advantage",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Leveraging models without additional LLM API fees provides a structural cost advantage.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Microsoft",
+            "target": "AI Compute Cycle",
+            "type": "STRATEGIC_FOCUS",
+            "properties": {
+                "year": "2026",
+                "value": "Fungibility",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Intense focus on fungibility to manage supply constraints and potential excess supply in compute.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Copilot",
+            "target": "AI Adoption",
+            "type": "PERFORMANCE_TREND",
+            "properties": {
+                "year": "2026",
+                "value": "Supportive adoption",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Enterprise conversations are significantly more supportive of Copilot adoption compared to a year ago.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        }
+    ]
+}

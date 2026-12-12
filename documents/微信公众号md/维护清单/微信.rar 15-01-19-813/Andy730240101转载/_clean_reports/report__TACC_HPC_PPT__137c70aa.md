@@ -1,0 +1,103 @@
+# 删除报告：TACC的新系统及HPC的未来（PPT）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101转载/TACC的新系统及HPC的未来（PPT）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101转载/_clean_reports/report__TACC_HPC_PPT__137c70aa.md
+
+## 统计
+- 原始行数: 800
+- 正则后行数: 741
+- 最终行数: 741
+- 正则删除行数(估算): 42
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 42
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibjsabafwb9orA87KCeRicDDdkI0hCaHOCcHHPpnzJtkn9X8QZV6C7vIicSb3Vs9KPicwLYTmUaE7CKg/0?wx_fmt=jpeg)
+- 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDcdYTA5pS7ek7FmybM3ETZDxX5a57xibmHcaD3yQwLoicXw8GOPIFlqbA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDAnmUxZc9jJd8edBNTibDeFuAAOx1Xul7YI7ib1veafpUKoia8oA9bIqrQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDtasDxaqVuuKibK6LwFn0VOSbKz9ZUUbb7c2gRFO8LB7Iia3AOznWtGIQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDP0fNYNtHaCkUbtMWBOVvjeuJTWHxuPP1CcYaMibIMK4ic2KsjyI8Oqhw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDGLvvKlHPia4BUicYMr6cUe4WLOmaA9HLO5iceZqtMpFKXKxP0JO1bknXA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDoe0ibXhORrmuO2gM2TBpOVZrrSVHYfPou9HALiajt6zzMczSUgU4jP8A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDMibN8PJaldIDKWQl3CFfWfXEIWbcZHd113vdjDdu36y0khggaYqBwsw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDpTwm549XcL36ibPNfOdgeRGhZurjjXPCZ0e8OOhYcH3299soym4aSnA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDeAVib4ZJ2Tm1iaIRt7oEyzhDQHvcdws5Nw5FQFO9vMVpQJxte3qwaMdw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDzia0j6Iicur6681ZYyeVhopKCnTUYsrnuiatlVFibVw0icB0qJibBdynXiaag/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDibNAffZRqROfqCsbniboWIUauuRF4XqrRU6flkaCFOYEetZCjGvibjFFQ/640?wx_fmt=png&from=appmsg)
+- 如果GP4是在9000个GPU上训练的，我们可能需要重新设计分布式内存算法，就像我们在90年代使用共享内存系统时所做的那样。您和我之前曾决定建造带有大量内存的8路和16路CPU盒子，每个盒子的成本高达300万美元。但事实证明，这是一个糟糕的想法，在面对分布式内存的经济学时，这一切都变得不切实际。预计GPU节点也会遇到同样的问题。因此，我们决定每个节点只配置一个GPU，并使用400G的InfiniBand直接连接。这至少是我们目前的设计思路。我希望这个月底能够提供这些节点。如果一切顺利，我们计划在下个月按照正常的方式进行分配，通过新的国家人工智能研究资源来进行。我会在稍后的时间详细讨论这个新资源，去年我曾简要提及过它。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDIX15BEgulb7yEUaKRDGNrTvwloibyqq8l78WhBtrbKib6GMDoALvnhrA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDmm6uicgT92SNPP2FMwWXo2UDeZzCXAGq6SicMIXxLykcnRdyAMa8MT8g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDGYCMBdrxt6eqws0icmfELj5paIM9LNzUUqT1FWuQCrMC32BiaOv7JDLw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDESR5O4QkmglSY17htjEX1piaptiauEzt28sGNevVBhIM5Pxp8j5xwv2g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDvApSyJ9pWBW0KAm2eShydI84lsOwExhvib6s8SQiaXAUw4JhK5pFLicbg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDicrRd3hiaCg2w1SGfK5X5j3F74r4KCxPRPwyCsEsybuOFwV6JEgTX84w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDJyvENJuwpDbJRuqfa0HbFp1BfcVmaRFrrJCTV5CzHob5GEKFpy5kGA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDD10Ju10ibaXhU7p2TjY4HW5XtPpsJCRHkwzVPynpMHPxB5iccP3P2qVLw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDD9NZIpIukWJPbjgGaq0gPBCNiczRhI68VrFEj9JSicfgncaDSlE70ISyA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDfID8vXHG1avgBibpVSA2rXLVQGTxLXbO5bv1TGk39jNLow1GMLmD3Bg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDA31LdxmXsfcVfNxkqe1kAiaRwcYkLAicyEsn38SGqSwFR9GCG2HTtAlQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDRMV37sOUSFYAv4NHx8rD6YmrJLjU1jjicfibDmsHibWL0Kw1XPypmBGOw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDD3lk1tQe5NtHhoW3gUFXg6hia7uU6Tk4ANqQ1dia9Po1Cq8JxBoHg82Gw/640?wx_fmt=png&from=appmsg)
+- *   _互连技术对HPC始终至关重要_  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDjMXEHbq87ocD0yc5FORCB5fahUgA3XkKSx1ib2LDyvFrib9x7gl1FzPQ/640?wx_fmt=png&from=appmsg)
+- 我可以说，从Meta我了解到，关于互连和他们在网络上投入的时间，都是非常有价值的。想象一下，你花了10亿美元买了几十万个GPU，但因为网络问题，你不得不告诉你的老板，这些GPU有57%的时间是空闲的。这意味着我们需要推动Ultra Ethernet和其他高端计算所需技术的发展，但这也意味着我们将取得胜利，并不再是特例。我还想指出，现在买黄金的价格比买GPU还低，按每盎司来算。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDPqoWbnOUlVAdMRmHA6R7LHkDIGicB2icI6jnS9ickf70eY4jj3OE3CAEg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDRVlSQe6ZAc9iacB4C5iaNDT3MYZibUibXJOjSLa6f65shTWxoOlI9ibtt4g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDD9WBFfnLY3vicjzIPic5Q2fWMGo0hrGEQkZ4dEmNicEQqJwkhtotPCNia4w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDD7ZuNDokFjkdj3aasyaibucic1aDmlJQial2nIzLBQJd5efsTaGSFlQPiaA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDpVhHqr8fj0HRWbSfQT5RubBK1pfqDkwalCUewdKb3QujB3xjV8ww0w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDaqhBpb6sZLTib6FXOpyexATicPtUcoy0VrpZmCg3WPYfIvsy3Iuw7Nog/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDia5oFe9OiachIWS9Ql06qfy9gH6eeBtLzxEyB7HfDkfBb5OZdMy20vSQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDOarNe7CZ5Zzib4dQR9s4tKQLkwoSicH80RYA3Od3CnYjicZWTSQ3gQobw/640?wx_fmt=png&from=appmsg)
+- *   _来源：NVIDIA_
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDhdLfibICMpgMECdceajKQXEWTiboFlJWdAV8rA51gvD3N53JRb7aTSVQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibjsabafwb9orA87KCeRicDDdkI0hCaHOCcHHPpnzJtkn9X8QZV6C7vIicSb3Vs9KPicwLYTmUaE7CKg/0?wx_fmt=jpeg)
+- 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDcdYTA5pS7ek7FmybM3ETZDxX5a57xibmHcaD3yQwLoicXw8GOPIFlqbA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDAnmUxZc9jJd8edBNTibDeFuAAOx1Xul7YI7ib1veafpUKoia8oA9bIqrQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDtasDxaqVuuKibK6LwFn0VOSbKz9ZUUbb7c2gRFO8LB7Iia3AOznWtGIQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDP0fNYNtHaCkUbtMWBOVvjeuJTWHxuPP1CcYaMibIMK4ic2KsjyI8Oqhw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDGLvvKlHPia4BUicYMr6cUe4WLOmaA9HLO5iceZqtMpFKXKxP0JO1bknXA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDoe0ibXhORrmuO2gM2TBpOVZrrSVHYfPou9HALiajt6zzMczSUgU4jP8A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDMibN8PJaldIDKWQl3CFfWfXEIWbcZHd113vdjDdu36y0khggaYqBwsw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDpTwm549XcL36ibPNfOdgeRGhZurjjXPCZ0e8OOhYcH3299soym4aSnA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDeAVib4ZJ2Tm1iaIRt7oEyzhDQHvcdws5Nw5FQFO9vMVpQJxte3qwaMdw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDzia0j6Iicur6681ZYyeVhopKCnTUYsrnuiatlVFibVw0icB0qJibBdynXiaag/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDibNAffZRqROfqCsbniboWIUauuRF4XqrRU6flkaCFOYEetZCjGvibjFFQ/640?wx_fmt=png&from=appmsg)
+- 如果GP4是在9000个GPU上训练的，我们可能需要重新设计分布式内存算法，就像我们在90年代使用共享内存系统时所做的那样。您和我之前曾决定建造带有大量内存的8路和16路CPU盒子，每个盒子的成本高达300万美元。但事实证明，这是一个糟糕的想法，在面对分布式内存的经济学时，这一切都变得不切实际。预计GPU节点也会遇到同样的问题。因此，我们决定每个节点只配置一个GPU，并使用400G的InfiniBand直接连接。这至少是我们目前的设计思路。我希望这个月底能够提供这些节点。如果一切顺利，我们计划在下个月按照正常的方式进行分配，通过新的国家人工智能研究资源来进行。我会在稍后的时间详细讨论这个新资源，去年我曾简要提及过它。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDIX15BEgulb7yEUaKRDGNrTvwloibyqq8l78WhBtrbKib6GMDoALvnhrA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDmm6uicgT92SNPP2FMwWXo2UDeZzCXAGq6SicMIXxLykcnRdyAMa8MT8g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDGYCMBdrxt6eqws0icmfELj5paIM9LNzUUqT1FWuQCrMC32BiaOv7JDLw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDESR5O4QkmglSY17htjEX1piaptiauEzt28sGNevVBhIM5Pxp8j5xwv2g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDvApSyJ9pWBW0KAm2eShydI84lsOwExhvib6s8SQiaXAUw4JhK5pFLicbg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDicrRd3hiaCg2w1SGfK5X5j3F74r4KCxPRPwyCsEsybuOFwV6JEgTX84w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDJyvENJuwpDbJRuqfa0HbFp1BfcVmaRFrrJCTV5CzHob5GEKFpy5kGA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDD10Ju10ibaXhU7p2TjY4HW5XtPpsJCRHkwzVPynpMHPxB5iccP3P2qVLw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDD9NZIpIukWJPbjgGaq0gPBCNiczRhI68VrFEj9JSicfgncaDSlE70ISyA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDfID8vXHG1avgBibpVSA2rXLVQGTxLXbO5bv1TGk39jNLow1GMLmD3Bg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDA31LdxmXsfcVfNxkqe1kAiaRwcYkLAicyEsn38SGqSwFR9GCG2HTtAlQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDRMV37sOUSFYAv4NHx8rD6YmrJLjU1jjicfibDmsHibWL0Kw1XPypmBGOw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDD3lk1tQe5NtHhoW3gUFXg6hia7uU6Tk4ANqQ1dia9Po1Cq8JxBoHg82Gw/640?wx_fmt=png&from=appmsg)
+- *   _互连技术对HPC始终至关重要_  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDjMXEHbq87ocD0yc5FORCB5fahUgA3XkKSx1ib2LDyvFrib9x7gl1FzPQ/640?wx_fmt=png&from=appmsg)
+- 我可以说，从Meta我了解到，关于互连和他们在网络上投入的时间，都是非常有价值的。想象一下，你花了10亿美元买了几十万个GPU，但因为网络问题，你不得不告诉你的老板，这些GPU有57%的时间是空闲的。这意味着我们需要推动Ultra Ethernet和其他高端计算所需技术的发展，但这也意味着我们将取得胜利，并不再是特例。我还想指出，现在买黄金的价格比买GPU还低，按每盎司来算。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDPqoWbnOUlVAdMRmHA6R7LHkDIGicB2icI6jnS9ickf70eY4jj3OE3CAEg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDRVlSQe6ZAc9iacB4C5iaNDT3MYZibUibXJOjSLa6f65shTWxoOlI9ibtt4g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDD9WBFfnLY3vicjzIPic5Q2fWMGo0hrGEQkZ4dEmNicEQqJwkhtotPCNia4w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDD7ZuNDokFjkdj3aasyaibucic1aDmlJQial2nIzLBQJd5efsTaGSFlQPiaA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDpVhHqr8fj0HRWbSfQT5RubBK1pfqDkwalCUewdKb3QujB3xjV8ww0w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDaqhBpb6sZLTib6FXOpyexATicPtUcoy0VrpZmCg3WPYfIvsy3Iuw7Nog/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDia5oFe9OiachIWS9Ql06qfy9gH6eeBtLzxEyB7HfDkfBb5OZdMy20vSQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDOarNe7CZ5Zzib4dQR9s4tKQLkwoSicH80RYA3Od3CnYjicZWTSQ3gQobw/640?wx_fmt=png&from=appmsg)
+- *   _来源：NVIDIA_
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibjsabafwb9orA87KCeRicDDhdLfibICMpgMECdceajKQXEWTiboFlJWdAV8rA51gvD3N53JRb7aTSVQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)

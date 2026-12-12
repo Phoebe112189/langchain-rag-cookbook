@@ -1,0 +1,159 @@
+# 删除报告：2024中国AI_Agent研究综述.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/2024中国AI_Agent研究综述.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__2024_AI_Agent__75a18bcb.md
+
+## 统计
+- 原始行数: 187
+- 正则后行数: 29
+- 最终行数: 29
+- 正则删除行数(估算): 70
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 70
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBFNEbROswjtTqhiaGHASjSl6l98biaiazqA3LWTdjm7QZZZRScDHkEPGAugMgjofX82EfBwTnjjSWNQ/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSua9lryEmSGGRibb1Y1IiaODDtxL2icjvXt4D6ooDUibreoQTJBtVEgbjvrd6XNicBTCwjRdQPBfBS6tA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- **下载链接：**  
+- **《2024年中国AI Agent研究合集》**
+- 1、2024年中国AI Agent研究：创新驱动，智能技术革新 
+- 2、中国AI Agent行业研究：智能体落地千行百业，引领智能化革命的新引擎
+- AI Agent在解决大模型应用难题中的关键作用
+- **AI Agent行业词条报告：驱动智能交互变革，重塑服务生态**
+- **AI Agent在企业生产中的技术实践**
+- **《AI Agent技术应用合集》**
+- 1、面向办公自动化领域的 AI Agent 建设思考与分享 
+- 2、AI Agent 在企业经营分析场景的落地 
+- 3、LLM和Multi-Agent在运维领域的实验探索
+- **2024年AI Agent行业研究报告**
+- =======================
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSua9lryEmSGGRibb1Y1IiaODvcYUoviaaELwqhmlHm77Uf6cldZlUxC6sUxxJqahwN7NibQrcU270lhw/640?wx_fmt=png&from=appmsg)
+- AI Agent行业综述——人机协同模式差异
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSua9lryEmSGGRibb1Y1IiaODBibV8ic9Xey0rssVPLsF13R444UshZaLhayz9DPibxIym2VNVdcz7zZsA/640?wx_fmt=png&from=appmsg)
+- AI Agent行业综述——特征及分类
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSua9lryEmSGGRibb1Y1IiaODtWPh9J0nmsmq9amtnxGyIP1b8YrrW5B4h0c0ZrMrz5Y5k6WBJvpMVQ/640?wx_fmt=png&from=appmsg)
+- AI Agent行业综述——市场规模
+- AI Agent行业综述——行业生态图谱
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSua9lryEmSGGRibb1Y1IiaODy0Mx2L05bHfyOVaZzCWtNHYEwt2Qiafae9RcKhAF9qgfTpAWRj2yung/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSua9lryEmSGGRibb1Y1IiaODtljRMTOsJ42ibEKFwF8tqYSAUN5I2YXianSLswWOc0zibVc2I9172qjtQ/640?wx_fmt=png&from=appmsg)
+- AI Agent行业综述——平台框架层厂商类型
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSua9lryEmSGGRibb1Y1IiaODDtxL2icjvXt4D6ooDUibreoQTJBtVEgbjvrd6XNicBTCwjRdQPBfBS6tA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSua9lryEmSGGRibb1Y1IiaODbdKnluMiaP4gsWY9zU3x3I2ib2txpYjPpI8kMXvicLicrr15uA30gKDAYQ/640?wx_fmt=png&from=appmsg)
+- AI Agent行业综述——平台框架层厂商商业模式
+- AI Agent行业综述——发展趋势
+- 未来短期内，Job Agent发展速度加快，并持续朝着具备自主学习能力的自我演进型Agent发展。
+- **下载链接：**
+- ************700+份重磅ChatGPT专业报告************
+- **《2024世界机器人大会：人形机器人十大趋势展望》**
+- **《AI时代的网络：网络定义数据中心》**
+- **2024年中国智算产业生态图谱**
+- 《HotChips 2024大会技术合集（1）》
+- 《HotChips 2024大会技术合集（2）》
+- 《HotChips 2024大会技术合集（3）》
+- 《HotChips 2024大会技术合集（4）》
+- 《HotChips 2024大会技术合集（5）》
+- 《HotChips 2024大会技术合集（6）》
+- 《HotChips 2024大会技术合集（7）》
+- 《HotChips 2024大会技术合集（8）》
+- **机器人专题研究：产业发展概览（2024）**
+- **国产AI算力行业报告：浪潮汹涌，势不可挡（2024）**
+- 机器人专题研究：产业发展概览（2024）
+- 《算力网络：光网络技术合集（1）》
+- 1、面向算力网络的新型全光网技术发展及关键器件探讨 
+- 2、面向算力网络的光网络智能化架构与技术白皮书 
+- 3、2023开放光网络系统验证测试规范 
+- 4、面向通感算一体化光网络的光纤传感技术白皮书
+- 2024中国服务器CPU行业概览：信创带动服务器CPU国产化
+- 《AI算力“卖水人”系列报告合集》
+- 《算力网络：光网络技术合集（2）》
+- 1、数据中心互联开放光传输系统设计 
+- 2、确定性光传输支撑广域长距算力互联 
+- 3、面向时隙光交换网络的纳秒级时间同步技术 
+- 4、数据中心光互联模块发展趋势及新技术研究
+- **面向超万卡集群的新型智算技术白皮书**
+- ****面向AI大模型的智算中心网络演进白皮书****
+- **《半导体行业系列专题合集》**
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **温馨提示：**  
+- 请搜索“**AI\_Architect**”或“**扫码**”关注公众号实时掌握深度技术分享，点击“**阅读原文**”获取更多**原创****技术**干货。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoS3P7YHeDiaTFA0nib8BiaKhZRnSLKH9Xbpk847ZphyhfL0p9pf2f62moCXwPVyhELWXQicScke9yIpKw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBFNEbROswjtTqhiaGHASjSl6l98biaiazqA3LWTdjm7QZZZRScDHkEPGAugMgjofX82EfBwTnjjSWNQ/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSua9lryEmSGGRibb1Y1IiaODDtxL2icjvXt4D6ooDUibreoQTJBtVEgbjvrd6XNicBTCwjRdQPBfBS6tA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- **下载链接：**  
+- **《2024年中国AI Agent研究合集》**
+- 1、2024年中国AI Agent研究：创新驱动，智能技术革新 
+- 2、中国AI Agent行业研究：智能体落地千行百业，引领智能化革命的新引擎
+- AI Agent在解决大模型应用难题中的关键作用
+- **AI Agent行业词条报告：驱动智能交互变革，重塑服务生态**
+- **AI Agent在企业生产中的技术实践**
+- **《AI Agent技术应用合集》**
+- 1、面向办公自动化领域的 AI Agent 建设思考与分享 
+- 2、AI Agent 在企业经营分析场景的落地 
+- 3、LLM和Multi-Agent在运维领域的实验探索
+- **2024年AI Agent行业研究报告**
+- =======================
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSua9lryEmSGGRibb1Y1IiaODvcYUoviaaELwqhmlHm77Uf6cldZlUxC6sUxxJqahwN7NibQrcU270lhw/640?wx_fmt=png&from=appmsg)
+- AI Agent行业综述——人机协同模式差异
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSua9lryEmSGGRibb1Y1IiaODBibV8ic9Xey0rssVPLsF13R444UshZaLhayz9DPibxIym2VNVdcz7zZsA/640?wx_fmt=png&from=appmsg)
+- AI Agent行业综述——特征及分类
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSua9lryEmSGGRibb1Y1IiaODtWPh9J0nmsmq9amtnxGyIP1b8YrrW5B4h0c0ZrMrz5Y5k6WBJvpMVQ/640?wx_fmt=png&from=appmsg)
+- AI Agent行业综述——市场规模
+- AI Agent行业综述——行业生态图谱
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSua9lryEmSGGRibb1Y1IiaODy0Mx2L05bHfyOVaZzCWtNHYEwt2Qiafae9RcKhAF9qgfTpAWRj2yung/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSua9lryEmSGGRibb1Y1IiaODtljRMTOsJ42ibEKFwF8tqYSAUN5I2YXianSLswWOc0zibVc2I9172qjtQ/640?wx_fmt=png&from=appmsg)
+- AI Agent行业综述——平台框架层厂商类型
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSua9lryEmSGGRibb1Y1IiaODDtxL2icjvXt4D6ooDUibreoQTJBtVEgbjvrd6XNicBTCwjRdQPBfBS6tA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSua9lryEmSGGRibb1Y1IiaODbdKnluMiaP4gsWY9zU3x3I2ib2txpYjPpI8kMXvicLicrr15uA30gKDAYQ/640?wx_fmt=png&from=appmsg)
+- AI Agent行业综述——平台框架层厂商商业模式
+- AI Agent行业综述——发展趋势
+- 未来短期内，Job Agent发展速度加快，并持续朝着具备自主学习能力的自我演进型Agent发展。
+- **下载链接：**
+- ************700+份重磅ChatGPT专业报告************
+- **《2024世界机器人大会：人形机器人十大趋势展望》**
+- **《AI时代的网络：网络定义数据中心》**
+- **2024年中国智算产业生态图谱**
+- 《HotChips 2024大会技术合集（1）》
+- 《HotChips 2024大会技术合集（2）》
+- 《HotChips 2024大会技术合集（3）》
+- 《HotChips 2024大会技术合集（4）》
+- 《HotChips 2024大会技术合集（5）》
+- 《HotChips 2024大会技术合集（6）》
+- 《HotChips 2024大会技术合集（7）》
+- 《HotChips 2024大会技术合集（8）》
+- **机器人专题研究：产业发展概览（2024）**
+- **国产AI算力行业报告：浪潮汹涌，势不可挡（2024）**
+- 机器人专题研究：产业发展概览（2024）
+- 《算力网络：光网络技术合集（1）》
+- 1、面向算力网络的新型全光网技术发展及关键器件探讨 
+- 2、面向算力网络的光网络智能化架构与技术白皮书 
+- 3、2023开放光网络系统验证测试规范 
+- 4、面向通感算一体化光网络的光纤传感技术白皮书
+- 2024中国服务器CPU行业概览：信创带动服务器CPU国产化
+- 《AI算力“卖水人”系列报告合集》
+- 《算力网络：光网络技术合集（2）》
+- 1、数据中心互联开放光传输系统设计 
+- 2、确定性光传输支撑广域长距算力互联 
+- 3、面向时隙光交换网络的纳秒级时间同步技术 
+- 4、数据中心光互联模块发展趋势及新技术研究
+- **面向超万卡集群的新型智算技术白皮书**
+- ****面向AI大模型的智算中心网络演进白皮书****
+- **《半导体行业系列专题合集》**
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **温馨提示：**  
+- 请搜索“**AI\_Architect**”或“**扫码**”关注公众号实时掌握深度技术分享，点击“**阅读原文**”获取更多**原创****技术**干货。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/6wxrMAnfIoS3P7YHeDiaTFA0nib8BiaKhZRnSLKH9Xbpk847ZphyhfL0p9pf2f62moCXwPVyhELWXQicScke9yIpKw/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)

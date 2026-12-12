@@ -1,0 +1,156 @@
+{
+  "status": "ok",
+  "doc_id": "304a1320dc79",
+  "content_hash": "304a1320dc790d380dfc07c23657ff8227ef4d31d8345c53ce25ecde5e6a6030",
+  "source_folder": "documents/研报/全球资本支出调查 - 数据中心和基础设施占主导",
+  "source_files": {
+    "md": "documents/研报/全球资本支出调查 - 数据中心和基础设施占主导/全球资本支出调查 - 数据中心和基础设施占主导.md",
+    "content_list": "documents/研报/全球资本支出调查 - 数据中心和基础设施占主导/全球资本支出调查 - 数据中心和基础设施占主导+内容列表.json",
+    "layout": "documents/研报/全球资本支出调查 - 数据中心和基础设施占主导/全球资本支出调查 - 数据中心和基础设施占主导+布局.json",
+    "model": "documents/研报/全球资本支出调查 - 数据中心和基础设施占主导/0fcb2f64-8ad6-4816-9b4c-9cfc5cb5e5a3_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Top Stories: Could the Growth-Policy trade-off improve from both sides?",
+  "subtitle": "Global Capex Survey - DC and infrastructure dominate",
+  "language": "en",
+  "publish_date_raw": null,
+  "publish_date_iso": null,
+  "publish_timezone": null,
+  "observation_time": null,
+  "ingest_time": 1771156074,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 21,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "image": 5,
+      "text": 93,
+      "header": 110,
+      "page_number": 21,
+      "table": 23,
+      "footer": 1
+    },
+    "table_count": 23,
+    "image_count": 5,
+    "text_count": 93,
+    "list_count": 0
+  },
+  "tickers": [
+    "ADP",
+    "AFL",
+    "AMP",
+    "ESS",
+    "GDDY",
+    "GE",
+    "GLW",
+    "ICE",
+    "INSM",
+    "JPM",
+    "LH",
+    "LHX",
+    "MAR",
+    "MSI",
+    "NVDA",
+    "PTC",
+    "QCOM",
+    "TXT",
+    "TYL",
+    "VRSK"
+  ],
+  "primary_ticker": "AFL",
+  "causal_signals": [
+    "cost",
+    "roi",
+    "yield",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_source",
+    "missing_observation_time"
+  ],
+  "quality_score": 0.6,
+  "quality_action": "block",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AFL",
+      "ESS",
+      "NVDA"
+    ],
+    "candidate_count": 1,
+    "relation_type_counts": {
+      "FORECAST_METRIC": 1
+    },
+    "mapped_enum_counts": {
+      "FORECAST_METRIC": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 1,
+        "accepted_candidate_count": 1,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "ESS",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Shenzhen Inovance hosted its analyst briefing on Friday (Oct 24), delivering timely updates after 3Q25 results that were broadly viewed as underwhelming, with NEV drag and margin pressure weighing on headline profit. Management's tone was constructive, reaffir",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

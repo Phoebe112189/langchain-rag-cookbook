@@ -1,0 +1,203 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "CES 2026",
+            "type": "Macro"
+        },
+        {
+            "name": "NVIDIA",
+            "type": "Company"
+        },
+        {
+            "name": "Mobileye",
+            "type": "Company"
+        },
+        {
+            "name": "Mentee Robotics",
+            "type": "Company"
+        },
+        {
+            "name": "Qualcomm",
+            "type": "Company"
+        },
+        {
+            "name": "LG",
+            "type": "Company"
+        },
+        {
+            "name": "CLOiD",
+            "type": "Metric"
+        },
+        {
+            "name": "Dragonwing IQ10",
+            "type": "Metric"
+        },
+        {
+            "name": "Alpamayo",
+            "type": "Metric"
+        },
+        {
+            "name": "Amnon Shashua",
+            "type": "Person"
+        },
+        {
+            "name": "William Tackett",
+            "type": "Person"
+        },
+        {
+            "name": "Adam Jonas",
+            "type": "Person"
+        },
+        {
+            "name": "Boston Dynamics",
+            "type": "Company"
+        },
+        {
+            "name": "Hyundai",
+            "type": "Company"
+        },
+        {
+            "name": "Dyna Robotics",
+            "type": "Company"
+        },
+        {
+            "name": "Kubota",
+            "type": "Company"
+        },
+        {
+            "name": "Waymo",
+            "type": "Company"
+        },
+        {
+            "name": "Zeekr",
+            "type": "Company"
+        },
+        {
+            "name": "Leadshine",
+            "type": "Company"
+        },
+        {
+            "name": "Industrial Machinery",
+            "type": "Sector"
+        },
+        {
+            "name": "Semiconductors",
+            "type": "Sector"
+        },
+        {
+            "name": "Automobiles",
+            "type": "Sector"
+        },
+        {
+            "name": "Household Durables",
+            "type": "Sector"
+        }
+    ],
+    "relations": [
+        {
+            "source": "NVIDIA",
+            "target": "Alpamayo",
+            "type": "Product_Launch",
+            "properties": {
+                "year": "2026",
+                "value": "Open-sourced AV models",
+                "logic": "NVIDIA publicly unveiled Alpamayo at CES 2026"
+            }
+        },
+        {
+            "source": "Mobileye",
+            "target": "Mentee Robotics",
+            "type": "Acquisition",
+            "properties": {
+                "year": "2026",
+                "value": "100% Equity",
+                "logic": "Mobileye acquired humanoid company Mentee Robotics"
+            }
+        },
+        {
+            "source": "Qualcomm",
+            "target": "Dragonwing IQ10",
+            "type": "Product_Launch",
+            "properties": {
+                "year": "2026",
+                "value": "Robotics Chips",
+                "logic": "Qualcomm announced the Dragonwing IQ10 series specifically for robots"
+            }
+        },
+        {
+            "source": "LG",
+            "target": "CLOiD",
+            "type": "Product_Launch",
+            "properties": {
+                "year": "2026",
+                "value": "Household Humanoid",
+                "logic": "LG unveiled a new household humanoid dubbed 'CLOiD'"
+            }
+        },
+        {
+            "source": "Hyundai",
+            "target": "Boston Dynamics",
+            "type": "Ownership",
+            "properties": {
+                "year": "2026",
+                "value": "Majority Owned",
+                "logic": "Boston Dynamics is majority owned by Hyundai"
+            }
+        },
+        {
+            "source": "Waymo",
+            "target": "Zeekr",
+            "type": "Partnership",
+            "properties": {
+                "year": "2026",
+                "value": "Vehicle Supply",
+                "logic": "Waymo Ojai van is built by Zeekr"
+            }
+        },
+        {
+            "source": "Leadshine",
+            "target": "Dexterous Hands",
+            "type": "Product_Manufacturing",
+            "properties": {
+                "year": "2026",
+                "value": "$3k - $10k USD",
+                "logic": "Leadshine produces dexterous hands with 6-20 degrees-of-freedom"
+            }
+        },
+        {
+            "source": "Mentee Robotics",
+            "target": "Amnon Shashua",
+            "type": "Founder",
+            "properties": {
+                "year": "2026",
+                "value": "Founder/CEO",
+                "logic": "Mentee Robotics was founded by CEO Amnon Shashua"
+            }
+        },
+        {
+            "source": "Dyna Robotics",
+            "target": "DYNA-1",
+            "type": "Product_Launch",
+            "properties": {
+                "year": "2026",
+                "value": "Autonomous Folding Laundry",
+                "logic": "Dyna Robotics demonstrated the DYNA-1 robot"
+            }
+        },
+        {
+            "source": "Kubota",
+            "target": "KVPR",
+            "type": "Product_Launch",
+            "properties": {
+                "year": "2026",
+                "value": "Autonomous Tractor",
+                "logic": "Kubota showcased the KVPR autonomous platform"
+            }
+        }
+    ]
+}

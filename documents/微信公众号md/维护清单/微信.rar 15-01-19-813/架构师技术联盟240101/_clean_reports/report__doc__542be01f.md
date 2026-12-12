@@ -1,0 +1,159 @@
+# 删除报告：一文详解信创技术（硬件篇）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/一文详解信创技术（硬件篇）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__doc__542be01f.md
+
+## 统计
+- 原始行数: 214
+- 正则后行数: 98
+- 最终行数: 98
+- 正则删除行数(估算): 70
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 70
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCD4610tjJ1SybpJyzKuEy0FYwdicZWSR0dMXfA2L0uP1k7ZJYO9XiakSgYbqSII0ApZd0nThf8AG4w/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCD4610tjJ1SybpJyzKuEy0mYP4PemvKS6yjU4SZVU1keY63eAfuW1wmDJL5lOicuFoAoufZbIJNNQ/640?wx_fmt=jpeg)
+- **![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)**
+- *   [2023中国金融信创发展研究](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512534&idx=1&sn=53db1f2274550c7dc52ce2d20f946a87&chksm=ebc7bb1edcb03208d37879f813f8fa406a4749ddbb9e2b7872010929150aa5dce6f3b8868be1&scene=21#wechat_redirect)  
+- *   [十张图看懂2023信创厂商排名（收藏）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512305&idx=1&sn=fa9f822eb85a39b7e7ecda0d8a87b903&chksm=ebc7ba39dcb0332f7404e4de0e4c06e133b5e87bd6460e27a58288d1a980278e92e5f1bf1d31&scene=21#wechat_redirect)  
+- *   [超融合信创云基础设施解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512092&idx=1&sn=0bcc72a0f03ac21bfd7d30f8ee818935&chksm=ebc7bad4dcb033c222339d5e4e89a6d2b3d8df64a2accf9b55377d1f464997ea66f04fe293bd&scene=21#wechat_redirect)  
+- *   [2023中国金融信创行业研究洞察](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247511860&idx=1&sn=ce84eeb4f5a3dd953a7902cd7cd667e7&chksm=ebc7a5fcdcb02ceaef38a0b6bf2dc82d34f57beda0a8983ef08dbc6426614949227f21062cfa&scene=21#wechat_redirect)  
+- *   [信创框架研究报告（2023）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247511757&idx=1&sn=61b1558aaea9eafa6cb76518213c289d&chksm=ebc7a405dcb02d13a8afeb8d444809daa43238a0c4b9a979f19b10f5560be0c2c1d12b84b1ce&scene=21#wechat_redirect)  
+- *   [2023年信创产业全面研究分析](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247511741&idx=1&sn=deee438929b6ab67e4802f5fad13320d&chksm=ebc7a475dcb02d63d4eef67bc79aae8086892df202f0205f78df6e66df663f753a76dd23896a&scene=21#wechat_redirect)  
+- *   [收藏：2023年信创产业链总结](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247511393&idx=1&sn=53c98ef2d0a778fc3da9fa735973d04c&chksm=ebc7a7a9dcb02ebfed9c3dc422436dca980ea47facb22ad48589ef79de46d25f60d4657b6a92&scene=21#wechat_redirect)  
+- *   [信创产业全面研究分析（2023）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510906&idx=1&sn=1ec54276ed61304d75ff8a6fc03b8f19&chksm=ebc7a1b2dcb028a476510cb2df9680c787597e53082878eae275fb37260e31071abf86769101&scene=21#wechat_redirect)  
+- *   [计算机：信创框架报告（2023）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510892&idx=1&sn=8b935e108e6545cfb503df22efaecf15&chksm=ebc7a1a4dcb028b229951eecf32d41cb4385b428acc22fa4bd8dd7e46d7fb124bd39f181a249&scene=21#wechat_redirect)  
+- *   [2023信创未来基础架构展望](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510714&idx=1&sn=f91d033248c4a26a15daf833b79882f8&chksm=ebc7a072dcb029646ed64070c2cf178ac6fffb01ca917d589ead5937fe513101246cc117a841&scene=21#wechat_redirect)  
+- *   [2023信创软件品牌影响力研究](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510328&idx=1&sn=39c300eb3bcce7aa98cd78ffa5a1e1e7&chksm=ebc7a3f0dcb02ae639b99821050da4fc49dc094e18cc6ed71174bb4d55068c95d87f521fba8c&scene=21#wechat_redirect)  
+- *   [2023年中国信创产业研究报告（概述、服务及行业）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247509138&idx=1&sn=1c7bb9c5db83ee9c5f2e6324c699d2a6&chksm=ebc7ae5adcb0274c4155b64bd3e676dcbbc589dea36a52110a847dedb80e02c65332778927ef&scene=21#wechat_redirect)  
+- *   [第一新声：2023年中国信创产业报告（完整版）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508781&idx=1&sn=4ca9a3f79b933fc75d3ab3e74271b912&chksm=ebc7a9e5dcb020f37070bed7fcddc25178de6383389e1a9d720f1e47090a3150095a26d132e5&scene=21#wechat_redirect)  
+- *   [信创79号文解读，信创国产化加速落地](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508542&idx=1&sn=327f0f7af2a2474987807f7bc6251361&chksm=ebc7a8f6dcb021e0b634c720fa632f1e05d86e536afd6b09da168b3ce5526fa3a90bac0fed5d&scene=21#wechat_redirect)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzzUUk0G4mFUcWa1MS8jEkqI5wX0T1ZbXiarefvmlhnQem6ul3YQwCAXw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzRNyN02uo17tO1eYUxKSxAyR76TcmtXzaaibDLrclXJZFqSPQHRBpEEg/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzKT8ze7J77ZzrB3NHvYTpSPLgcFkAuCOFiaWLiaMSpTXB5G4U4UcME1lA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzbNofdJibcj0XVuBibP9E3mD7keeUic6MtRbYrjWhygEiaTdZN5hloST7Ag/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzbKoLdvoibL1frbCx1BafJsUt2xAjXRzic0hm09eHzM2ibfAagicOXiaNdAA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzp5VZy2VQNm98Q0ianpJf3hXAlfxhq0yCDCOdWeJsXoJVM3icmpYp851A/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzUoVXh2s07ib95LGCrzXSNLCLd8KMOYh97UkxLfrUnlGykbeicCpnYnBA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzfdwib4ZobgvsmLDzKvVvj7WN1npZ1feBpQs9LDjibicYYnfBf1OiaUt36A/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzsOfzj080CgKBXZoj03p1tgPvmNakDbicicnl8z8Qjy87ZWO2XGRqU4uQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz2wEFQwCyLUKgZtu9RNEqHaUTllm3zMIZC8ibpXnQX5fdXhTogJRn29A/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzFnVniaoUyY5svAAoN5yaaH0ibH1Q5tSic7PicPAH3jicpcbk3Bq8iah0aQuQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzArVGW6fkhXw8scNqz34eRjM0UJVUdScXdDKNJnZicvIXmjItZtB8ZBw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzV7dKr73wVicaEmq1ib1N0z155FL0KgQFxICEC8rzRp85hU9jtKcibUk1g/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz1zxicoYia0O0liaqicgSVxfxElu7ibA0XMScoiacveTlm0iamIOxJianxS7MQA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz3gsDonzZ4xW4zV1JDy6mcjaC64AwpialRrZZhyklqaAeeVjqCUFnlMQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzmvgjRx5T2p9mGMIic9eXulLK5JeybY6WibicIicNG9PfaXxj9fLHBO4BNQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz7PgxsAd53IITscGOz4ongmhoyHaLV8NAbc5EmyxrriadXa46mC5CO6Q/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzAdeZpcQKvVYLoWmTkkp6pOHmEgEOdxa0HcDYQHsBky3SmPvRK5OXYQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz5ZRibJiaSBu3kuibg4pnLjia2MHu90t4gFGtGic5QGKc0dbYAcl31ibviaJKQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzN0pXABwHp5Wwn0cic7EctlwRMRB8bPyeSfFEMW5xbQmp9mNuicPF5CBg/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdztXBq0p2ss84peicTwx7BZxUBJU780Ipo0Ot0r1ibJkPtYSJfKSeCaqpw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzEvoOAswWvV1zE4oZg7FtR9bibUpyYib79LVBIRFngkn6Zr7Pnsmgs84g/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzxDzCyMAstM9fms6Kolr1w98L2A2HXgS8WcgYcsb7jMv8RzLT6ia6DibA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzXcqsqib3XbicAAQE6cQzde35o3Py0FvgiaLda2aia19DwDaDiclxa4CBV0Q/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdza0R6jV2lgaaZmFKbqpfNSH3zaRFpYCxkD8UELKCnibEbpx1H0E8Kh5Q/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz5oznicr2pFgFQ6QRkicJkyPa6FWtGDHFqyTCRwEJ3H3cD43FqQOxwh7g/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdztKq21eqrOFeEhp5meTm8EGHdjy2P4Cq9GwnEVyJPjhxqr3M3RibYibxw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzqphauIggDKtxehicNTWNtgicTmtLQksD5XeTvagVm7gJibf0gZ0VpyFYA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzC7scEMoxS78plC6zJwpSy2KXHobgEE1Go8bwzQoPylJFOz8wZibBD6g/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzhmuZ15CaJYHh76RQplQQNd1YWJ74f9gWnW9EjqkiafU4Dxmico5L3vnw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz43muTo3zGia00PKnTPveNGX6BX9icm04a2ocTqxpH9C5kHQy28l3wrkg/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz02XlGgPB29ZfzkTDiacQ7GBiaYYicrCe4WfAIhib3I4x4h3mS9tXzWTyGQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzam2CI0omiaTn8DCxkFBt5eBemA4Ege1tgxkeewrmqJevJ0CU5M5vNOQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz6k0pND1HT2SRQjWw0GB9tJnDaRM4r2uoWlibMPyzmpkqicmnUtJjibc8g/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzicpyzmBAhAiaQKtYtCOIYu9q9XFDuIHMeFiaMAf0iapAPsReSIWGpMKnkg/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzFbDVoU9JajP6Y3iaOTd9rpR958FSHgKXultqMBWOKNllEms2ILIRViag/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzNRSZxHdqd4StDtBbVQTORvic9SGU3YKQg7R2eOMCIFblfeZtEVm8qmw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz3gyEia3Th6KHqaUQrm7PAMNicJClib7eX37FJoQmTwIMJQ8urZKIcNPLw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzqBDXiciaze81Fkuvy855jqnRkyQg64LER2mUzKSrFPr3iaCMPsicKM3XmA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzVR5PDBENsvLhQ5jY2mf8wibmQFwIC6aZ9RXP9H2NMagg6m4lf6GDzQQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz7TBoRibb1xzMVd4J6U93CKAAO3oVG94edCOCiaFeRMic18wlV8xAvQ8VA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCD4610tjJ1SybpJyzKuEy0FYwdicZWSR0dMXfA2L0uP1k7ZJYO9XiakSgYbqSII0ApZd0nThf8AG4w/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZCD4610tjJ1SybpJyzKuEy0mYP4PemvKS6yjU4SZVU1keY63eAfuW1wmDJL5lOicuFoAoufZbIJNNQ/640?wx_fmt=jpeg)
+- **![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)**
+- *   [2023中国金融信创发展研究](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512534&idx=1&sn=53db1f2274550c7dc52ce2d20f946a87&chksm=ebc7bb1edcb03208d37879f813f8fa406a4749ddbb9e2b7872010929150aa5dce6f3b8868be1&scene=21#wechat_redirect)  
+- *   [十张图看懂2023信创厂商排名（收藏）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512305&idx=1&sn=fa9f822eb85a39b7e7ecda0d8a87b903&chksm=ebc7ba39dcb0332f7404e4de0e4c06e133b5e87bd6460e27a58288d1a980278e92e5f1bf1d31&scene=21#wechat_redirect)  
+- *   [超融合信创云基础设施解决方案](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247512092&idx=1&sn=0bcc72a0f03ac21bfd7d30f8ee818935&chksm=ebc7bad4dcb033c222339d5e4e89a6d2b3d8df64a2accf9b55377d1f464997ea66f04fe293bd&scene=21#wechat_redirect)  
+- *   [2023中国金融信创行业研究洞察](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247511860&idx=1&sn=ce84eeb4f5a3dd953a7902cd7cd667e7&chksm=ebc7a5fcdcb02ceaef38a0b6bf2dc82d34f57beda0a8983ef08dbc6426614949227f21062cfa&scene=21#wechat_redirect)  
+- *   [信创框架研究报告（2023）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247511757&idx=1&sn=61b1558aaea9eafa6cb76518213c289d&chksm=ebc7a405dcb02d13a8afeb8d444809daa43238a0c4b9a979f19b10f5560be0c2c1d12b84b1ce&scene=21#wechat_redirect)  
+- *   [2023年信创产业全面研究分析](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247511741&idx=1&sn=deee438929b6ab67e4802f5fad13320d&chksm=ebc7a475dcb02d63d4eef67bc79aae8086892df202f0205f78df6e66df663f753a76dd23896a&scene=21#wechat_redirect)  
+- *   [收藏：2023年信创产业链总结](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247511393&idx=1&sn=53c98ef2d0a778fc3da9fa735973d04c&chksm=ebc7a7a9dcb02ebfed9c3dc422436dca980ea47facb22ad48589ef79de46d25f60d4657b6a92&scene=21#wechat_redirect)  
+- *   [信创产业全面研究分析（2023）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510906&idx=1&sn=1ec54276ed61304d75ff8a6fc03b8f19&chksm=ebc7a1b2dcb028a476510cb2df9680c787597e53082878eae275fb37260e31071abf86769101&scene=21#wechat_redirect)  
+- *   [计算机：信创框架报告（2023）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510892&idx=1&sn=8b935e108e6545cfb503df22efaecf15&chksm=ebc7a1a4dcb028b229951eecf32d41cb4385b428acc22fa4bd8dd7e46d7fb124bd39f181a249&scene=21#wechat_redirect)  
+- *   [2023信创未来基础架构展望](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510714&idx=1&sn=f91d033248c4a26a15daf833b79882f8&chksm=ebc7a072dcb029646ed64070c2cf178ac6fffb01ca917d589ead5937fe513101246cc117a841&scene=21#wechat_redirect)  
+- *   [2023信创软件品牌影响力研究](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247510328&idx=1&sn=39c300eb3bcce7aa98cd78ffa5a1e1e7&chksm=ebc7a3f0dcb02ae639b99821050da4fc49dc094e18cc6ed71174bb4d55068c95d87f521fba8c&scene=21#wechat_redirect)  
+- *   [2023年中国信创产业研究报告（概述、服务及行业）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247509138&idx=1&sn=1c7bb9c5db83ee9c5f2e6324c699d2a6&chksm=ebc7ae5adcb0274c4155b64bd3e676dcbbc589dea36a52110a847dedb80e02c65332778927ef&scene=21#wechat_redirect)  
+- *   [第一新声：2023年中国信创产业报告（完整版）](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508781&idx=1&sn=4ca9a3f79b933fc75d3ab3e74271b912&chksm=ebc7a9e5dcb020f37070bed7fcddc25178de6383389e1a9d720f1e47090a3150095a26d132e5&scene=21#wechat_redirect)  
+- *   [信创79号文解读，信创国产化加速落地](https://mp.weixin.qq.com/s?__biz=MzI4Nzk4OTY3MQ==&mid=2247508542&idx=1&sn=327f0f7af2a2474987807f7bc6251361&chksm=ebc7a8f6dcb021e0b634c720fa632f1e05d86e536afd6b09da168b3ce5526fa3a90bac0fed5d&scene=21#wechat_redirect)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzzUUk0G4mFUcWa1MS8jEkqI5wX0T1ZbXiarefvmlhnQem6ul3YQwCAXw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzRNyN02uo17tO1eYUxKSxAyR76TcmtXzaaibDLrclXJZFqSPQHRBpEEg/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzKT8ze7J77ZzrB3NHvYTpSPLgcFkAuCOFiaWLiaMSpTXB5G4U4UcME1lA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzbNofdJibcj0XVuBibP9E3mD7keeUic6MtRbYrjWhygEiaTdZN5hloST7Ag/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzbKoLdvoibL1frbCx1BafJsUt2xAjXRzic0hm09eHzM2ibfAagicOXiaNdAA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzp5VZy2VQNm98Q0ianpJf3hXAlfxhq0yCDCOdWeJsXoJVM3icmpYp851A/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzUoVXh2s07ib95LGCrzXSNLCLd8KMOYh97UkxLfrUnlGykbeicCpnYnBA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzfdwib4ZobgvsmLDzKvVvj7WN1npZ1feBpQs9LDjibicYYnfBf1OiaUt36A/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzsOfzj080CgKBXZoj03p1tgPvmNakDbicicnl8z8Qjy87ZWO2XGRqU4uQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz2wEFQwCyLUKgZtu9RNEqHaUTllm3zMIZC8ibpXnQX5fdXhTogJRn29A/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzFnVniaoUyY5svAAoN5yaaH0ibH1Q5tSic7PicPAH3jicpcbk3Bq8iah0aQuQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzArVGW6fkhXw8scNqz34eRjM0UJVUdScXdDKNJnZicvIXmjItZtB8ZBw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzV7dKr73wVicaEmq1ib1N0z155FL0KgQFxICEC8rzRp85hU9jtKcibUk1g/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz1zxicoYia0O0liaqicgSVxfxElu7ibA0XMScoiacveTlm0iamIOxJianxS7MQA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz3gsDonzZ4xW4zV1JDy6mcjaC64AwpialRrZZhyklqaAeeVjqCUFnlMQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzmvgjRx5T2p9mGMIic9eXulLK5JeybY6WibicIicNG9PfaXxj9fLHBO4BNQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz7PgxsAd53IITscGOz4ongmhoyHaLV8NAbc5EmyxrriadXa46mC5CO6Q/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzAdeZpcQKvVYLoWmTkkp6pOHmEgEOdxa0HcDYQHsBky3SmPvRK5OXYQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz5ZRibJiaSBu3kuibg4pnLjia2MHu90t4gFGtGic5QGKc0dbYAcl31ibviaJKQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzN0pXABwHp5Wwn0cic7EctlwRMRB8bPyeSfFEMW5xbQmp9mNuicPF5CBg/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdztXBq0p2ss84peicTwx7BZxUBJU780Ipo0Ot0r1ibJkPtYSJfKSeCaqpw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzEvoOAswWvV1zE4oZg7FtR9bibUpyYib79LVBIRFngkn6Zr7Pnsmgs84g/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzxDzCyMAstM9fms6Kolr1w98L2A2HXgS8WcgYcsb7jMv8RzLT6ia6DibA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzXcqsqib3XbicAAQE6cQzde35o3Py0FvgiaLda2aia19DwDaDiclxa4CBV0Q/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdza0R6jV2lgaaZmFKbqpfNSH3zaRFpYCxkD8UELKCnibEbpx1H0E8Kh5Q/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz5oznicr2pFgFQ6QRkicJkyPa6FWtGDHFqyTCRwEJ3H3cD43FqQOxwh7g/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdztKq21eqrOFeEhp5meTm8EGHdjy2P4Cq9GwnEVyJPjhxqr3M3RibYibxw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzqphauIggDKtxehicNTWNtgicTmtLQksD5XeTvagVm7gJibf0gZ0VpyFYA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzC7scEMoxS78plC6zJwpSy2KXHobgEE1Go8bwzQoPylJFOz8wZibBD6g/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzhmuZ15CaJYHh76RQplQQNd1YWJ74f9gWnW9EjqkiafU4Dxmico5L3vnw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz43muTo3zGia00PKnTPveNGX6BX9icm04a2ocTqxpH9C5kHQy28l3wrkg/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz02XlGgPB29ZfzkTDiacQ7GBiaYYicrCe4WfAIhib3I4x4h3mS9tXzWTyGQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzam2CI0omiaTn8DCxkFBt5eBemA4Ege1tgxkeewrmqJevJ0CU5M5vNOQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz6k0pND1HT2SRQjWw0GB9tJnDaRM4r2uoWlibMPyzmpkqicmnUtJjibc8g/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzicpyzmBAhAiaQKtYtCOIYu9q9XFDuIHMeFiaMAf0iapAPsReSIWGpMKnkg/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzFbDVoU9JajP6Y3iaOTd9rpR958FSHgKXultqMBWOKNllEms2ILIRViag/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzNRSZxHdqd4StDtBbVQTORvic9SGU3YKQg7R2eOMCIFblfeZtEVm8qmw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz3gyEia3Th6KHqaUQrm7PAMNicJClib7eX37FJoQmTwIMJQ8urZKIcNPLw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzqBDXiciaze81Fkuvy855jqnRkyQg64LER2mUzKSrFPr3iaCMPsicKM3XmA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdzVR5PDBENsvLhQ5jY2mf8wibmQFwIC6aZ9RXP9H2NMagg6m4lf6GDzQQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoS6pcj5htJYf2r92pCyDpdz7TBoRibb1xzMVd4J6U93CKAAO3oVG94edCOCiaFeRMic18wlV8xAvQ8VA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1&tp=wxpic)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XMLR9XzLxkPFW9qMEaWZrmiaicVY564rPheaHnumtal58EtRgDFAv7BbJaoatpaNtqnfYGYBQUs50ibZo5p88otUw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+- **转载申明：转载**本号文章请**注明作者**和**来源**，本号发布文章若存在版权等问题，请留言联系处理，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**41本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**249**元(原总价**439**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)

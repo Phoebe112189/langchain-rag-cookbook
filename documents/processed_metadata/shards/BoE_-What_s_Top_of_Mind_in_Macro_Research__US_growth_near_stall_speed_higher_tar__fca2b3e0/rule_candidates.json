@@ -1,0 +1,114 @@
+{
+  "status": "ok",
+  "doc_id": "c45209ad3f40",
+  "content_hash": "c45209ad3f40e0075b1fe487c4ecc2e1288888415926a2cc01b59ddc46156417",
+  "source_folder": "documents/研报/宏观研究关注重点_美国增长接近停滞速度，关税税率更高，英国央行（BoE）前瞻-What's Top of Mind in Macro Research_ US growth near stall speed, higher tariff rates, BoE preview",
+  "source_files": {
+    "md": "documents/研报/宏观研究关注重点_美国增长接近停滞速度，关税税率更高，英国央行（BoE）前瞻-What's Top of Mind in Macro Research_ US growth near stall speed, higher tariff rates, BoE preview/宏观研究关注重点_美国增长接近停滞速度，关税税率更高，英国央行（BoE）前瞻-What's Top of Mind in Macro Research_ US growth near stall speed, higher tariff rates, BoE preview.md",
+    "content_list": "documents/研报/宏观研究关注重点_美国增长接近停滞速度，关税税率更高，英国央行（BoE）前瞻-What's Top of Mind in Macro Research_ US growth near stall speed, higher tariff rates, BoE preview/宏观研究关注重点_美国增长接近停滞速度，关税税率更高，英国央行（BoE）前瞻-What's Top of Mind in Macro Research_ US growth near stall speed, higher tariff rates, BoE preview+内容列表.json",
+    "layout": "documents/研报/宏观研究关注重点_美国增长接近停滞速度，关税税率更高，英国央行（BoE）前瞻-What's Top of Mind in Macro Research_ US growth near stall speed, higher tariff rates, BoE preview/宏观研究关注重点_美国增长接近停滞速度，关税税率更高，英国央行（BoE）前瞻-What's Top of Mind in Macro Research_ US growth near stall speed, higher tariff rates, BoE preview+布局.json",
+    "model": "documents/研报/宏观研究关注重点_美国增长接近停滞速度，关税税率更高，英国央行（BoE）前瞻-What's Top of Mind in Macro Research_ US growth near stall speed, higher tariff rates, BoE preview/05ca497b-ee6f-4d17-a81e-b1b642a638e9_model.json"
+  },
+  "source": "GS",
+  "source_full_name": "Goldman Sachs",
+  "source_account": "GS",
+  "title": "What's Top of Mind in Macro Research: US growth near stall speed, higher tariff rates, BoE preview",
+  "subtitle": "Transcript",
+  "language": "en",
+  "publish_date_raw": "6 August 2025",
+  "publish_date_iso": "2025-08-06T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1754438400,
+  "ingest_time": 1771156125,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 7,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 63,
+      "list": 3,
+      "header": 23,
+      "footer": 7,
+      "image": 5,
+      "page_number": 6,
+      "table": 1
+    },
+    "table_count": 1,
+    "image_count": 5,
+    "text_count": 63,
+    "list_count": 3
+  },
+  "tickers": [
+    "AMP",
+    "GS",
+    "MMM",
+    "REG"
+  ],
+  "primary_ticker": "GS",
+  "causal_signals": [
+    "cost",
+    "performance",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

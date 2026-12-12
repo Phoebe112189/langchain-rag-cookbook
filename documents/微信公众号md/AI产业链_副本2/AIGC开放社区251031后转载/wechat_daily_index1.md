@@ -1,0 +1,66 @@
+
+## 2026-02-10
+- LLM_calls: 0
+
+### AIGC开放社区251031后转载
+- 奥数金牌模型DeepSeek_Math_V2发布_超越答案的自我验证与数学推理新范式 | ts=2025-12-01 09:44:03 | T3 | priority=10 | stale=False | alert=True | tags=strategy,ai_supplychain
+- _AI幻想_未来亦城_2025AI视听创作嘉年华作品征集来了_ | ts=2025-11-01 10:18:26 | T2 | priority=5 | stale=False | alert=False | tags=-
+- 不再迷恋规模_AI的下一场革命或是小而美的智能体 | ts=2025-11-19 10:43:04 | T3 | priority=7 | stale=False | alert=False | tags=-
+- 哲学家推测AI几千年内终结人类文明_还给出毁灭概率 | ts=2026-01-22 11:42:12 | T2 | priority=5 | stale=False | alert=False | tags=strategy
+- AI开发者集合_模力方舟_AI_应用开发沙龙邀你参加 | ts=2025-11-25 12:54:28 | T2 | priority=5 | stale=False | alert=False | tags=-
+- 评论送书___30分钟学会AI编程_cursor让编程像聊天一样简单_ | ts=2025-12-31 10:31:05 | T1 | priority=3 | stale=False | alert=False | tags=strategy
+- 三位AI殿堂级人物罕见同框_LeCun_李飞飞_谢赛宁团队用空间超感知让AI像人一样理解三维世界 | ts=2025-11-12 11:24:58 | T2 | priority=5 | stale=False | alert=False | tags=ai_supplychain
+- 微软全球AI采用报告_每6个人就有1个用AI_但差距正在失控 | ts=2026-01-20 10:12:08 | T3 | priority=7 | stale=False | alert=False | tags=strategy,ai_supplychain
+- AI大咖集结_专属权益___行业资源_算泥MVP招募重磅开启 | ts=2025-11-07 10:22:38 | T2 | priority=5 | stale=False | alert=False | tags=-
+- 议程公布_第三届人工智能生成内容国际会议暨大模型应用创新大会 | ts=2025-12-19 12:34:50 | T2 | priority=5 | stale=False | alert=False | tags=-
+- 开发者必学_谷歌和Kaggle推出5天免费智能体课程_5份重磅报告_解构AI智能体未来 | ts=2025-11-17 09:25:37 | T2 | priority=5 | stale=False | alert=False | tags=strategy,ai_supplychain
+- 联合AI天使会_对接百家顶级VC__星火计划_正式启动招募 | ts=2026-01-30 14:32:16 | T3 | priority=7 | stale=False | alert=False | tags=strategy
+- _寻找故事之魂_编剧招募计划 | ts=2026-01-20 10:12:08 | T2 | priority=5 | stale=False | alert=False | tags=-
+- AI漫剧版权撕X大战_这回真的炸了_ | ts=2026-01-12 09:20:16 | T2 | priority=5 | stale=False | alert=False | tags=-
+- _OPC专场活动_带你解锁AI_创业新路线_ | ts=2025-12-23 11:11:15 | T2 | priority=5 | stale=False | alert=False | tags=strategy
+- AI大咖集结_专属权益___行业资源_算泥社区MVP重磅招募 | ts=2025-12-16 11:09:04 | T2 | priority=5 | stale=False | alert=False | tags=-
+- Z_Image标准版开源_更具可塑性的图像生成全能基座 | ts=2026-01-30 11:00:28 | T2 | priority=5 | stale=False | alert=False | tags=strategy
+- 模型即智能体_Kimi_K2_Thinking多项评估超越顶尖闭源模型_300轮工具调用不疲倦 | ts=2025-11-10 10:24:29 | T2 | priority=10 | stale=False | alert=True | tags=strategy
+- 比SOTA快9倍_谷歌DeepMind时空重建_把视频变成时空搜索引擎 | ts=2026-01-26 11:14:04 | T2 | priority=5 | stale=False | alert=False | tags=strategy,ai_supplychain
+- 30部佳作突围_2025_AI视听创作嘉年华晋级名单揭晓_总决赛11月25日启幕 | ts=2025-11-24 11:22:17 | T2 | priority=5 | stale=False | alert=False | tags=-
+- 玩转_OPC_创业工具_AI_助力轻量创业_1月6日20_00线上直播_ | ts=2026-01-06 10:13:42 | T2 | priority=5 | stale=False | alert=False | tags=-
+- 50000元奖池__算网杯_2025_AIGC开发者大赛正式启动_ | ts=2025-11-12 11:31:55 | T2 | priority=5 | stale=False | alert=False | tags=-
+- Nature重磅_打破AI安全边界_微调代码为何会引发全面失准_ | ts=2026-01-20 10:12:08 | T2 | priority=5 | stale=False | alert=False | tags=us_macro,strategy,ai_supplychain
+- 填问卷领福利_高校算力资源建设_您的意见很重要 | ts=2026-01-05 09:11:14 | T2 | priority=5 | stale=False | alert=False | tags=-
+- 为何95_的AI项目注定失败_回到未来_策略型代理AI才是正确路径 | ts=2026-01-09 10:25:15 | T3 | priority=7 | stale=False | alert=False | tags=us_macro,strategy,ai_supplychain
+- _2025_提示工程从入门到进阶指南_12月11日发布 | ts=2025-12-11 09:29:03 | T2 | priority=5 | stale=False | alert=False | tags=-
+- _算网杯_2025_AIGC_开发者大赛决赛入围名单公布 | ts=2026-01-08 09:13:28 | T2 | priority=5 | stale=False | alert=False | tags=-
+- AI漫剧共创招募令_寻找下一个爆款合伙人_ | ts=2025-12-26 10:28:06 | T2 | priority=5 | stale=False | alert=False | tags=-
+- 代码为刃_创意为甲_探索国产AI应用新路径____算网杯_2025_AIGC开发者大赛圆满落幕 | ts=2026-01-19 12:43:55 | T2 | priority=5 | stale=False | alert=False | tags=-
+- AI_First_IBM报告揭秘未来五年的商业增长密码 | ts=2026-01-22 11:42:12 | T3 | priority=7 | stale=False | alert=False | tags=-
+- 全网围观的2025大语言模型回顾_AI大牛karpathy总结了六大关键节点 | ts=2025-12-23 11:11:15 | T3 | priority=7 | stale=False | alert=False | tags=strategy
+- _AI不是工具_是工人___英伟达GTC_2025_黄仁勋如是说 | ts=2025-11-03 10:18:12 | T3 | priority=10 | stale=False | alert=True | tags=ai_supplychain
+- Transformers来到了v5时代_从工具包到真理之源_AI时代的操作系统内核的极简进化论 | ts=2025-12-04 10:57:36 | T3 | priority=10 | stale=False | alert=True | tags=strategy
+- 万元奖金_免费算力加持_AIGC_大模型全场景开放_2025_AIGC开发者大赛火热报名中_ | ts=2025-12-29 08:51:32 | T2 | priority=5 | stale=False | alert=False | tags=-
+- AI_漫剧核心主创(编剧_导演)招募计划 | ts=2025-12-23 16:28:26 | T2 | priority=5 | stale=False | alert=False | tags=-
+- 智谱联合清华开源多图参考视频生成模型_带来主体一致性新高度 | ts=2025-10-31 14:40:31 | T2 | priority=5 | stale=False | alert=False | tags=strategy
+- 重磅来袭_AIGC_2025将于杭州盛大举行_生成式AI年度盛会全面启动报名 | ts=2025-12-08 10:03:41 | T2 | priority=5 | stale=False | alert=False | tags=-
+- 2026数据中心趋势报告_从芯片到工地全球数据中心十大演变 | ts=2026-01-09 10:25:15 | T3 | priority=7 | stale=False | alert=False | tags=us_macro,strategy,ai_supplychain
+- 评论送书___扣子空间为何全网爆火_它真能帮你干活吗_ | ts=2026-01-04 09:49:51 | T2 | priority=5 | stale=False | alert=False | tags=-
+- 50000元奖池__算网杯_2025_AIGC开发者大赛邀你参加_ | ts=2025-11-20 12:06:21 | T2 | priority=5 | stale=False | alert=False | tags=-
+- 最强搜索智能体_MiroThinker_v1_5再次刷新榜单 | ts=2026-01-07 09:24:59 | T2 | priority=5 | stale=False | alert=False | tags=strategy
+- 不可错过的AI视听盛宴_2025_AI_视听创作嘉年华(线下总决赛)邀你参与_ | ts=2025-11-19 10:43:04 | T2 | priority=5 | stale=False | alert=False | tags=-
+- AGI只是硅谷的幻想__AI科学家盛赞中国_并从物理学角度宣告我们永远造不出AGI | ts=2025-12-24 11:04:22 | T3 | priority=7 | stale=False | alert=False | tags=ai_supplychain
+- 南京大学FinTech大模型实验室招募_AGI_区块链经济金融方向斯坦福联培博士生 | ts=2025-12-25 10:19:50 | T2 | priority=5 | stale=False | alert=False | tags=us_macro,ai_supplychain
+- 世界首个_李飞飞团队推出物理推理基准_大模型统统不及格_ | ts=2025-12-30 08:44:32 | T2 | priority=10 | stale=False | alert=True | tags=-
+- _时代_2025重塑世界的五大AI进展 | ts=2025-12-30 08:44:32 | T3 | priority=7 | stale=False | alert=False | tags=strategy,ai_supplychain
+- 最强开源机器人大脑_蚂蚁两万小时真机数据开启物理AI缩放定律 | ts=2026-01-30 11:00:28 | T2 | priority=10 | stale=False | alert=True | tags=strategy
+- 成功率100__中科院发现用善意迷惑AI_能让它作恶_AI也经受不住糖衣毒药的攻击 | ts=2025-10-31 14:40:31 | T3 | priority=7 | stale=False | alert=False | tags=strategy,ai_supplychain
+- 中美AI竞争的四种未来_OpenAI情报与调查团队指出决胜点 | ts=2026-01-05 09:11:14 | T3 | priority=7 | stale=False | alert=False | tags=ai_supplychain
+- _2025_AI_大模型开发生态白皮书_11月7日发布 | ts=2025-11-06 11:20:23 | T2 | priority=5 | stale=False | alert=False | tags=-
+- 砂之船___炎黄盈动_基于企业级AI平台_加速智能商业运营落地 | ts=2025-12-22 11:09:25 | T2 | priority=5 | stale=False | alert=False | tags=us_macro
+- 万元奖金___免费算力加持_AIGC_大模型全场景开放_2025_AIGC_开发者大赛火热报名中_ | ts=2025-12-29 08:51:32 | T2 | priority=5 | stale=False | alert=False | tags=-
+- 顶峰相见__算网杯_2025_AIGC_开发者大赛1月17日苏州迎来决赛_ | ts=2026-01-15 09:44:44 | T2 | priority=5 | stale=False | alert=False | tags=-
+- _算网杯_2025_AIGC_开发者大赛今日苏州迎来决赛_ | ts=2026-01-17 09:05:15 | T2 | priority=5 | stale=False | alert=False | tags=-
+- 炎黄盈动重磅发布企业级AI平台_全面加速企业AI价值落地 | ts=2025-12-10 10:14:25 | T3 | priority=7 | stale=False | alert=False | tags=strategy,ai_supplychain
+- _2025提示工程从入门到进阶指南_正式发布___中科算网算泥社区 | ts=2025-12-11 15:18:06 | T3 | priority=7 | stale=False | alert=False | tags=strategy,ai_supplychain
+- 万元奖金___免费算力加持_2025_AIGC_开发者大赛火热报名中_ | ts=2025-11-27 09:48:34 | T2 | priority=5 | stale=False | alert=False | tags=-
+- 百度伐谋申请企业超2000家_发布同舟生态伙伴计划加速共创落地 | ts=2025-12-25 18:12:23 | T3 | priority=7 | stale=False | alert=False | tags=strategy
+- 商汤推出NEO_原生多模态仅使用3_9亿图文对_性能比肩甚至超越数十亿数据模型 | ts=2025-12-10 10:14:25 | T2 | priority=5 | stale=False | alert=False | tags=strategy
+- 冲刺全球大模型第一股_智谱与MiniMax双双过会 | ts=2025-12-26 10:28:06 | T3 | priority=7 | stale=False | alert=False | tags=us_macro,ai_supplychain
+- 登顶全球开源Top_2_AI才女罗福莉首秀_小米MiMo_V2_Flash开源 | ts=2025-12-19 12:34:50 | T2 | priority=10 | stale=False | alert=True | tags=strategy

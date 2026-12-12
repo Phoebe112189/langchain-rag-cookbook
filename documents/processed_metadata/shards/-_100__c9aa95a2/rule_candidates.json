@@ -1,0 +1,192 @@
+{
+  "status": "ok",
+  "doc_id": "13b0d94959c5",
+  "content_hash": "13b0d94959c5b4a26848ac6bb01c79683ba234ed4b0e37678eb131dc6331d88b",
+  "source_folder": "documents/研报/博通公司-第四家人工智能客户带来 100 亿美元增量收入；强劲的人工智能项目管线和创纪录的积压订单支撑多年持续增长态势；重申增持",
+  "source_files": {
+    "md": "documents/研报/博通公司-第四家人工智能客户带来 100 亿美元增量收入；强劲的人工智能项目管线和创纪录的积压订单支撑多年持续增长态势；重申增持/博通公司-第四家人工智能客户带来 100 亿美元增量收入；强劲的人工智能项目管线和创纪录的积压订单支撑多年持续增长态势；重申增持.md",
+    "content_list": "documents/研报/博通公司-第四家人工智能客户带来 100 亿美元增量收入；强劲的人工智能项目管线和创纪录的积压订单支撑多年持续增长态势；重申增持/博通公司-第四家人工智能客户带来 100 亿美元增量收入；强劲的人工智能项目管线和创纪录的积压订单支撑多年持续增长态势；重申增持+内容列表.json",
+    "layout": "documents/研报/博通公司-第四家人工智能客户带来 100 亿美元增量收入；强劲的人工智能项目管线和创纪录的积压订单支撑多年持续增长态势；重申增持/博通公司-第四家人工智能客户带来 100 亿美元增量收入；强劲的人工智能项目管线和创纪录的积压订单支撑多年持续增长态势；重申增持+布局.json",
+    "model": "documents/研报/博通公司-第四家人工智能客户带来 100 亿美元增量收入；强劲的人工智能项目管线和创纪录的积压订单支撑多年持续增长态势；重申增持/c9635c77-ce4f-4f99-adc2-71dc2ba0f7e6_model.json"
+  },
+  "source": "JPM",
+  "source_full_name": "J.P. Morgan",
+  "source_account": "JPM",
+  "title": "Broadcom Inc: Overweight",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": null,
+  "publish_date_iso": null,
+  "publish_timezone": null,
+  "observation_time": null,
+  "ingest_time": 1771156104,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 16,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 100,
+      "image": 4,
+      "table": 18,
+      "header": 109,
+      "footer": 5,
+      "page_number": 15,
+      "list": 2
+    },
+    "table_count": 18,
+    "image_count": 4,
+    "text_count": 100,
+    "list_count": 2
+  },
+  "tickers": [
+    "ADI",
+    "AMAT",
+    "AMD",
+    "AMP",
+    "AVGO",
+    "CDNS",
+    "DIS",
+    "INTC",
+    "JPM",
+    "KLAC",
+    "LRCX",
+    "MAR",
+    "MCHP",
+    "META",
+    "MMM",
+    "MRVL",
+    "MSCI",
+    "NVDA",
+    "NXPI",
+    "SNPS",
+    "SWKS",
+    "TXN",
+    "WDC"
+  ],
+  "primary_ticker": "AVGO",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "yield",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_observation_time"
+  ],
+  "quality_score": 0.75,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AMD",
+      "AVGO",
+      "INTC",
+      "JPM",
+      "MRVL",
+      "MSCI",
+      "NVDA",
+      "SWKS",
+      "WDC"
+    ],
+    "candidate_count": 3,
+    "relation_type_counts": {
+      "FORECAST_METRIC": 2,
+      "USES_TECHNOLOGY": 1
+    },
+    "mapped_enum_counts": {
+      "FORECAST_METRIC": 2,
+      "USES_TECHNOLOGY": 1
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 3,
+        "accepted_candidate_count": 3,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "AVGO",
+        "target_eid_candidate": "METRIC_PRICE_TARGET",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Our Dec 2026 price target of  $400 assumes that AVGO trades at 30x multiple applied to our CY26E exit run-rate earnings power of$ 13 per share. Our target multiple is broadly in-line with AI peers trading at 30-35x, given AVGO's best-in-class operating/ free c",
+        "confidence_rule": 0.87,
+        "pattern_id": "sent_target_price_value",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NVDA",
+        "target_eid_candidate": "AVGO",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "Broadcom reported better-than-expected results for the Jul-Qtr and provided solid revenue outlook for the Oct-Qtr, driven by accelerating AI demand, stabilizing non-AI semiconductors, and continued solid momentum from VMware. The company reported  $5.2B in AI ",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NVDA",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Broadcom reported better-than-expected results for the Jul-Qtr and provided solid revenue outlook for the Oct-Qtr, driven by accelerating AI demand, stabilizing non-AI semiconductors, and continued solid momentum from VMware. The company reported  $5.2B in AI ",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": null,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

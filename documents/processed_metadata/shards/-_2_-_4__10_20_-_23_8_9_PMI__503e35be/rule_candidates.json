@@ -1,0 +1,129 @@
+{
+  "status": "ok",
+  "doc_id": "7af51fc8c2a3",
+  "content_hash": "7af51fc8c2a305fe8c7a69ad4f825b68c75af97184a3dd737a7cbc0eefe60d1b",
+  "source_folder": "documents/研报/中国每周展望 - 交易周缩短，市场上涨 2 - 4_；四中全会将于 10 月 20 - 23 日召开；8 月工业利润激增；9 月 PMI 喜忧参半",
+  "source_files": {
+    "md": "documents/研报/中国每周展望 - 交易周缩短，市场上涨 2 - 4_；四中全会将于 10 月 20 - 23 日召开；8 月工业利润激增；9 月 PMI 喜忧参半/中国每周展望 - 交易周缩短，市场上涨 2 - 4_；四中全会将于 10 月 20 - 23 日召开；8 月工业利润激增；9 月 PMI 喜忧参半.md",
+    "content_list": "documents/研报/中国每周展望 - 交易周缩短，市场上涨 2 - 4_；四中全会将于 10 月 20 - 23 日召开；8 月工业利润激增；9 月 PMI 喜忧参半/中国每周展望 - 交易周缩短，市场上涨 2 - 4_；四中全会将于 10 月 20 - 23 日召开；8 月工业利润激增；9 月 PMI 喜忧参半+内容列表.json",
+    "layout": "documents/研报/中国每周展望 - 交易周缩短，市场上涨 2 - 4_；四中全会将于 10 月 20 - 23 日召开；8 月工业利润激增；9 月 PMI 喜忧参半/中国每周展望 - 交易周缩短，市场上涨 2 - 4_；四中全会将于 10 月 20 - 23 日召开；8 月工业利润激增；9 月 PMI 喜忧参半+布局.json",
+    "model": "documents/研报/中国每周展望 - 交易周缩短，市场上涨 2 - 4_；四中全会将于 10 月 20 - 23 日召开；8 月工业利润激增；9 月 PMI 喜忧参半/95652857-5e7f-479d-898e-594e56086957_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "CHINA WEEKLY KICKSTART: Markets gained 2-4% in a shortened trading week; 4th Plenum to be held Oct 20-23; Industrial profits surged in August; Mixed PMs in September",
+  "subtitle": "Performance (Pages 7-11)",
+  "language": "en",
+  "publish_date_raw": "4 October 2025",
+  "publish_date_iso": "2025-10-04T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1759536000,
+  "ingest_time": 1771155746,
+  "doc_type": "Earnings Preview",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 24,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 97,
+      "list": 1,
+      "header": 70,
+      "footer": 29,
+      "image": 89,
+      "page_number": 23,
+      "table": 20
+    },
+    "table_count": 20,
+    "image_count": 89,
+    "text_count": 97,
+    "list_count": 1
+  },
+  "tickers": [
+    "AMP",
+    "FDS",
+    "GS",
+    "MAR",
+    "MMM",
+    "MPC",
+    "MSCI",
+    "MTD",
+    "NDAQ",
+    "PDD",
+    "PEG",
+    "V"
+  ],
+  "primary_ticker": "MAR",
+  "causal_signals": [
+    "yield",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "MPC",
+      "MSCI",
+      "PEG"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

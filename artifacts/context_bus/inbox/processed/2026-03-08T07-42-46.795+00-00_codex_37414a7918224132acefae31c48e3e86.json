@@ -1,0 +1,29 @@
+{
+  "workspace_id": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook",
+  "session_id": "019c9422-5a95-7ea2-b0e2-11b029225890",
+  "thread_id": "019c9422-5a95-7ea2-b0e2-11b029225890",
+  "task_id": "legacy_migration_repair",
+  "run_id": null,
+  "source_app": "codex",
+  "ts": "2026-03-08T07:42:46.795+00:00",
+  "event_type": "chat_turn",
+  "retention_class": "short",
+  "topic_tags": [
+    "legacy",
+    "repair_reimport",
+    "codex",
+    "role_user"
+  ],
+  "excerpt": "user: 1.[{\"total\":12546,\"with_parent\":12546,\"doc_cnt\":135,\"parent_cnt\":135}]\n[{\"total\":12546,\"with_obs_time\":1820,\"with_publish_date\":1820}]\n[{\"recent_180d\":1820}  2.回归脚本：(venv) phoebewong@PhoebedeMacBook-Air langchain-rag-cookbook % python3 /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/test_hybrid_retrieval.py\n\n\n============================= Phase 3 验收测试: 三路混合检索 =============================\n\n📋 配置: NEO4J_PASSWORD ✅ | DEEPSEEK/OPENAI API ✅\n\n============================== 测试 1: FTS5 因果邻近搜索 ==============================\n\n🔧 初始化 RecordManager...\n✅ 使用 DeepSeek API\n🔧 同步 entity_fts 虚拟表...\n   ✅ FTS5 同步完成\n\n📝 查询 NEAR(TPU, 成本): 返回 0 条\n\n📝 查询 TPU: 返回 2 条\n   [1] TPU (EID: TECH_TPU)\n   [2] TPU v7/v8AX (EID: TECH_TPU_V7_V8AX)\n\n=========================== 测试 2: 对比实验 - 仅语义 vs 三路混合 ===========================\n\n🔧 初始化 HybridRetrieverV3...\nINFO:rag.hybrid_retriever_v3:✅ RecordManager 已连接（SQLite FTS5）\nINFO:rag.hybrid_retriever_v3:✅ Neo4j 已连接（Graph Hop）\nINFO:rag.hybrid_retriever_v3:✅ FlashRank Re",
+  "summary": "user: 1.[{\"total\":12546,\"with_parent\":12546,\"doc_cnt\":135,\"parent_cnt\":135}]\n[{\"total\":12546,\"with_obs_time\":1820,\"with_publish_date\":1820}]\n[{\"recent_180d\":1820}  2.回归脚本：(venv) phoebewong@PhoebedeMacBook-Air langchain-rag-cookbook % python3 /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/test_hybrid_retrieval.py\n\n\n============================= Phase 3 验收测试: 三路混合检索 =============================\n\n📋 配置: NEO4J_PASSWORD ✅ | DEEPSEEK/OPENAI API ✅\n\n============================== 测试 1: FTS5 因果邻近搜索 ==============================\n\n🔧 初始化 RecordManager...\n✅ 使用 DeepSeek API\n🔧 同步 entity_fts 虚拟表...\n   ✅ FTS5 同步完成\n\n📝 查询 NEAR(TPU, 成本): 返回 0 条\n\n📝 查询 TPU: 返回 2 条\n   [1] TPU (EID: TECH_TPU)\n   [2] TPU v7/v8AX (EID: TECH_TPU_V7_V8AX)\n\n=========================== 测试 2: 对比实验 - 仅语义 vs 三路混合 ===========================\n\n🔧 初始化 HybridRetrieverV3...\nINFO:rag.hybrid_retriever_v3:✅ RecordManager 已连接（SQLite FTS5）\nINFO:rag.hybrid_retriever_v3:✅ Neo4j 已连接（Graph Hop）\nINFO:rag.hybrid_retriever_v3:✅ FlashRank Re",
+  "payload": {
+    "role": "user",
+    "user_text_excerpt": "1.[{\"total\":12546,\"with_parent\":12546,\"doc_cnt\":135,\"parent_cnt\":135}]\n[{\"total\":12546,\"with_obs_time\":1820,\"with_publish_date\":1820}]\n[{\"recent_180d\":1820}  2.回归脚本：(venv) phoebewong@PhoebedeMacBook-Air langchain-rag-cookbook % python3 /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/test_hybrid_retrieval.py\n\n\n============================= Phase 3 验收测试: 三路混合检索 =============================\n\n📋 配置: NEO4J_PASSWORD ✅ | DEEPSEEK/OPENAI API ✅\n\n============================== 测试 1: FTS5 因果邻近搜索 ==============================\n\n🔧 初始化 RecordManager...\n✅ 使用 DeepSeek API\n🔧 同步 entity_fts 虚拟表...\n   ✅ FTS5 同步完成\n\n📝 查询 NEAR(TPU, 成本): 返回 0 条\n\n📝 查询 TPU: 返回 2 条\n   [1] TPU (EID: TECH_TPU)\n   [2] TPU v7/v8AX (EID: TECH_TPU_V7_V8AX)\n\n=========================== 测试 2: 对比实验 - 仅语义 vs 三路混合 ===========================\n\n🔧 初始化 HybridRetrieverV3...\nINFO:rag.hybrid_retriever_v3:✅ RecordManager 已连接（SQLite FTS5）\nINFO:rag.hybrid_retriever_v3:✅ Neo4j 已连接（Graph Hop）\nINFO:rag.hybrid_retriever_v3:✅ FlashRank Reranker 初始化成功: ms-marco-MultiBERT-L-12\nINFO:rag.hybrid_retriever_v3:✅ HybridRetrieverV3 初始化完成 (召回比例 8:8:4)\n   ✅ HybridRetrieverV3 初始化成功\n\n-------------------------------- 查询: TPU 成本优势分析 ----------------",
+    "assistant_text_excerpt": "",
+    "source_file": "/Users/phoebewong/.codex/sessions/2026/02/25/rollout-2026-02-25T17-30-05-019c9422-5a95-7ea2-b0e2-11b029225890.jsonl"
+  },
+  "need_raw": false,
+  "importance": 40,
+  "blob_ref": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/artifacts/context_bus/blobs/93d94a76c630410985c6b20e71dbcd27.zst",
+  "blob_size_bytes": 3766
+}

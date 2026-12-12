@@ -1,0 +1,261 @@
+# 删除报告：RAG_101_分块策略______为何_何时以及如何分块以增强_RAG.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/RAG_101_分块策略______为何_何时以及如何分块以增强_RAG.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__RAG_101____________RAG__a6699b64.md
+
+## 统计
+- 原始行数: 389
+- 正则后行数: 340
+- 最终行数: 340
+- 正则删除行数(估算): 153
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 153
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7FFBfnTCHhDs3lxxaDiaevHDjzV2W7KkNcEANIvfo5ebb7aticibLXibbygw/0?wx_fmt=jpeg)
+- [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7FSSlKYEpmIeQuqgcy7nhyt8EYNqccFtPzTVLde7t08vopzhVqndiaq5A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7F3ficd3aicf7lCFn2fXG8gLkuXB1GicuGJwO1JBt6xgtmxIbKFWYhtGN6Q/640?wx_fmt=png&from=appmsg)GPT-4 模型的上下文窗口限制（引自OpenAI）
+- 导入请求。  
+- 从tiktoken导入encoding\_for\_model   
+- url = "https://www.gutenberg.org/cache/epub/3070/pg3070.txt"  
+-  response = request.get(url)   
+- if response.status\_code == 200 :   
+-     book\_full\_text = response.textcoder   
+- \= encoding\_for\_model( "gpt-4o" )   
+- tokens =coder.encode(book\_full\_text)   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7F0CcQSzonzwUe4ibK4a9nwUkBJp3knCAIQl9DJmvEc9ibc5WMc2dew1LQ/640?wx_fmt=png&from=appmsg)
+- def  naive\_splitter\_v2 ( text：str，separators：List \[ str \] = \[ "\\n"，"\\r" \] ) -> List \[ str \]：  
+-     """在每个分隔符处拆分文本"""  
+-      splits = \[text\]   
+-     for sep in Separators：  
+-         splits = \[segment for part in result for section in part.split(sep) if section\]   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7FiaaAD2omrasib2n54hSTHBmibicAccBuRDKtVFMgQMCHRV3eiauGEohmhoA/640?wx_fmt=png&from=appmsg)
+- def  fixed\_window\_splitter ( text: str , chunk\_size: int = 1000 ) -> List \[ str \]:   
+-     """按给定的 chunk\_size 分割文本"""  
+-      splits = \[\]   
+-     for i in  range ( 0 , len (text), chunk\_size):   
+-         splits.append(text\[i:i + chunk\_size\])   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7F8ITBOr0TrWHIfIz5BiatNiaJ2grr3yaB8jRLZ3wL7FxTdUHIfPWU8ic1g/640?wx_fmt=png&from=appmsg)
+- def  fixed\_window\_with\_overlap\_splitter ( text: str , chunk\_size: int = 1000 , chunk\_overlap: int = 10 ) -> List \[ str \]:   
+-     """以给定的 chunk\_size 分割文本，并从 start - chunk\_overlap 位置开始下一个块"""  
+-      chunks = \[\]   
+-     start = 0   
+-     while start <= len (text):   
+-         end = start + chunk\_size   
+-         chunks.append(text\[start:end\])   
+-         start = end - chunk\_overlap   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7FAzauicyEE7NCicKwdIGV1O60OD6X47fgsHRZNucRDpdW5WZu2PWBTEkA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7F8xHefPRJXofCYqBYeoavvF2bd2iaWvtBAI5gXdJIaXyCoK73Hpz54MA/640?wx_fmt=png&from=appmsg)
+- def  semantic\_splitter ( text：str， chunk\_size：int = 1000， chunk\_overlap：int = 10 ) -> List \[ str \]：  
+-     from flair.models import SequenceTagger   
+-     from flair.data import Sentence   
+-     from flair.splitter import SegtokSentenceSplitter   
+-     splitter = SegtokSentenceSplitter()   
+-     \# 将文本拆分为句子  
+-     sentence = splitter.split(text)   
+-     chunks = \[\]   
+-     current\_chunk = ""   
+-     for sentence in sentences:   
+-         \# 将句子添加到当前块  
+-         if  len (current\_chunk) + len (sentence.to\_plain\_string()) <= chunk\_size：  
+-             current\_chunk += " " + sentence.to\_plain\_string()   
+-         else：  
+-             \# 如果添加下一个句子超出最大大小，则开始一个新块  
+-             chunks.append(current\_chunk.strip())   
+-             current\_chunk = sentence.to\_plain\_string()   
+-     \# 如果存在，则添加最后一个块  
+-     if current\_chunk：  
+-         chunks.append(current\_chunk.strip())  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7FMejBM484QE4WC1BjiahqgctdSH6QCP5m5Y6ic9PeV0IdXiaBaTttt9k4g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7F5Hl2ZB8R3TCaB5rvDh8FlsghJgaQpfq1wE9N1fScHKiaSoN50OtA1ibw/640?wx_fmt=png&from=appmsg)
+- def  embedding\_splitter ( text\_data, chunk\_size= 400 ):   
+-     import os   
+-     import nltk   
+-     from langchain\_openai.embeddings import AzureOpenAIEmbeddings   
+-     from sklearn.metrics.pairwise import cosine\_similarity   
+-     import numpy as np   
+-     from dotenv import load\_dotenv, find\_dotenv   
+-     from tqdm import tqdm   
+-     from flair.splitter import SegtokSentenceSplitter   
+-     load\_dotenv(find\_dotenv())   
+-     \# 设置 Azure OpenAI API 环境变量（确保这些变量已在您的环境中设置）  
+-     \# 您也可以直接在您的环境中设置这些变量  
+-     \# os.environ\["OPENAI\_API\_KEY"\] = "your-azure-openai-api-key"   
+-     \# os.environ\["OPENAI\_API\_BASE"\] = "your-azure-openai-api-endpoint"  
+-      os.environ\[ "OPENAI\_API\_VERSION" \] = "2023-05-15"   
+-     \# 使用 LangChain 的 Azure 支持初始化 OpenAIEmbeddings  
+-      embedding\_model = AzureOpenAIEmbeddings(deployment= "text-embedding-ada-002-01" )   \# 使用您的 Azure 模型名称  
+-     \# 步骤 1：将文本拆分为句子  
+-     def  split\_into\_sentences ( text ):   
+-         splitter = SegtokSentenceSplitter()   
+-         \# 将文本拆分为句子  
+-         sentence = splitter.split(text)   
+-         sentence\_str = \[\]   
+-         for sentence in sentences:   
+-             sentence\_str.append(sentence.to\_plain\_string())   
+-         return sentence\_str\[: 100 \]   
+-     \# 步骤 2：使用相同的 Azure 嵌入模型获取每个句子的嵌入  
+-     def  get\_embeddings ( sentence ):   
+-         embeddings = \[\]   
+-         for sentence in tqdm(sentences, desc= "生成嵌入" ):   
+-             embedding = embedding\_model.embed\_documents(\[sentence\])   \# 嵌入单个句子  
+-             embeddings.append(embedding\[ 0 \])   \# embed\_documents 返回一个列表，因此取第一个元素  
+-         return embeddings   
+-     \# 步骤 3：根据句子嵌入、相似度阈值和最大块字符大小形成块  
+-     def  form\_chunks ( sentences, embeddings, similarity\_threshold= 0.7 , chunk\_size= 500):   
+-         chunks = \[\]   
+-         current\_chunk = \[\]   
+-         current\_chunk\_emb = \[\]   
+-         current\_chunk\_length = 0   \# 跟踪当前块的字符长度  
+-         for i, (sentence, emb) in  enumerate ( zip (sentences, embeddings)):   
+-             emb = np.array(emb)   \# 确保嵌入是一个 numpy 数组  
+-             sentence\_length = len (sentence)   \# 计算句子的长度  
+-             if current\_chunk:   
+-                 \# 计算与当前块的嵌入的相似度（块中嵌入的平均值）  
+-                  chunk\_emb = np.mean(np.array(current\_chunk\_emb), axis= 0 ).reshape( 1 , - 1 )   \# 块的平均嵌入  
+-                 similarity = cosine\_similarity(emb.reshape( 1 , - 1 ), chunk\_emb)\[ 0 \]\[ 0 \]   
+-                 if similarity < similarity\_threshold或current\_chunk\_length + sentence\_length > chunk\_size:   
+-                     \# 如果相似度低于阈值或添加此句子超出最大块大小，则创建一个新块  
+-                     chunks.append(current\_chunk)   
+-                     current\_chunk = \[sentence\]   
+-                     current\_chunk\_emb = \[emb\]   
+-                     current\_chunk\_length = sentence\_length   \# 重置块长度  
+-                 else :   
+-                     \# 否则，将句子添加到当前块  
+-                     current\_chunk.append(sentence)   
+-                     current\_chunk\_emb.append(emb)   
+-                     current\_chunk\_length += sentence\_length   \# 更新块长度  
+-             else :   
+-                 current\_chunk.append(sentence)   
+-                 current\_chunk\_emb = \[emb\]   
+-                 current\_chunk\_length = sentence\_length   \# 设置初始块长度  
+-         \# 添加最后一个块  
+- ...(其余 33 行省略)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7FFBfnTCHhDs3lxxaDiaevHDjzV2W7KkNcEANIvfo5ebb7aticibLXibbygw/0?wx_fmt=jpeg)
+- [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7FSSlKYEpmIeQuqgcy7nhyt8EYNqccFtPzTVLde7t08vopzhVqndiaq5A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7F3ficd3aicf7lCFn2fXG8gLkuXB1GicuGJwO1JBt6xgtmxIbKFWYhtGN6Q/640?wx_fmt=png&from=appmsg)GPT-4 模型的上下文窗口限制（引自OpenAI）
+- 导入请求。  
+- 从tiktoken导入encoding\_for\_model   
+- url = "https://www.gutenberg.org/cache/epub/3070/pg3070.txt"  
+-  response = request.get(url)   
+- if response.status\_code == 200 :   
+-     book\_full\_text = response.textcoder   
+- \= encoding\_for\_model( "gpt-4o" )   
+- tokens =coder.encode(book\_full\_text)   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7F0CcQSzonzwUe4ibK4a9nwUkBJp3knCAIQl9DJmvEc9ibc5WMc2dew1LQ/640?wx_fmt=png&from=appmsg)
+- def  naive\_splitter\_v2 ( text：str，separators：List \[ str \] = \[ "\\n"，"\\r" \] ) -> List \[ str \]：  
+-     """在每个分隔符处拆分文本"""  
+-      splits = \[text\]   
+-     for sep in Separators：  
+-         splits = \[segment for part in result for section in part.split(sep) if section\]   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7FiaaAD2omrasib2n54hSTHBmibicAccBuRDKtVFMgQMCHRV3eiauGEohmhoA/640?wx_fmt=png&from=appmsg)
+- def  fixed\_window\_splitter ( text: str , chunk\_size: int = 1000 ) -> List \[ str \]:   
+-     """按给定的 chunk\_size 分割文本"""  
+-      splits = \[\]   
+-     for i in  range ( 0 , len (text), chunk\_size):   
+-         splits.append(text\[i:i + chunk\_size\])   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7F8ITBOr0TrWHIfIz5BiatNiaJ2grr3yaB8jRLZ3wL7FxTdUHIfPWU8ic1g/640?wx_fmt=png&from=appmsg)
+- def  fixed\_window\_with\_overlap\_splitter ( text: str , chunk\_size: int = 1000 , chunk\_overlap: int = 10 ) -> List \[ str \]:   
+-     """以给定的 chunk\_size 分割文本，并从 start - chunk\_overlap 位置开始下一个块"""  
+-      chunks = \[\]   
+-     start = 0   
+-     while start <= len (text):   
+-         end = start + chunk\_size   
+-         chunks.append(text\[start:end\])   
+-         start = end - chunk\_overlap   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7FAzauicyEE7NCicKwdIGV1O60OD6X47fgsHRZNucRDpdW5WZu2PWBTEkA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7F8xHefPRJXofCYqBYeoavvF2bd2iaWvtBAI5gXdJIaXyCoK73Hpz54MA/640?wx_fmt=png&from=appmsg)
+- def  semantic\_splitter ( text：str， chunk\_size：int = 1000， chunk\_overlap：int = 10 ) -> List \[ str \]：  
+-     from flair.models import SequenceTagger   
+-     from flair.data import Sentence   
+-     from flair.splitter import SegtokSentenceSplitter   
+-     splitter = SegtokSentenceSplitter()   
+-     \# 将文本拆分为句子  
+-     sentence = splitter.split(text)   
+-     chunks = \[\]   
+-     current\_chunk = ""   
+-     for sentence in sentences:   
+-         \# 将句子添加到当前块  
+-         if  len (current\_chunk) + len (sentence.to\_plain\_string()) <= chunk\_size：  
+-             current\_chunk += " " + sentence.to\_plain\_string()   
+-         else：  
+-             \# 如果添加下一个句子超出最大大小，则开始一个新块  
+-             chunks.append(current\_chunk.strip())   
+-             current\_chunk = sentence.to\_plain\_string()   
+-     \# 如果存在，则添加最后一个块  
+-     if current\_chunk：  
+-         chunks.append(current\_chunk.strip())  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7FMejBM484QE4WC1BjiahqgctdSH6QCP5m5Y6ic9PeV0IdXiaBaTttt9k4g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhIianTzUiaxDF7iaJmlOlZoM7F5Hl2ZB8R3TCaB5rvDh8FlsghJgaQpfq1wE9N1fScHKiaSoN50OtA1ibw/640?wx_fmt=png&from=appmsg)
+- def  embedding\_splitter ( text\_data, chunk\_size= 400 ):   
+-     import os   
+-     import nltk   
+-     from langchain\_openai.embeddings import AzureOpenAIEmbeddings   
+-     from sklearn.metrics.pairwise import cosine\_similarity   
+-     import numpy as np   
+-     from dotenv import load\_dotenv, find\_dotenv   
+-     from tqdm import tqdm   
+-     from flair.splitter import SegtokSentenceSplitter   
+-     load\_dotenv(find\_dotenv())   
+-     \# 设置 Azure OpenAI API 环境变量（确保这些变量已在您的环境中设置）  
+-     \# 您也可以直接在您的环境中设置这些变量  
+-     \# os.environ\["OPENAI\_API\_KEY"\] = "your-azure-openai-api-key"   
+-     \# os.environ\["OPENAI\_API\_BASE"\] = "your-azure-openai-api-endpoint"  
+-      os.environ\[ "OPENAI\_API\_VERSION" \] = "2023-05-15"   
+-     \# 使用 LangChain 的 Azure 支持初始化 OpenAIEmbeddings  
+-      embedding\_model = AzureOpenAIEmbeddings(deployment= "text-embedding-ada-002-01" )   \# 使用您的 Azure 模型名称  
+-     \# 步骤 1：将文本拆分为句子  
+-     def  split\_into\_sentences ( text ):   
+-         splitter = SegtokSentenceSplitter()   
+-         \# 将文本拆分为句子  
+-         sentence = splitter.split(text)   
+-         sentence\_str = \[\]   
+-         for sentence in sentences:   
+-             sentence\_str.append(sentence.to\_plain\_string())   
+-         return sentence\_str\[: 100 \]   
+-     \# 步骤 2：使用相同的 Azure 嵌入模型获取每个句子的嵌入  
+-     def  get\_embeddings ( sentence ):   
+-         embeddings = \[\]   
+-         for sentence in tqdm(sentences, desc= "生成嵌入" ):   
+-             embedding = embedding\_model.embed\_documents(\[sentence\])   \# 嵌入单个句子  
+-             embeddings.append(embedding\[ 0 \])   \# embed\_documents 返回一个列表，因此取第一个元素  
+-         return embeddings   
+-     \# 步骤 3：根据句子嵌入、相似度阈值和最大块字符大小形成块  
+-     def  form\_chunks ( sentences, embeddings, similarity\_threshold= 0.7 , chunk\_size= 500):   
+-         chunks = \[\]   
+-         current\_chunk = \[\]   
+-         current\_chunk\_emb = \[\]   
+-         current\_chunk\_length = 0   \# 跟踪当前块的字符长度  
+-         for i, (sentence, emb) in  enumerate ( zip (sentences, embeddings)):   
+-             emb = np.array(emb)   \# 确保嵌入是一个 numpy 数组  
+-             sentence\_length = len (sentence)   \# 计算句子的长度  
+-             if current\_chunk:   
+-                 \# 计算与当前块的嵌入的相似度（块中嵌入的平均值）  
+-                  chunk\_emb = np.mean(np.array(current\_chunk\_emb), axis= 0 ).reshape( 1 , - 1 )   \# 块的平均嵌入  
+-                 similarity = cosine\_similarity(emb.reshape( 1 , - 1 ), chunk\_emb)\[ 0 \]\[ 0 \]   
+-                 if similarity < similarity\_threshold或current\_chunk\_length + sentence\_length > chunk\_size:   
+-                     \# 如果相似度低于阈值或添加此句子超出最大块大小，则创建一个新块  
+-                     chunks.append(current\_chunk)   
+-                     current\_chunk = \[sentence\]   
+-                     current\_chunk\_emb = \[emb\]   
+-                     current\_chunk\_length = sentence\_length   \# 重置块长度  
+-                 else :   
+-                     \# 否则，将句子添加到当前块  
+-                     current\_chunk.append(sentence)   
+-                     current\_chunk\_emb.append(emb)   
+-                     current\_chunk\_length += sentence\_length   \# 更新块长度  
+-             else :   
+-                 current\_chunk.append(sentence)   
+-                 current\_chunk\_emb = \[emb\]   
+-                 current\_chunk\_length = sentence\_length   \# 设置初始块长度  
+-         \# 添加最后一个块  
+- ...(其余 33 行省略)

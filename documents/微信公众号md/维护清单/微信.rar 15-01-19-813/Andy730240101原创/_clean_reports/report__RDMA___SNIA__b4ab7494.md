@@ -1,0 +1,133 @@
+# 删除报告：关于RDMA你想知道的一切_深入解析与技术洞见（SNIA网络研讨会）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/关于RDMA你想知道的一切_深入解析与技术洞见（SNIA网络研讨会）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__RDMA___SNIA__b4ab7494.md
+
+## 统计
+- 原始行数: 538
+- 正则后行数: 482
+- 最终行数: 482
+- 正则删除行数(估算): 57
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 57
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lELsUEFotGJEybDujLCEiaicOleFXHRHAMuViclA3bA3cZGRcgWqa6hYKQ/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2la49wIZUYOSibQ6x6JmibMIiahbySsMGUnWXUaIicf3aqZOYbXxiahZEVj5A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2ln4MHEZNibsv6ibefdrdyXFhYjeR2EHBPZOhslqW4aYibVfCvvrJeQNsHg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lOW5j7Ie6zv91qFbDlVbf5XyMKiaJErkkpRUAMqrl7eseciawTde5EnAw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lNOv5yrrGuzPiaySPLpH1CFhYiaR8xWuicc8WBjQCHlTmyPNnkWrPGdu6Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lUIHUg73Qjw8PMTLT04qiale5J5LiaP7V7uVJpSaqcIdnjevqCHweYKmg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2libuS7BwO0YVGNAYiaiax2Lksah5qHzpjqQIib5TYlzvrSkBwx0ibLQUT2rQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2ll4TFmLvTSeLTIfwmZFpBNqJ75HsYgaesNF3qgoEV0muupaibArzdIgw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lSl5wMibht3TjZQLtXJWORa57cKa2pynQUR8JXUwlicSYFm6uqCmAGWicA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lDDTRpNCuZD9PibH6vnSxSyqnyFSoQpTazA1sOfgtN5GwOJ1Vx44iaticw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2l5WIuS0jF78O4hvqp43Rkwhia6hXIMM10cv9MLdYOTdbnLKzQsicnxNYA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2l3WF7Byeia2mBw2u4sCnvQYcO8e3kzawAFRywv8ibianUnzRfNhKlxP3DQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lZygj8IJJeeATS47U4JmiaDWX3fHbayxY7V5WW25JSb3guEljtXh4dPA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lewFcaa6WZ574YqXr91BB7hYI2MkWW0Xj2dZ8aAibLShyAU29SxeI1vw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2l0Cdciczc81BqBF0qRLN9kyW9pgakujFWE7u9ysdbBjVXtcqFMtYFCmw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2l22WHyBiaKMx2K7iaQVny8PdsibjeJsT0icYnKpgtoyrIfB86abKHOcxfEQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lxqdcntHaboWsUPYK09dVHwiatwozsBhmomB34nkyY7aV6TFqnXQcbfw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lOsFMibIfdjRicnT6TqpkxakmsJJafOMsWL6zRsiaw5Cyq4lbhzLmho0Pw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2l8ibeDlKTXRUHKIhSwb4pITpak9S2ckOb1icAttQQibEDY8AaR9g9KlGZw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lf1Y2CnkRy48NFyccOFsc3zxuMvmR2duUO2MhcPVicZRaCJZH8EDw7dA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lMJTdX8vzrt13zZbt4icvibmdia7CyosmqkKcibWrSNzoTB2yvVCzpyLib5A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lrGS50ptnV1BAvNFzjjhsWEWkmw6dMZRxd60rVXc3jRuEcrWy37ib1oA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lO2APqH01wIKWibnQH4g1cf3XMJIAjEjuFldAKOjzqCJBbU2o3CIE2nQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2ly9beafAjRYnPeT6oaBNnXtfx6icBLBTrAaf3A6RMaUiaicnhVJNZGQZicg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lUgRUlgDtjPyMS1wZfMp4FUmO3ib7ot038kE7OSthzib9ibvrbsjCcSJww/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lKAia4J6BdyF3QBxcvrNJGQbfoX6wOxC22ibL7jHcmxLX4ibJL5XAPfTCQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lGDwUQl0kCFneCBVCuQga8HBrsdzSwrJTLRDnIRsPLLBnSj52kQia0lA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lu2CI2ZPCbiaoRgoRUulg7fBkibptYXmpaGBpvy2wqoqyA35JU3cSFzibQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lW55Ef571zqO1K3sRpHCks4KhoazpoyMLFTzwsYnV9WYKiaV381OcMBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lW55Ef571zqO1K3sRpHCks4KhoazpoyMLFTzwsYnV9WYKiaV381OcMBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2l8OZg6LePsytSN4e3Xy8m1CNXxFcdj0MKsxPMRYGMGDeXqEpgOAHbeg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lh4MNhlZHls1Q2steEuzwXN9FtewiaSUFMR8iax4C1a9a7zSg0Os7foKg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lWGugt9mD3PicretFYkCTVtYA6HLmiaZPp04vUTxvYibTCZic1S09ZV1ayA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2l3ic0vxfQosEREfGuLXZeNQSvJTLQXFgNQZo8OEFibOuz1X55yxHKM9iaw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2ll3c5Lia6uqV7RcxLw6j9Nicoib5WggHQYU5JV6gxZMNOHoFUcSpb5YJfw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2licQr0VD9x1vz95yckbBk4HTxgWr2hvuWdOO3qOeTxXHM2QSPnE9B9ew/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lOUqcJ207IzBKnmlIVMGsHnNjGHy3fW5Jbiajxk691A1f3URFhTerY6g/640?wx_fmt=png&from=appmsg)
+- 问：DMA芯片是否集成在较新的CPU上，还是始终为独立芯片？  
+- 问：对于RoCE v2，路由范围是在机架内、数据中心内，还是也包括跨站点？  
+- 问：您提到WQE包含操作码（Opcodes），它们具体指什么，如何定义？  
+- 问：连接建立后，延迟是否确定（Deterministic）？  
+- 问：缓冲机制如何工作？若服务器发送数据，客户端因缓冲区大小限制无法接收全部数据怎么办？  
+- 答：针对两类RDMA操作分别说明： 
+- (a) 通道语义（Channel Semantics）：SEND和RECV。应用程序需确保接收端在发送前提交接收队列缓冲区（RQ Buffer），通常由客户端在发起连接请求前完成。若发送时接收端无缓冲区，数据包将被丢弃，并发送RNR NAK消息至发送端。QP配置参数rnr\_retry\_cnt指定RNIC在收到RNR NAK后重试发送的次数。  
+- 问：数据包头部如何/在何处处理？  
+- 问：对象存储（S3）如何基于RDMA实现高层次功能，是否仍涉及HTTP/S？  
+- 问：单核x86与ARM服务器单核在TCP/IP下的每秒数据包传输量对比如何？  
+- 问：为何中断模式（Interrupt Method）延迟较高？  
+- 答：取决于操作模式： 
+- 轮询模式（Polling Mode）：CPU持续检查完成队列（CQ）新事件，消除中断信号等待延迟，事件处理更快，但CPU利用率高，因即使无事件也持续活跃。  
+- 问：RDMA与CXL是互补还是竞争关系？  
+- 问：RDMA演示中NIC的MTU设为1KB。RDMA流量是否受益于更大MTU（3KB-9KB），还是取决于RoCE应用程序的流量大小？  
+- 问：SGE代表什么？  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lELsUEFotGJEybDujLCEiaicOleFXHRHAMuViclA3bA3cZGRcgWqa6hYKQ/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2la49wIZUYOSibQ6x6JmibMIiahbySsMGUnWXUaIicf3aqZOYbXxiahZEVj5A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2ln4MHEZNibsv6ibefdrdyXFhYjeR2EHBPZOhslqW4aYibVfCvvrJeQNsHg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lOW5j7Ie6zv91qFbDlVbf5XyMKiaJErkkpRUAMqrl7eseciawTde5EnAw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lNOv5yrrGuzPiaySPLpH1CFhYiaR8xWuicc8WBjQCHlTmyPNnkWrPGdu6Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lUIHUg73Qjw8PMTLT04qiale5J5LiaP7V7uVJpSaqcIdnjevqCHweYKmg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2libuS7BwO0YVGNAYiaiax2Lksah5qHzpjqQIib5TYlzvrSkBwx0ibLQUT2rQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2ll4TFmLvTSeLTIfwmZFpBNqJ75HsYgaesNF3qgoEV0muupaibArzdIgw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lSl5wMibht3TjZQLtXJWORa57cKa2pynQUR8JXUwlicSYFm6uqCmAGWicA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lDDTRpNCuZD9PibH6vnSxSyqnyFSoQpTazA1sOfgtN5GwOJ1Vx44iaticw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2l5WIuS0jF78O4hvqp43Rkwhia6hXIMM10cv9MLdYOTdbnLKzQsicnxNYA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2l3WF7Byeia2mBw2u4sCnvQYcO8e3kzawAFRywv8ibianUnzRfNhKlxP3DQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lZygj8IJJeeATS47U4JmiaDWX3fHbayxY7V5WW25JSb3guEljtXh4dPA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lewFcaa6WZ574YqXr91BB7hYI2MkWW0Xj2dZ8aAibLShyAU29SxeI1vw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2l0Cdciczc81BqBF0qRLN9kyW9pgakujFWE7u9ysdbBjVXtcqFMtYFCmw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2l22WHyBiaKMx2K7iaQVny8PdsibjeJsT0icYnKpgtoyrIfB86abKHOcxfEQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lxqdcntHaboWsUPYK09dVHwiatwozsBhmomB34nkyY7aV6TFqnXQcbfw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lOsFMibIfdjRicnT6TqpkxakmsJJafOMsWL6zRsiaw5Cyq4lbhzLmho0Pw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2l8ibeDlKTXRUHKIhSwb4pITpak9S2ckOb1icAttQQibEDY8AaR9g9KlGZw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lf1Y2CnkRy48NFyccOFsc3zxuMvmR2duUO2MhcPVicZRaCJZH8EDw7dA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lMJTdX8vzrt13zZbt4icvibmdia7CyosmqkKcibWrSNzoTB2yvVCzpyLib5A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lrGS50ptnV1BAvNFzjjhsWEWkmw6dMZRxd60rVXc3jRuEcrWy37ib1oA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lO2APqH01wIKWibnQH4g1cf3XMJIAjEjuFldAKOjzqCJBbU2o3CIE2nQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2ly9beafAjRYnPeT6oaBNnXtfx6icBLBTrAaf3A6RMaUiaicnhVJNZGQZicg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lUgRUlgDtjPyMS1wZfMp4FUmO3ib7ot038kE7OSthzib9ibvrbsjCcSJww/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lKAia4J6BdyF3QBxcvrNJGQbfoX6wOxC22ibL7jHcmxLX4ibJL5XAPfTCQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lGDwUQl0kCFneCBVCuQga8HBrsdzSwrJTLRDnIRsPLLBnSj52kQia0lA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lu2CI2ZPCbiaoRgoRUulg7fBkibptYXmpaGBpvy2wqoqyA35JU3cSFzibQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lW55Ef571zqO1K3sRpHCks4KhoazpoyMLFTzwsYnV9WYKiaV381OcMBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lW55Ef571zqO1K3sRpHCks4KhoazpoyMLFTzwsYnV9WYKiaV381OcMBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2l8OZg6LePsytSN4e3Xy8m1CNXxFcdj0MKsxPMRYGMGDeXqEpgOAHbeg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lh4MNhlZHls1Q2steEuzwXN9FtewiaSUFMR8iax4C1a9a7zSg0Os7foKg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lWGugt9mD3PicretFYkCTVtYA6HLmiaZPp04vUTxvYibTCZic1S09ZV1ayA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2l3ic0vxfQosEREfGuLXZeNQSvJTLQXFgNQZo8OEFibOuz1X55yxHKM9iaw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2ll3c5Lia6uqV7RcxLw6j9Nicoib5WggHQYU5JV6gxZMNOHoFUcSpb5YJfw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2licQr0VD9x1vz95yckbBk4HTxgWr2hvuWdOO3qOeTxXHM2QSPnE9B9ew/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pickWgv5RZpl5jXY6QBx1g2lOUqcJ207IzBKnmlIVMGsHnNjGHy3fW5Jbiajxk691A1f3URFhTerY6g/640?wx_fmt=png&from=appmsg)
+- 问：DMA芯片是否集成在较新的CPU上，还是始终为独立芯片？  
+- 问：对于RoCE v2，路由范围是在机架内、数据中心内，还是也包括跨站点？  
+- 问：您提到WQE包含操作码（Opcodes），它们具体指什么，如何定义？  
+- 问：连接建立后，延迟是否确定（Deterministic）？  
+- 问：缓冲机制如何工作？若服务器发送数据，客户端因缓冲区大小限制无法接收全部数据怎么办？  
+- 答：针对两类RDMA操作分别说明： 
+- (a) 通道语义（Channel Semantics）：SEND和RECV。应用程序需确保接收端在发送前提交接收队列缓冲区（RQ Buffer），通常由客户端在发起连接请求前完成。若发送时接收端无缓冲区，数据包将被丢弃，并发送RNR NAK消息至发送端。QP配置参数rnr\_retry\_cnt指定RNIC在收到RNR NAK后重试发送的次数。  
+- 问：数据包头部如何/在何处处理？  
+- 问：对象存储（S3）如何基于RDMA实现高层次功能，是否仍涉及HTTP/S？  
+- 问：单核x86与ARM服务器单核在TCP/IP下的每秒数据包传输量对比如何？  
+- 问：为何中断模式（Interrupt Method）延迟较高？  
+- 答：取决于操作模式： 
+- 轮询模式（Polling Mode）：CPU持续检查完成队列（CQ）新事件，消除中断信号等待延迟，事件处理更快，但CPU利用率高，因即使无事件也持续活跃。  
+- 问：RDMA与CXL是互补还是竞争关系？  
+- 问：RDMA演示中NIC的MTU设为1KB。RDMA流量是否受益于更大MTU（3KB-9KB），还是取决于RoCE应用程序的流量大小？  
+- 问：SGE代表什么？  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

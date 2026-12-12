@@ -1,0 +1,1523 @@
+{
+  "status": "ok",
+  "doc_id": "396bb37d8f79",
+  "doc_id_v2": "a088a075cea4833f8f1a",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "396bb37d8f7940b90cd858d58bfece9d48bbfab810ca8f8d41085ffd1ed5dda2",
+  "source_path_canonical": "documents/研报/ah股/nomura-asia pc & smartphone:cutting 2026f volume forecasts-260406/nomura-asia pc & smartphone:cutting 2026f volume forecasts-260406.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/Nomura-Asia PC & Smartphone：Cutting 2026F volume forecasts-260406",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/Nomura-Asia PC & Smartphone：Cutting 2026F volume forecasts-260406/Nomura-Asia PC & Smartphone：Cutting 2026F volume forecasts-260406.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/Nomura-Asia PC & Smartphone：Cutting 2026F volume forecasts-260406/Nomura-Asia PC & Smartphone：Cutting 2026F volume forecasts-260406+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/Nomura-Asia PC & Smartphone：Cutting 2026F volume forecasts-260406/Nomura-Asia PC & Smartphone：Cutting 2026F volume forecasts-260406+布局.json",
+    "model": ""
+  },
+  "source": "NOMURA",
+  "source_full_name": "Nomura",
+  "source_account": "NOMURA",
+  "title": "Asia PC & Smartphone: Cutting 2026F volume forecasts",
+  "subtitle": "We now expect 2026F global PC shipments to decline by",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "fallback_mtime:2026-04-22",
+  "publish_date_iso": "2026-04-22T09:46:38+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1776851198,
+  "ingest_time": 1776855745,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 21,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 176,
+      "header": 43,
+      "footer": 2,
+      "page_number": 20,
+      "table": 15,
+      "image": 20,
+      "list": 1
+    },
+    "table_count": 15,
+    "image_count": 20,
+    "text_count": 176,
+    "list_count": 1
+  },
+  "tickers": [
+    "AAPL",
+    "AMD",
+    "AMP",
+    "CCL",
+    "DELL",
+    "HPQ",
+    "INTC",
+    "MAR"
+  ],
+  "primary_ticker": "MAR",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "yield",
+    "capacity",
+    "shortage",
+    "performance",
+    "better",
+    "worse",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_004_e9706b67",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Rising semi and memory costs hurting end demand worse than expected in 2026F",
+      "evidence_span": {
+        "start": 78,
+        "end": 155
+      },
+      "section_path": "Cutting 2026F volume forecasts",
+      "section_heading": "Cutting 2026F volume forecasts",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_bd592e2c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "NOW",
+      "object": "pe",
+      "value": "$10.3",
+      "numeric_value": 10.3,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We now expect global PC shipments to decline by $10.3\\%$ y-y in 2026F (vs. a decline of $2.8\\%$ earlier;",
+      "evidence_span": {
+        "start": 226,
+        "end": 330
+      },
+      "section_path": "We now expect 2026F global PC shipments to decline by $10.3\\%$ y-y",
+      "section_heading": "We now expect 2026F global PC shipments to decline by $10.3\\%$ y-y",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_6eeb6f4a",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "NOW",
+      "object": "forecast",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "2) the shortage and supply mismatches of memory and CPU for different PC segments. We now expect desktop (DT) PC shipment units to decline by $12.5\\%$ in 2026F, vs. earlier assumption of a $5\\%$ decline. We also lower our global notebook (NB) PC shipment forecast to a decline of $9.5\\%$ in 2026F, vs a decline of $2\\%$",
+      "evidence_span": {
+        "start": 450,
+        "end": 770
+      },
+      "section_path": "We now expect 2026F global PC shipments to decline by $10.3\\%$ y-y",
+      "section_heading": "We now expect 2026F global PC shipments to decline by $10.3\\%$ y-y",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.84,
+        "calibrated": 0.8264,
+        "final": 0.8264
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_e0aef36e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "$20",
+      "numeric_value": 20.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "previously. However, with the shift in the mix to higher-end PCs and price hikes (of at least $20\\%+$ for 2H26F), we believe global PC market revenue may not drop too much, or even may rise in 2026F.",
+      "evidence_span": {
+        "start": 770,
+        "end": 971
+      },
+      "section_path": "We now expect 2026F global PC shipments to decline by $10.3\\%$ y-y",
+      "section_heading": "We now expect 2026F global PC shipments to decline by $10.3\\%$ y-y",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_5700f0b7",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Although the early pull-in demand sustains better than expected in 1H26F, leading to $1.3\\%$ y-y growth of NB PC shipments in 1H26F, we think the momentum will likely subside in 2H26F, with an $18.8\\%$ y-y decline in 2H26F (Fig. 3), as the impact of rising retail prices of NB PC will likely affect end-demand from 2Q26F",
+      "evidence_span": {
+        "start": 1054,
+        "end": 1374
+      },
+      "section_path": "NB remains resilient in 1H26F, but will likely deteriorate sharply from 2H26F.",
+      "section_heading": "NB remains resilient in 1H26F, but will likely deteriorate sharply from 2H26F.",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_c50d324e",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "MAR",
+      "object": "rating_recommendation",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "(channels still sell mostly low-cost inventory in 1Q26F), and channels' early pull-in demand will likely fade out after May.",
+      "evidence_span": {
+        "start": 1374,
+        "end": 1500
+      },
+      "section_path": "NB remains resilient in 1H26F, but will likely deteriorate sharply from 2H26F.",
+      "section_heading": "NB remains resilient in 1H26F, but will likely deteriorate sharply from 2H26F.",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "cost",
+        "low"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7778,
+        "calibrated": 0.7667,
+        "final": 0.7667
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_5c99e99f",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "MAR",
+      "object": "supply_chain",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "We notice that in addition to memory issues, the CPU shortage situation for PC is getting worse over the past three months, and some brands even claim that the impact of CPU shortage is larger than memory shortage, affecting lower-end NB or Chromebook the most.",
+      "evidence_span": {
+        "start": 1501,
+        "end": 1763
+      },
+      "section_path": "NB remains resilient in 1H26F, but will likely deteriorate sharply from 2H26F.",
+      "section_heading": "NB remains resilient in 1H26F, but will likely deteriorate sharply from 2H26F.",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7095,
+        "calibrated": 0.7011,
+        "final": 0.7011
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_ee2da762",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AAPL",
+      "object": "pe",
+      "value": "18",
+      "numeric_value": 18.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We believe Apple's (AAPL US, Not rated) MacBook Neo, equipped with A18 Pro chip with slim metallic body design at USD599 (USD499 for educational market), is likely a game-changer to reshape the market's competitive landscape in lower-end NB. We think MacBook Neo's price tag will put significant pressure on other brand",
+      "evidence_span": {
+        "start": 1764,
+        "end": 2084
+      },
+      "section_path": "NB remains resilient in 1H26F, but will likely deteriorate sharply from 2H26F.",
+      "section_heading": "NB remains resilient in 1H26F, but will likely deteriorate sharply from 2H26F.",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "aapl",
+        "apple"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AAPL",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_08c6ed19",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "LOW",
+      "object": "pe",
+      "value": "8",
+      "numeric_value": 8.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "names' mid- to low-end NBs. We forecast MacBook Neo to have 8-10mn shipments in 2026F, and the total MacBook volume to grow from 23mn in 2025 to 26.7mn (+16.3% y-y) in 2026F. Even though MacBook Neo will likely cannibalize some demand of MacBook Air, we think the competitive price tags could attract new users switching",
+      "evidence_span": {
+        "start": 2084,
+        "end": 2404
+      },
+      "section_path": "NB remains resilient in 1H26F, but will likely deteriorate sharply from 2H26F.",
+      "section_heading": "NB remains resilient in 1H26F, but will likely deteriorate sharply from 2H26F.",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "low"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.821,
+        "calibrated": 0.8081,
+        "final": 0.8081
+      },
+      "industry_context": {
+        "ticker": "LOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_cbe48c41",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "NOW",
+      "object": "rating_recommendation",
+      "value": "$12.9",
+      "numeric_value": 12.9,
+      "unit": null,
+      "currency": "$",
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We now expect global smartphone (SP) shipment volume to decline by $12.9\\%$ (vs a decline of $1.7\\%$ y-y earlier) in 2026F, after a moderate $2\\%$ y-y growth rate in 2025. Echoing the cut in our 2026F SP IC shipment growth expectation for MediaTek (2454 TT, Buy) to a decline of $20\\%$ (report, covered by Aaron Jeng) an",
+      "evidence_span": {
+        "start": 2498,
+        "end": 2818
+      },
+      "section_path": "We now expect global SP shipments to decline by $12.9\\%$ y-y in 2026F",
+      "section_heading": "We now expect global SP shipments to decline by $12.9\\%$ y-y in 2026F",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "now"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7979,
+        "calibrated": 0.7859,
+        "final": 0.7859
+      },
+      "industry_context": {
+        "ticker": "NOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_8e1fb85e",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "MAR",
+      "object": "rating_recommendation",
+      "value": "$20",
+      "numeric_value": 20.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d a $20\\%$ decline for Xiaomi (1810 HK, Neutral)(report, co-covered by Donnie Teng and Anne Lee) on the higher-than-expected memory cost burden, we now see many SP brands are cancelling or consolidating most lower-end projects, as they believe the rising memory costs will affect the end-demand for low-end SPs after the",
+      "evidence_span": {
+        "start": 2818,
+        "end": 3138
+      },
+      "section_path": "We now expect global SP shipments to decline by $12.9\\%$ y-y in 2026F",
+      "section_heading": "We now expect global SP shipments to decline by $12.9\\%$ y-y in 2026F",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "cost",
+        "low",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7778,
+        "calibrated": 0.7667,
+        "final": 0.7667
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_96a4fa23",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MAR",
+      "object": "observed_metric",
+      "value": "-2",
+      "numeric_value": -2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We believe unlike NB PC (whose component shipments will likely remain resilient untilmid-2Q26F), the component shipments for SP will start to deteriorate sharply from 2Q26F (e.g. MediaTek's SP IC shipments to drop $20\\%$ q-q, according to Aaron Jeng).",
+      "evidence_span": {
+        "start": 3153,
+        "end": 3405
+      },
+      "section_path": "We now expect global SP shipments to decline by $12.9\\%$ y-y in 2026F",
+      "section_heading": "We now expect global SP shipments to decline by $12.9\\%$ y-y in 2026F",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_70c154e9",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "450",
+      "numeric_value": 450.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We think SP brand names with higher exposure to mid-to-low end-SPs (e.g. below USD450, or CNY3,000) will likely suffer more than higher-end brands, as consumers of the mid- to lower-end SPs are usually more price sensitive. For flagship and high-end SPs, we think rising memory costs will likely slow down some spec upgr",
+      "evidence_span": {
+        "start": 3406,
+        "end": 3726
+      },
+      "section_path": "We now expect global SP shipments to decline by $12.9\\%$ y-y in 2026F",
+      "section_heading": "We now expect global SP shipments to decline by $12.9\\%$ y-y in 2026F",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "low"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_0df66eec",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ades or even despec for 2026F new models. Overall, rising memory costs will weigh on SP brands and component makers' profitability in 2026F.",
+      "evidence_span": {
+        "start": 3726,
+        "end": 3867
+      },
+      "section_path": "We now expect global SP shipments to decline by $12.9\\%$ y-y in 2026F",
+      "section_heading": "We now expect global SP shipments to decline by $12.9\\%$ y-y in 2026F",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_1a5f98ab",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AAPL",
+      "object": "pe",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Apple likely benefits the most in this SP environment. We forecast Apple iPhone shipments will likely grow by a single-digit percentage in 2026F, as its premium position and strategy of not raising prices on memory costs make iPhone's price/performance more attractive compared to the price-inflated Android phones. Alth",
+      "evidence_span": {
+        "start": 3949,
+        "end": 4269
+      },
+      "section_path": "Carol Hu - NITB",
+      "section_heading": "Carol Hu - NITB",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "apple"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "AAPL",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_00965271",
+      "canonical_fact_type": "EVENT_CATALYST_FACT",
+      "raw_type": "EVENT_CATALYST_FACT",
+      "subject": "AAPL",
+      "object": "event_catalyst",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ough in 2H26F Apple will only introduce three new high-end iPhones (18 Pro, Pro Max and foldable), vs usually four new models launched in 2H, and will push out the base iPhone 18 model to 1Q27F, we think total iPhone volume in 2026F will still manage to grow y-y in 2026F.",
+      "evidence_span": {
+        "start": 4269,
+        "end": 4542
+      },
+      "section_path": "Carol Hu - NITB",
+      "section_heading": "Carol Hu - NITB",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "apple"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7778,
+        "calibrated": 0.7667,
+        "final": 0.7667
+      },
+      "industry_context": {
+        "ticker": "AAPL",
+        "sector": "Big Tech / AI Software",
+        "slots": [
+          "CAPEX_ALLOCATION",
+          "AI_ROI",
+          "REGULATORY",
+          "SUPPLY_CHAIN_CONSTRAINT",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_2cff389b",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "LOW",
+      "object": "forecast",
+      "value": "$20",
+      "numeric_value": 20.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Xiaomi is realistic. Xiaomi's SP shipment decline (we estimate $20\\%$ drop) in 2026F is mostly because it cancelled most of its low-end SP models. We think Xiaomi's strategy is realistic and practical to reserve resources and cash for future development. The excess memory from the cancelled models can be resold to make",
+      "evidence_span": {
+        "start": 4543,
+        "end": 4863
+      },
+      "section_path": "Carol Hu - NITB",
+      "section_heading": "Carol Hu - NITB",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "low"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "LOW",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_032_f0b01797",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "MAR",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "We believe that Huawei (unlisted) could be the only brand in China to potentially grow amid this memory shortage environment, as we observe it is likely prioritized to get memory supply from local suppliers.",
+      "evidence_span": {
+        "start": 4934,
+        "end": 5142
+      },
+      "section_path": "Carol Hu - NITB",
+      "section_heading": "Carol Hu - NITB",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.9,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_034_3a36bef5",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "COST",
+      "object": "inflation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "input cost inflation occurs in more than memory",
+      "evidence_span": {
+        "start": 5221,
+        "end": 5270
+      },
+      "section_path": "Memory cost pressure impact in the order of lower-end SP > NB > high-end SP; input cost inflation occurs in more than memory",
+      "section_heading": "Memory cost pressure impact in the order of lower-end SP > NB > high-end SP; input cost inflation occurs in more than memory",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "cost"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5898,
+        "calibrated": 0.5862,
+        "final": 0.5862
+      },
+      "industry_context": {
+        "ticker": "COST",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_035_4c601d0a",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MAR",
+      "object": "pe",
+      "value": "40",
+      "numeric_value": 40.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Based on our latest studies on BOM cost with respect to elevated memory prices, we now find the lower-end SP segment suffering the most with memory possibly making up $c.40\\%$ of hardware BOM, followed by NB's $c.30\\%$ , compared to our previous expectation: NB > lower-end SP > high-end SP (report). This largely echoes",
+      "evidence_span": {
+        "start": 5271,
+        "end": 5591
+      },
+      "section_path": "Memory cost pressure impact in the order of lower-end SP > NB > high-end SP; input cost inflation occurs in more than memory",
+      "section_heading": "Memory cost pressure impact in the order of lower-end SP > NB > high-end SP; input cost inflation occurs in more than memory",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "NOMURA",
+        "publish_date_iso": "2026-04-22T09:46:38+00:00",
+        "observation_time": 1776851198
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "cost",
+        "now"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8027,
+        "calibrated": 0.7906,
+        "final": 0.7906
+      },
+      "industry_context": {
+        "ticker": "MAR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_002",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "EQUITY: TECHNOLOGY",
+      "evidence_span": {
+        "start": 24,
+        "end": 43
+      },
+      "section_path": "Asia PC & Smartphone",
+      "section_heading": "Asia PC & Smartphone",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:entity_grounding_fail",
+      "candidate_type": "CAUSAL_CLAIM_FACT",
+      "evidence_text": "Fig. 2), mainly due to: 1) worse-than-expected hikes in PC retail prices, mainly driven by rising memory and CPU costs;",
+      "evidence_span": {
+        "start": 330,
+        "end": 450
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "We now expect 2026F global PC shipments to decline by $10.3\\%$ y-y",
+      "section_heading": "We now expect 2026F global PC shipments to decline by $10.3\\%$ y-y",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "from other brands.",
+      "evidence_span": {
+        "start": 2404,
+        "end": 2424
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "NB remains resilient in 1H26F, but will likely deteriorate sharply from 2H26F.",
+      "section_heading": "NB remains resilient in 1H26F, but will likely deteriorate sharply from 2H26F.",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_020",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "price hikes.",
+      "evidence_span": {
+        "start": 3138,
+        "end": 3152
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "We now expect global SP shipments to decline by $12.9\\%$ y-y in 2026F",
+      "section_heading": "We now expect global SP shipments to decline by $12.9\\%$ y-y in 2026F",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_031",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "profit, if spot market prices are still higher than contract prices.",
+      "evidence_span": {
+        "start": 4863,
+        "end": 4933
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MAR",
+      "section_path": "Carol Hu - NITB",
+      "section_heading": "Carol Hu - NITB",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "VALUATION_FACT": 9,
+      "FORECAST_FACT": 2,
+      "OBSERVED_METRIC_FACT": 2,
+      "RATING_RECOMMENDATION_FACT": 3,
+      "SUPPLY_CHAIN_FACT": 2,
+      "EVENT_CATALYST_FACT": 1,
+      "MACRO_POLICY_FACT": 1
+    },
+    "avg_fact_confidence": 0.7747,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 19,
+    "low_confidence_count": 1,
+    "observation_count": 5,
+    "sentinel_block_count": 4,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 310,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 12,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 14,
+      "pattern_counts": {
+        "analyst_identity": 3,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 5,
+        "email": 5,
+        "phone": 6,
+        "disclaimer": 1,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 1
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Asia PC & Smartphone: Cutting 2026F volume forecasts",
+    "subtitle": "We now expect 2026F global PC shipments to decline by",
+    "source": "NOMURA",
+    "source_full_name": "Nomura",
+    "publish_date_iso": "2026-04-22T09:46:38+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1776851198,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

@@ -1,0 +1,1622 @@
+{
+  "status": "ok",
+  "doc_id": "10e471f50663",
+  "doc_id_v2": "d03ed4adf9d2e90f11ce",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "10e471f506636ba1e058a79ce0cda01efaa039d2793b3368dbe4c04636edfa4c",
+  "source_path_canonical": "documents/研报/ah股/中国人民银行四季度货币政策报告采取适度宽松立场_ pboc q4 monetary policy report adopts a measured easing stance/中国人民银行四季度货币政策报告采取适度宽松立场_ pboc q4 monetary policy report adopts a measured easing stance.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国人民银行四季度货币政策报告采取适度宽松立场_ PBOC Q4 monetary policy report adopts a measured easing stance",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国人民银行四季度货币政策报告采取适度宽松立场_ PBOC Q4 monetary policy report adopts a measured easing stance/中国人民银行四季度货币政策报告采取适度宽松立场_ PBOC Q4 monetary policy report adopts a measured easing stance.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国人民银行四季度货币政策报告采取适度宽松立场_ PBOC Q4 monetary policy report adopts a measured easing stance/中国人民银行四季度货币政策报告采取适度宽松立场_ PBOC Q4 monetary policy report adopts a measured easing stance+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国人民银行四季度货币政策报告采取适度宽松立场_ PBOC Q4 monetary policy report adopts a measured easing stance/中国人民银行四季度货币政策报告采取适度宽松立场_ PBOC Q4 monetary policy report adopts a measured easing stance+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "China: PBOC Q4 monetary policy report adopts a measured easing stance",
+  "subtitle": "Bottom line:",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "11 February 2026",
+  "publish_date_iso": "2026-02-11T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1770768000,
+  "ingest_time": 1776855775,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 6,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 76,
+      "list": 1,
+      "header": 19,
+      "footer": 6,
+      "page_footnote": 1,
+      "page_number": 5,
+      "image": 3
+    },
+    "table_count": 0,
+    "image_count": 3,
+    "text_count": 76,
+    "list_count": 1
+  },
+  "tickers": [
+    "AMP",
+    "AVGO",
+    "MPC"
+  ],
+  "primary_ticker": "MPC",
+  "causal_signals": [
+    "cost",
+    "performance"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_003_4cd570a3",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MPC",
+      "object": "rate",
+      "value": "4 m",
+      "numeric_value": 4.0,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The PBOC maintained an easing bias in its Q4 monetary policy report released on February 10th, broadly in line with the tone of the Q4 MPC meeting minutes (released on December 24th) and suggesting a measured easing stance. In particular, the central bank stressed the need to carefully calibrate the strength, pace and",
+      "evidence_span": {
+        "start": 89,
+        "end": 409
+      },
+      "section_path": "Bottom line:",
+      "section_heading": "Bottom line:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mpc"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "The PBOC maintained an easing bias in its Q4 monetary policy report released on February 10th, broadly in line with the tone of the Q4 MPC meeting minutes (released on December 24th)",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_800cbe92",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "AVGO",
+      "object": "rate",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "timing of policy implementation. In addition, the continued emphasis on structural monetary policy indicates that the PBOC preferred targeted credit easing over broad-based credit easing, reinforcing the view that fiscal policy continues to serve as the primary lever for growth support. On interest rates, the PBOC stre",
+      "evidence_span": {
+        "start": 409,
+        "end": 729
+      },
+      "section_path": "Bottom line:",
+      "section_heading": "Bottom line:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "broad"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "timing of policy implementation. In addition, the continued emphasis on structural monetary policy indicates that the PBOC preferred targeted credit easing over broad-based credit easing, reinforcing ",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6072,
+        "calibrated": 0.6029,
+        "final": 0.6029
+      },
+      "industry_context": {
+        "ticker": "AVGO",
+        "sector": "Semiconductor Manufacturing",
+        "slots": [
+          "CAPACITY_BOTTLENECK",
+          "NODE_TRANSITION",
+          "EQUIPMENT_ORDER",
+          "EXPECTATION_GAP",
+          "EARNINGS_EXPECTATION",
+          "WHISPER_NUMBER",
+          "GUIDANCE_SURPRISE"
+        ],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_b4a871aa",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MPC",
+      "object": "rate",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "ssed the importance to \"guide short-term money market rates to move smoothly around the policy rate\", hinting at a de facto narrowing of the interest rate corridor.",
+      "evidence_span": {
+        "start": 729,
+        "end": 894
+      },
+      "section_path": "Bottom line:",
+      "section_heading": "Bottom line:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1255,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "ssed the importance to \"guide short-term money market rates to move smoothly around the policy rate\", hinting at a de facto narrowing of the interest rate corridor.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6072,
+        "calibrated": 0.6029,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_context_resolved"
+      }
+    },
+    {
+      "fact_id": "fact_007_f0dfa602",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MPC",
+      "object": "rate",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "1. In the Q4 monetary policy report (released on February 10), the PBOC maintained its \"moderately loose\" policy stance, broadly in line with the tone of the Q4 MPC meeting minutes and pointing to a measured easing approach. In particular, the PBOC reiterated that \"supporting stable economic growth and facilitating a r",
+      "evidence_span": {
+        "start": 911,
+        "end": 1231
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "mpc"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "1. In the Q4 monetary policy report (released on February 10), the PBOC maintained its \"moderately loose\" policy stance, broadly in line with the tone of the Q4 MPC meeting minutes",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_b45b6835",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MPC",
+      "object": "rate",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "easonable recovery in prices are key considerations for monetary policy\". Meanwhile, the Q4 report stressed the need to carefully calibrate the strength, pace and timing of policy implementation. The continued emphasis on structural monetary policy, which primarily relies on targeted re-lending facilities to support cr",
+      "evidence_span": {
+        "start": 1231,
+        "end": 1551
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "key"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "easonable recovery in prices are key considerations for monetary policy\". Meanwhile, the Q4 report stressed the need to carefully calibrate the strength, pace",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_8aba8a72",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "MPC",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "edit supply, indicates that the PBOC has maintained a cautious approach to broad-based credit easing, reinforcing the view that fiscal policy continues to serve as the primary lever for growth support.",
+      "evidence_span": {
+        "start": 1551,
+        "end": 1753
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "broad",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "edit supply, indicates that the PBOC has maintained a cautious approach to broad-based credit easing, reinforcing the view that fiscal policy continues to serve as the primary lever for growth support",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6949,
+        "calibrated": 0.6871,
+        "final": 0.6871
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_d3f8009c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "DAY",
+      "object": "pe",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2. On interest rates, the PBOC stressed the importance to \"guide short-term money market rates to move smoothly around the policy rate\" (i.e., 7-day reverse repo rate). In addition, the central bank noted that short-term market rates have been operating within the corridor defined by the temporary overnight OMO facilit",
+      "evidence_span": {
+        "start": 1753,
+        "end": 2073
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "day"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1086,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "2. On interest rates, the PBOC stressed the importance to \"guide short-term money market rates to move smoothly around the policy rate\" (i.e., 7-day reverse repo rate). In addition, the central bank n",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "DAY",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_272a5145",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "DAY",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ies (Exhibit 1). In our view, this suggests that the PBOC may have effectively narrowed its interest rate corridor from 205bps to 70bps, from the previous IOER-SLF corridor (with the 35bps IOER being the floor and OMO + 100bps being the ceiling) to a band set at 20bps below and 50bps above the 7-day reverse repo rate.",
+      "evidence_span": {
+        "start": 2073,
+        "end": 2393
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "day"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.18,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "50bps above the 7-day reverse repo rate.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "DAY",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_51ad0094",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MPC",
+      "object": "observed_metric",
+      "value": "007",
+      "numeric_value": 7.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Together with a seeming shift in focus from DR007 to DR001, this is consistent with corridor management becoming shorter-dated and more tightly bounded. Meanwhile, banks' effective lending rates edged down further from Q3 to Q4 (Exhibit 2). The central bank shifted its wording to \"keeping overall financing costs at a l",
+      "evidence_span": {
+        "start": 2393,
+        "end": 2713
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "more tightly bounded. Meanwhile, banks' effective lending rates edged down further from Q3 to Q4 (Exhibit 2). The central bank shifted its wording to \"keeping overall financing costs at a l",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_2566a942",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "MPC",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "ow level\" from \"further reducing overall financing costs\", suggesting a more measured approach to lowering financing costs amid concerns over banks' net interest margins.",
+      "evidence_span": {
+        "start": 2713,
+        "end": 2884
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.492,
+        "calibrated": 0.4923,
+        "final": 0.4923
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_014_b7ba8a91",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MPC",
+      "object": "policy",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "3. On liquidity management, the PBOC emphasized the use of a broad range of monetary policy tools to provide liquidity across various tenors. For example, it has increasingly relied on MLF loans and outright repos to inject liquidity in 2025 (Exhibit 3). In addition, the central bank signaled that CGB trading will be c",
+      "evidence_span": {
+        "start": 2886,
+        "end": 3206
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "broad",
+        "has"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "POLICY_EXPECTATION_GAP",
+        "best_score": 0.0385,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "3. On liquidity management, the PBOC emphasized the use of a broad range of monetary policy tools to provide liquidity across various tenors. For example, it has increasingly relied on MLF loans",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_c0d25e73",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "MPC",
+      "object": "flow",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "ial deposit outflows and their impact on the banking system, the PBOC emphasized that shifts from bank deposits to asset management products (AMPs) mainly reflect portfolio reallocation amid falling deposit rates. It commented that AMP assets are largely invested in fixed-income instruments, such as interbank deposits",
+      "evidence_span": {
+        "start": 3526,
+        "end": 3846
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "amp"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "their impact on the banking system, the PBOC emphasized that shifts from bank deposits to asset management products (AMPs) mainly reflect portfolio reallocation amid falling deposit rates. It commente",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6793,
+        "calibrated": 0.6721,
+        "final": 0.6721
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_f77949be",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "MPC",
+      "object": "flow",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "and NCDs, which largely flow back into the banking system and should not materially impact banks' total deposit growth.",
+      "evidence_span": {
+        "start": 3846,
+        "end": 3966
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6072,
+        "calibrated": 0.6029,
+        "final": 0.6029
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_018_4fcb946c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MPC",
+      "object": "pe",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "4. On fiscal-monetary policy coordination, the central bank outlined three main channels in a special column: 1) maintaining ample liquidity to facilitate government bond issuance;",
+      "evidence_span": {
+        "start": 3967,
+        "end": 4147
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "4. On fiscal-monetary policy coordination, the central bank outlined three main channels in a special column: 1) maintaining ample liquidity to facilitate government bond issuance",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7167,
+        "calibrated": 0.708,
+        "final": 0.708
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_978e93e4",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "MPC",
+      "object": "positioning_flow",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2) coordinating re-lending programs with fiscal interest subsidies to improve credit allocation toward priority areas;",
+      "evidence_span": {
+        "start": 4147,
+        "end": 4266
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "2) coordinating re-lending programs with fiscal interest subsidies to improve credit allocation toward priority areas",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7167,
+        "calibrated": 0.708,
+        "final": 0.708
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_a25a10cd",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "KEY",
+      "object": "risk",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "3) sharing credit risks through guarantees and other credit enhancement mechanism to reduce risks for loans and bonds. In this section, the PBOC placed emphasis on relending programs as a key channel for providing targeted credit support to priority areas.<sup>1</sup> While these easing measures should help lift credi",
+      "evidence_span": {
+        "start": 4266,
+        "end": 4586
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "key"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.736,
+        "calibrated": 0.7266,
+        "final": 0.7266
+      },
+      "industry_context": {
+        "ticker": "KEY",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_5448b2e4",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "KEY",
+      "object": "pe",
+      "value": "3.8",
+      "numeric_value": 3.8,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "t supply, the extent to which they translate into faster credit extension will still depend on complementary demand-side easing, in our view. For instance, outstanding relending programs for those key sectors remained broadly stable at around RMB 3.8 trillion through the first three quarters of 2025, before rising to a",
+      "evidence_span": {
+        "start": 4586,
+        "end": 4906
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "key"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "t supply, the extent to which they translate into faster credit extension will still depend on complementary demand-side easing, in our view. For instance, outstanding relending programs for those key",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "KEY",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_03636106",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "MPC",
+      "object": "policy",
+      "value": "4.1",
+      "numeric_value": 4.1,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "bout RMB 4.1 trillion in Q4. The PBOC explicitly called for stronger coordination between monetary and fiscal policies, underscoring the role of monetary policy as a supportive and complementary force rather than the primary lever of demand-side stimulus.",
+      "evidence_span": {
+        "start": 4906,
+        "end": 5162
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "POLICY_EXPECTATION_GAP",
+        "best_score": 0.0769,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "fiscal policies, underscoring the role of monetary policy as a supportive",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_024_709ccc8a",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MPC",
+      "object": "observed_metric",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 1: Short-term rates remained largely within the corridor set by temporary overnight OMO rates in 2025",
+      "evidence_span": {
+        "start": 5245,
+        "end": 5355
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Exhibit 1: Short-term rates remained largely within the corridor set by temporary overnight OMO rates in 2025",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_94c9fbe0",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MPC",
+      "object": "observed_metric",
+      "value": "20bp",
+      "numeric_value": 20.0,
+      "unit": "bp",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The grey dashed lines represent the corridor defined by OMO - 20bps and OMO + 50bps, set by the temporary overnight OMOs",
+      "evidence_span": {
+        "start": 5356,
+        "end": 5477
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-11T00:00:00+00:00",
+        "observation_time": 1770768000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "MPC",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_015",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "onducted on a regular basis, with the scale of operations adjusted flexibly in responses to the development in CGB market. Recent policy communication suggests that PBOC's CGB purchases would mainly serve as a tool to smooth government bond issuance, implying less urgency to materially step up such purchases. On potent",
+      "evidence_span": {
+        "start": 3206,
+        "end": 3526
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "onducted on a regular basis, with the scale of operations adjusted flexibly in responses to the development in CGB market. Recent policy communication suggests that PBOC's CGB purchases would mainly s",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/60a1f89e13a2c053b279fc8471566c42fd8be91680c3c4c97a79d7eb3ab83190.jpg)",
+      "evidence_span": {
+        "start": 5165,
+        "end": 5245
+      },
+      "section_path": "Main points:",
+      "section_heading": "Main points:",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "MACRO_POLICY_FACT": 7,
+      "SUPPLY_CHAIN_FACT": 1,
+      "VALUATION_FACT": 3,
+      "OBSERVED_METRIC_FACT": 4,
+      "EVIDENCE_ONLY_FACT": 1,
+      "POSITIONING_FLOW_FACT": 3,
+      "RISK_SCENARIO_FACT": 1
+    },
+    "avg_fact_confidence": 0.6869,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 15,
+    "low_confidence_count": 5,
+    "observation_count": 2,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 3,
+    "fact_candidate_count": 176,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 2,
+    "shadow_scored_observation_count": 1,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 8,
+      "RATE_PATH": 6,
+      "POLICY_EXPECTATION_GAP": 2,
+      "CAPACITY_BOTTLENECK": 1
+    },
+    "section_index_count": 10,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 39,
+      "pattern_counts": {
+        "analyst_identity": 16,
+        "phone": 14,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 7,
+        "email": 7,
+        "disclaimer": 3
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China: PBOC Q4 monetary policy report adopts a measured easing stance",
+    "subtitle": "Bottom line:",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-02-11T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1770768000,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

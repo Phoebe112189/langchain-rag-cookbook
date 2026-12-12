@@ -1,0 +1,209 @@
+{
+    "company_focus": "Samsung Electronics",
+    "entities": [
+        {
+            "name": "Samsung Electronics",
+            "type": "Company"
+        },
+        {
+            "name": "SK Hynix",
+            "type": "Company"
+        },
+        {
+            "name": "Micron",
+            "type": "Company"
+        },
+        {
+            "name": "Applied Materials",
+            "type": "Company"
+        },
+        {
+            "name": "Tokyo Electron",
+            "type": "Company"
+        },
+        {
+            "name": "Lam Research",
+            "type": "Company"
+        },
+        {
+            "name": "ASMI",
+            "type": "Company"
+        },
+        {
+            "name": "Eugene Tech",
+            "type": "Company"
+        },
+        {
+            "name": "Merck",
+            "type": "Company"
+        },
+        {
+            "name": "Air Liquide",
+            "type": "Company"
+        },
+        {
+            "name": "Hansol Chem",
+            "type": "Company"
+        },
+        {
+            "name": "Entegris",
+            "type": "Company"
+        },
+        {
+            "name": "4F² VCAT DRAM",
+            "type": "Product"
+        },
+        {
+            "name": "6F² DRAM",
+            "type": "Product"
+        },
+        {
+            "name": "0a nm Node",
+            "type": "Product"
+        },
+        {
+            "name": "1d nm Node",
+            "type": "Product"
+        },
+        {
+            "name": "HBM",
+            "type": "Product"
+        },
+        {
+            "name": "VCAT",
+            "type": "Product"
+        },
+        {
+            "name": "DRAM Sector",
+            "type": "Sector"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Samsung Electronics",
+            "target": "4F² VCAT DRAM",
+            "type": "MASS_PRODUCTION_PLAN",
+            "properties": {
+                "year": "2028-H2",
+                "value": "2H28 mass production starting at 0a nm",
+                "numeric_value": 2028.0,
+                "unit": "year",
+                "logic": "Samsung is considering mass production adoption of 4F² to be pulled in to 2H28 for 0a nm node.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Samsung Electronics",
+            "target": "4F² VCAT DRAM",
+            "type": "PRODUCT_SAMPLING",
+            "properties": {
+                "year": "2027-H2",
+                "value": "2H27 samples prep",
+                "numeric_value": 2027.0,
+                "unit": "year",
+                "logic": "We expect Samsung Electronics to prep 0a nm 4F² samples by 2H27.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Samsung Electronics",
+            "target": "1d nm Node",
+            "type": "TECHNOLOGY_LIMIT",
+            "properties": {
+                "year": "2027-E",
+                "value": "Last 6F² node",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "1d nm is expected to be the last 6F² node for Samsung Electronics.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "SK Hynix",
+            "target": "4F² VCAT DRAM",
+            "type": "ADOPTION_PLAN",
+            "properties": {
+                "year": "2028-E",
+                "value": "Potential follow with 0a or 0b nm",
+                "numeric_value": 2028.0,
+                "unit": "year",
+                "logic": "SK Hynix may follow suit with 0a nm or wait til 0b nm for 4F² transition.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Micron",
+            "target": "4F² VCAT DRAM",
+            "type": "ADOPTION_PLAN",
+            "properties": {
+                "year": "2029-E",
+                "value": "After 1 epsilon (1e nm)",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Micron potentially adopts 4F² after 1 epsilon (1e nm) at 0a nm.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Applied Materials",
+            "target": "4F² VCAT DRAM",
+            "type": "SUPPLY_CHAIN_BENEFICIARY",
+            "properties": {
+                "year": "2028-E",
+                "value": "Key beneficiary",
+                "numeric_value": 1.0,
+                "unit": "binary",
+                "logic": "Applied Materials to benefit from selective epitaxial growth and ALD needs in 4F² transition.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Tokyo Electron",
+            "target": "4F² VCAT DRAM",
+            "type": "SUPPLY_CHAIN_BENEFICIARY",
+            "properties": {
+                "year": "2028-E",
+                "value": "Key Call Buy",
+                "numeric_value": 1.0,
+                "unit": "binary",
+                "logic": "Tokyo Electron is outlined as a key supply chain beneficiary for 4F² transition equipment.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "4F² VCAT DRAM",
+            "target": "HBM",
+            "type": "PERFORMANCE_IMPACT",
+            "properties": {
+                "year": "2028-E",
+                "value": "Yield improvement",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "4F² transition could reduce the aspect ratio of capacitors, addressing yield challenges for HBM.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Entegris",
+            "target": "4F² VCAT DRAM",
+            "type": "SUPPLY_CHAIN_EXPOSURE",
+            "properties": {
+                "year": "2028-E",
+                "value": "Neutral exposure",
+                "numeric_value": 0.5,
+                "unit": "weight",
+                "logic": "Entegris (Neutral) also has exposure to the materials transition for 4F² DRAM.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        }
+    ]
+}

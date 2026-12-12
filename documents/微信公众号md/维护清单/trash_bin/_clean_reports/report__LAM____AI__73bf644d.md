@@ -1,0 +1,199 @@
+# 删除报告：大型动作模型_(LAM)_的出现及其对_AI_代理的影响.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/大型动作模型_(LAM)_的出现及其对_AI_代理的影响.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/trash_bin/_clean_reports/report__LAM____AI__73bf644d.md
+
+## 统计
+- 原始行数: 203
+- 正则后行数: 185
+- 最终行数: 185
+- 正则删除行数(估算): 90
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 90
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TDZaY6FNbdKeNrgjnpLkGGluH9BVvlNiarILU2tUEiarS5s5wqksnh9JQ/0?wx_fmt=jpeg)
+- 灰林 灰林 [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TUMia4BkgU5vAiazP33raV76vVzRK2ol2KibBPiaOaXYib0KjIR6qxoeJibLw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TGX8t1bibACvTCmjziboOZdmIceb2kvzxNUFM2MN12Z6UpkS9dRAQETYg/640?wx_fmt=png&from=appmsg)
+- pip install openai==0.28  
+- import openai  
+- import json  
+- \# Prompt user to input API key  
+- api\_key = input("Please enter your OpenAI API key: ")  
+- openai.api\_key = api\_key  
+- \# Define the tools: an addition function and a subtraction function  
+- def add\_numbers(a, b):  
+-     return {"result": a + b}  
+- def subtract\_numbers(a, b):  
+-     return {"result": a - b}  
+- \# Define the function schema for OpenAI function calling  
+- functions = \[  
+-     {  
+-         "name": "add\_numbers",  
+-         "description": "Add two numbers together",  
+-         "parameters": {  
+-             "type": "object",  
+-             "properties": {  
+-                 "a": {  
+-                     "type": "number",  
+-                     "description": "The first number to add"  
+-                 },  
+-                 "b": {  
+-                     "type": "number",  
+-                     "description": "The second number to add"  
+-                 }  
+-             },  
+-             "required": \["a", "b"\]  
+-         }  
+-     },  
+-     {  
+-         "name": "subtract\_numbers",  
+-         "description": "Subtract one number from another",  
+-         "parameters": {  
+-             "type": "object",  
+-             "properties": {  
+-                 "a": {  
+-                     "type": "number",  
+-                     "description": "The number to subtract from"  
+-                 },  
+-                 "b": {  
+-                     "type": "number",  
+-                     "description": "The number to subtract"  
+-                 }  
+-             },  
+-             "required": \["a", "b"\]  
+-         }  
+-     }  
+- \]  
+- \# Define a function to handle the function calling based on the function name  
+- def handle\_function\_call(function\_name, arguments):  
+-     if function\_name == "add\_numbers":  
+-         return add\_numbers(arguments\['a'\], arguments\['b'\])  
+-     elif function\_name == "subtract\_numbers":  
+-         return subtract\_numbers(arguments\['a'\], arguments\['b'\])  
+-     else:  
+-         raise ValueError(f"Unknown function: {function\_name}")  
+- \# Prompting the model with function calling  
+- def call\_gpt(prompt):  
+-     response = openai.ChatCompletion.create(  
+-         model="gpt-4-0613",  \# gpt-4-0613 supports function calling  
+-         messages=\[  
+-             {"role": "system", "content": "You are a helpful assistant."},  
+-             {"role": "user", "content": prompt}  
+-         \],  
+-         functions=functions,  
+-         function\_call="auto"  \# This allows the model to decide which function to call  
+-     )  
+-     \# Check if the model wants to call a function  
+-     message = response\["choices"\]\[0\]\["message"\]  
+-     if "function\_call" in message:  
+-         function\_name = message\["function\_call"\]\["name"\]  
+-         arguments = json.loads(message\["function\_call"\]\["arguments"\])  
+-         result = handle\_function\_call(function\_name, arguments)  
+-         return f"Function called: {function\_name}, Result: {result\['result'\]}"  
+-     else:  
+-         return message\["content"\]  
+- \# Test the app  
+- while True:  
+-     user\_input = input("Enter a math problem (addition or subtraction) or 'exit' to quit: ")  
+-     if user\_input.lower() == "exit":  
+-         break  
+-     response = call\_gpt(user\_input)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TTq3ic4d5XHLZeaibz1bsnmFpiaVZL3yM2zolD2aRc5sdjv9pozTlibyNwg/640?wx_fmt=png&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TDZaY6FNbdKeNrgjnpLkGGluH9BVvlNiarILU2tUEiarS5s5wqksnh9JQ/0?wx_fmt=jpeg)
+- 灰林 灰林 [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TUMia4BkgU5vAiazP33raV76vVzRK2ol2KibBPiaOaXYib0KjIR6qxoeJibLw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TGX8t1bibACvTCmjziboOZdmIceb2kvzxNUFM2MN12Z6UpkS9dRAQETYg/640?wx_fmt=png&from=appmsg)
+- pip install openai==0.28  
+- import openai  
+- import json  
+- \# Prompt user to input API key  
+- api\_key = input("Please enter your OpenAI API key: ")  
+- openai.api\_key = api\_key  
+- \# Define the tools: an addition function and a subtraction function  
+- def add\_numbers(a, b):  
+-     return {"result": a + b}  
+- def subtract\_numbers(a, b):  
+-     return {"result": a - b}  
+- \# Define the function schema for OpenAI function calling  
+- functions = \[  
+-     {  
+-         "name": "add\_numbers",  
+-         "description": "Add two numbers together",  
+-         "parameters": {  
+-             "type": "object",  
+-             "properties": {  
+-                 "a": {  
+-                     "type": "number",  
+-                     "description": "The first number to add"  
+-                 },  
+-                 "b": {  
+-                     "type": "number",  
+-                     "description": "The second number to add"  
+-                 }  
+-             },  
+-             "required": \["a", "b"\]  
+-         }  
+-     },  
+-     {  
+-         "name": "subtract\_numbers",  
+-         "description": "Subtract one number from another",  
+-         "parameters": {  
+-             "type": "object",  
+-             "properties": {  
+-                 "a": {  
+-                     "type": "number",  
+-                     "description": "The number to subtract from"  
+-                 },  
+-                 "b": {  
+-                     "type": "number",  
+-                     "description": "The number to subtract"  
+-                 }  
+-             },  
+-             "required": \["a", "b"\]  
+-         }  
+-     }  
+- \]  
+- \# Define a function to handle the function calling based on the function name  
+- def handle\_function\_call(function\_name, arguments):  
+-     if function\_name == "add\_numbers":  
+-         return add\_numbers(arguments\['a'\], arguments\['b'\])  
+-     elif function\_name == "subtract\_numbers":  
+-         return subtract\_numbers(arguments\['a'\], arguments\['b'\])  
+-     else:  
+-         raise ValueError(f"Unknown function: {function\_name}")  
+- \# Prompting the model with function calling  
+- def call\_gpt(prompt):  
+-     response = openai.ChatCompletion.create(  
+-         model="gpt-4-0613",  \# gpt-4-0613 supports function calling  
+-         messages=\[  
+-             {"role": "system", "content": "You are a helpful assistant."},  
+-             {"role": "user", "content": prompt}  
+-         \],  
+-         functions=functions,  
+-         function\_call="auto"  \# This allows the model to decide which function to call  
+-     )  
+-     \# Check if the model wants to call a function  
+-     message = response\["choices"\]\[0\]\["message"\]  
+-     if "function\_call" in message:  
+-         function\_name = message\["function\_call"\]\["name"\]  
+-         arguments = json.loads(message\["function\_call"\]\["arguments"\])  
+-         result = handle\_function\_call(function\_name, arguments)  
+-         return f"Function called: {function\_name}, Result: {result\['result'\]}"  
+-     else:  
+-         return message\["content"\]  
+- \# Test the app  
+- while True:  
+-     user\_input = input("Enter a math problem (addition or subtraction) or 'exit' to quit: ")  
+-     if user\_input.lower() == "exit":  
+-         break  
+-     response = call\_gpt(user\_input)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhInTT8MZB3Io9mTWEqUrS3TTq3ic4d5XHLZeaibz1bsnmFpiaVZL3yM2zolD2aRc5sdjv9pozTlibyNwg/640?wx_fmt=png&from=appmsg)

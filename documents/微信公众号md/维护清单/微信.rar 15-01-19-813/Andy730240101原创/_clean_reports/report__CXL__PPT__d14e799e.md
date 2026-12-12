@@ -1,0 +1,135 @@
+# 删除报告：探索CXL的应用场景和实现（网络研讨会_PPT）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/探索CXL的应用场景和实现（网络研讨会_PPT）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__CXL__PPT__d14e799e.md
+
+## 统计
+- 原始行数: 431
+- 正则后行数: 396
+- 最终行数: 396
+- 正则删除行数(估算): 58
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 58
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaTUt222dYdoHsa92SViceRMJjIOfuFVWx1Psic8ncfsYGrBwpleib59lsg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- **1\. 现状与挑战**  
+- \- 内存墙问题：随着多核处理器的发展，核心数量迅速增加，但内存通道数量未同步增长，导致每个核心的内存带宽持续下降，形成内存瓶颈，即“内存墙”。  
+- **2\. 解决方案**  
+- \- 内存池技术：内存池通过CXL技术提供了额外的带宽和容量，不依赖于CPU内存通道，解决了带宽和容量不足的问题。  
+- \- CXL技术的应用：CXL技术允许内存池与多个主机连接，并实现内存的一致性共享，使系统能够灵活扩展内存资源。  
+- **3\. 关键应用场景**  
+- \- 生成式AI与大型语言模型：这些应用需要TB级内存，内存池可以提供足够的内存资源以支持大规模AI模型的推断。  
+- \- 高性能计算（HPC）：在数值计算和科学模拟中，内存池为每个计算节点提供了充足的内存，以满足高带宽需求。  
+- \- 视频处理与医疗药物发现：内存池支持高分辨率视频渲染和大规模DNA测序等需要大量内存的应用场景。  
+- **4\. 未来趋势**  
+- \- 扩展性与多节点连接：未来，内存池将通过CXL 3.1等技术实现多节点、多机架之间的内存共享，进一步扩展系统的内存容量和带宽，支持更大规模的计算任务。  
+- \- 性能提升：内存池技术将持续提升系统在生成式AI、高性能计算和数据分析等领域的性能，推动计算架构的发展。  
+- **1\. CXL技术与设备类型**  
+- \- CXL是一种基于PCI接口的高速、大容量互连技术，用于CPU与设备或内存之间的连接，包含CXL.io、CXL.cache和CXL.mem协议。  
+- **2\. CXL在内存管理中的应用**  
+- \- 内存扩展：通过CXL Type 3控制器，CPU可以连接多个CXL扩展卡，扩展系统的内存容量。  
+- \- 内存池化：两个主机通过Type 3控制器和CXL链路连接到共享的内存池，实现内存的静态或动态分配。  
+- **3\. 服务器基础设施优化与Leo CXL智能内存控制器**  
+- \- 采用CXL技术的新服务器架构可以在不增加CPU数量的情况下增加内存容量，优化资源利用，降低资本支出和运营支出。  
+- **4\. CXL部署要求与未来发展**  
+- \- CXL的大规模部署需要应用优化、内存子系统的可靠性、保密计算的安全性，以及CPU和DIMM的互操作性。  
+- **1\. 背景与需求分析**  
+- \- 人工智能的发展和模型规模的增长推动了计算和内存需求的指数级增长，特别是在数据中心、高性能计算和超级计算等领域，分离计算架构的兴起进一步增加了对外部线缆的需求。  
+- **2\. 光学技术的应用场景与挑战**  
+- \- 对于短距离和中等距离（2-5米）的传输，可以使用DAC和主动线缆。而对于更长距离的传输（10米或更远），如集群计算和机架间连接，光学技术成为必然选择。  
+- **3\. 板载光学技术的优势与应用**  
+- \- Samtec专注于板载光学技术，认为在设计简易性、信号密度和信号完整性等方面，板载光学技术适用于大多数系统架构，如CXL内存、分离计算和AI集群。  
+- **4\. CXL over Optics的概念验证与实际应用**  
+- \- Samtec展示了CXL over optics的概念验证，如在2023年超级计算大会上展示的AMD Genoa平台，该平台通过光纤在100米范围内成功传输CXL信号。  
+- **5\. 产品开发与未来展望**  
+- \- Samtec开发了一系列支持PCIe 4.0和5.0、CXL 2.0的光学收发器和扩展卡，这些产品具有高度可配置性，适用于各种标准规格尺寸的PCB，如OCP NIC和M.2等。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaeHQFbVr0I9ibIDIzmdfKZicKFUOxSe99EHwnGBpvCNGN5cibW7sAR5lTA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuam48IPanrNFQeuQgHl8GIsT5F8tWKdoTRkvbYjUeAj8cT22VSR8VQ7g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHua4ZTGECcRw3icULt5VXP6ALZm50V2l1DpAhaEEue4nicfNTcqWGuRWtqg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaBD17mYPTbJ3ztNe0UzibRLJFfCr81cmMZXpF6lsnS49ojAZSAAZvfPw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaUhCT19f3Q2zKcDpqLp5Xefy7WebnJOfI51ILrMRvSLGEWAjs8RyyFg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaJ6m40YevibDTCke0cB3cibz5sgPrwlENTMFJubVBOibAcNJyQOvrfiaZHA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuacIR3iaPWUKQwVG4z6D2nfvmYiaTqCaPGiawjqWI9ic9F9yXlLrUo7EXPzA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHua971OzYmzPSVVsibBZyiaPy06AAbLtesV6biah8d13zyoFGE4HaTUH4Bibg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuadTgLVtWf1MibhiaVzdlzzfbdvPCiaCmL9t1Eibu9MtK4ibENgXHzU12BE4g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHualL397IELIVhrBZJuZryN2ianZicWFrnhgcPjWz1xmJXsZsu0gLc0Raicw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHua7yIzvCh0VakoUYEzgTNkqJ0TL5oDSRQvzLuvLUt3Scj0fhjlJYnMUQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuafv2VnicvllxHoZI1xgib97TdkeSHoBGjGexXRUxgiaQDInooyJf7nzZ8Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaLPnvbHVXPekCS1CrFrria32V8SNWxWntMkzPRRFI13M61icT3TLUTo0A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaKlWsLqGWrYicWDKArAfoLWh7aJY67w5WXVPdg4JFbG1aJypvt2D7Bpw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaHRVp2J0VQ4OlvhqvcFPMLOkMxawlkMhzYwBCicHu4etcYZnK6HHu6tQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaxoFpzTQtNawRdWhKOxr80JCj4AOqdyXbG5TEtTnvgWficVa3JoFFEzg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHua6GSOCCI3qrhz8W6jRZYKonuZBiaUlVSoRKmfdqxlvdufxRIXqlVecAg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHua6IRAOlo6EajibOxPgJvmLZa6fL7iaSOfCDFBUhxcwvMTqqGQO156AIkw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuabIvECAeobnTRIj8PjJjWWkcAXruv6ynqnEv6w90senEDfopQJXf5oQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaypeXlicVH09ibHLe4RiauxusxUkibEZicARHCBDaJcYbD91dCfz14vh2Y3w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuayiadBTsMPMveBuVH9XK0iafFS8dt5YaYW4ws6e1XjzYfPRicvgpfZoCsA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaBgfHO5OVJ8x3ST1iaEnfaFqYK9zfOaT7omQ8Wu4iakTee0JmYeVAK8tw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaTUt222dYdoHsa92SViceRMJjIOfuFVWx1Psic8ncfsYGrBwpleib59lsg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- **1\. 现状与挑战**  
+- \- 内存墙问题：随着多核处理器的发展，核心数量迅速增加，但内存通道数量未同步增长，导致每个核心的内存带宽持续下降，形成内存瓶颈，即“内存墙”。  
+- **2\. 解决方案**  
+- \- 内存池技术：内存池通过CXL技术提供了额外的带宽和容量，不依赖于CPU内存通道，解决了带宽和容量不足的问题。  
+- \- CXL技术的应用：CXL技术允许内存池与多个主机连接，并实现内存的一致性共享，使系统能够灵活扩展内存资源。  
+- **3\. 关键应用场景**  
+- \- 生成式AI与大型语言模型：这些应用需要TB级内存，内存池可以提供足够的内存资源以支持大规模AI模型的推断。  
+- \- 高性能计算（HPC）：在数值计算和科学模拟中，内存池为每个计算节点提供了充足的内存，以满足高带宽需求。  
+- \- 视频处理与医疗药物发现：内存池支持高分辨率视频渲染和大规模DNA测序等需要大量内存的应用场景。  
+- **4\. 未来趋势**  
+- \- 扩展性与多节点连接：未来，内存池将通过CXL 3.1等技术实现多节点、多机架之间的内存共享，进一步扩展系统的内存容量和带宽，支持更大规模的计算任务。  
+- \- 性能提升：内存池技术将持续提升系统在生成式AI、高性能计算和数据分析等领域的性能，推动计算架构的发展。  
+- **1\. CXL技术与设备类型**  
+- \- CXL是一种基于PCI接口的高速、大容量互连技术，用于CPU与设备或内存之间的连接，包含CXL.io、CXL.cache和CXL.mem协议。  
+- **2\. CXL在内存管理中的应用**  
+- \- 内存扩展：通过CXL Type 3控制器，CPU可以连接多个CXL扩展卡，扩展系统的内存容量。  
+- \- 内存池化：两个主机通过Type 3控制器和CXL链路连接到共享的内存池，实现内存的静态或动态分配。  
+- **3\. 服务器基础设施优化与Leo CXL智能内存控制器**  
+- \- 采用CXL技术的新服务器架构可以在不增加CPU数量的情况下增加内存容量，优化资源利用，降低资本支出和运营支出。  
+- **4\. CXL部署要求与未来发展**  
+- \- CXL的大规模部署需要应用优化、内存子系统的可靠性、保密计算的安全性，以及CPU和DIMM的互操作性。  
+- **1\. 背景与需求分析**  
+- \- 人工智能的发展和模型规模的增长推动了计算和内存需求的指数级增长，特别是在数据中心、高性能计算和超级计算等领域，分离计算架构的兴起进一步增加了对外部线缆的需求。  
+- **2\. 光学技术的应用场景与挑战**  
+- \- 对于短距离和中等距离（2-5米）的传输，可以使用DAC和主动线缆。而对于更长距离的传输（10米或更远），如集群计算和机架间连接，光学技术成为必然选择。  
+- **3\. 板载光学技术的优势与应用**  
+- \- Samtec专注于板载光学技术，认为在设计简易性、信号密度和信号完整性等方面，板载光学技术适用于大多数系统架构，如CXL内存、分离计算和AI集群。  
+- **4\. CXL over Optics的概念验证与实际应用**  
+- \- Samtec展示了CXL over optics的概念验证，如在2023年超级计算大会上展示的AMD Genoa平台，该平台通过光纤在100米范围内成功传输CXL信号。  
+- **5\. 产品开发与未来展望**  
+- \- Samtec开发了一系列支持PCIe 4.0和5.0、CXL 2.0的光学收发器和扩展卡，这些产品具有高度可配置性，适用于各种标准规格尺寸的PCB，如OCP NIC和M.2等。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaeHQFbVr0I9ibIDIzmdfKZicKFUOxSe99EHwnGBpvCNGN5cibW7sAR5lTA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuam48IPanrNFQeuQgHl8GIsT5F8tWKdoTRkvbYjUeAj8cT22VSR8VQ7g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHua4ZTGECcRw3icULt5VXP6ALZm50V2l1DpAhaEEue4nicfNTcqWGuRWtqg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaBD17mYPTbJ3ztNe0UzibRLJFfCr81cmMZXpF6lsnS49ojAZSAAZvfPw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaUhCT19f3Q2zKcDpqLp5Xefy7WebnJOfI51ILrMRvSLGEWAjs8RyyFg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaJ6m40YevibDTCke0cB3cibz5sgPrwlENTMFJubVBOibAcNJyQOvrfiaZHA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuacIR3iaPWUKQwVG4z6D2nfvmYiaTqCaPGiawjqWI9ic9F9yXlLrUo7EXPzA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHua971OzYmzPSVVsibBZyiaPy06AAbLtesV6biah8d13zyoFGE4HaTUH4Bibg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuadTgLVtWf1MibhiaVzdlzzfbdvPCiaCmL9t1Eibu9MtK4ibENgXHzU12BE4g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHualL397IELIVhrBZJuZryN2ianZicWFrnhgcPjWz1xmJXsZsu0gLc0Raicw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHua7yIzvCh0VakoUYEzgTNkqJ0TL5oDSRQvzLuvLUt3Scj0fhjlJYnMUQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuafv2VnicvllxHoZI1xgib97TdkeSHoBGjGexXRUxgiaQDInooyJf7nzZ8Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaLPnvbHVXPekCS1CrFrria32V8SNWxWntMkzPRRFI13M61icT3TLUTo0A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaKlWsLqGWrYicWDKArAfoLWh7aJY67w5WXVPdg4JFbG1aJypvt2D7Bpw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaHRVp2J0VQ4OlvhqvcFPMLOkMxawlkMhzYwBCicHu4etcYZnK6HHu6tQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaxoFpzTQtNawRdWhKOxr80JCj4AOqdyXbG5TEtTnvgWficVa3JoFFEzg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHua6GSOCCI3qrhz8W6jRZYKonuZBiaUlVSoRKmfdqxlvdufxRIXqlVecAg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHua6IRAOlo6EajibOxPgJvmLZa6fL7iaSOfCDFBUhxcwvMTqqGQO156AIkw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuabIvECAeobnTRIj8PjJjWWkcAXruv6ynqnEv6w90senEDfopQJXf5oQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaypeXlicVH09ibHLe4RiauxusxUkibEZicARHCBDaJcYbD91dCfz14vh2Y3w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuayiadBTsMPMveBuVH9XK0iafFS8dt5YaYW4ws6e1XjzYfPRicvgpfZoCsA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8lQcvBWEfEy8V6mzYbNHuaBgfHO5OVJ8x3ST1iaEnfaFqYK9zfOaT7omQ8Wu4iakTee0JmYeVAK8tw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

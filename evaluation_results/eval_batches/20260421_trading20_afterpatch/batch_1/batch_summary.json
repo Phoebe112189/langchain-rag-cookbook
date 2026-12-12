@@ -1,0 +1,44 @@
+{
+  "run_id": "20260421_trading20_afterpatch",
+  "batch_id": 1,
+  "status": "completed",
+  "range_start": 0,
+  "range_end": 5,
+  "total_tests": 5,
+  "average_scores": {
+    "faithfulness": 0.9006938159879336,
+    "context_recall": 0.82,
+    "context_precision": 0.9383333332632084,
+    "context_entities_recall": 0.0,
+    "answer_relevancy": 0.3907493488019843,
+    "entity_match": 0.7
+  },
+  "timeout_count": 0,
+  "timeout_rate": 0.0,
+  "top_3_failed_cases": [
+    {
+      "question": "Unity (U) 在TMTB早盘综述中的业绩表现如何？Vector增长和EBITDA利润率分别是多少？",
+      "avg_score": 0.5395290199303842,
+      "scores": {
+        "faithfulness": 0.9333333333333333,
+        "context_recall": 0.6,
+        "context_precision": 0.691666666649375,
+        "context_entities_recall": null,
+        "answer_relevancy": 0.47264509966921225,
+        "entity_match": 0.0
+      }
+    },
+    {
+      "question": "TMT交易台3月25日对半导体板块的情绪如何？MU的相对表现有什么异常？",
+      "avg_score": 0.59999999998,
+      "scores": {
+        "faithfulness": 1.0,
+        "context_recall": 0.5,
+        "context_precision": 0.9999999999,
+        "context_entities_recall": null,
+        "answer_relevancy": 0.0,
+        "entity_match": 0.5
+      }
+    }
+  ]
+}

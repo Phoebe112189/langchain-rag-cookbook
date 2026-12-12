@@ -1,0 +1,135 @@
+# 删除报告：COMPUTEX_2024_Jensen_Huang主题演讲全文.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/COMPUTEX_2024_Jensen_Huang主题演讲全文.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__COMPUTEX_2024_Jensen_Huang__24663f41.md
+
+## 统计
+- 原始行数: 393
+- 正则后行数: 324
+- 最终行数: 324
+- 正则删除行数(估算): 58
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 58
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGNhyLeCliaYXg6hsXxzaUzJlXyftZTkytoAUmh3ZctsbPAS0xSRt1Y2w/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 核心观点  
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGJvDE2ucgclibqboJtHOlO6eHGosTyHDFJnegy9icWmLda9a5EVpPLPsw/640?wx_fmt=png&from=appmsg)
+- 7.  过去60年来，计算机行业一直沿用由IBM System/360开创的基于CPU的通用计算架构，包括操作系统、硬件和软件分离、多任务、I/O子系统和DMA等技术。数据中心的架构基本没有发生变化。然而，随着加速计算和人工智能的兴起，计算机行业将迎来重塑，计算系统架构的**每一层都将经历变革**。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGSHHT6966DfLyicRDjrkJS7x3yz0ISibv9m5OdoCYh25h0YH6yU5Cq2uw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGOmZ0tvOckE4KibyeGwQfTdcA18PltDkZjBa3Ikv7QLOjiaicydKexs3sQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGMBaEazEZ9XVI9U6ib9qpsPxsjNkL7vezERkKG4jJyX6VkbY4lClJicLA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGiaaO4TJ3uRxv70U2oSLNQictMliar1AkxpgU7yux50ztYicnZXwW88ELlQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGeb9N5uFiafpc1mTMtvvaicJ5tyRkM45DWpZldfib4pYIqU54icSRvcCppQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkG5UibLia5FzsvXIJOKEwdSV9qwfvsceQvgAnzBv9toFhwn7NIdNtNBgkg/640?wx_fmt=png&from=appmsg)
+- 因此，我们设计了一个架构，通过向CPU添加GPU，使专用处理器能够将需要大量时间的任务加速到极快的程度。由于这两个处理器可以协同工作，它们是自主的，是独立的，我们可以将以前需要100单位时间的任务加速到仅需要1个单位时间。速度提升非常惊人，几乎令人难以置信，但今天我会为大家展示许多实例，效果非常显著，性能提升了100倍，但功耗仅增加了约三倍，成本仅增加了约50%。在PC行业，我们经常这样做：在一个价值1000美元的PC中添加一个价值500美元的GeForce GPU，性能就会显著提升。我们在数据中心也采取了类似的操作，一个价值十亿美元的数据中心，在添加了5亿美元的GPU后，瞬间升级为AI工厂。这种现象正在全球范围内广泛发生。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGS7dyhrYk86ncVKApIlAjSq9nwtHLe7giafFytn1r3EpBSibzzbqVv2TQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGkmpnObGBcLVxicYbwSfkLOtgm0UyOAua72roTSia046ZBArP7ibDeFwpQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGr8XFnoFWrUoaGl5rOsyaTqjVam1TblT3BxTmEStNkPVFcVmT0Oy0sQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGIrzMYnfjCp0fp7qyCvqsmVLPJt2A4Fhb8Hia7IPiaUsHS8zTtSbqEaxA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGIV86tuzy6ydbpqFMbmuPsoeuHYibv8gicOAOTdfjTDZZNNpMArWqXReg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGicjdv3wu7tR7KuTxia7sh1eL7lrH8vpMnl3Srb3jRJU82WL53Pg8kSiaA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGlWQM8xZTNsI3tMPsZ3CzwzoUmIiaXSs2YicFRnP7AmvxWDWQicqvAxiaPQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGRnlibFPBwLyjNstibUh0tzatoOVCFjxFO1QicYzAPNxHesHn1e9OZg2dw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGjoSyr63YWcBpaFGBAtrGl2RGqWTTHcGcWsPMfsYYq0FlXhFTI1ibw1g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGwenZLzqjWUBvTcg3XTT3JIPTibWzC8nmqhYiaico75oB4bMbK6IzfFmWQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGLPI7cLYt5xat9kLXU6t4ibH8JGV9iaveabZIwNq6egOsiaUxkIib6hfkrg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGf8LLkDsec0OgIcZa7c323yb7Kc45qxMF2yMCTDO6BsSfia4x3IsfoHg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGRPX3iaZ2NgxuIOA6qE0MF4Y7CLu9Zl8MhI9650QWXqAAc9DiaXzbIiaow/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGcIsstm0S7leCI9286rcbV5bMtvnRuQG6qN8UBRamyeniceia5NiafZgJg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGtCpQW2QhTNvneWBhPyyQFXlMa24IVCk9mwHqy9SAHhRxMQWkHk1DwQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGHa7v6ZyN1icdGOWTibpiaOS7jzrbFBX1yUpqYwYd7Fdp6bs8DNnWhGAsw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGFSdRiaN1iaJElAicRhjY0PwrUtmCkFBSlDHz8Pks6Yn48nOR5A071ue9A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkG9icdNASEPW0N2okia2XkHUaSfQYW7CIG5lRUibO2kHcyjLyATbCjA9GcA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGAmzzYLNSyNDN2UouoM28QPWaI42KL8okrtSPGUHC9mzGsnuXnMbTdQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGC8iaNCSbb3Uicw7lzw95cTgAqp8p0qW5M6wd8CicWSP4ahcl64T3Ne2pw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGR3Y79DnSO9pegxl1CrAdJvV9t3KIkvdOFKicicGLNMBrRahTdxypPrUA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGSkmdARuG9aHHjKmCPJcCYgfItdUADR1tTKe4D12Eq49rIfEtAgCCPQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkG4DdiaFicnAsnKBIK6UTtHzqhsAxrDiatPIYBGsmZzgKmcSibhX5JDJdChQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGaD9c72HXWib1nnT9brh8SG7syzjEndf3iaC03ibAnTzQTbb29zC69GpUw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkG5iaDp1PXib6kqHFbYhGDicj6lrZG3ZWibhAnBMd660GTVQ9bfRnYN1Xggw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGztrsFn9CCBhHmvnUrd0IRsZk5dlhptJibcxvdzlJyDP45RXmZpibA6Hw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGwKUeLFCxLUANHlujlHqzxwcDFpKUbwVmPfT42OFbNc3TnE4BjlVicpA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGy8VHw8c9Wuf21kdaNyC8PuJDh0SkCVxRgDCHHrN2MF5mRrcnibkY39A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkG1ayE2lzeYhpCfyN4AKqDs6v1OE5uweD8s8whNZaEq1Vx2R49k4PvCg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGjkpkVLibDXBS2gOzOkn6WkqTEXCGIIEjhq6KLaBGq6cOuiboxYWhictrA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGmAjfh36kskq35MY1Elx5trclA4txbVAzEY8ERlFW7Dj3OuWsBCicZog/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGOdY8pspSAia4uy6DW4dRucbD4TTwcyKgm6g7IodgvbLbiaDGdqickRArw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGZcPMzFFFmbldU4oRMn6lUKONM1I4HDD8JGhf2czaYjpaCox8pia9y7A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGKImpmrzI70Kl176pTaMFxPDUP5o9ZgicnmK0icXr7GKCUHVfeOXTrwHw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGiam9QwPgsjz6qF34CzE1gibKicMRragiaPNEY1XmNcVf4iciaPIsKDyvFE0g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGC4VlzDZzXyHBHsZ3jibLiaqY6YK153tCHAtK3Kf3Os8vukNMVibQic22Zg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGP2xJ7YD0CqpOWPHAxuial7NYEk0wGR9HUkbObwLX451f6MQ2WhxNAMw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGmXZfLWablQKb0Hw5dNibWa3Umialcia3AHh3MVaUz4ZtYgOh6uhLkZbMg/640?wx_fmt=png&from=appmsg)
+- \-----\[视频脚本开始\]\-----  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGc1InPWVVPhI2bNud3ZYdpXL5pgF0jPiaEYQpzrQp9jtoFtibS7ibiaPrhg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGaGWhicHUfRaZrFad44JlnzibyZrNoJJch1r5J49lowDaFPvz5ozbaLvg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGS1NHLiaWeyOyLOakjQcqtmPTOjZvJ9Q6yMLGPUEpD1y8zldwV0zeJicg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGQiaHnpug0lKDiafyrKicIzntZicLlia4DGLl740ibsKSibVr8eBfyrtzAo2fA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGNhyLeCliaYXg6hsXxzaUzJlXyftZTkytoAUmh3ZctsbPAS0xSRt1Y2w/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 核心观点  
+-     ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGJvDE2ucgclibqboJtHOlO6eHGosTyHDFJnegy9icWmLda9a5EVpPLPsw/640?wx_fmt=png&from=appmsg)
+- 7.  过去60年来，计算机行业一直沿用由IBM System/360开创的基于CPU的通用计算架构，包括操作系统、硬件和软件分离、多任务、I/O子系统和DMA等技术。数据中心的架构基本没有发生变化。然而，随着加速计算和人工智能的兴起，计算机行业将迎来重塑，计算系统架构的**每一层都将经历变革**。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGSHHT6966DfLyicRDjrkJS7x3yz0ISibv9m5OdoCYh25h0YH6yU5Cq2uw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGOmZ0tvOckE4KibyeGwQfTdcA18PltDkZjBa3Ikv7QLOjiaicydKexs3sQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGMBaEazEZ9XVI9U6ib9qpsPxsjNkL7vezERkKG4jJyX6VkbY4lClJicLA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGiaaO4TJ3uRxv70U2oSLNQictMliar1AkxpgU7yux50ztYicnZXwW88ELlQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGeb9N5uFiafpc1mTMtvvaicJ5tyRkM45DWpZldfib4pYIqU54icSRvcCppQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkG5UibLia5FzsvXIJOKEwdSV9qwfvsceQvgAnzBv9toFhwn7NIdNtNBgkg/640?wx_fmt=png&from=appmsg)
+- 因此，我们设计了一个架构，通过向CPU添加GPU，使专用处理器能够将需要大量时间的任务加速到极快的程度。由于这两个处理器可以协同工作，它们是自主的，是独立的，我们可以将以前需要100单位时间的任务加速到仅需要1个单位时间。速度提升非常惊人，几乎令人难以置信，但今天我会为大家展示许多实例，效果非常显著，性能提升了100倍，但功耗仅增加了约三倍，成本仅增加了约50%。在PC行业，我们经常这样做：在一个价值1000美元的PC中添加一个价值500美元的GeForce GPU，性能就会显著提升。我们在数据中心也采取了类似的操作，一个价值十亿美元的数据中心，在添加了5亿美元的GPU后，瞬间升级为AI工厂。这种现象正在全球范围内广泛发生。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGS7dyhrYk86ncVKApIlAjSq9nwtHLe7giafFytn1r3EpBSibzzbqVv2TQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGkmpnObGBcLVxicYbwSfkLOtgm0UyOAua72roTSia046ZBArP7ibDeFwpQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGr8XFnoFWrUoaGl5rOsyaTqjVam1TblT3BxTmEStNkPVFcVmT0Oy0sQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGIrzMYnfjCp0fp7qyCvqsmVLPJt2A4Fhb8Hia7IPiaUsHS8zTtSbqEaxA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGIV86tuzy6ydbpqFMbmuPsoeuHYibv8gicOAOTdfjTDZZNNpMArWqXReg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGicjdv3wu7tR7KuTxia7sh1eL7lrH8vpMnl3Srb3jRJU82WL53Pg8kSiaA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGlWQM8xZTNsI3tMPsZ3CzwzoUmIiaXSs2YicFRnP7AmvxWDWQicqvAxiaPQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGRnlibFPBwLyjNstibUh0tzatoOVCFjxFO1QicYzAPNxHesHn1e9OZg2dw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGjoSyr63YWcBpaFGBAtrGl2RGqWTTHcGcWsPMfsYYq0FlXhFTI1ibw1g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGwenZLzqjWUBvTcg3XTT3JIPTibWzC8nmqhYiaico75oB4bMbK6IzfFmWQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGLPI7cLYt5xat9kLXU6t4ibH8JGV9iaveabZIwNq6egOsiaUxkIib6hfkrg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGf8LLkDsec0OgIcZa7c323yb7Kc45qxMF2yMCTDO6BsSfia4x3IsfoHg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGRPX3iaZ2NgxuIOA6qE0MF4Y7CLu9Zl8MhI9650QWXqAAc9DiaXzbIiaow/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGcIsstm0S7leCI9286rcbV5bMtvnRuQG6qN8UBRamyeniceia5NiafZgJg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGtCpQW2QhTNvneWBhPyyQFXlMa24IVCk9mwHqy9SAHhRxMQWkHk1DwQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGHa7v6ZyN1icdGOWTibpiaOS7jzrbFBX1yUpqYwYd7Fdp6bs8DNnWhGAsw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGFSdRiaN1iaJElAicRhjY0PwrUtmCkFBSlDHz8Pks6Yn48nOR5A071ue9A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkG9icdNASEPW0N2okia2XkHUaSfQYW7CIG5lRUibO2kHcyjLyATbCjA9GcA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGAmzzYLNSyNDN2UouoM28QPWaI42KL8okrtSPGUHC9mzGsnuXnMbTdQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGC8iaNCSbb3Uicw7lzw95cTgAqp8p0qW5M6wd8CicWSP4ahcl64T3Ne2pw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGR3Y79DnSO9pegxl1CrAdJvV9t3KIkvdOFKicicGLNMBrRahTdxypPrUA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGSkmdARuG9aHHjKmCPJcCYgfItdUADR1tTKe4D12Eq49rIfEtAgCCPQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkG4DdiaFicnAsnKBIK6UTtHzqhsAxrDiatPIYBGsmZzgKmcSibhX5JDJdChQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGaD9c72HXWib1nnT9brh8SG7syzjEndf3iaC03ibAnTzQTbb29zC69GpUw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkG5iaDp1PXib6kqHFbYhGDicj6lrZG3ZWibhAnBMd660GTVQ9bfRnYN1Xggw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGztrsFn9CCBhHmvnUrd0IRsZk5dlhptJibcxvdzlJyDP45RXmZpibA6Hw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGwKUeLFCxLUANHlujlHqzxwcDFpKUbwVmPfT42OFbNc3TnE4BjlVicpA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGy8VHw8c9Wuf21kdaNyC8PuJDh0SkCVxRgDCHHrN2MF5mRrcnibkY39A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkG1ayE2lzeYhpCfyN4AKqDs6v1OE5uweD8s8whNZaEq1Vx2R49k4PvCg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGjkpkVLibDXBS2gOzOkn6WkqTEXCGIIEjhq6KLaBGq6cOuiboxYWhictrA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGmAjfh36kskq35MY1Elx5trclA4txbVAzEY8ERlFW7Dj3OuWsBCicZog/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGOdY8pspSAia4uy6DW4dRucbD4TTwcyKgm6g7IodgvbLbiaDGdqickRArw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGZcPMzFFFmbldU4oRMn6lUKONM1I4HDD8JGhf2czaYjpaCox8pia9y7A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGKImpmrzI70Kl176pTaMFxPDUP5o9ZgicnmK0icXr7GKCUHVfeOXTrwHw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGiam9QwPgsjz6qF34CzE1gibKicMRragiaPNEY1XmNcVf4iciaPIsKDyvFE0g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGC4VlzDZzXyHBHsZ3jibLiaqY6YK153tCHAtK3Kf3Os8vukNMVibQic22Zg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGP2xJ7YD0CqpOWPHAxuial7NYEk0wGR9HUkbObwLX451f6MQ2WhxNAMw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGmXZfLWablQKb0Hw5dNibWa3Umialcia3AHh3MVaUz4ZtYgOh6uhLkZbMg/640?wx_fmt=png&from=appmsg)
+- \-----\[视频脚本开始\]\-----  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGc1InPWVVPhI2bNud3ZYdpXL5pgF0jPiaEYQpzrQp9jtoFtibS7ibiaPrhg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGaGWhicHUfRaZrFad44JlnzibyZrNoJJch1r5J49lowDaFPvz5ozbaLvg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGS1NHLiaWeyOyLOakjQcqtmPTOjZvJ9Q6yMLGPUEpD1y8zldwV0zeJicg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0p86rSBibkrvJqxx4n42GibMkGQiaHnpug0lKDiafyrKicIzntZicLlia4DGLl740ibsKSibVr8eBfyrtzAo2fA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

@@ -1,0 +1,121 @@
+{
+  "status": "ok",
+  "doc_id": "62607e2e8439",
+  "content_hash": "62607e2e8439d1d92810f14cecd2e96528182ed064f29da9c0c05d7dab983ea5",
+  "source_folder": "documents/研报/矿业策略_中国需求_2025 年 9 月信号保持韧性-Mining Strategy_ China Demand_ Signals resilient in Sept-25",
+  "source_files": {
+    "md": "documents/研报/矿业策略_中国需求_2025 年 9 月信号保持韧性-Mining Strategy_ China Demand_ Signals resilient in Sept-25/矿业策略_中国需求_2025 年 9 月信号保持韧性-Mining Strategy_ China Demand_ Signals resilient in Sept-25.md",
+    "content_list": "documents/研报/矿业策略_中国需求_2025 年 9 月信号保持韧性-Mining Strategy_ China Demand_ Signals resilient in Sept-25/矿业策略_中国需求_2025 年 9 月信号保持韧性-Mining Strategy_ China Demand_ Signals resilient in Sept-25+内容列表.json",
+    "layout": "documents/研报/矿业策略_中国需求_2025 年 9 月信号保持韧性-Mining Strategy_ China Demand_ Signals resilient in Sept-25/矿业策略_中国需求_2025 年 9 月信号保持韧性-Mining Strategy_ China Demand_ Signals resilient in Sept-25+布局.json",
+    "model": "documents/研报/矿业策略_中国需求_2025 年 9 月信号保持韧性-Mining Strategy_ China Demand_ Signals resilient in Sept-25/ab9b2e54-7b26-4c55-b66c-cf4a5eecb19f_model.json"
+  },
+  "source": "UBS",
+  "source_full_name": "UBS",
+  "source_account": "UBS",
+  "title": "Mining Strategy: China Demand: Signals resilient in Sept-25",
+  "subtitle": "China's commodity demand indicators incrementally positive",
+  "language": "en",
+  "publish_date_raw": "21 October 2025",
+  "publish_date_iso": "2025-10-21T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1761004800,
+  "ingest_time": 1771156186,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 16,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 127,
+      "header": 28,
+      "footer": 17,
+      "table": 3,
+      "aside_text": 2,
+      "image": 23,
+      "page_number": 12
+    },
+    "table_count": 3,
+    "image_count": 23,
+    "text_count": 127,
+    "list_count": 0
+  },
+  "tickers": [
+    "AMP",
+    "AVGO",
+    "BEN",
+    "GEV",
+    "MAR"
+  ],
+  "primary_ticker": "BEN",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "yield",
+    "capacity",
+    "performance",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "GEV"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

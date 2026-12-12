@@ -1,0 +1,113 @@
+# 删除报告：_超级大级别行情_的共振范式与特征模型.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/贝叶斯之美240101/_超级大级别行情_的共振范式与特征模型.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/贝叶斯之美240101/_clean_reports/report__doc__44c2b138.md
+
+## 统计
+- 原始行数: 457
+- 正则后行数: 444
+- 最终行数: 444
+- 正则删除行数(估算): 47
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 47
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/jOC7NbgbJpRZmiaYqyy7x49VL5pOQiaUU5vQJTkdAQucsWWKXkTicJVqRJdLUTQgEPtjpeBlxicx1tsicr5LBY6C2PA/0?wx_fmt=jpeg)
+- 原创 BayesCrest BayesCrest [贝叶斯之美](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- *   **三角锚**：任何一波可持续行情，根子都落在三类第一性动力：  
+-     **A 标准/生态势能**（Software/Platform Power）  
+-     **B 稀缺产能/工艺势能**（Supply Bottleneck Power）  
+- **适用**：AI算力链（GPU/SerDes/光模块/高阶HDI/液冷）、少数平台型半导体与操作生态。  
+- **典型**：英伟达（生态+上游瓶颈）、博通（平台与IP/接口标准）、Credo（高速SerDes/DSP）、光模块龙头、HDI、液冷工程商。  
+- *   **ASP/Mix 上移**且**毛利桥**中“价格/组合贡献”≥成本变化的1.5×。  
+- ###   
+- **适用**：系统集成/EMS（如整机/机柜制造）、高速互连、数据中心基础设施。  
+- **典型**：CLS（复杂整机交付/产能爬坡驱动）、部分高速互连与电源/散热链。  
+- *   **工程良率/交付达成率**上行、应收质量稳定。  
+- ###   
+- **适用**：平台/软件/云服务、基础IP/许可型半导体。  
+- **典型**：平台提价或高阶SKU渗透、AI附加费等（美股平台公司常见）。  
+- *   费用密度下降、**毛利/费效双扩**。  
+- ###   
+- **适用**：创新药/生物制剂（GLP‑1、细分专科突破）。  
+- *   **原液/灌装/冷链**等产能节点爬坡与**毛利稳定**并存。  
+- ###   
+- **适用**：强IP/强社区的DTC品牌与线下新零售模型。  
+- **典型**：泡泡玛特（IP矩阵+门店/会员/上新节奏）。  
+- *   新品“首发→常态”**转正率**高。  
+- ###   
+- **适用**：高端装备/零部件、流程设备。  
+- *   **价格‑成本正价差**保持。  
+- ###   
+- **适用**：海运、资源等。  
+- *   **联盟/空班纪律**执行度。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRZmiaYqyy7x49VL5pOQiaUU5iaXgxLqfCfh8lU7BvQvOJsa2SONia4a5kYjst3TGpNbia6icyL71nqRNicQ/640?wx_fmt=png&from=appmsg)
+- **现金与可见性**  
+- 4) **合同/可见性**：**RPO/CRPO/Backlog** 或长单覆盖率上升；订阅/Seats/用量的**计价模型清晰**。NOW/微软/GCP 的 RPO；光模块/PCB 大客户长期单。  
+- **中观与资本周期**  
+- 6) **相位（R3）**：处于**去库顺周期**（销量↑、库存↓、交期收敛、折扣收窄）；**R2**（销量弱/库存增）是大雷。  
+- **护城河与生态**  
+- 8) **生态/标准锁定**：平台/标准/兼容性/网络效应让“超额收益”**可复用**。  
+- _例_：CUDA 生态、数据中心液冷接口标准、HDI 认证。  
+- 9) **客户/地域扩边**：从**单点成功 → 多客户/多地域/多品类复制**，集中度风险下降。  
+- **估值与市场微观**  
+- 10) **估值弹性**：**利润弹性 × 估值分位回归**的双弹性，再定价空间大（低分位起爆 ≫ 高分位追涨）。  
+- 11) **持仓与流动性**：**低拥挤 + 高成长**最易上演“**共识上修 + 被动资金/ETF/指数权重**”的双击。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRZmiaYqyy7x49VL5pOQiaUU59ssTa05vBx3Jf4vugXjiarbQpLFKKLZkKoMsfhWIyzSPdn2c6r11YCA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRZmiaYqyy7x49VL5pOQiaUU5W4U7oMd0fe6xqVLDAA61VBwyESTSeUcUweOMwX237KYuiaicl8cGphNQ/640?wx_fmt=png&from=appmsg)
+- **Resonance Score ≈**  
+- **入场线**：`Score ≥ 0.70` 且 **NP-Step v2.2 = Gold/Silver**（三把锁：Profit-Stack/Quality/Regime 通过）  
+- **加仓线**：下一季 KPI 连续改善 & R3 持续 & ΔYoY≥0  
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/jOC7NbgbJpRZmiaYqyy7x49VL5pOQiaUU5vQJTkdAQucsWWKXkTicJVqRJdLUTQgEPtjpeBlxicx1tsicr5LBY6C2PA/0?wx_fmt=jpeg)
+- 原创 BayesCrest BayesCrest [贝叶斯之美](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- *   **三角锚**：任何一波可持续行情，根子都落在三类第一性动力：  
+-     **A 标准/生态势能**（Software/Platform Power）  
+-     **B 稀缺产能/工艺势能**（Supply Bottleneck Power）  
+- **适用**：AI算力链（GPU/SerDes/光模块/高阶HDI/液冷）、少数平台型半导体与操作生态。  
+- **典型**：英伟达（生态+上游瓶颈）、博通（平台与IP/接口标准）、Credo（高速SerDes/DSP）、光模块龙头、HDI、液冷工程商。  
+- *   **ASP/Mix 上移**且**毛利桥**中“价格/组合贡献”≥成本变化的1.5×。  
+- ###   
+- **适用**：系统集成/EMS（如整机/机柜制造）、高速互连、数据中心基础设施。  
+- **典型**：CLS（复杂整机交付/产能爬坡驱动）、部分高速互连与电源/散热链。  
+- *   **工程良率/交付达成率**上行、应收质量稳定。  
+- ###   
+- **适用**：平台/软件/云服务、基础IP/许可型半导体。  
+- **典型**：平台提价或高阶SKU渗透、AI附加费等（美股平台公司常见）。  
+- *   费用密度下降、**毛利/费效双扩**。  
+- ###   
+- **适用**：创新药/生物制剂（GLP‑1、细分专科突破）。  
+- *   **原液/灌装/冷链**等产能节点爬坡与**毛利稳定**并存。  
+- ###   
+- **适用**：强IP/强社区的DTC品牌与线下新零售模型。  
+- **典型**：泡泡玛特（IP矩阵+门店/会员/上新节奏）。  
+- *   新品“首发→常态”**转正率**高。  
+- ###   
+- **适用**：高端装备/零部件、流程设备。  
+- *   **价格‑成本正价差**保持。  
+- ###   
+- **适用**：海运、资源等。  
+- *   **联盟/空班纪律**执行度。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRZmiaYqyy7x49VL5pOQiaUU5iaXgxLqfCfh8lU7BvQvOJsa2SONia4a5kYjst3TGpNbia6icyL71nqRNicQ/640?wx_fmt=png&from=appmsg)
+- **现金与可见性**  
+- 4) **合同/可见性**：**RPO/CRPO/Backlog** 或长单覆盖率上升；订阅/Seats/用量的**计价模型清晰**。NOW/微软/GCP 的 RPO；光模块/PCB 大客户长期单。  
+- **中观与资本周期**  
+- 6) **相位（R3）**：处于**去库顺周期**（销量↑、库存↓、交期收敛、折扣收窄）；**R2**（销量弱/库存增）是大雷。  
+- **护城河与生态**  
+- 8) **生态/标准锁定**：平台/标准/兼容性/网络效应让“超额收益”**可复用**。  
+- _例_：CUDA 生态、数据中心液冷接口标准、HDI 认证。  
+- 9) **客户/地域扩边**：从**单点成功 → 多客户/多地域/多品类复制**，集中度风险下降。  
+- **估值与市场微观**  
+- 10) **估值弹性**：**利润弹性 × 估值分位回归**的双弹性，再定价空间大（低分位起爆 ≫ 高分位追涨）。  
+- 11) **持仓与流动性**：**低拥挤 + 高成长**最易上演“**共识上修 + 被动资金/ETF/指数权重**”的双击。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRZmiaYqyy7x49VL5pOQiaUU59ssTa05vBx3Jf4vugXjiarbQpLFKKLZkKoMsfhWIyzSPdn2c6r11YCA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/jOC7NbgbJpRZmiaYqyy7x49VL5pOQiaUU5W4U7oMd0fe6xqVLDAA61VBwyESTSeUcUweOMwX237KYuiaicl8cGphNQ/640?wx_fmt=png&from=appmsg)
+- **Resonance Score ≈**  
+- **入场线**：`Score ≥ 0.70` 且 **NP-Step v2.2 = Gold/Silver**（三把锁：Profit-Stack/Quality/Regime 通过）  
+- **加仓线**：下一季 KPI 连续改善 & R3 持续 & ΔYoY≥0  

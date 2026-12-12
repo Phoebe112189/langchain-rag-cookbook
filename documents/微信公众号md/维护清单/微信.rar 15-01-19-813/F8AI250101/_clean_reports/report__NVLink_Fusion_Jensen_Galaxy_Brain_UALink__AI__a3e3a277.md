@@ -1,0 +1,109 @@
+# 删除报告：NVLink_Fusion_Jensen用Galaxy_Brain策略击败UALink_定制AI芯片格局重塑_赢家和输家数量巨大.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/NVLink_Fusion_Jensen用Galaxy_Brain策略击败UALink_定制AI芯片格局重塑_赢家和输家数量巨大.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/_clean_reports/report__NVLink_Fusion_Jensen_Galaxy_Brain_UALink__AI__a3e3a277.md
+
+## 统计
+- 原始行数: 464
+- 正则后行数: 369
+- 最终行数: 369
+- 正则删除行数(估算): 45
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 45
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsef5Wfx8dHQ0WVv5Nw45CRZtLOUeXyhibqI6BSnbaJ1yLk11ez1KCtuA/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsemThJlIc5dnBGDicdxEswu6nAaKZxaVCf5cbfqy9AicTVOqVcDtF0Tsw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsUksbUiaoeaWeicT0DyOgMHf0fGQsZScTJUriaKW6M39MIWRcsicItxnBEQ/640?wx_fmt=png&from=appmsg)https://en.wikipedia.org/wiki/OSI\_model
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsu5iczy0D5wbYA9RTSk6QAZg5FK4RecWVZ9OyVpr9FUnDNJdbVMJjH4g/640?wx_fmt=jpeg&from=appmsg)UALink 草案 1.0 规范。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsnqGNvmCC8TS7q8Nt7YJQ2kad8Qb3h5MqQibAMveKQMlnm9BstoWFuRg/640?wx_fmt=png&from=appmsg)https://docs.broadcom.com/doc/scale-up-ethernet-framework
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsoiac8tUickYruR17SM8ibBnYt3vcLM3PINarWHAHbwlJd7rnRGoYJLVAA/640?wx_fmt=png&from=appmsg)NVIDIA 宣布推出 NVLink Fusion：将 NVLink 引入第三方 CPU 和加速器 - ServeTheHome
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsGdSL68T5MVvbic6lPpFr520aaw7DCyz74fysWfuHxKb8ryOCricBicxibw/640?wx_fmt=gif&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsvibiaibNrqW8gRl1lwn4b2QGZbRWCwAJZ0tuk5kLiaPMsocgzFweakt7xQ/640?wx_fmt=jpeg&from=appmsg)起诉我吧，混蛋。
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTstVBsFRiaELEXLH5yfLybUPngWbW68hlvy0q0RaThqwziaaZuK3EDSjNw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsudOFoDhYJCSmr8Sst86bIQoxlTI0T79mNR50N6jshPRrPTmbCaC9xw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsPB3yicwDficwobd1cDic0pHzyA8eXBt4qeqYNN4iclxnicvtmESJjeJIqFQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTs1t4zrpSV3fR7C1E0xXRNo5HPKb0qicBpfmsNFvqBSkj01DJic0Llz1Tw/640?wx_fmt=png&from=appmsg)OIF 依托 IEEE。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsykWCtaze04GLgFqU19yRSjS1O1iaO4vztaia7g8StdIJ1zJFQA7QPaww/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsBhRicYL6pk9HLe3ZRBoHT9PojsZBYogslwPet7nA114UoFK4PIQYEIw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsNt9BUfYHAWtJssV5PoEKlpTBvQJeWzturs7BY1KdibC6SkVvWMUShcQ/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsLiaorHBicicV27bM4abiaFxibYgW28UV1xYXyG2BfvKpYvrMo5wKCrVOEDA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsL63bmEosd14USkw6DJ7cLvqD5haEfHGKia33eNXyBpV5gQUzYnOmobA/640?wx_fmt=png&from=appmsg)很简单。把东西插到盒子里。测量波形曲线。如果波形曲线低于线性掩模，则通过。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsNQLTY2ROlz5ricANgib564GVZfGnicvw13hp7EeMibFxx5RibouKskzIR1w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTs9KAK5kBaQzU8jVjiaQJNfgmndg77lN97zbtME7W2icBdzLo9KLzZqicicw/640?wx_fmt=gif&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTs3dKYqw7DXmCEZIhJTicsXzic4QxA5VEZdwfElUneXAUr5E5b5Hh4f23A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsc7yJSQZXwJj1BhfzW4gLAWfNO6jcnkchAjDjelIQiawSaNvSafLoa6g/640?wx_fmt=gif&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsZttibMRZnCVlqruzcVSFGy2cUTO0q7ya3X77zmmUFg5gHLZhicqO5Wtg/640?wx_fmt=gif&from=appmsg)亚马逊 Trainium 3 程序管理的视觉近似值。
+- ###   
+- **钱不是目的。**即使英伟达向10位客户收取1亿美元的NVLink C2C IP的NRE费用，也只是10亿美元的一次性收入。实际上，从宏观角度来看，这根本算不上什么。顺便说一句，单个IP块1亿美元的NRE费用简直是天方夜谭。实际价格几乎肯定要低得多。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsu5Yibv0ksHKc5fFmaSBTia7hG97kRUnWs0gdvIvt3fBrQQ5p4HfLMzHw/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsZSJTFWJzaG1NZPwa3KKBltCricnnIqa6lgp4yfLBVVlMPX7S2REbS2A/640?wx_fmt=gif&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsSkVXqN4pD9NKpFIMQ6T4jibicwv99lSXxHcypTs9sE8EcR8sziaZmWOIQ/640?wx_fmt=gif&from=appmsg)
+- ###   
+- ###   
+- ![图像](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTslCgTaL8e74XAxRVV5T0BjDXKbmUc4toTKxPdlEBQH47lUQjnV8clEg/640?wx_fmt=jpeg&from=appmsg "图像")把那张额外的梅花 A 交给马特·墨菲！
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTskDGuYXfw6r8JgrLSWJv3ZdOoV6Z1pUu9u3Pqy4c6d8yVSmONYeVLFg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsvRuMTXicFib2hnJ85Qdeiac6DnSWicrBJTft6niaW3kAibqwecKiaMpviabfMw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTskiaMlQXa2xyJicvO2KIUqFJ6zTAUrgE9DZeGBFpD5Jmt3kP4IkjuNqZQ/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTs0iaEXdIQ3pcmSTAVDiat3bb0aT6SeSorfkcUPO7sLZz2WjI3JicRWsYvA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsPbNl4x1H9QNicnXtGOyLSgMHPyrwZcUGxUdLQbJq6x4VojbTu3IAFRw/640?wx_fmt=gif&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsef5Wfx8dHQ0WVv5Nw45CRZtLOUeXyhibqI6BSnbaJ1yLk11ez1KCtuA/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsemThJlIc5dnBGDicdxEswu6nAaKZxaVCf5cbfqy9AicTVOqVcDtF0Tsw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsUksbUiaoeaWeicT0DyOgMHf0fGQsZScTJUriaKW6M39MIWRcsicItxnBEQ/640?wx_fmt=png&from=appmsg)https://en.wikipedia.org/wiki/OSI\_model
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsu5iczy0D5wbYA9RTSk6QAZg5FK4RecWVZ9OyVpr9FUnDNJdbVMJjH4g/640?wx_fmt=jpeg&from=appmsg)UALink 草案 1.0 规范。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsnqGNvmCC8TS7q8Nt7YJQ2kad8Qb3h5MqQibAMveKQMlnm9BstoWFuRg/640?wx_fmt=png&from=appmsg)https://docs.broadcom.com/doc/scale-up-ethernet-framework
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsoiac8tUickYruR17SM8ibBnYt3vcLM3PINarWHAHbwlJd7rnRGoYJLVAA/640?wx_fmt=png&from=appmsg)NVIDIA 宣布推出 NVLink Fusion：将 NVLink 引入第三方 CPU 和加速器 - ServeTheHome
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsGdSL68T5MVvbic6lPpFr520aaw7DCyz74fysWfuHxKb8ryOCricBicxibw/640?wx_fmt=gif&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsvibiaibNrqW8gRl1lwn4b2QGZbRWCwAJZ0tuk5kLiaPMsocgzFweakt7xQ/640?wx_fmt=jpeg&from=appmsg)起诉我吧，混蛋。
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTstVBsFRiaELEXLH5yfLybUPngWbW68hlvy0q0RaThqwziaaZuK3EDSjNw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsudOFoDhYJCSmr8Sst86bIQoxlTI0T79mNR50N6jshPRrPTmbCaC9xw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsPB3yicwDficwobd1cDic0pHzyA8eXBt4qeqYNN4iclxnicvtmESJjeJIqFQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTs1t4zrpSV3fR7C1E0xXRNo5HPKb0qicBpfmsNFvqBSkj01DJic0Llz1Tw/640?wx_fmt=png&from=appmsg)OIF 依托 IEEE。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsykWCtaze04GLgFqU19yRSjS1O1iaO4vztaia7g8StdIJ1zJFQA7QPaww/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsBhRicYL6pk9HLe3ZRBoHT9PojsZBYogslwPet7nA114UoFK4PIQYEIw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsNt9BUfYHAWtJssV5PoEKlpTBvQJeWzturs7BY1KdibC6SkVvWMUShcQ/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsLiaorHBicicV27bM4abiaFxibYgW28UV1xYXyG2BfvKpYvrMo5wKCrVOEDA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsL63bmEosd14USkw6DJ7cLvqD5haEfHGKia33eNXyBpV5gQUzYnOmobA/640?wx_fmt=png&from=appmsg)很简单。把东西插到盒子里。测量波形曲线。如果波形曲线低于线性掩模，则通过。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsNQLTY2ROlz5ricANgib564GVZfGnicvw13hp7EeMibFxx5RibouKskzIR1w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTs9KAK5kBaQzU8jVjiaQJNfgmndg77lN97zbtME7W2icBdzLo9KLzZqicicw/640?wx_fmt=gif&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTs3dKYqw7DXmCEZIhJTicsXzic4QxA5VEZdwfElUneXAUr5E5b5Hh4f23A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsc7yJSQZXwJj1BhfzW4gLAWfNO6jcnkchAjDjelIQiawSaNvSafLoa6g/640?wx_fmt=gif&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsZttibMRZnCVlqruzcVSFGy2cUTO0q7ya3X77zmmUFg5gHLZhicqO5Wtg/640?wx_fmt=gif&from=appmsg)亚马逊 Trainium 3 程序管理的视觉近似值。
+- ###   
+- **钱不是目的。**即使英伟达向10位客户收取1亿美元的NVLink C2C IP的NRE费用，也只是10亿美元的一次性收入。实际上，从宏观角度来看，这根本算不上什么。顺便说一句，单个IP块1亿美元的NRE费用简直是天方夜谭。实际价格几乎肯定要低得多。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsu5Yibv0ksHKc5fFmaSBTia7hG97kRUnWs0gdvIvt3fBrQQ5p4HfLMzHw/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsZSJTFWJzaG1NZPwa3KKBltCricnnIqa6lgp4yfLBVVlMPX7S2REbS2A/640?wx_fmt=gif&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsSkVXqN4pD9NKpFIMQ6T4jibicwv99lSXxHcypTs9sE8EcR8sziaZmWOIQ/640?wx_fmt=gif&from=appmsg)
+- ###   
+- ###   
+- ![图像](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTslCgTaL8e74XAxRVV5T0BjDXKbmUc4toTKxPdlEBQH47lUQjnV8clEg/640?wx_fmt=jpeg&from=appmsg "图像")把那张额外的梅花 A 交给马特·墨菲！
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTskDGuYXfw6r8JgrLSWJv3ZdOoV6Z1pUu9u3Pqy4c6d8yVSmONYeVLFg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsvRuMTXicFib2hnJ85Qdeiac6DnSWicrBJTft6niaW3kAibqwecKiaMpviabfMw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTskiaMlQXa2xyJicvO2KIUqFJ6zTAUrgE9DZeGBFpD5Jmt3kP4IkjuNqZQ/640?wx_fmt=png&from=appmsg)
+- ###   
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTs0iaEXdIQ3pcmSTAVDiat3bb0aT6SeSorfkcUPO7sLZz2WjI3JicRWsYvA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_gif/XIF3DGOewhLDUbE2xFicPsySoicxqLuibTsPbNl4x1H9QNicnXtGOyLSgMHPyrwZcUGxUdLQbJq6x4VojbTu3IAFRw/640?wx_fmt=gif&from=appmsg)

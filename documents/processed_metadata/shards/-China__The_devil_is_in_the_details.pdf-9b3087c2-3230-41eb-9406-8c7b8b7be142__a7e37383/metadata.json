@@ -1,0 +1,1587 @@
+{
+  "status": "ok",
+  "doc_id": "773f0bee1322",
+  "doc_id_v2": "583a509425f9e3a1fe53",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "773f0bee1322889c69060149542efffec873cb9bca7bf246638011a4924168d7",
+  "source_path_canonical": "documents/研报/ah股/中国市场_细节决定成败-china_ the devil is in the details.pdf-9b3087c2-3230-41eb-9406-8c7b8b7be142/中国市场_细节决定成败-china_ the devil is in the details.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国市场_细节决定成败-China_ The devil is in the details.pdf-9b3087c2-3230-41eb-9406-8c7b8b7be142",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国市场_细节决定成败-China_ The devil is in the details.pdf-9b3087c2-3230-41eb-9406-8c7b8b7be142/中国市场_细节决定成败-China_ The devil is in the details.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国市场_细节决定成败-China_ The devil is in the details.pdf-9b3087c2-3230-41eb-9406-8c7b8b7be142/中国市场_细节决定成败-China_ The devil is in the details+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国市场_细节决定成败-China_ The devil is in the details.pdf-9b3087c2-3230-41eb-9406-8c7b8b7be142/中国市场_细节决定成败-China_ The devil is in the details+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "China: The devil is in the details",
+  "subtitle": "Stronger Q1 GDP lifted our 2026 full-year forecast to",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "16 April 2026",
+  "publish_date_iso": "2026-04-16T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1776297600,
+  "ingest_time": 1776855821,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 11,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 101,
+      "header": 24,
+      "footer": 12,
+      "image": 14,
+      "page_number": 10,
+      "list": 1
+    },
+    "table_count": 0,
+    "image_count": 14,
+    "text_count": 101,
+    "list_count": 1
+  },
+  "tickers": [
+    "COR"
+  ],
+  "primary_ticker": "COR",
+  "causal_signals": [
+    "benefit",
+    "performance",
+    "better",
+    "worse"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_002_a68e3a35",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "HAS",
+      "object": "forecast",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Better-than-expected Q1 GDP growth—driven by exports and infrastructure investment—has prompted us to raise our 2026 growth forecast by $0.6\\mathrm{pp}$ to $4.6\\%$ . That said, a deteriorated labor market and reduced pro-consumption subsidy would drag consumption. A sustained recovery in housing remains uncertain.",
+      "evidence_span": {
+        "start": 40,
+        "end": 356
+      },
+      "section_path": "The devil is in the details",
+      "section_heading": "The devil is in the details",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "infrastructure investment—has prompted us to raise our 2026 growth forecast by $0.6\\mathrm{pp}$ to $4.6\\%$ . That said, a deteriorated labor market",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8239,
+        "calibrated": 0.8109,
+        "final": 0.8109
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_004_7e0eebb6",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "COR",
+      "object": "forecast",
+      "value": "$5.0",
+      "numeric_value": 5.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "China's headline GDP growth came in stronger than expected at $5.0\\%$ y/y in Q1 (from $4.5\\%$ y/y in Q4, Figure 1), versus consensus and our forecast of $4.8\\%$ and $4.0\\%$ . On a q/q saar basis, GDP growth rebounded to $6.8\\%$ in Q1, visibly higher than the $4.5\\%$ in Q4. The better-than-expected Q1 GDP growth suggest",
+      "evidence_span": {
+        "start": 422,
+        "end": 742
+      },
+      "section_path": "Stronger Q1 GDP lifted our 2026 full-year forecast to $4.6\\%$",
+      "section_heading": "Stronger Q1 GDP lifted our 2026 full-year forecast to $4.6\\%$",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EARNINGS_EXPECTATION",
+        "best_score": 0.0588,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "China's headline GDP growth came in stronger than expected at $5.0\\%$ y/y in Q1 (from $4.5\\%$ y/y in Q4, Figure 1), versus consensus",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8058,
+        "calibrated": 0.7936,
+        "final": 0.7936
+      },
+      "industry_context": {
+        "ticker": "COR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_ea9adecd",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "HAS",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ed limited negative spillovers from the Middle East conflict. Moreover, we note that this pattern of rebound in Q1 growth has been common in recent years as China's growth momentum tends to moderate in Q2-Q3, after some front-loading of policy stimulus in Q1, especially given 2026 marks the first year of the 15th Five",
+      "evidence_span": {
+        "start": 742,
+        "end": 1062
+      },
+      "section_path": "Stronger Q1 GDP lifted our 2026 full-year forecast to $4.6\\%$",
+      "section_heading": "Stronger Q1 GDP lifted our 2026 full-year forecast to $4.6\\%$",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "ed limited negative spillovers from the Middle East conflict. Moreover, we note that this pattern of rebound in Q1 growth has been common in recent years as China's growth momentum tends to moderate i",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_b7da2679",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "COR",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Year Plan (2026-30).",
+      "evidence_span": {
+        "start": 1062,
+        "end": 1083
+      },
+      "section_path": "Stronger Q1 GDP lifted our 2026 full-year forecast to $4.6\\%$",
+      "section_heading": "Stronger Q1 GDP lifted our 2026 full-year forecast to $4.6\\%$",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7047,
+        "calibrated": 0.6966,
+        "final": 0.6966
+      },
+      "industry_context": {
+        "ticker": "COR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_57db602c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "COR",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "We think the upside surprise in Q1 GDP growth was mostly driven by better-than-expected exports, and strong rebound in infrastructure investment. It is worth noting that infrastructure investment rose to $9 - 10\\%$ y/y in Q1 versus $-12\\%$ in Q4, a strong level last seen in H1 2025. Such strong momentum in infrastructu",
+      "evidence_span": {
+        "start": 1084,
+        "end": 1404
+      },
+      "section_path": "Stronger Q1 GDP lifted our 2026 full-year forecast to $4.6\\%$",
+      "section_heading": "Stronger Q1 GDP lifted our 2026 full-year forecast to $4.6\\%$",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EXPECTATION_GAP",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "We think the upside surprise in Q1 GDP growth was mostly driven by better-than-expected exports,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "COR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_52e13ea2",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "KEY",
+      "object": "observed_metric",
+      "value": "15",
+      "numeric_value": 15.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "re investment is likely to be maintained as major projects move swiftly from planning to construction and local governments accelerate implementation. Moreover, thanks to strong exports of $\\sim 15\\%$ y/y, IP growth, a key input for GDP growth, rose to $6.1\\%$ y/y in Q1, significantly higher than the $5\\%$ growth in Q4",
+      "evidence_span": {
+        "start": 1404,
+        "end": 1724
+      },
+      "section_path": "Stronger Q1 GDP lifted our 2026 full-year forecast to $4.6\\%$",
+      "section_heading": "Stronger Q1 GDP lifted our 2026 full-year forecast to $4.6\\%$",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "key"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "re investment is likely to be maintained as major projects move swiftly from planning to construction",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "KEY",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_5aa5c28c",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": "COR",
+      "object": "forecast",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Reflecting the stronger-than-expected Q1 print, we raise our 2026 GDP growth forecast by $0.6\\mathrm{pp}$ to $4.6\\%$ , on a better export outlook (and net export contribution) and the government's force push for infrastructure investment. Our GDP growth forecast of $4.6\\%$ is at the lower end of 2026 NPC growth range t",
+      "evidence_span": {
+        "start": 1727,
+        "end": 2047
+      },
+      "section_path": "Stronger Q1 GDP lifted our 2026 full-year forecast to $4.6\\%$",
+      "section_heading": "Stronger Q1 GDP lifted our 2026 full-year forecast to $4.6\\%$",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Reflecting the stronger-than-expected Q1 print, we raise our 2026 GDP growth forecast by $0.6\\mathrm{pp}$ to $4.6\\%$ , on a better export outlook (and net export contribution)",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8239,
+        "calibrated": 0.8109,
+        "final": 0.8109
+      },
+      "industry_context": {
+        "ticker": "COR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_f0b0d6e8",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "TGT",
+      "object": "observed_metric",
+      "value": "$4.5",
+      "numeric_value": 4.5,
+      "unit": null,
+      "currency": "$",
+      "period": "2019",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "arget of $4.5 - 5\\%$ . It is worth noting that the last time China adopted a range for its growth target was in 2019 $(6 - 6.5\\%)$ , growth came in at the lower bound $(6.1\\%)$ , against the backdrop of the US–China tariff war and a domestic deleveraging push.",
+      "evidence_span": {
+        "start": 2047,
+        "end": 2308
+      },
+      "section_path": "Stronger Q1 GDP lifted our 2026 full-year forecast to $4.6\\%$",
+      "section_heading": "Stronger Q1 GDP lifted our 2026 full-year forecast to $4.6\\%$",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "target"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "6.5\\%)$ , growth came in at the lower bound $(6.1\\%)$ , against the backdrop of the US–China tariff war",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "TGT",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_6391435c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "COR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Barclays Bank, Hong Kong",
+      "evidence_span": {
+        "start": 2324,
+        "end": 2349
+      },
+      "section_path": "Jian Chang",
+      "section_heading": "Jian Chang",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "COR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_014_6391435c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "COR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Barclays Bank, Hong Kong",
+      "evidence_span": {
+        "start": 2366,
+        "end": 2391
+      },
+      "section_path": "Yingke Zhou",
+      "section_heading": "Yingke Zhou",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "COR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_016_6391435c",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "COR",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Barclays Bank, Hong Kong",
+      "evidence_span": {
+        "start": 2407,
+        "end": 2432
+      },
+      "section_path": "Ying Zhang",
+      "section_heading": "Ying Zhang",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4085,
+        "calibrated": 0.4122,
+        "final": 0.4122
+      },
+      "industry_context": {
+        "ticker": "COR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_020_12a914a8",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "COR",
+      "object": "comparative",
+      "value": "$1.7",
+      "numeric_value": 1.7,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- Following some recovery in Jan-Feb, there was a big miss in retail sales growth, at $1.7\\%$ y/y in March (Bloomberg and Barclays consensus: $2.4\\%$ ), versus $2.8\\%$ in January-February. On a quarterly basis, retail sales came in at $2.4\\%$ y/y in Q1, higher than $1.7\\%$ in Q4, but it remains quite weak by historical",
+      "evidence_span": {
+        "start": 2667,
+        "end": 2987
+      },
+      "section_path": "Sustained recovery in consumption and housing remained in question",
+      "section_heading": "Sustained recovery in consumption and housing remained in question",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "Following some recovery in Jan-Feb, there was a big miss in retail sales growth, at $1.7\\%$ y/y in March (Bloomberg",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.736,
+        "calibrated": 0.7266,
+        "final": 0.7266
+      },
+      "industry_context": {
+        "ticker": "COR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_ca514dc9",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "COR",
+      "object": "observed_metric",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "standards (2025: $3.7\\%$ growth). We think the disappointing March retail sales (Figure 3) support our view that sustained consumption recovery remains challenging given: 1) worsening labour market (official data show the unemployment rate rose by $0.3pp$ in Q1, to $5.4\\%$ , in March from Q4 2025, Figure 5);",
+      "evidence_span": {
+        "start": 2987,
+        "end": 3297
+      },
+      "section_path": "Sustained recovery in consumption and housing remained in question",
+      "section_heading": "Sustained recovery in consumption and housing remained in question",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1133,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "standards (2025: $3.7\\%$ growth). We think the disappointing March retail sales (Figure 3) support our view that sustained consumption recovery remains challenging given: 1) worsening labour market (o",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "COR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_022_2cd406f7",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "HAS",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2) the smaller scale of pro-consumption trade-in subsidies (down $20\\%$ to CNY250bn in 2026, Figure 4), and 3) negative wealth effect linked to the continued decline in home prices, although the pace has slowed. High-frequency data showed a deterioration in auto sales volume in the first half of April, contracting $20",
+      "evidence_span": {
+        "start": 3297,
+        "end": 3617
+      },
+      "section_path": "Sustained recovery in consumption and housing remained in question",
+      "section_heading": "Sustained recovery in consumption and housing remained in question",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_3b20c7d2",
+      "canonical_fact_type": "COMPARATIVE_FACT",
+      "raw_type": "COMPARATIVE_FACT",
+      "subject": "COR",
+      "object": "comparative",
+      "value": "$15",
+      "numeric_value": 15.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "\\%$ y/y versus the $15\\%$ decline in March (Figure 6).",
+      "evidence_span": {
+        "start": 3617,
+        "end": 3672
+      },
+      "section_path": "Sustained recovery in consumption and housing remained in question",
+      "section_heading": "Sustained recovery in consumption and housing remained in question",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.736,
+        "calibrated": 0.7266,
+        "final": 0.7266
+      },
+      "industry_context": {
+        "ticker": "COR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_ef97d5c8",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "COR",
+      "object": "pe",
+      "value": "$-7.4",
+      "numeric_value": -7.4,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- On property market, we see some visible improvement in both property sales and prices, while the recovery in new starts was much milder, and property investment deteriorated further. Property sales contraction narrowed to $-7.4\\%$ y/y in March versus $-13.5\\%$ in Jan-Feb and $-17\\%$ in Q4 25. High-frequency data show",
+      "evidence_span": {
+        "start": 3673,
+        "end": 3993
+      },
+      "section_path": "Sustained recovery in consumption and housing remained in question",
+      "section_heading": "Sustained recovery in consumption and housing remained in question",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "property investment deteriorated further. Property sales contraction narrowed to $-7.4\\%$ y/y in March versus $-13.5\\%$ in Jan-Feb",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "COR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_441cc90d",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "COR",
+      "object": "observed_metric",
+      "value": "30 m",
+      "numeric_value": 30.0,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ed recovery in sales extended to April, with home sales in 30 major cities rising to $c.7\\%$ y/y in the first half of April to $-5\\%$ in March. Against the backdrop of recovery in home sales, the pace of decline in home prices reached its slowest level in a year, $-0.24\\%$ m/m in March for existing homes from $-0.43\\%$",
+      "evidence_span": {
+        "start": 3993,
+        "end": 4313
+      },
+      "section_path": "Sustained recovery in consumption and housing remained in question",
+      "section_heading": "Sustained recovery in consumption and housing remained in question",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "ed recovery in sales extended to April, with home sales in 30 major cities rising to $c.7\\%$ y/y in the first half of April to $-5\\%$ in March. Against the backdrop of recovery in home sales, the pace",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "COR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_92f73b8a",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "COR",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2023",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "in February. We see early signs of stabilization in home prices in top tier cities and the number of cities with m/m increase in home prices rose from 2 in February to 13 in March, the highest level since May 2023.",
+      "evidence_span": {
+        "start": 4313,
+        "end": 4529
+      },
+      "section_path": "Sustained recovery in consumption and housing remained in question",
+      "section_heading": "Sustained recovery in consumption and housing remained in question",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "WHISPER_NUMBER",
+        "best_score": 0.0455,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "the number of cities with m/m increase in home prices rose from 2 in February to 13 in March, the highest level since May 2023.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "COR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_281c9972",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "COR",
+      "object": "pe",
+      "value": "$-11.3",
+      "numeric_value": -11.3,
+      "unit": null,
+      "currency": "$",
+      "period": "2026",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "In contrast, the contraction in property investment widened slightly to $-11.3\\%$ y/y in March from $-11.1\\%$ previously, bringing the Q1 decline to $-11.2\\%$ , broadly in line with our full-year forecast of a $11\\%$ contraction in 2026. Meanwhile, new starts remained deeply contractionary, falling $17.4\\%$ y/y in Marc",
+      "evidence_span": {
+        "start": 4530,
+        "end": 4850
+      },
+      "section_path": "Sustained recovery in consumption and housing remained in question",
+      "section_heading": "Sustained recovery in consumption and housing remained in question",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "In contrast, the contraction in property investment widened slightly to $-11.3\\%$ y/y in March from $-11.1\\%$ previously, bringing the Q1 decline to $-11.2\\%$ , broadly in line with our full-year fore",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7735,
+        "calibrated": 0.7625,
+        "final": 0.7625
+      },
+      "industry_context": {
+        "ticker": "COR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_ee834989",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "COR",
+      "object": "pe",
+      "value": "$-23",
+      "numeric_value": -23.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "h, although the pace of decline narrowed from $-23\\%$ in January–February. Moreover, CRIC data show that year-on-year declines in the value and volume of land purchases by the top 100 developers remained steep at around $-50\\%$ and $-29\\%$ , respectively, in March, unchanged from January–February.",
+      "evidence_span": {
+        "start": 4850,
+        "end": 5149
+      },
+      "section_path": "Sustained recovery in consumption and housing remained in question",
+      "section_heading": "Sustained recovery in consumption and housing remained in question",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-04-16T00:00:00+00:00",
+        "observation_time": 1776297600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "volume of land purchases by the top 100 developers remained steep at around $-50\\%$",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7518,
+        "calibrated": 0.7417,
+        "final": 0.7417
+      },
+      "industry_context": {
+        "ticker": "COR",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_017",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/e53d26a7f0fc6da35e4da7b5817e8585e7f6e68abf5b167f8494b90b6d1a2ffc.jpg)",
+      "evidence_span": {
+        "start": 2434,
+        "end": 2514
+      },
+      "section_path": "Ying Zhang",
+      "section_heading": "Ying Zhang",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/c82da21c4b58ec08a678768e59fc359e7ae0ed9c55fb0f226f9983ab6604af40.jpg)",
+      "evidence_span": {
+        "start": 2516,
+        "end": 2596
+      },
+      "section_path": "Ying Zhang",
+      "section_heading": "Ying Zhang",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "FORECAST_FACT": 3,
+      "VALUATION_FACT": 5,
+      "OBSERVED_METRIC_FACT": 7,
+      "EVIDENCE_ONLY_FACT": 3,
+      "COMPARATIVE_FACT": 2
+    },
+    "avg_fact_confidence": 0.7043,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 17,
+    "low_confidence_count": 3,
+    "observation_count": 2,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 3,
+    "fact_candidate_count": 255,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 8,
+      "RATE_PATH": 3,
+      "EARNINGS_EXPECTATION": 1,
+      "EXPECTATION_GAP": 1,
+      "WHISPER_NUMBER": 1
+    },
+    "section_index_count": 8,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 13,
+      "pattern_counts": {
+        "phone": 5,
+        "analyst_identity": 3,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 3,
+        "email": 3,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 1,
+        "disclaimer": 2
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China: The devil is in the details",
+    "subtitle": "Stronger Q1 GDP lifted our 2026 full-year forecast to",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-04-16T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1776297600,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

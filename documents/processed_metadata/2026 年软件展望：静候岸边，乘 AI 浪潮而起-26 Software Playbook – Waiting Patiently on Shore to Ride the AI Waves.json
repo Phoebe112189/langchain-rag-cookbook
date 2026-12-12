@@ -1,0 +1,241 @@
+{
+    "company_focus": "Citigroup Global Markets Inc.",
+    "entities": [
+        {
+            "name": "Citigroup Global Markets Inc.",
+            "type": "Company"
+        },
+        {
+            "name": "Microsoft",
+            "type": "Company"
+        },
+        {
+            "name": "Oracle",
+            "type": "Company"
+        },
+        {
+            "name": "ServiceNow",
+            "type": "Company"
+        },
+        {
+            "name": "Palantir",
+            "type": "Company"
+        },
+        {
+            "name": "CrowdStrike",
+            "type": "Company"
+        },
+        {
+            "name": "Snowflake",
+            "type": "Company"
+        },
+        {
+            "name": "Datadog",
+            "type": "Company"
+        },
+        {
+            "name": "Cloudflare",
+            "type": "Company"
+        },
+        {
+            "name": "Monday.com",
+            "type": "Company"
+        },
+        {
+            "name": "SentinelOne",
+            "type": "Company"
+        },
+        {
+            "name": "Atlassian",
+            "type": "Company"
+        },
+        {
+            "name": "Salesforce",
+            "type": "Company"
+        },
+        {
+            "name": "Adobe",
+            "type": "Company"
+        },
+        {
+            "name": "Workday",
+            "type": "Company"
+        },
+        {
+            "name": "ZoomInfo",
+            "type": "Company"
+        },
+        {
+            "name": "Five9",
+            "type": "Company"
+        },
+        {
+            "name": "AI Software Market",
+            "type": "Sector"
+        },
+        {
+            "name": "US Economy",
+            "type": "Macro"
+        },
+        {
+            "name": "Software Sector",
+            "type": "Sector"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Citigroup Global Markets Inc.",
+            "target": "Microsoft",
+            "type": "PRICE_TARGET",
+            "properties": {
+                "year": "2026-YE",
+                "value": "$600",
+                "numeric_value": 600.0,
+                "unit": "USD",
+                "logic": "Target price reflects 35x CY26 EV/FCF.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citigroup Global Markets Inc.",
+            "target": "Oracle",
+            "type": "PRICE_TARGET",
+            "properties": {
+                "year": "2026-YE",
+                "value": "$215",
+                "numeric_value": 215.0,
+                "unit": "USD",
+                "logic": "Based on 30x CY26 EV/FCF.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citigroup Global Markets Inc.",
+            "target": "Palantir",
+            "type": "PRICE_TARGET",
+            "properties": {
+                "year": "2026-YE",
+                "value": "$100",
+                "numeric_value": 100.0,
+                "unit": "USD",
+                "logic": "Reflects ~100x CY26 EV/FCF, noting strong AIP momentum.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citigroup Global Markets Inc.",
+            "target": "CrowdStrike",
+            "type": "PRICE_TARGET",
+            "properties": {
+                "year": "2026-YE",
+                "value": "$500",
+                "numeric_value": 500.0,
+                "unit": "USD",
+                "logic": "Based on 80x CY26 EV/FCF.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Citigroup Global Markets Inc.",
+            "target": "Snowflake",
+            "type": "PRICE_TARGET",
+            "properties": {
+                "year": "2026-YE",
+                "value": "$240",
+                "numeric_value": 240.0,
+                "unit": "USD",
+                "logic": "Reflects 60x CY26 EV/FCF.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "AI Software Market",
+            "target": "Market Size",
+            "type": "MARKET_FORECAST",
+            "properties": {
+                "year": "2027E",
+                "value": "$250 billion",
+                "numeric_value": 250000000000.0,
+                "unit": "USD",
+                "logic": "The software market is entering a multi-year GenAI investment cycle.",
+                "weight": 0.8,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "US Economy",
+            "target": "Unemployment Rate",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026E",
+                "value": "4.5%",
+                "numeric_value": 0.045,
+                "unit": "percentage",
+                "logic": "Citi economists expect unemployment to rise to 4.5% by end of 2026.",
+                "weight": 0.7,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Microsoft",
+            "target": "Revenue",
+            "type": "REVENUE_GROWTH_FORECAST",
+            "properties": {
+                "year": "2026E",
+                "value": "13.6%",
+                "numeric_value": 0.136,
+                "unit": "percentage",
+                "logic": "Citi estimates total revenue growth driven by Azure and M365 Copilot.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "ServiceNow",
+            "target": "Subscription Revenue",
+            "type": "REVENUE_GROWTH_FORECAST",
+            "properties": {
+                "year": "2026E",
+                "value": "20.5%",
+                "numeric_value": 0.205,
+                "unit": "percentage",
+                "logic": "Citi projects continued growth from GenAI-infused Pro Plus tiers.",
+                "weight": 0.9,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Software Sector",
+            "target": "Growth Rate",
+            "type": "SECTOR_FORECAST",
+            "properties": {
+                "year": "2026E",
+                "value": "12.8%",
+                "numeric_value": 0.128,
+                "unit": "percentage",
+                "logic": "Median revenue growth for coverage group expected to accelerate slightly from 12.1% in 2025.",
+                "weight": 0.7,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Software Sector",
+            "target": "Valuation",
+            "type": "SECTOR_FORECAST",
+            "properties": {
+                "year": "2026E",
+                "value": "31x EV/FCF",
+                "numeric_value": 31.0,
+                "unit": "ratio",
+                "logic": "Median EV/FCF valuation for Citi's software coverage group in 2026.",
+                "weight": 0.6,
+                "is_forecast": true
+            }
+        }
+    ]
+}

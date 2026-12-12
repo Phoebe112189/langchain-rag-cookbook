@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "doc_id": "a7a656a2a086",
+  "content_hash": "a7a656a2a08607514a0c0655c57f7e29c28dae536a10d534f9c592eb88204c05",
+  "source_folder": "documents/研报/人工智能技术扩散 - 助力人工智能 + 关键材料：潜在新兴趋势与催化剂-AITech Diffusion -Powering AI + Critical Materials Potential Emerging Trends and Catalysts",
+  "source_files": {
+    "md": "documents/研报/人工智能技术扩散 - 助力人工智能 + 关键材料：潜在新兴趋势与催化剂-AITech Diffusion -Powering AI + Critical Materials Potential Emerging Trends and Catalysts/人工智能技术扩散 - 助力人工智能 + 关键材料：潜在新兴趋势与催化剂-AITech Diffusion -Powering AI + Critical Materials Potential Emerging Trends and Catalysts.md",
+    "content_list": "documents/研报/人工智能技术扩散 - 助力人工智能 + 关键材料：潜在新兴趋势与催化剂-AITech Diffusion -Powering AI + Critical Materials Potential Emerging Trends and Catalysts/人工智能技术扩散 - 助力人工智能 + 关键材料：潜在新兴趋势与催化剂-AITech Diffusion -Powering AI + Critical Materials Potential Emerging Trends and Catalysts+内容列表.json",
+    "layout": "documents/研报/人工智能技术扩散 - 助力人工智能 + 关键材料：潜在新兴趋势与催化剂-AITech Diffusion -Powering AI + Critical Materials Potential Emerging Trends and Catalysts/人工智能技术扩散 - 助力人工智能 + 关键材料：潜在新兴趋势与催化剂-AITech Diffusion -Powering AI + Critical Materials Potential Emerging Trends and Catalysts+布局.json",
+    "model": "documents/研报/人工智能技术扩散 - 助力人工智能 + 关键材料：潜在新兴趋势与催化剂-AITech Diffusion -Powering AI + Critical Materials Potential Emerging Trends and Catalysts/50621edd-6549-41a9-beea-57678ac4b841_model.json"
+  },
+  "source": "MS",
+  "source_full_name": "Morgan Stanley",
+  "source_account": "MS",
+  "title": "Powering AI + Critical Materials: Potential Emerging Trends and Catalysts",
+  "subtitle": "Key Takeaways",
+  "language": "en",
+  "publish_date_raw": "September 30, 2029",
+  "publish_date_iso": "2029-09-30T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1885420800,
+  "ingest_time": 1771155887,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 14,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 109,
+      "list": 2,
+      "image": 5,
+      "header": 45,
+      "page_number": 13,
+      "footer": 6,
+      "table": 3
+    },
+    "table_count": 3,
+    "image_count": 5,
+    "text_count": 109,
+    "list_count": 2
+  },
+  "tickers": [
+    "EXE",
+    "MS"
+  ],
+  "primary_ticker": "EXE",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "status": "ok",
+  "doc_id": "b85f17bb98e0",
+  "content_hash": "b85f17bb98e096916523f291f3dbd4e792103a0a61a5674ad7912b63848534c5",
+  "source_folder": "documents/研报/全球宏观投资者：风险偏好、美元角力、收益率曲线陡峭化、夏季利差交易-Global Macro Investor_ Risk on, USD tug-of-war, steepening, summer carry",
+  "source_files": {
+    "md": "documents/研报/全球宏观投资者：风险偏好、美元角力、收益率曲线陡峭化、夏季利差交易-Global Macro Investor_ Risk on, USD tug-of-war, steepening, summer carry/全球宏观投资者：风险偏好、美元角力、收益率曲线陡峭化、夏季利差交易-Global Macro Investor_ Risk on, USD tug-of-war, steepening, summer carry.md",
+    "content_list": "documents/研报/全球宏观投资者：风险偏好、美元角力、收益率曲线陡峭化、夏季利差交易-Global Macro Investor_ Risk on, USD tug-of-war, steepening, summer carry/全球宏观投资者：风险偏好、美元角力、收益率曲线陡峭化、夏季利差交易-Global Macro Investor_ Risk on, USD tug-of-war, steepening, summer carry+内容列表.json",
+    "layout": "documents/研报/全球宏观投资者：风险偏好、美元角力、收益率曲线陡峭化、夏季利差交易-Global Macro Investor_ Risk on, USD tug-of-war, steepening, summer carry/全球宏观投资者：风险偏好、美元角力、收益率曲线陡峭化、夏季利差交易-Global Macro Investor_ Risk on, USD tug-of-war, steepening, summer carry+布局.json",
+    "model": "documents/研报/全球宏观投资者：风险偏好、美元角力、收益率曲线陡峭化、夏季利差交易-Global Macro Investor_ Risk on, USD tug-of-war, steepening, summer carry/a934aeee-9b20-4665-ba83-82cf5d46500f_model.json"
+  },
+  "source": "HSBC",
+  "source_full_name": "HSBC",
+  "source_account": "HSBC",
+  "title": "Global Macro Investor: Risk on, USD tug-of-war, steepening, summer carry",
+  "subtitle": "Multi-Asset",
+  "language": "en",
+  "publish_date_raw": "21 July 2025",
+  "publish_date_iso": "2025-07-21T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1753056000,
+  "ingest_time": 1771156003,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 26,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 377,
+      "list": 8,
+      "image": 35,
+      "table": 14,
+      "header": 126,
+      "footer": 1,
+      "page_number": 24,
+      "page_footnote": 4
+    },
+    "table_count": 14,
+    "image_count": 35,
+    "text_count": 377,
+    "list_count": 8
+  },
+  "tickers": [
+    "AMP",
+    "COP",
+    "MAS",
+    "PAYC",
+    "POOL",
+    "SPGI"
+  ],
+  "primary_ticker": "POOL",
+  "causal_signals": [
+    "benefit",
+    "tco",
+    "yield",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

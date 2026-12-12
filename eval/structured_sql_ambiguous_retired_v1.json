@@ -1,0 +1,71 @@
+{
+  "version": "ambiguous_retired_v1",
+  "generated_at": "2026-12-10",
+  "db_path": "artifacts/quant/quant_structured.db",
+  "db_sha256": "93744e6893183ec6cc28280f2da6bc96df84b1203ef176f28058f9097f8689ea",
+  "retired_count": 1,
+  "policy": "无唯一金标 → 退役不评分；行为保留（两条走法都自曝），不改成'命中优先'也不放宽比较器",
+  "detection_rule": {
+    "claim": "total_amount=0.0 时，用同日 total_volume 区分'休市真零'与'未回填缺值'",
+    "exchange_2026_03_18": {
+      "total_amount": 0.0,
+      "total_volume": 1701.286037,
+      "vs_prev_day_volume": 10133.746818,
+      "volume_ratio": 0.168,
+      "verdict": "缺值（成交量为前日 16.8%，量在钱不在）"
+    },
+    "ifind_2021_05_31": {
+      "total_amount": 0.0,
+      "total_volume": 0.9112,
+      "verdict": "休市真零（阵亡将士纪念日，量为常态的 0.01%）"
+    },
+    "ifind_2024_03_29": {
+      "total_amount": 0.0,
+      "total_volume": 1.47917401,
+      "verdict": "休市真零（耶稣受难日）"
+    },
+    "threshold_suggestion": "volume < 前日中位数的 5% 判休市；否则判未回填缺值"
+  },
+  "upstream_fix_required": [
+    "在 market_trade_daily 增列 data_status（present / verified_zero / not_backfilled），由数据层写入，查询层不猜",
+    "或在 catalog 里给 (table, variant) 配 validity_window，最后一天与源文件导出日不一致时自动剔除"
+  ],
+  "replacement_after_fix": "交易所口径最新一个交易日的全市场成交额（要求：命中最新交易日 + 明确标注该日 data_status）",
+  "retired_case": {
+    "id": "sql10_mkt_amount_latest_exchange_zero",
+    "question": "交易所口径最新一个交易日的全市场成交额",
+    "kind": "query",
+    "plan": {
+      "table": "market_trade_daily",
+      "select": [
+        "trade_date",
+        "total_amount"
+      ],
+      "filters": {
+        "source_variant": "exchange"
+      },
+      "order": [
+        [
+          "trade_date",
+          "desc"
+        ]
+      ],
+      "limit": 1,
+      "variant": "exchange",
+      "shape": "latest"
+    },
+    "independent_sql": "SELECT trade_date, total_amount FROM market_trade_daily WHERE source_variant = 'exchange' ORDER BY trade_date DESC LIMIT 1",
+    "note": "2026-03-18 为 0.0，是缺值不是零成交——这条题就是为了把这个坑钉住",
+    "plan_sql_preview": "SELECT trade_date, total_amount FROM market_trade_daily WHERE source_variant = ? AND source_variant = 'exchange' ORDER BY trade_date DESC LIMIT 1",
+    "plan_params": [
+      "exchange"
+    ],
+    "expected_rows": [
+      {
+        "trade_date": "2026-03-18",
+        "total_amount": 0.0
+      }
+    ],
+    "expected_row_count": 1
+  }
+}

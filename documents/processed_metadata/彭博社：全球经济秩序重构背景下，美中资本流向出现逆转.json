@@ -1,0 +1,157 @@
+{
+    "company_focus": "Bloomberg",
+    "entities": [
+        {
+            "name": "Bloomberg",
+            "type": "Company"
+        },
+        {
+            "name": "Ford Motor Company",
+            "type": "Company"
+        },
+        {
+            "name": "Renault Group",
+            "type": "Company"
+        },
+        {
+            "name": "Volkswagen",
+            "type": "Company"
+        },
+        {
+            "name": "BMW",
+            "type": "Company"
+        },
+        {
+            "name": "CATL",
+            "type": "Company"
+        },
+        {
+            "name": "European Union",
+            "type": "Macro"
+        },
+        {
+            "name": "United States",
+            "type": "Macro"
+        },
+        {
+            "name": "China",
+            "type": "Macro"
+        },
+        {
+            "name": "Global Capital Flows",
+            "type": "Metric"
+        },
+        {
+            "name": "EV Program Investment",
+            "type": "Metric"
+        },
+        {
+            "name": "Tariffs",
+            "type": "Macro"
+        },
+        {
+            "name": "Jim Farley",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "China",
+            "target": "Global Capital Flows",
+            "type": "TREND_REVERSAL",
+            "properties": {
+                "year": "2025-2026",
+                "value": "Expanding outward",
+                "numeric_value": null,
+                "unit": "Capital",
+                "logic": "China is redistributing capital globally as the US withdraws, fundamentally changing economic ties.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Ford Motor Company",
+            "target": "EV Program Investment",
+            "type": "STRATEGIC_RETRENCHMENT",
+            "properties": {
+                "year": "2025-12",
+                "value": "Down -$19.5 billion",
+                "numeric_value": -19500000000.0,
+                "unit": "USD",
+                "logic": "Ford announced a global scale-back of EV plans and took a related charge of ~$19.5B.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Ford Motor Company",
+            "target": "Renault Group",
+            "type": "JOINT_VENTURE",
+            "properties": {
+                "year": "2025-12",
+                "value": "European EV Partnership",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Partnering to build joint models in Europe to compete with Chinese EV manufacturers.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Ford Motor Company",
+            "target": "CATL",
+            "type": "SUPPLY_CHAIN_PARTNERSHIP",
+            "properties": {
+                "year": "2026",
+                "value": "Kentucky Battery Plant",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Collaboration to produce batteries for energy storage (not EVs) in Kentucky.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "European Union",
+            "target": "China",
+            "type": "TRADE_BARRIER",
+            "properties": {
+                "year": "2024-2026",
+                "value": "EV Tariffs",
+                "numeric_value": null,
+                "unit": "Policy",
+                "logic": "EU imposed tariffs on Chinese products in 2024, yet the competitive trend continues.",
+                "weight": 0.9,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Volkswagen",
+            "target": "China",
+            "type": "COMPETITIVE_PRESSURE",
+            "properties": {
+                "year": "2026",
+                "value": "Existential threat",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "European automakers face a life-or-death struggle against Chinese EV competition.",
+                "weight": 0.8,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "United States",
+            "target": "Global Capital Flows",
+            "type": "CAPITAL_WITHDRAWAL",
+            "properties": {
+                "year": "2026",
+                "value": "Inward focus",
+                "numeric_value": null,
+                "unit": "Capital",
+                "logic": "The US is withdrawing forces/capital, leading to a reversal of global capital flow patterns.",
+                "weight": 0.7,
+                "is_forecast": false
+            }
+        }
+    ]
+}

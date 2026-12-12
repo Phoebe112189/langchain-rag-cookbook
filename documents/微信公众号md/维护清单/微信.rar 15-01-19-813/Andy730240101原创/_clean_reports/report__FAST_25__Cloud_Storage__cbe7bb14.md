@@ -1,0 +1,231 @@
+# 删除报告：FAST_25_论文集总结（Cloud_Storage）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/FAST_25_论文集总结（Cloud_Storage）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__FAST_25__Cloud_Storage__cbe7bb14.md
+
+## 统计
+- 原始行数: 292
+- 正则后行数: 267
+- 最终行数: 267
+- 正则删除行数(估算): 106
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 106
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pib1DDnJvicuI2JAGlHgxtVzLpSTT2tibFe7SYcXnTyMiaveKgCOryu1PDRk1L61GSXgAuTGTbnoicx3ibA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- FlacIO: Flat and Collective I/O for Container Image Service 
+- 作者：Yubo Liu, Hongbo Li, Mingrui Liu, Rui Jing, Jian Guo, Bo Zhang, Hanjun Guo, Yuxin Ren, Ning Jia (华为技术有限公司)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pib1DDnJvicuI2JAGlHgxtVzLpDdgJ4icTOpz72FibPfpW4EANI8ibMW0Lia6PdSKPDVj41SOHOibKeUTnbw/640?wx_fmt=png&from=appmsg)
+- 研究背景与目标  
+- 核心技术方案：运行时镜像与RTPC  
+- FlacIO的主要贡献是提出了一种新的镜像抽象——运行时镜像(Runtime Image)。这种抽象的设计思路从传统的“存储导向”转变为“内存导向(Memory-oriented)”和“服务导向(Service-oriented)”。运行时镜像旨在捕获并封装容器内服务达到就绪状态时的根文件系统内存视图。  
+- 为实现此目标，FlacIO设计了一套IO加速机制，关键组件包括：  
+- 1\. 运行时镜像的构建与结构：通过探针式IO追踪(Probe-based I/O Tracing)（使用eBPF进行文件级IO捕获）和去重技术，识别并存储服务启动所需的数据集。其数据结构被设计用于支持网络传输和Root FS构建，目标是减少网络请求次数和聚合IO。  
+- 方法论与实验验证  
+- FlacIO采用的方法是捕获服务就绪时的内存状态，而非直接优化存储层读取过程。  
+- 实验验证环节选取了Pytorch、Postgres等多种服务进行测试，并与全量加载、CRFS、Nydus、DADI等多种基线进行了对比。评估指标覆盖了冷/热启动延迟、网络开销、存储空间和内存占用。  
+- 主要实验结果：  
+- \- 冷启动延迟降低：与懒加载方案相比，测得的最大延迟降低倍数约为4.5倍；与全量加载相比，最大降低倍数约为23倍。对于Pytorch镜像观察到较大的延迟降低。  
+- \- 网络流量减少：测得的网络传输量相比懒加载方案减少至约1/4.4。测量结果也表明其IO聚合能力优于DADI+Trace。  
+- \- IO放大降低：测得的IO放大率从懒加载的1.6-3.1倍降低至约1.1倍。  
+- 适用性、局限性与领域定位  
+- 根据实验结果，FlacIO适用于对冷启动时间有较高要求、使用大型容器镜像的场景，例如AI/ML应用、微服务自动伸缩等。对启动IO模式较复杂的服务的优化效果相对更明显。  
+- 潜在局限性与待探索问题：  
+- \- 生成与维护：运行时镜像需要为每个服务（或版本）单独生成，服务频繁更新可能增加维护工作。在复杂动态负载场景下，探针的配置可能需要用户干预，这一点有待进一步研究。  
+- \- 内存资源：在高密度部署下，需要管理RTPC的内存占用。  
+- \- 环境与负载：实验主要在特定配置下进行，在极端网络条件、异构硬件（如NVMe集群、ARM/x86混布）或高并发启动场景下的性能表现（如对尾延迟的具体影响）有待进一步研究。  
+- 研究意义与展望  
+- \- 应用潜力：实验结果显示FlacIO在对象存储和自动伸缩场景中可以提升吞吐量和降低尾延迟，提示了其在云服务中提高性能和资源利用率的潜力。  
+- Cloudscape: A Study of Storage Services in Modern Cloud Architectures  
+- 作者：Sambhav Satija, Chenhao Ye, Ranjitha Kosgi等(威斯康星大学麦迪逊分校), Kiran Srinivasan(NetApp)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pib1DDnJvicuI2JAGlHgxtVzLhK5iadpWwpv2hX13pEyEbwD08JOdJwwofX1Gd4V44Mcao5M7oAOoqgQ/640?wx_fmt=png&from=appmsg)
+- 研究背景与目标  
+- 核心贡献与技术亮点  
+- 本研究的核心贡献是Cloudscape数据集的创建及其分析方法。研究人员系统性地收集了AWS公开的架构描述资料（主要来源于视频和博客），并通过人工标注和结构化处理，将其转换成一个包含396个云架构的、可查询的图形数据集(MultiDiGraph)。  
+- \- 数据集构建：每个架构被表示为一个有向图，节点代表所使用的AWS服务，边代表服务间的交互。数据集不仅包含拓扑结构，还附加了服务类别、交互类型等属性，并包含关于存储系统中所存数据类型的定性注释。  
+- \- 关键发现：分析揭示了若干重要模式：  
+-   - 对象存储服务S3在被分析的架构中占据主导地位（68%的架构使用）。  
+-   - 相比之下，文件系统服务（如EFS）的使用率较低（4%）。  
+-   - 存储层的异构性普遍存在，接近半数的架构使用了两种或以上的存储服务。  
+-   - 计算服务Lambda和EC2是与存储服务交互最频繁的两类服务。  
+-   - 存储服务（特别是S3）常作为数据湖或支撑更专门化的ML及分析服务的基础层。  
+- 研究方法与验证  
+- 该研究采用观察性研究方法，基于公开数据进行结构化分析。  
+- \- 数据处理流程：研究团队定义了从原始资料中提取节点（服务）、边（交互）和工作流（调用序列）的规范化流程，并开发了一套迭代编码和验证机制（包括多名成员标注、讨论、统一标准、交叉验证）来保证数据标注的一致性和质量。  
+- \- 数据分析：结合了定量统计（如服务流行度分布、交互频率）和定性分析（如存储的数据类型）。  
+- \- 优势与局限性：该研究的优势在于数据集的规模较大、来源覆盖多样（不同规模和行业的公司案例）以及提供了可复现的数据和分析工具。主要的局限性包括：  
+-   - 平台单一性：研究结论仅基于AWS平台，其模式推广到其他云（如Azure, GCP）或私有/混合云环境需谨慎。  
+-   - 数据源偏差：依赖于AWS公开发布的材料，可能存在选择性偏差，无法完全代表所有真实部署。  
+- 适用性分析  
+- 领域定位与对比  
+- 研究意义与展望  
+- \- 短期价值：为云架构师提供了关于存储服务选型和组合的实证参考，有助于优化现有架构。为云服务提供商（尤其是AWS）提供了关于服务生态和使用趋势的洞察。  
+- Maat: Analyzing and Optimizing Overcharge on Blockchain Storage  
+- 作者：Zheyuan He, Jingwei Li等(电子科技大学), Zihao Li, Feng Luo等(香港理工大学)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pib1DDnJvicuI2JAGlHgxtVzLSXHQG5QuJCrpKIMLyVZKy2JIGic3eP5VnSdzhcrtUjC0graAxkbBTKg/640?wx_fmt=png&from=appmsg)
+- 研究背景与目标  
+- 核心技术方案：Maat  
+- Maat是一个旨在优化区块链存储费用的工具，其关键技术贡献包括：  
+- 1\. 细粒度成本追踪：Maat能够在存储操作层面（如账户访问、存储槽读写）而非传统的粗粒度操作码（opcode）层面捕获和分析Gas费用消耗。这种精细度使得能够准确识别因TFM与实际存储行为（缓存命中/未命中）不匹配而产生的超额收费。  
+- 2\. 共识导向的优化规则：基于对区块链高级存储语义（账户、槽访问）的理解，Maat设计了一套优化规则（论文中称为O1-O4）。这些规则旨在根据实际资源使用情况（如判断访问是命中缓存还是需要硬盘IO）来调整Gas成本，同时确保这种调整逻辑能在所有遵循共识的节点上一致地执行，不破坏区块链的确定性。例如，规则O1显著降低了在同一区块内对已加载到内存中的存储对象的重复读取费用。  
+- 研究方法与验证  
+- Maat的设计基于对主流以太坊客户端实现的深入分析，从中识别出三种具体的超额收费场景：块内重复访问、特定时间窗口内（如128个区块）的跨块重复访问、以及重复部署相同合约字节码时的不合理收费。  
+- 研究团队通过修改Go-Ethereum(Geth)客户端实现了Maat原型，并在大规模的真实以太坊主网和币安智能链（BSC）主网数据（各约100万个区块，包含上亿笔交易）上进行了验证。  
+- \- 主要结果：评估显示，Maat能够显著降低交易费用，在以太坊上减少约32%（相当于每周节省约560万美元），在BSC上减少约31%（每周节省约154万美元）。其优化效果据报告约为基线方案EIP-2929的3倍。  
+- \- 系统开销：报告称Maat引入的额外计算和内存开销较低（区块处理时间增加1.4%，内存消耗增加5.6%）。  
+- 适用性分析  
+- Maat的技术适用于采用以太坊交易费用机制（TFM）的区块链平台（据称超过50个，包括BSC、Polygon等），尤其对于存储访问密集型的工作负载。对于在数据中心环境中运行这些区块链节点（无论是公链节点还是私有/联盟链）的场景，Maat提供的成本优化具有直接相关性。  
+- 潜在局限性：  
+- \- Maat的优化逻辑局限于区块链共识层内部可控的状态，不考虑操作系统页面缓存等外部因素对实际IO的影响。  
+- \- 依赖于特定的缓存机制和参数（如128区块窗口），缓存一致性在节点异常终止等情况下的处理（如WAL机制的性能影响）未在所有场景下充分评估。  
+- \- 某些潜在的超额收费场景（如涉及MPT内部节点与硬盘交互的复杂情况）因维护共识安全的考虑未被纳入优化范围。  
+- 领域定位与对比  
+- 研究意义与展望  
+- \- 短期价值：Maat为以太坊和兼容链的用户及运营商提供了立即可观的成本节省潜力，有助于提升区块链平台的经济可行性和吸引力。其较低的实现开销也便于集成。  
+- Revisiting Network Coding for Warm Blob Storage  作者：Chuang Gan, Yuchong Hu, Dan Feng等(华中科技大学)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pib1DDnJvicuI2JAGlHgxtVzLFYia4ic1nE9kiczUgQo9WN1xZSCCrBdpy6ic10wibNibDanvp5OMzukr7xAw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pib1DDnJvicuI2JAGlHgxtVzLPA96spTjUbyqclLL4UhfftHYiapAiaH7rZticMqDrPaHeh89ULz0icmicXw/640?wx_fmt=png&from=appmsg)
+- 研究背景与目标  
+- 核心技术方案：NCBlob  
+- 为应对上述挑战，该研究提出并实现了一个名为NCBlob的温存储系统原型，其核心技术创新在于结合了访问局部性和非系统化MSR编码：  
+- 1\. 基于局部性的非系统化MSR编码：  
+-    - 规避填充问题：NCBlob的关键思路是避免对小Blob进行传统系统化编码所需的填充操作。它通过利用数据的访问局部性（包括单个Blob内部的局部性或多个相关Blob间的局部性）将逻辑上相关的小Blob分组成更大的单元。  
+-    - 编码策略：然后对这些聚合后的单元应用非系统化MSR码进行编码。非系统化编码不直接存储原始数据，所有分块都是编码块，理论上能达到最优修复带宽。通过在分组后的大单元上编码，从根本上避免了小Blob填充带来的修复低效问题。研究提出了两种具体的分组编码策略（"Split-Merge-Encode"和"Merge-Split-Encode"）来优化不同局部性场景下的读取放大效应。  
+- 2\. 混合MSR编码架构：  
+-    - NCBlob采用一种混合策略来平衡不同大小Blob的需求：对小Blob使用上述基于局部性的非系统化MSR编码（优化修复效率），而对大Blob则继续使用系统化的Clay codes（优化正常读取性能）。  
+-    - 系统通过建立单块修复时间的模型，推导出一个Blob大小的阈值，用于动态决定对一个给定的Blob应用哪种编码方案。  
+- 3\. 扩展的编码参数支持：  
+- 研究方法与验证  
+- 研究通过理论分析和实验评估来验证NCBlob的有效性：  
+- \- 理论层面：分析了旋转子块选择机制的可行性，并提供了数学证明（针对n-k=3）和仿真验证（针对n-k=4）以确保其MDS（Maximum Distance Separable）属性在修复后得以维持。同时，通过修复时间建模证明了混合策略的合理性。  
+- \- 实验层面：  
+-   - 基于Ceph和ParaRC库实现了NCBlob原型。  
+-   - 使用了包含大量小Blob的Azure Function Blob Access Trace进行评估。  
+-   - 与Reed-Solomon、Clay codes以及一个混合RS+Clay的基线进行了对比。  
+-   - 关键指标显示，NCBlob在单块修复时间上最多减少了45.0%，全节点修复时间最多减少了38.4%，而读取吞吐量相比Clay codes仅降低了2.1%。  
+- 适用性分析  
+- NCBlob主要适用于以下场景：  
+- \- 数据中心内需要高存储效率和高修复效率的温存储层。  
+- \- 存储内容中包含大量小Blob（如图片、短视频、日志片段等）。  
+- \- 工作负载具有一定的访问局部性，以便分组策略能够有效减少读取放大。  
+- 潜在局限性：  
+- \- 对于读取延迟极其敏感的应用，非系统化编码所需的解码操作可能成为瓶颈。  
+- \- 不适用于需要频繁更新数据的场景（WORM或Append-only更佳）。  
+- 领域定位与对比  
+- 研究意义与展望  
+- \- 短期价值：NCBlob提供了一种有效降低数据中心温存储层（特别是小Blob密集型）修复成本（网络带宽、时间、运维开销）的技术途径，有助于提高系统可用性和降低TCO。其基于现有开源组件的实现也便于潜在的集成和部署。  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pib1DDnJvicuI2JAGlHgxtVzLpSTT2tibFe7SYcXnTyMiaveKgCOryu1PDRk1L61GSXgAuTGTbnoicx3ibA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- FlacIO: Flat and Collective I/O for Container Image Service 
+- 作者：Yubo Liu, Hongbo Li, Mingrui Liu, Rui Jing, Jian Guo, Bo Zhang, Hanjun Guo, Yuxin Ren, Ning Jia (华为技术有限公司)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pib1DDnJvicuI2JAGlHgxtVzLpDdgJ4icTOpz72FibPfpW4EANI8ibMW0Lia6PdSKPDVj41SOHOibKeUTnbw/640?wx_fmt=png&from=appmsg)
+- 研究背景与目标  
+- 核心技术方案：运行时镜像与RTPC  
+- FlacIO的主要贡献是提出了一种新的镜像抽象——运行时镜像(Runtime Image)。这种抽象的设计思路从传统的“存储导向”转变为“内存导向(Memory-oriented)”和“服务导向(Service-oriented)”。运行时镜像旨在捕获并封装容器内服务达到就绪状态时的根文件系统内存视图。  
+- 为实现此目标，FlacIO设计了一套IO加速机制，关键组件包括：  
+- 1\. 运行时镜像的构建与结构：通过探针式IO追踪(Probe-based I/O Tracing)（使用eBPF进行文件级IO捕获）和去重技术，识别并存储服务启动所需的数据集。其数据结构被设计用于支持网络传输和Root FS构建，目标是减少网络请求次数和聚合IO。  
+- 方法论与实验验证  
+- FlacIO采用的方法是捕获服务就绪时的内存状态，而非直接优化存储层读取过程。  
+- 实验验证环节选取了Pytorch、Postgres等多种服务进行测试，并与全量加载、CRFS、Nydus、DADI等多种基线进行了对比。评估指标覆盖了冷/热启动延迟、网络开销、存储空间和内存占用。  
+- 主要实验结果：  
+- \- 冷启动延迟降低：与懒加载方案相比，测得的最大延迟降低倍数约为4.5倍；与全量加载相比，最大降低倍数约为23倍。对于Pytorch镜像观察到较大的延迟降低。  
+- \- 网络流量减少：测得的网络传输量相比懒加载方案减少至约1/4.4。测量结果也表明其IO聚合能力优于DADI+Trace。  
+- \- IO放大降低：测得的IO放大率从懒加载的1.6-3.1倍降低至约1.1倍。  
+- 适用性、局限性与领域定位  
+- 根据实验结果，FlacIO适用于对冷启动时间有较高要求、使用大型容器镜像的场景，例如AI/ML应用、微服务自动伸缩等。对启动IO模式较复杂的服务的优化效果相对更明显。  
+- 潜在局限性与待探索问题：  
+- \- 生成与维护：运行时镜像需要为每个服务（或版本）单独生成，服务频繁更新可能增加维护工作。在复杂动态负载场景下，探针的配置可能需要用户干预，这一点有待进一步研究。  
+- \- 内存资源：在高密度部署下，需要管理RTPC的内存占用。  
+- \- 环境与负载：实验主要在特定配置下进行，在极端网络条件、异构硬件（如NVMe集群、ARM/x86混布）或高并发启动场景下的性能表现（如对尾延迟的具体影响）有待进一步研究。  
+- 研究意义与展望  
+- \- 应用潜力：实验结果显示FlacIO在对象存储和自动伸缩场景中可以提升吞吐量和降低尾延迟，提示了其在云服务中提高性能和资源利用率的潜力。  
+- Cloudscape: A Study of Storage Services in Modern Cloud Architectures  
+- 作者：Sambhav Satija, Chenhao Ye, Ranjitha Kosgi等(威斯康星大学麦迪逊分校), Kiran Srinivasan(NetApp)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pib1DDnJvicuI2JAGlHgxtVzLhK5iadpWwpv2hX13pEyEbwD08JOdJwwofX1Gd4V44Mcao5M7oAOoqgQ/640?wx_fmt=png&from=appmsg)
+- 研究背景与目标  
+- 核心贡献与技术亮点  
+- 本研究的核心贡献是Cloudscape数据集的创建及其分析方法。研究人员系统性地收集了AWS公开的架构描述资料（主要来源于视频和博客），并通过人工标注和结构化处理，将其转换成一个包含396个云架构的、可查询的图形数据集(MultiDiGraph)。  
+- \- 数据集构建：每个架构被表示为一个有向图，节点代表所使用的AWS服务，边代表服务间的交互。数据集不仅包含拓扑结构，还附加了服务类别、交互类型等属性，并包含关于存储系统中所存数据类型的定性注释。  
+- \- 关键发现：分析揭示了若干重要模式：  
+-   - 对象存储服务S3在被分析的架构中占据主导地位（68%的架构使用）。  
+-   - 相比之下，文件系统服务（如EFS）的使用率较低（4%）。  
+-   - 存储层的异构性普遍存在，接近半数的架构使用了两种或以上的存储服务。  
+-   - 计算服务Lambda和EC2是与存储服务交互最频繁的两类服务。  
+-   - 存储服务（特别是S3）常作为数据湖或支撑更专门化的ML及分析服务的基础层。  
+- 研究方法与验证  
+- 该研究采用观察性研究方法，基于公开数据进行结构化分析。  
+- \- 数据处理流程：研究团队定义了从原始资料中提取节点（服务）、边（交互）和工作流（调用序列）的规范化流程，并开发了一套迭代编码和验证机制（包括多名成员标注、讨论、统一标准、交叉验证）来保证数据标注的一致性和质量。  
+- \- 数据分析：结合了定量统计（如服务流行度分布、交互频率）和定性分析（如存储的数据类型）。  
+- \- 优势与局限性：该研究的优势在于数据集的规模较大、来源覆盖多样（不同规模和行业的公司案例）以及提供了可复现的数据和分析工具。主要的局限性包括：  
+-   - 平台单一性：研究结论仅基于AWS平台，其模式推广到其他云（如Azure, GCP）或私有/混合云环境需谨慎。  
+-   - 数据源偏差：依赖于AWS公开发布的材料，可能存在选择性偏差，无法完全代表所有真实部署。  
+- 适用性分析  
+- 领域定位与对比  
+- 研究意义与展望  
+- \- 短期价值：为云架构师提供了关于存储服务选型和组合的实证参考，有助于优化现有架构。为云服务提供商（尤其是AWS）提供了关于服务生态和使用趋势的洞察。  
+- Maat: Analyzing and Optimizing Overcharge on Blockchain Storage  
+- 作者：Zheyuan He, Jingwei Li等(电子科技大学), Zihao Li, Feng Luo等(香港理工大学)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pib1DDnJvicuI2JAGlHgxtVzLSXHQG5QuJCrpKIMLyVZKy2JIGic3eP5VnSdzhcrtUjC0graAxkbBTKg/640?wx_fmt=png&from=appmsg)
+- 研究背景与目标  
+- 核心技术方案：Maat  
+- Maat是一个旨在优化区块链存储费用的工具，其关键技术贡献包括：  
+- 1\. 细粒度成本追踪：Maat能够在存储操作层面（如账户访问、存储槽读写）而非传统的粗粒度操作码（opcode）层面捕获和分析Gas费用消耗。这种精细度使得能够准确识别因TFM与实际存储行为（缓存命中/未命中）不匹配而产生的超额收费。  
+- 2\. 共识导向的优化规则：基于对区块链高级存储语义（账户、槽访问）的理解，Maat设计了一套优化规则（论文中称为O1-O4）。这些规则旨在根据实际资源使用情况（如判断访问是命中缓存还是需要硬盘IO）来调整Gas成本，同时确保这种调整逻辑能在所有遵循共识的节点上一致地执行，不破坏区块链的确定性。例如，规则O1显著降低了在同一区块内对已加载到内存中的存储对象的重复读取费用。  
+- 研究方法与验证  
+- Maat的设计基于对主流以太坊客户端实现的深入分析，从中识别出三种具体的超额收费场景：块内重复访问、特定时间窗口内（如128个区块）的跨块重复访问、以及重复部署相同合约字节码时的不合理收费。  
+- 研究团队通过修改Go-Ethereum(Geth)客户端实现了Maat原型，并在大规模的真实以太坊主网和币安智能链（BSC）主网数据（各约100万个区块，包含上亿笔交易）上进行了验证。  
+- \- 主要结果：评估显示，Maat能够显著降低交易费用，在以太坊上减少约32%（相当于每周节省约560万美元），在BSC上减少约31%（每周节省约154万美元）。其优化效果据报告约为基线方案EIP-2929的3倍。  
+- \- 系统开销：报告称Maat引入的额外计算和内存开销较低（区块处理时间增加1.4%，内存消耗增加5.6%）。  
+- 适用性分析  
+- Maat的技术适用于采用以太坊交易费用机制（TFM）的区块链平台（据称超过50个，包括BSC、Polygon等），尤其对于存储访问密集型的工作负载。对于在数据中心环境中运行这些区块链节点（无论是公链节点还是私有/联盟链）的场景，Maat提供的成本优化具有直接相关性。  
+- 潜在局限性：  
+- \- Maat的优化逻辑局限于区块链共识层内部可控的状态，不考虑操作系统页面缓存等外部因素对实际IO的影响。  
+- \- 依赖于特定的缓存机制和参数（如128区块窗口），缓存一致性在节点异常终止等情况下的处理（如WAL机制的性能影响）未在所有场景下充分评估。  
+- \- 某些潜在的超额收费场景（如涉及MPT内部节点与硬盘交互的复杂情况）因维护共识安全的考虑未被纳入优化范围。  
+- 领域定位与对比  
+- 研究意义与展望  
+- \- 短期价值：Maat为以太坊和兼容链的用户及运营商提供了立即可观的成本节省潜力，有助于提升区块链平台的经济可行性和吸引力。其较低的实现开销也便于集成。  
+- Revisiting Network Coding for Warm Blob Storage  作者：Chuang Gan, Yuchong Hu, Dan Feng等(华中科技大学)  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pib1DDnJvicuI2JAGlHgxtVzLFYia4ic1nE9kiczUgQo9WN1xZSCCrBdpy6ic10wibNibDanvp5OMzukr7xAw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pib1DDnJvicuI2JAGlHgxtVzLPA96spTjUbyqclLL4UhfftHYiapAiaH7rZticMqDrPaHeh89ULz0icmicXw/640?wx_fmt=png&from=appmsg)
+- 研究背景与目标  
+- 核心技术方案：NCBlob  
+- 为应对上述挑战，该研究提出并实现了一个名为NCBlob的温存储系统原型，其核心技术创新在于结合了访问局部性和非系统化MSR编码：  
+- 1\. 基于局部性的非系统化MSR编码：  
+-    - 规避填充问题：NCBlob的关键思路是避免对小Blob进行传统系统化编码所需的填充操作。它通过利用数据的访问局部性（包括单个Blob内部的局部性或多个相关Blob间的局部性）将逻辑上相关的小Blob分组成更大的单元。  
+-    - 编码策略：然后对这些聚合后的单元应用非系统化MSR码进行编码。非系统化编码不直接存储原始数据，所有分块都是编码块，理论上能达到最优修复带宽。通过在分组后的大单元上编码，从根本上避免了小Blob填充带来的修复低效问题。研究提出了两种具体的分组编码策略（"Split-Merge-Encode"和"Merge-Split-Encode"）来优化不同局部性场景下的读取放大效应。  
+- 2\. 混合MSR编码架构：  
+-    - NCBlob采用一种混合策略来平衡不同大小Blob的需求：对小Blob使用上述基于局部性的非系统化MSR编码（优化修复效率），而对大Blob则继续使用系统化的Clay codes（优化正常读取性能）。  
+-    - 系统通过建立单块修复时间的模型，推导出一个Blob大小的阈值，用于动态决定对一个给定的Blob应用哪种编码方案。  
+- 3\. 扩展的编码参数支持：  
+- 研究方法与验证  
+- 研究通过理论分析和实验评估来验证NCBlob的有效性：  
+- \- 理论层面：分析了旋转子块选择机制的可行性，并提供了数学证明（针对n-k=3）和仿真验证（针对n-k=4）以确保其MDS（Maximum Distance Separable）属性在修复后得以维持。同时，通过修复时间建模证明了混合策略的合理性。  
+- \- 实验层面：  
+-   - 基于Ceph和ParaRC库实现了NCBlob原型。  
+-   - 使用了包含大量小Blob的Azure Function Blob Access Trace进行评估。  
+-   - 与Reed-Solomon、Clay codes以及一个混合RS+Clay的基线进行了对比。  
+-   - 关键指标显示，NCBlob在单块修复时间上最多减少了45.0%，全节点修复时间最多减少了38.4%，而读取吞吐量相比Clay codes仅降低了2.1%。  
+- 适用性分析  
+- NCBlob主要适用于以下场景：  
+- \- 数据中心内需要高存储效率和高修复效率的温存储层。  
+- \- 存储内容中包含大量小Blob（如图片、短视频、日志片段等）。  
+- \- 工作负载具有一定的访问局部性，以便分组策略能够有效减少读取放大。  
+- 潜在局限性：  
+- \- 对于读取延迟极其敏感的应用，非系统化编码所需的解码操作可能成为瓶颈。  
+- \- 不适用于需要频繁更新数据的场景（WORM或Append-only更佳）。  
+- 领域定位与对比  
+- 研究意义与展望  
+- \- 短期价值：NCBlob提供了一种有效降低数据中心温存储层（特别是小Blob密集型）修复成本（网络带宽、时间、运维开销）的技术途径，有助于提高系统可用性和降低TCO。其基于现有开源组件的实现也便于潜在的集成和部署。  
+- ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

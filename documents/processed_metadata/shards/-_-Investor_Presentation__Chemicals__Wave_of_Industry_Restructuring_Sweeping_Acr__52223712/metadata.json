@@ -1,0 +1,1593 @@
+{
+  "status": "ok",
+  "doc_id": "1663ea084a80",
+  "doc_id_v2": "f29200fa87d0458eb189",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "1663ea084a80e40b3d6ba6fd76506649162048d9d725c329c31dc2be5f7262eb",
+  "source_path_canonical": "documents/研报/ah股/投资者_化工行业- 亚洲掀起行业重组浪潮-investor presentation_ chemicals_ wave of industry restructuring sweeping across asia/投资者_化工行业- 亚洲掀起行业重组浪潮-investor presentation_ chemicals_ wave of industry restructuring sweeping across asia.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/投资者_化工行业- 亚洲掀起行业重组浪潮-Investor Presentation_ Chemicals_ Wave of Industry Restructuring Sweeping Across Asia",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/投资者_化工行业- 亚洲掀起行业重组浪潮-Investor Presentation_ Chemicals_ Wave of Industry Restructuring Sweeping Across Asia/投资者_化工行业- 亚洲掀起行业重组浪潮-Investor Presentation_ Chemicals_ Wave of Industry Restructuring Sweeping Across Asia.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/投资者_化工行业- 亚洲掀起行业重组浪潮-Investor Presentation_ Chemicals_ Wave of Industry Restructuring Sweeping Across Asia/投资者_化工行业- 亚洲掀起行业重组浪潮-Investor Presentation_ Chemicals_ Wave of Industry Restructuring Sweeping Across Asia+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/投资者_化工行业- 亚洲掀起行业重组浪潮-Investor Presentation_ Chemicals_ Wave of Industry Restructuring Sweeping Across Asia/投资者_化工行业- 亚洲掀起行业重组浪潮-Investor Presentation_ Chemicals_ Wave of Industry Restructuring Sweeping Across Asia+布局.json",
+    "model": ""
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Investor Presentation | Japan: Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+  "subtitle": "Takato Watabe",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "February 24, 2026 02:08 AM GMT",
+  "publish_date_iso": "2026-02-24T02:08:00+00:00",
+  "publish_timezone": "GMT",
+  "observation_time": 1771898880,
+  "ingest_time": 1776855974,
+  "doc_type": "Equity Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 56,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 241,
+      "header": 204,
+      "page_number": 55,
+      "table": 49,
+      "footer": 29,
+      "image": 83,
+      "list": 14
+    },
+    "table_count": 49,
+    "image_count": 83,
+    "text_count": 241,
+    "list_count": 14
+  },
+  "tickers": [
+    "AMP",
+    "BA",
+    "CTVA",
+    "DD",
+    "DOW",
+    "FDS",
+    "LYB",
+    "MAR",
+    "MS",
+    "TSLA"
+  ],
+  "primary_ticker": "MS",
+  "causal_signals": [
+    "yield",
+    "capacity",
+    "worse",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_001_bbe578e5",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MS",
+      "object": "observed_metric",
+      "value": "24",
+      "numeric_value": 24.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "February 24, 2026 02:08 AM GMT",
+      "evidence_span": {
+        "start": 0,
+        "end": 31
+      },
+      "section_path": null,
+      "section_heading": null,
+      "section_level": null,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_006_1078b08c",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "MS",
+      "object": "pe",
+      "value": "400",
+      "numeric_value": 400.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "celerating growth in the agrochemicals and IT-related sectors, coupled with a V-shaped recovery in earnings from its pharmaceutical subsidiary. OW on Sumitomo Chemical (4005), Mitsui Chemicals (4183), Asahi Kasei (3407);",
+      "evidence_span": {
+        "start": 695,
+        "end": 915
+      },
+      "section_path": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_heading": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_0456b00e",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MS",
+      "object": "observed_metric",
+      "value": "404",
+      "numeric_value": 404.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "EW on Tosoh (4042), Mitsubishi Chemical (4188).",
+      "evidence_span": {
+        "start": 915,
+        "end": 964
+      },
+      "section_path": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_heading": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_2c770f05",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MS",
+      "object": "observed_metric",
+      "value": "300m",
+      "numeric_value": 300.0,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Electronic chemicals (industry view: In-line): In addition to the expansion of Al semiconductors, demand for legacy semiconductors is also gradually recovering, and a steady growth trend continues. For silicon wafers, although user inventory levels remain high, the recovery trend continues, centered on 300mm wafers. Ri",
+      "evidence_span": {
+        "start": 965,
+        "end": 1285
+      },
+      "section_path": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_heading": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_da14ea59",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ARE",
+      "object": "pe",
+      "value": "420",
+      "numeric_value": 420.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "sks include production cuts in production volumes smartphones/PCs due to surging memory prices. Continue to recommend stock-picking based on company-specific factors. We see investment appeal for ZEON and continue to like Shin-Etsu Chemical as a core company. We are OW on Zeon (4205), Shin-Etsu Chemical (4063);",
+      "evidence_span": {
+        "start": 1285,
+        "end": 1597
+      },
+      "section_path": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_heading": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_05eca378",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MS",
+      "object": "observed_metric",
+      "value": "402",
+      "numeric_value": 402.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "EW on Nissan Chemical (4021), SUMCO (3436), Kuraray (3405), Dexerials (4980);",
+      "evidence_span": {
+        "start": 1597,
+        "end": 1675
+      },
+      "section_path": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_heading": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_011_d1f4303f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MS",
+      "object": "observed_metric",
+      "value": "698",
+      "numeric_value": 698.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "UW on Nitto Denko (6988).",
+      "evidence_span": {
+        "start": 1675,
+        "end": 1702
+      },
+      "section_path": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_heading": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7161,
+        "calibrated": 0.7074,
+        "final": 0.7074
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_fbe51c82",
+      "canonical_fact_type": "CAUSAL_CLAIM_FACT",
+      "raw_type": "CAUSAL_CLAIM_FACT",
+      "subject": "ARE",
+      "object": "causal_claim",
+      "value": "340",
+      "numeric_value": 340.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Fine chemicals (industry view: In-line): Carbon fiber composite materials show significant revenue improvement due to full recovery in aircraft applications. Toray is our Top Pick, with the top share in carbon fiber business and strength in textiles and functional chemicals. We are OW on Toray (3402);",
+      "evidence_span": {
+        "start": 1703,
+        "end": 2005
+      },
+      "section_path": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_heading": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7336,
+        "calibrated": 0.7243,
+        "final": 0.7243
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_ba1561f1",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MS",
+      "object": "observed_metric",
+      "value": "463",
+      "numeric_value": 463.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "EW on DIC (4631);",
+      "evidence_span": {
+        "start": 2005,
+        "end": 2023
+      },
+      "section_path": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_heading": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7161,
+        "calibrated": 0.7074,
+        "final": 0.7074
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_014_6d099271",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MS",
+      "object": "observed_metric",
+      "value": "300",
+      "numeric_value": 300.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "EW on Gunze (3002);",
+      "evidence_span": {
+        "start": 2023,
+        "end": 2043
+      },
+      "section_path": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_heading": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7161,
+        "calibrated": 0.7074,
+        "final": 0.7074
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_a592fd3c",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "340",
+      "numeric_value": 340.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "UW on Teijin (3401).",
+      "evidence_span": {
+        "start": 2043,
+        "end": 2065
+      },
+      "section_path": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_heading": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5474,
+        "calibrated": 0.5455,
+        "final": 0.5455
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_034_8e567efd",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MS",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td rowspan=\"2\">Company</td><td rowspan=\"2\">Code</td><td rowspan=\"2\">Rating</td><td rowspan=\"2\">C. Price20-Feb</td><td rowspan=\"2\">PriceTarget</td><td colspan=\"9\">% Difference from Current Price</td><td></td></tr><tr><td>-60%</td><td>-40%</td><td>-20%</td><td>0%</td><td>20%</td><td>40%</td><td>60%</td><td>80",
+      "evidence_span": {
+        "start": 3220,
+        "end": 3540
+      },
+      "section_path": "A New Landing Page",
+      "section_heading": "A New Landing Page",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_035_7bb489d9",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": null,
+      "object": "pe",
+      "value": "100%",
+      "numeric_value": 100.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "%</td><td>100%</td><td>120%</td></tr><tr><td>Petrochemical Majors</td><td colspan=\"8\">Attractive</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Sumitomo Chemical</td><td>4005</td><td>OW</td><td>¥568</td><td>¥760</td><td>-30%</td><td></td><td></td><td></td><td>◆ 34%</td><td></td><td></td><td>94%<",
+      "evidence_span": {
+        "start": 3540,
+        "end": 3860
+      },
+      "section_path": "A New Landing Page",
+      "section_heading": "A New Landing Page",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_036_1b5c82a7",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MS",
+      "object": "observed_metric",
+      "value": "418",
+      "numeric_value": 418.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "/td><td></td><td></td></tr><tr><td>Mitsui Chemicals</td><td>4183</td><td>OW</td><td>¥2,314</td><td>¥2,700</td><td>-22%</td><td></td><td></td><td></td><td>◆ 17%</td><td></td><td>64%</td><td></td><td></td><td></td></tr><tr><td>Asahi Kasei</td><td>3407</td><td>OW</td><td>¥1,740</td><td>¥1,820</td><td>-28%</td><td></td><td",
+      "evidence_span": {
+        "start": 3860,
+        "end": 4180
+      },
+      "section_path": "A New Landing Page",
+      "section_heading": "A New Landing Page",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_037_fde58514",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MS",
+      "object": "observed_metric",
+      "value": "5%",
+      "numeric_value": 5.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "></td><td></td><td>◆ 5%</td><td>38%</td><td></td><td></td><td></td><td></td></tr><tr><td>Tosoh</td><td>4042</td><td>EW</td><td>¥2,640</td><td>¥2,600</td><td>-28%</td><td></td><td></td><td></td><td>◆ -2%</td><td>29%</td><td></td><td></td><td></td><td></td></tr><tr><td>Mitsubishi Chemical Group</td><td>4188</td><td>EW</t",
+      "evidence_span": {
+        "start": 4180,
+        "end": 4500
+      },
+      "section_path": "A New Landing Page",
+      "section_heading": "A New Landing Page",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_038_0c8b8c92",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MS",
+      "object": "observed_metric",
+      "value": "¥1,118",
+      "numeric_value": 1118.0,
+      "unit": null,
+      "currency": "¥",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "d><td>¥1,118</td><td>¥1,100</td><td>-28%</td><td></td><td></td><td></td><td>◆ -2%</td><td>30%</td><td></td><td></td><td></td><td></td></tr><tr><td>Electronic Chemicals</td><td colspan=\"8\">In-Line</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Zeon</td><td>4205</td><td>OW</td><td>¥2,032</td><td>¥",
+      "evidence_span": {
+        "start": 4500,
+        "end": 4820
+      },
+      "section_path": "A New Landing Page",
+      "section_heading": "A New Landing Page",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_039_3dc11e8f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MS",
+      "object": "observed_metric",
+      "value": "2,200",
+      "numeric_value": 2200.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "2,200</td><td>-26%</td><td></td><td></td><td></td><td>◆ 8%</td><td></td><td>43%</td><td></td><td></td><td></td></tr><tr><td>Shin-Etsu Chemical</td><td>4063</td><td>OW</td><td>¥5,750</td><td>¥5,800</td><td>-36%</td><td></td><td></td><td></td><td>◆ 1%</td><td>15%</td><td></td><td></td><td></td><td></td></tr><tr><td>Nissa",
+      "evidence_span": {
+        "start": 4820,
+        "end": 5140
+      },
+      "section_path": "A New Landing Page",
+      "section_heading": "A New Landing Page",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_041_aa6c48ca",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "observed_metric",
+      "value": "343",
+      "numeric_value": 343.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要</td><td>3436</td><td>EW</td><td>¥1,614</td><td>¥1,400</td><td>-40%</td><td></td><td></td><td></td><td>◆ -13%</td><td></td><td></td><td>104%</td><td></td><td></td></tr><tr><td>Kuraray</td><td>3405</td><td>EW</td><td>¥1,793</td><td>¥1,650</td><td>-33%</td><td></td><td><",
+      "evidence_span": {
+        "start": 5460,
+        "end": 5780
+      },
+      "section_path": "A New Landing Page",
+      "section_heading": "A New Landing Page",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6054,
+        "calibrated": 0.6012,
+        "final": 0.6012
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_042_7564aac7",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MS",
+      "object": "observed_metric",
+      "value": "-8%",
+      "numeric_value": -8.0,
+      "unit": "%",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "/td><td></td><td>◆ -8%</td><td>12%</td><td></td><td></td><td></td><td></td></tr><tr><td>Dexerials</td><td>4980</td><td>EW</td><td>¥2,373</td><td>¥2,800</td><td>-24%</td><td></td><td></td><td></td><td>18%</td><td></td><td></td><td>58%</td><td></td><td></td></tr><tr><td>Nitto Denko</td><td>6988</td><td>UW</td><td>¥3,624<",
+      "evidence_span": {
+        "start": 5780,
+        "end": 6100
+      },
+      "section_path": "A New Landing Page",
+      "section_heading": "A New Landing Page",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_043_a5d90a4d",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "MS",
+      "object": "observed_metric",
+      "value": "¥2,900",
+      "numeric_value": 2900.0,
+      "unit": null,
+      "currency": "¥",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "/td><td>¥2,900</td><td>-48%</td><td></td><td></td><td></td><td>◆ -20%</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Fine Chemicals</td><td colspan=\"8\">In-Line</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Toray</td><td>3402</td><td>OW</td><td>¥1,279</td><td>¥1,500</td><td>-30%</",
+      "evidence_span": {
+        "start": 6100,
+        "end": 6420
+      },
+      "section_path": "A New Landing Page",
+      "section_heading": "A New Landing Page",
+      "section_level": 1,
+      "source_provenance": {
+        "source": null,
+        "publish_date_iso": "2026-02-24T02:08:00+00:00",
+        "observation_time": 1771898880
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.45,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7619,
+        "calibrated": 0.7514,
+        "final": 0.7514
+      },
+      "industry_context": {
+        "ticker": "MS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "l Petrochemical majors (industry view: Attractive): Expecting continued weak petrochemical demand and ethylene utilization rates, but in addition to China's anti-involution policies, there are signs of naphtha cracker downsizing in South Korea;",
+      "evidence_span": {
+        "start": 131,
+        "end": 375
+      },
+      "section_path": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_heading": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "believe the overall mood is improving. Asia petchem prices and spreads unlikely to fall further, but probably lack recovery momentum. Added impetus for industry reorganization. Investment indicators remain low and shares look generally undervalued. Investment appeal in Sumitomo Chemicals, as it focuses resources on ac",
+      "evidence_span": {
+        "start": 375,
+        "end": 695
+      },
+      "section_path": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_heading": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "MORGAN STANLEY MUFG SECURITIES CO.,LTD.+",
+      "evidence_span": {
+        "start": 2066,
+        "end": 2107
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MS",
+      "section_path": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_heading": "Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_021",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Industry View Attractive",
+      "evidence_span": {
+        "start": 2198,
+        "end": 2223
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MS",
+      "section_path": "PETROCHEMICAL MAJORS",
+      "section_heading": "PETROCHEMICAL MAJORS",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_023",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Industry View In-Line",
+      "evidence_span": {
+        "start": 2255,
+        "end": 2277
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MS",
+      "section_path": "ELECTRONIC CHEMICALS",
+      "section_heading": "ELECTRONIC CHEMICALS",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_025",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Industry View chuIn-Line",
+      "evidence_span": {
+        "start": 2303,
+        "end": 2328
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MS",
+      "section_path": "FINE CHEMICALS",
+      "section_heading": "FINE CHEMICALS",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_026",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "Morgan Stanley does and seeks to do business with companies covered in Morgan Stanley Research. As a result, investors should be aware that the firm may have a conflict of interest that could affect the objectivity of Morgan Stanley Research. Investors should consider Morgan Stanley Research as only a single factor in",
+      "evidence_span": {
+        "start": 2329,
+        "end": 2649
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MS",
+      "section_path": "FINE CHEMICALS",
+      "section_heading": "FINE CHEMICALS",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_027",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "making their investment decision.",
+      "evidence_span": {
+        "start": 2649,
+        "end": 2683
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MS",
+      "section_path": "FINE CHEMICALS",
+      "section_heading": "FINE CHEMICALS",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "# For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "evidence_span": {
+        "start": 2684,
+        "end": 2813
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MS",
+      "section_path": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "section_heading": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_029",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "+ = Analysts employed by non-U.S. affiliates are not registered with FINRA, may not be associated persons of the member and may not be subject to FINRA restrictions on communications with a subject company, public appearances and trading securities held by a research analyst account.",
+      "evidence_span": {
+        "start": 2814,
+        "end": 3099
+      },
+      "section_path": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "section_heading": "For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_032",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "CLICK HERE FOR ACCESS",
+      "evidence_span": {
+        "start": 3139,
+        "end": 3161
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MS",
+      "section_path": "A New Landing Page",
+      "section_heading": "A New Landing Page",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_033",
+      "observation_type": "OBSERVATION",
+      "reason": "sentinel_block:evidence_only_no_structure",
+      "candidate_type": "EVIDENCE_ONLY_FACT",
+      "evidence_text": "A wave of industry restructuring is sweeping across Asia",
+      "evidence_span": {
+        "start": 3162,
+        "end": 3219
+      },
+      "reflow_candidate": true,
+      "subject_hint": "MS",
+      "section_path": "A New Landing Page",
+      "section_heading": "A New Landing Page",
+      "section_level": 1
+    },
+    {
+      "observation_id": "obs_040",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "n Chemical and海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要 和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资重要和海外投资",
+      "evidence_span": {
+        "start": 5140,
+        "end": 5460
+      },
+      "section_path": "A New Landing Page",
+      "section_heading": "A New Landing Page",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 16,
+      "VALUATION_FACT": 3,
+      "CAUSAL_CLAIM_FACT": 1
+    },
+    "avg_fact_confidence": 0.7181,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 17,
+    "low_confidence_count": 3,
+    "observation_count": 13,
+    "sentinel_block_count": 9,
+    "sentinel_warn_count": 0,
+    "fact_candidate_count": 262,
+    "shadow_scored_fact_count": 0,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 0,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {},
+    "section_index_count": 12,
+    "fact_section_path_coverage": 0.95,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 19,
+      "pattern_counts": {
+        "analyst_identity": 16,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 3,
+        "email": 3,
+        "phone": 3
+      }
+    },
+    "noise_pattern_suggestions": [
+      {
+        "pattern": "(important disclosures?|analyst certification|investment ratings|for important disclosures|免责声明|风险提示|评级说明)",
+        "tag": "disclaimer",
+        "trigger_reason": "evidence_only_no_structure",
+        "example_text": "# For analyst certification and other important disclosures, refer to the Disclosure Section, located at the end of this report.",
+        "run_id": "ahgu_full_20260422_relax_model",
+        "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/投资者_化工行业- 亚洲掀起行业重组浪潮-Investor Presentation_ Chemicals_ Wave of Industry Restructuring Sweeping Across Asia",
+        "doc_type": "Equity Research"
+      }
+    ]
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "Investor Presentation | Japan: Chemicals: Wave of Industry Restructuring Sweeping Across Asia",
+    "subtitle": "Takato Watabe",
+    "source": null,
+    "source_full_name": null,
+    "publish_date_iso": "2026-02-24T02:08:00+00:00",
+    "publish_timezone": "GMT",
+    "observation_time": 1771898880,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": false,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_source",
+      "missing_analyst_names"
+    ],
+    "score": 0.5
+  },
+  "quality_flags": [
+    "missing_source"
+  ],
+  "quality_score": 0.8,
+  "quality_action": "pass"
+}

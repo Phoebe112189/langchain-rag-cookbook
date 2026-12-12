@@ -1,0 +1,171 @@
+# 删除报告：剖析RISC_V_开源架构在AI与HPC领域的崛起_优势与定制趋势.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/剖析RISC_V_开源架构在AI与HPC领域的崛起_优势与定制趋势.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__RISC_V__AI_HPC__8a394d08.md
+
+## 统计
+- 原始行数: 290
+- 正则后行数: 262
+- 最终行数: 262
+- 正则删除行数(估算): 76
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 76
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picUQSoUibtTGR2X3kibWkojnKZHAiaTibeG6ZMibXccMbHaUT9S4MPLd5HL2KBDH3unQm13csRpJCfOjCA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picUQSoUibtTGR2X3kibWkojnKLSJiacX7hSicoSeic3pEwgpXLLEWqaLHzc5kt8JicOkwhKkItvicU4cgj1g/640?wx_fmt=png&from=appmsg)
+- RISC-V在AI与HPC领域的活跃度正逐步提升  
+- 自2016年RISC-V进入行业视野以来，由于仍处于起步阶段，并且SiFive（由加州大学伯克利分校RISC-V原始开发者创立的公司）最初仅提供面向微控制器的基础IP，它并未引起广泛关注，甚至在商业媒体中鲜有报道。  
+- 然而，那些具备充足资源、能够掌控从芯片到固件再到软件的整个产品栈的公司，迅速意识到了RISC-V的潜力。因此，到2010年代末，我们见证了行业巨头对RISC-V的采用，例如Nvidia（用于GPU内部的微控制器）、Qualcomm（用于调制解调器）、Samsung（用于5G毫米波射频）、Seagate（用于HDD控制器）以及Western Digital（用于SSD控制器）。随后，负责RISC-V ISA发展的RISC-V International在2021年正式批准了RISC-V向量扩展（RISC-V Vector Extension, RVV）1.0版本，为RISC-V进入AI和HPC计算领域打开了大门。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picUQSoUibtTGR2X3kibWkojnKPGVhldZUZibmrCzLKfYRlCdGQU8P8vTjNlDbxFBxabh61oouDq5HjuA/640?wx_fmt=png&from=appmsg)Tenstorrent基于RISC-V ISA的Grayskull AI加速器
+- 因此，从2010年代末到2020年代初，针对高性能应用的RISC-V IP逐渐开始涌现。  
+- “最初有一些评论认为RISC-V无法胜任图形计算或AI加速。”Yole Development存储与计算部门的首席分析师Thomas Hackenberg表示，“但随着RISC-V International在2021年批准RVV 1.0，这种质疑被打消。如果没有这一扩展，AI和HPC应用领域几乎不会关注RISC-V。此外，2023年3月发布的RVA22规范增加了虚拟化支持和更多的向量指令，使RISC-V的AI加速能力刚刚开始进入商业化阶段。”  
+- 但即便在RVV扩展推出之前，RISC-V的发展方向已露端倪。其中的关键信号包括Jim Keller的加入——这位传奇级高性能CPU架构师被任命为Tenstorrent的CTO；Ventana Micro的成立；以及SiFive推出面向HPC应用的高性能核心。至今，行业内已经看到这些公司及许多其他企业发布的多个AI与HPC相关的RISC-V产品。事实上，从AI、HPC到消费电子领域，RISC-V的关注度正在不断上升，以下各家公司发表的观点也进一步印证了这一趋势。  
+- “AI和HPC应用对RISC-V的需求正在快速增长，因为开放的RISC-V标准提供了无与伦比的灵活性、可扩展性和可伸缩性。”SiFive高级总监Ian Ferguson表示。  
+- “AI和HPC市场竞争极为激烈，每一分性能提升和功耗优化都至关重要，因此AI和HPC企业对RISC-V的兴趣日益浓厚。”SemiDynamics首席执行官Roger Espasa指出。  
+- “我们看到业界对基于RISC-V的AI和HPC解决方案的关注度大幅提升。”Ventana Micro的发言人表示，“从超大规模数据中心运营商到初创企业，越来越多的公司开始关注RISC-V在AI领域的应用。”  
+- “越来越多的企业正在被RISC-V吸引。”Ansys首席技术官Christophe Bianchi提到，“例如，科技巨头Google已经意识到RISC-V的潜力，并宣布Android 15将正式支持基于RISC-V架构的微处理器。”  
+- 市场分析师通常关注现有市场，并认为当前对RISC-V的兴趣仍处于萌芽阶段。  
+- “两到三年前，RISC-V生态系统才刚刚开始进入大规模商业化应用阶段，目前仍处于这一发展阶段。”Yole Development的Hackenberg表示，“与三年前相比，RISC-V的采用率确实有所提升，但整体市场兴趣仍处于初期阶段。尽管RISC-V International的成员企业以及众多高校正在推动该技术的发展，但目前尚未实现大规模的市场化应用。不过，这种情况可能会因两个趋势而改变：一是RISC-V作为可行的商业化技术正取得越来越大的成功，二是市场对更高能效和更低成本的AI计算解决方案需求旺盛。”  
+- RISC-V具备高度可定制性  
+- 作为一种开源ISA（Instruction Set Architecture），RISC-V本质上就为采用者提供了定制的可能性，这对于AI和HPC等快速发展的应用领域尤为重要。同时，RISC-V还定义了一系列标准化的架构配置（Profiles），确保与现有软件生态的兼容性。这些特性使得AI芯片公司越来越关注RISC-V。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picUQSoUibtTGR2X3kibWkojnKGeGxOxV1bOev2GuHY6FoPoPZAcOM2L5FlD8LfWkCqEq0FpMx3H1Zdw/640?wx_fmt=png&from=appmsg)SiFive的HiFive P550开发板
+- “RISC-V的开源特性使我们能够打造高度专用化和优化的AI处理器。”Red Semiconductor业务发展负责人David Harold表示，“我们曾使用开源核心进行架构评估，但最终还是选择实现自研核心。”  
+- “MIPS市场营销主管James Prior补充道，‘AI和HPC平台供应商可以基于标准化架构构建针对特定应用的垂直整合平台，同时还能自由进行定制。此外，RISC-V的生态体系已经十分成熟，涵盖了商业化和开源的工具链，包括库、编译器、开发工具和操作系统。对于超大规模数据中心运营商而言，RISC-V还能有效降低对特定硬件供应商的依赖，因为他们可以基于开放标准自主设计硬件，并利用强大的开源软件生态进行开发。这对HPC和生成式AI（GenAI）社区来说是一个颠覆性的变革，他们可以保持架构自主性，打造符合自身需求的专用计算平台。’”  
+- “RISC-V的核心优势在于，它既有标准化的架构可供构建，同时又允许快速适配和定制，以满足特定应用需求。”Ventana Micro的发言人表示。  
+- “当前大多数RISC-V的开发都包含高度的定制化设计。”Ansys的Bianchi指出，“例如针对循环神经网络（Recurrent Neural Networks, RNN）的硬件加速器、支持可变长度SIMD（Single Instruction Multiple Data）指令集的向量处理单元等。”  
+- 事实上，在理想情况下，企业可以基于RISC-V开发一款SoC，其中包含通用计算核）、GPU集群和NPU，并且所有这些计算单元都能够使用相同的软件栈。  
+- “RISC-V的灵活性使得从事AI和HPC解决方案开发的SoC团队能够添加自定义指令，并针对这两个市场提供特定优化，从而满足不断增长的性能需求。”SemiDynamics的Espasa表示，“借助RISC-V，企业可以根据自身需求精准定制CPU、GPU和NPU。例如，SemiDynamics开发了一款‘三合一’（All-in-One）解决方案，将CPU、GPU和NPU融合到同一套ISA中。这带来的巨大优势在于，可以使用统一的软件栈。更重要的是，该软件栈是完全开源的，相比CUDA这种封闭式解决方案，RISC-V提供了另一项关键优势。”  
+- 然而，RISC-V的免授权费特性及其高度可定制性，并不意味着它在所有应用场景下都比Arm甚至x86更具优势。Yole的Hackenberg提醒道，企业需要具备成熟的商业模式，才能合理规划自定义方案的开发，同时还需要经验丰富的工程师来完成设计工作。  
+- 在处理器设计中，一个关键因素是决定支持哪些数据格式和指令，因为相应的执行单元会占据芯片面积，并影响成本和功耗。对于x86和Arm架构而言，只有少数几家公司可以定义并引入新的指令和数据格式。例如，在x86领域，仅有两家公司能够主导这一变更；而在Arm领域，仅有一家企业可以决定指令集的扩展。同样的情况也适用于CUDA和CDNA，这两种AI和HPC GPU架构分别由各自的单一企业主导。而在RISC-V生态中，这一机制有所不同。  
+- “一个重要的区别在于，RISC-V的指令集扩展并非由单一公司决定。”SiFive的Ferguson表示，“在RISC-V社区，新的指令定义和实现既可以由多方协作完成（当软件需要统一标准时），也可以由单个企业独立完成（用于优化自家软件）。这种开放模式让RISC-V在灵活性上远超封闭架构。”  
+- 快速定制能力  
+- 在Arm架构中，新增数据格式的支持通常需要超过两年的时间。这种长期流程有助于维护ISA的完整性，但也导致该架构在应对新兴工作负载时缺乏灵活性，特别是在AI和HPC领域，而这正是当今半导体市场的两大核心趋势。  
+- “在RISC-V中，添加新的指令或数据格式相对简单，可能只需几周时间。”Ferguson表示，“更大的挑战在于软件支持。如果需要第三方生态的支持，这才是定制化过程中较为复杂的部分。”  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picUQSoUibtTGR2X3kibWkojnK2aGZ0QXwrKszic7Ayib1Zd1qyLgnBhSiayRkaa7lsY2vibVA3IQOuibfSOg/640?wx_fmt=png&from=appmsg)Meta的MTIA推理加速器
+- Red Semiconductor的Harold补充道：“在我们内部，添加新的指令或数据格式已经是一个成熟且规范化的流程，因此我们可以相对快速地将其集成到我们的基础数学工具箱（Maths Toolbox）或算法函数库中。”不过，他也承认，公司自研核心的开发工作仍在进行中。  
+- “在RISC-V架构中新增指令的过程相对简单，主要包括制定指令定义、提供必要的技术和应用场景论证，并通过RISC-V International（RVI）技术指导委员会（Technical Steering Committee）推动指令的标准化。这个流程可能涉及创建一个新的指令集扩展，或者将新指令加入现有扩展。”Ventana Micro的发言人解释道。“RVI的目标始终是通过标准化流程来推动所有新指令和扩展，以避免行业碎片化。当然，如果企业确实需要快速实现某种加速功能，也可以在通用基础上进行先行尝试和孵化。这正是吸引大量AI应用采用RISC-V的原因。”  
+- 尽管在RISC-V架构中添加新指令看似简单，但硬件实现需要时间，并且会增加设计复杂性，因此这个过程并非一蹴而就。  
+- 当然，新指令的引入必须伴随软件支持。SemiDynamics表示，他们可以先向客户提供Beta版的RTL（Register Transfer Level，寄存器传输级）设计。对于简单的设计，这个过程可能需要数周到数月，而中等复杂度的设计可能需要长达12个月。此外，在首次流片（Tape-out）之前，SemiDynamics还能够提供带有新指令的FPGA比特流（Bitstream），以便软件团队提前开展开发工作。这样，当实际硬件准备就绪时，软件栈的开发也已进入成熟阶段，从而大幅缩短产品上市时间。  
+- “我们能非常快速地向客户交付Beta质量的RTL，同时提供FPGA比特流，使他们能够尽早开始软件开发和性能优化。”SemiDynamics的Espasa表示。“在客户进行软件开发的同时，我们继续完成RTL的全流程验证，这部分需要更长的时间。然而，这种并行推进的方式能够极大地缩短整体产品上市时间。”  
+- 保障ISA完整性  
+- RISC-V架构的核心可以高度定制，大型公司甚至可以完全自主设计核心，添加自定义指令并支持特定数据格式。然而，这种灵活性可能会影响软件兼容性和ISA的完整性。如果某家公司设计的硬件仅运行其自有软件，那么兼容性问题几乎不会存在。但对于需要运行第三方软件的应用场景，必须采取相应的保障措施。  
+- “如果客户完全掌控整个软件栈，那么定制指令不会带来实际问题。”SiFive的Ferguson表示。“我们在存储领域已经看到类似案例，例如Western Digital拥有其SSD软件的完全控制权，因此他们可以添加自定义指令，以优化软件在其平台上的运行。对于需要运行第三方软件的应用场景，指令的添加必须经过协调。例如，在RISC-V社区，向量扩展（Vector Extensions）的定义和标准化就是一个典型的案例。”  
+- 为了确保RISC-V ISA能够持续一致地发展，RISC-V International已成立多个工作组（Working Groups），专门负责指令集的演进。此外，RISC-V还制定了“RISC-V Profiles”，以确保软件和硬件之间的兼容性。  
+- “遵循RISC-V Profiles可以确保面向复杂操作系统（Rich OS Stacks）和二进制分发（Binary Distributions）的不同平台之间的基本兼容性。”Prior表示。  
+- “此外，还有专门的工作组致力于高性能计算（HPC）领域的优化，推动ISA的进一步发展。”Ferguson补充道。“RISC-V Profiles本质上是一组基础ISA和一个或多个扩展的组合，例如RVA23，旨在提升不同实现之间的可移植性。”  
+- 确保兼容性的最佳方式或许是在完全遵循标准ISA的基础上，再叠加差异化特性，如新增指令或数据格式。  
+- “我们的策略不会破坏现有ISA或已有代码，但全面的测试仍然是IP开发的关键。”Red Semiconductor的Harold表示。“我们的核心设计严格符合RISC-V官方文档的规范，同时我们的扩展功能能够为客户提供性能优化、功耗降低以及安全增强等附加价值。”  
+- 虽然全球有数百家公司采用Arm技术，但真正自行设计自定义核心的企业并不多。RISC-V的发展可能会呈现类似趋势，即只有那些对核心有极端定制需求，并希望完全掌控固件和软件栈的公司，才会选择从零开始设计自己的核心。  
+- 例如，Seagate和Western Digital已经为其存储控制器开发了定制的RISC-V核心。而对于需要运行大量现成软件的企业而言，现成的RISC-V核心，甚至Arm或x86 CPU，可能是更优的选择。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picUQSoUibtTGR2X3kibWkojnKf0L6m4n7z7AaMlo0XSwAwsRS0AeyTz9rXaiaOWufafZJbkPzLkTuv3g/640?wx_fmt=png&from=appmsg)Meta基于RISC-V的定制ASIC MSVP（用于视频转码）
+- “在某些特定的细分市场或边缘计算（Edge Computing）场景，自行设计核心是合理的。”SiFive的高级总监Ian Ferguson在接受EE Times采访时表示。“从更高的层面来看，核心设计的驱动力在于是否需要定制指令，或者是否希望完全掌控软件栈，以获得竞争优势。”  
+- 不过，Ventana Micro持不同观点。对于AI和HPC等应用场景而言，在标准向量扩展（Vector Extension）基础上，进一步优化核心以适配特定工作负载和数据类型，能够带来显著的性能提升，尤其是在与基于Arm架构的实现进行对比时，这种优化的优势更加明显。  
+- “从投资回报率（ROI）的角度来看，这是一个多因素决策。”Ventana Micro的发言人表示。“如果基于现有的RISC-V设计作为起点，你可以在更短的时间内，以更低的成本，获得针对特定工作负载优化10倍或更高的性能提升。”  
+- MIPS市场总监James Prior在接受EE Times采访时表示：“定制化核心是对传统服务器平台升级的自然延伸。对于大多数AI/HPC数据中心来说，核心关注点在于单位功耗的计算性能（Performance per Watt），以及尽可能快地产出计算结果。通过构建针对特定工作负载优化的定制化平台，企业可以缩短模型训练时间，提高推理阶段的Tokens per Second（每秒处理的token数量），降低单位功耗的Token处理成本（Token per Watt），或者减少峰值功耗和散热需求。”  
+- SemiDynamics CEO Roger Espasa在接受EE Times采访时表示：“企业需要在‘自主设计’和‘基于现有IP授权并进行定制化’之间做出选择。在多数情况下，选择‘授权+定制’可以缩短至少3年的开发周期，因此这是更合理的路径。”  
+- 对于大型超大规模数据中心而言，设计定制化的RISC-V核心相比于直接使用Arm现成核心，可能带来显著的优势和成本降低。Meta尚未公开其RISC-V架构MSVP（视频处理器）和MTIA（训练与推理加速器）所带来的实际收益。然而，从Meta仍然持续采购Nvidia数据中心GPU的情况来看，其自研RISC-V芯片尚无法覆盖所有计算需求。  
+- MIPS的Prior表示：“定制化RISC-V核心所能创造的实际价值取决于平台的关键价值主张。通常，如果基于RISC-V的定制核心能够减少20%的芯片面积，那么每个实例的使用成本也可以降低20%。在一个规模达数百万台设备的系统中，这种优化能够带来巨大的成本节约。”  
+- 然而，Red Semiconductor指出，对于高度定制化核心的实施与维护，必须进行准确的成本评估。  
+- Red Semiconductor业务发展主管David Harold在接受EE Times采访时表示：“与Arm现成核心相比，定制化RISC-V核心的成本可能仅为其三分之一。但核心授权费用并不是唯一的考量因素，工程团队还需评估核心在SoC中的使用成本，包括能耗、计算时间、硅片资源占用，以及软件设计和开发的成本。这些因素都可以通过VISC（可变指令集计算，Variable Instruction Set Computing）进行优化。”  
+- 如果企业希望从零开始设计处理器核心，它完全可以这样做。不过，SiFive的Ferguson认为，许多企业更倾向于授权商用CPU IP，并将研发重点放在自有的增值IP上。  
+- 与成熟供应商合作，是降低定制芯片开发风险的一种有效方式，尤其是在RISC-V领域，这一点尤为重要。  
+- Yole Development存储与计算部门的首席分析师Thomas Hackenberg在接受EE Times采访时表示：“新技术始终伴随着风险。新兴供应商可能会破产，导致产品失去支持。技术的发展速度可能超出预期，使早期采用者面临落后的解决方案。此外，RISC-V生态系统主要依赖于社区支持，其中既有志愿者也有专业人员，因此技术支持可能不够稳定。而Arm等成熟供应商具备更强的工程能力，可以快速适配并开发扩展功能，使得某些定制化RISC-V解决方案变得不再具有竞争力。当然，尽管存在这些风险，RISC-V的发展在可预见的未来仍将持续。”  
+- RISC-V的成本与能效优势  
+- RISC-V架构为芯片设计者提供了极大的灵活性，但许多企业选择这一架构的主要原因仍然是成本考量。由于Arm近期调整了授权定价策略，使其技术采用成本上升，因此RISC-V变得更加有吸引力。此外，除了授权成本外，RISC-V在架构设计上的优势，包括更简单的指令集架构（ISA）、更小的芯片面积、更低的功耗等，也使其更具吸引力。  
+- SemiDynamics的Espasa表示：“首先，RISC-V的授权费用远低于Arm的预开发核心（Pre-Developed Cores）。其次，其整体架构更加简洁，因此经验丰富的SoC团队可以更快速地整合和优化其解决方案。此外，RISC-V生态允许企业自由选择不同供应商的IP进行组合，这不仅提供了更强的议价能力（Negotiation Power），同时还能保持统一的软件栈。当然，构建SoC始终是一项复杂的任务，但RISC-V无疑能在这个过程中带来极大的助力。”  
+- 由于RISC-V本身是开源ISA，因此企业无需支付指令集本身的授权费用，这进一步降低了采用成本。  
+- “如果你选择Arm，就必须支付授权费和专利费。”Cambrian AI的创始人兼首席分析师Karl Freund表示。“但RISC-V则无需支付这些费用，这也是它在中国广受欢迎的原因之一。”  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picUQSoUibtTGR2X3kibWkojnKRIhFoXfIibPKGdwrExibgibJFObZicvNGc4ibUBCMWacznseicaP46KAXFSA/640?wx_fmt=png&from=appmsg)Meta的MTIA推理加速器
+- 对于那些生产数百万颗芯片的公司来说，节省授权费和专利费固然重要，但RISC-V更具吸引力的地方在于其可定制性，使企业能够根据特定应用需求调整性能、功耗和芯片面积，从而优化单位功耗性能（Performance per Watt）。这一点对初创公司和成熟企业而言都至关重要。RISC-V核心在单位功耗性能上的优势主要来自两个方面：它无需承载历史架构的兼容性负担，并且可以根据特定应用进行优化。  
+- SiFive的Ferguson表示：“与Arm和x86相比，SiFive的核心在单位功耗性能方面优于Arm CPU。这主要有两个原因。首先，RISC-V是一个现代指令集架构（ISA），不需要兼容旧架构的遗留设计。以Arm Cortex-A78这样的中端处理器核心为例，在相同功耗下，SiFive核心能提供更高的性能，或者在相同性能下功耗显著降低。此外，RISC-V生态系统中的其他公司也在不同的性能区间提供类似价值主张的处理器。其次，RISC-V可以选择性地定义并加入新的指令，以支持新兴应用的高效实现。”  
+- Ansys的CTO Christophe Bianchi在接受EE Times采访时表示：“RISC-V通常因其相较于传统微处理器更高的能效比而受到用户的认可。与Arm和x86相比，RISC-V在计算性能与功耗比方面可能具有3倍的优势。”  
+- Ferguson承认，目前RISC-V核心在单线程性能（Single-Thread Performance）方面仍然落后于Arm和x86。但由于RISC-V核心体积更小、功耗更低，芯片设计者可以在相同的芯片面积或功耗范围内集成更多核心，从而在多线程应用（Multi-Threaded Applications）中获得优势。  
+- 参考资料：
+- *   Shilov, A. (2025, January 6). RISC-V in AI and HPC Part 1: Per Aspera Ad Astra? EE Times. https://www.eetimes.com/risc-v-in-ai-and-hpc-part-1-per-aspera-ad-astra/
+- *   Shilov, A. (2025, January 13). RISC-V in AI and HPC Part 2: Per Aspera Ad Astra? EE Times. https://www.eetimes.com/risc-v-in-ai-and-hpc-part-2-per-aspera-ad-astra/
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picUQSoUibtTGR2X3kibWkojnKZHAiaTibeG6ZMibXccMbHaUT9S4MPLd5HL2KBDH3unQm13csRpJCfOjCA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picUQSoUibtTGR2X3kibWkojnKLSJiacX7hSicoSeic3pEwgpXLLEWqaLHzc5kt8JicOkwhKkItvicU4cgj1g/640?wx_fmt=png&from=appmsg)
+- RISC-V在AI与HPC领域的活跃度正逐步提升  
+- 自2016年RISC-V进入行业视野以来，由于仍处于起步阶段，并且SiFive（由加州大学伯克利分校RISC-V原始开发者创立的公司）最初仅提供面向微控制器的基础IP，它并未引起广泛关注，甚至在商业媒体中鲜有报道。  
+- 然而，那些具备充足资源、能够掌控从芯片到固件再到软件的整个产品栈的公司，迅速意识到了RISC-V的潜力。因此，到2010年代末，我们见证了行业巨头对RISC-V的采用，例如Nvidia（用于GPU内部的微控制器）、Qualcomm（用于调制解调器）、Samsung（用于5G毫米波射频）、Seagate（用于HDD控制器）以及Western Digital（用于SSD控制器）。随后，负责RISC-V ISA发展的RISC-V International在2021年正式批准了RISC-V向量扩展（RISC-V Vector Extension, RVV）1.0版本，为RISC-V进入AI和HPC计算领域打开了大门。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picUQSoUibtTGR2X3kibWkojnKPGVhldZUZibmrCzLKfYRlCdGQU8P8vTjNlDbxFBxabh61oouDq5HjuA/640?wx_fmt=png&from=appmsg)Tenstorrent基于RISC-V ISA的Grayskull AI加速器
+- 因此，从2010年代末到2020年代初，针对高性能应用的RISC-V IP逐渐开始涌现。  
+- “最初有一些评论认为RISC-V无法胜任图形计算或AI加速。”Yole Development存储与计算部门的首席分析师Thomas Hackenberg表示，“但随着RISC-V International在2021年批准RVV 1.0，这种质疑被打消。如果没有这一扩展，AI和HPC应用领域几乎不会关注RISC-V。此外，2023年3月发布的RVA22规范增加了虚拟化支持和更多的向量指令，使RISC-V的AI加速能力刚刚开始进入商业化阶段。”  
+- 但即便在RVV扩展推出之前，RISC-V的发展方向已露端倪。其中的关键信号包括Jim Keller的加入——这位传奇级高性能CPU架构师被任命为Tenstorrent的CTO；Ventana Micro的成立；以及SiFive推出面向HPC应用的高性能核心。至今，行业内已经看到这些公司及许多其他企业发布的多个AI与HPC相关的RISC-V产品。事实上，从AI、HPC到消费电子领域，RISC-V的关注度正在不断上升，以下各家公司发表的观点也进一步印证了这一趋势。  
+- “AI和HPC应用对RISC-V的需求正在快速增长，因为开放的RISC-V标准提供了无与伦比的灵活性、可扩展性和可伸缩性。”SiFive高级总监Ian Ferguson表示。  
+- “AI和HPC市场竞争极为激烈，每一分性能提升和功耗优化都至关重要，因此AI和HPC企业对RISC-V的兴趣日益浓厚。”SemiDynamics首席执行官Roger Espasa指出。  
+- “我们看到业界对基于RISC-V的AI和HPC解决方案的关注度大幅提升。”Ventana Micro的发言人表示，“从超大规模数据中心运营商到初创企业，越来越多的公司开始关注RISC-V在AI领域的应用。”  
+- “越来越多的企业正在被RISC-V吸引。”Ansys首席技术官Christophe Bianchi提到，“例如，科技巨头Google已经意识到RISC-V的潜力，并宣布Android 15将正式支持基于RISC-V架构的微处理器。”  
+- 市场分析师通常关注现有市场，并认为当前对RISC-V的兴趣仍处于萌芽阶段。  
+- “两到三年前，RISC-V生态系统才刚刚开始进入大规模商业化应用阶段，目前仍处于这一发展阶段。”Yole Development的Hackenberg表示，“与三年前相比，RISC-V的采用率确实有所提升，但整体市场兴趣仍处于初期阶段。尽管RISC-V International的成员企业以及众多高校正在推动该技术的发展，但目前尚未实现大规模的市场化应用。不过，这种情况可能会因两个趋势而改变：一是RISC-V作为可行的商业化技术正取得越来越大的成功，二是市场对更高能效和更低成本的AI计算解决方案需求旺盛。”  
+- RISC-V具备高度可定制性  
+- 作为一种开源ISA（Instruction Set Architecture），RISC-V本质上就为采用者提供了定制的可能性，这对于AI和HPC等快速发展的应用领域尤为重要。同时，RISC-V还定义了一系列标准化的架构配置（Profiles），确保与现有软件生态的兼容性。这些特性使得AI芯片公司越来越关注RISC-V。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picUQSoUibtTGR2X3kibWkojnKGeGxOxV1bOev2GuHY6FoPoPZAcOM2L5FlD8LfWkCqEq0FpMx3H1Zdw/640?wx_fmt=png&from=appmsg)SiFive的HiFive P550开发板
+- “RISC-V的开源特性使我们能够打造高度专用化和优化的AI处理器。”Red Semiconductor业务发展负责人David Harold表示，“我们曾使用开源核心进行架构评估，但最终还是选择实现自研核心。”  
+- “MIPS市场营销主管James Prior补充道，‘AI和HPC平台供应商可以基于标准化架构构建针对特定应用的垂直整合平台，同时还能自由进行定制。此外，RISC-V的生态体系已经十分成熟，涵盖了商业化和开源的工具链，包括库、编译器、开发工具和操作系统。对于超大规模数据中心运营商而言，RISC-V还能有效降低对特定硬件供应商的依赖，因为他们可以基于开放标准自主设计硬件，并利用强大的开源软件生态进行开发。这对HPC和生成式AI（GenAI）社区来说是一个颠覆性的变革，他们可以保持架构自主性，打造符合自身需求的专用计算平台。’”  
+- “RISC-V的核心优势在于，它既有标准化的架构可供构建，同时又允许快速适配和定制，以满足特定应用需求。”Ventana Micro的发言人表示。  
+- “当前大多数RISC-V的开发都包含高度的定制化设计。”Ansys的Bianchi指出，“例如针对循环神经网络（Recurrent Neural Networks, RNN）的硬件加速器、支持可变长度SIMD（Single Instruction Multiple Data）指令集的向量处理单元等。”  
+- 事实上，在理想情况下，企业可以基于RISC-V开发一款SoC，其中包含通用计算核）、GPU集群和NPU，并且所有这些计算单元都能够使用相同的软件栈。  
+- “RISC-V的灵活性使得从事AI和HPC解决方案开发的SoC团队能够添加自定义指令，并针对这两个市场提供特定优化，从而满足不断增长的性能需求。”SemiDynamics的Espasa表示，“借助RISC-V，企业可以根据自身需求精准定制CPU、GPU和NPU。例如，SemiDynamics开发了一款‘三合一’（All-in-One）解决方案，将CPU、GPU和NPU融合到同一套ISA中。这带来的巨大优势在于，可以使用统一的软件栈。更重要的是，该软件栈是完全开源的，相比CUDA这种封闭式解决方案，RISC-V提供了另一项关键优势。”  
+- 然而，RISC-V的免授权费特性及其高度可定制性，并不意味着它在所有应用场景下都比Arm甚至x86更具优势。Yole的Hackenberg提醒道，企业需要具备成熟的商业模式，才能合理规划自定义方案的开发，同时还需要经验丰富的工程师来完成设计工作。  
+- 在处理器设计中，一个关键因素是决定支持哪些数据格式和指令，因为相应的执行单元会占据芯片面积，并影响成本和功耗。对于x86和Arm架构而言，只有少数几家公司可以定义并引入新的指令和数据格式。例如，在x86领域，仅有两家公司能够主导这一变更；而在Arm领域，仅有一家企业可以决定指令集的扩展。同样的情况也适用于CUDA和CDNA，这两种AI和HPC GPU架构分别由各自的单一企业主导。而在RISC-V生态中，这一机制有所不同。  
+- “一个重要的区别在于，RISC-V的指令集扩展并非由单一公司决定。”SiFive的Ferguson表示，“在RISC-V社区，新的指令定义和实现既可以由多方协作完成（当软件需要统一标准时），也可以由单个企业独立完成（用于优化自家软件）。这种开放模式让RISC-V在灵活性上远超封闭架构。”  
+- 快速定制能力  
+- 在Arm架构中，新增数据格式的支持通常需要超过两年的时间。这种长期流程有助于维护ISA的完整性，但也导致该架构在应对新兴工作负载时缺乏灵活性，特别是在AI和HPC领域，而这正是当今半导体市场的两大核心趋势。  
+- “在RISC-V中，添加新的指令或数据格式相对简单，可能只需几周时间。”Ferguson表示，“更大的挑战在于软件支持。如果需要第三方生态的支持，这才是定制化过程中较为复杂的部分。”  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picUQSoUibtTGR2X3kibWkojnK2aGZ0QXwrKszic7Ayib1Zd1qyLgnBhSiayRkaa7lsY2vibVA3IQOuibfSOg/640?wx_fmt=png&from=appmsg)Meta的MTIA推理加速器
+- Red Semiconductor的Harold补充道：“在我们内部，添加新的指令或数据格式已经是一个成熟且规范化的流程，因此我们可以相对快速地将其集成到我们的基础数学工具箱（Maths Toolbox）或算法函数库中。”不过，他也承认，公司自研核心的开发工作仍在进行中。  
+- “在RISC-V架构中新增指令的过程相对简单，主要包括制定指令定义、提供必要的技术和应用场景论证，并通过RISC-V International（RVI）技术指导委员会（Technical Steering Committee）推动指令的标准化。这个流程可能涉及创建一个新的指令集扩展，或者将新指令加入现有扩展。”Ventana Micro的发言人解释道。“RVI的目标始终是通过标准化流程来推动所有新指令和扩展，以避免行业碎片化。当然，如果企业确实需要快速实现某种加速功能，也可以在通用基础上进行先行尝试和孵化。这正是吸引大量AI应用采用RISC-V的原因。”  
+- 尽管在RISC-V架构中添加新指令看似简单，但硬件实现需要时间，并且会增加设计复杂性，因此这个过程并非一蹴而就。  
+- 当然，新指令的引入必须伴随软件支持。SemiDynamics表示，他们可以先向客户提供Beta版的RTL（Register Transfer Level，寄存器传输级）设计。对于简单的设计，这个过程可能需要数周到数月，而中等复杂度的设计可能需要长达12个月。此外，在首次流片（Tape-out）之前，SemiDynamics还能够提供带有新指令的FPGA比特流（Bitstream），以便软件团队提前开展开发工作。这样，当实际硬件准备就绪时，软件栈的开发也已进入成熟阶段，从而大幅缩短产品上市时间。  
+- “我们能非常快速地向客户交付Beta质量的RTL，同时提供FPGA比特流，使他们能够尽早开始软件开发和性能优化。”SemiDynamics的Espasa表示。“在客户进行软件开发的同时，我们继续完成RTL的全流程验证，这部分需要更长的时间。然而，这种并行推进的方式能够极大地缩短整体产品上市时间。”  
+- 保障ISA完整性  
+- RISC-V架构的核心可以高度定制，大型公司甚至可以完全自主设计核心，添加自定义指令并支持特定数据格式。然而，这种灵活性可能会影响软件兼容性和ISA的完整性。如果某家公司设计的硬件仅运行其自有软件，那么兼容性问题几乎不会存在。但对于需要运行第三方软件的应用场景，必须采取相应的保障措施。  
+- “如果客户完全掌控整个软件栈，那么定制指令不会带来实际问题。”SiFive的Ferguson表示。“我们在存储领域已经看到类似案例，例如Western Digital拥有其SSD软件的完全控制权，因此他们可以添加自定义指令，以优化软件在其平台上的运行。对于需要运行第三方软件的应用场景，指令的添加必须经过协调。例如，在RISC-V社区，向量扩展（Vector Extensions）的定义和标准化就是一个典型的案例。”  
+- 为了确保RISC-V ISA能够持续一致地发展，RISC-V International已成立多个工作组（Working Groups），专门负责指令集的演进。此外，RISC-V还制定了“RISC-V Profiles”，以确保软件和硬件之间的兼容性。  
+- “遵循RISC-V Profiles可以确保面向复杂操作系统（Rich OS Stacks）和二进制分发（Binary Distributions）的不同平台之间的基本兼容性。”Prior表示。  
+- “此外，还有专门的工作组致力于高性能计算（HPC）领域的优化，推动ISA的进一步发展。”Ferguson补充道。“RISC-V Profiles本质上是一组基础ISA和一个或多个扩展的组合，例如RVA23，旨在提升不同实现之间的可移植性。”  
+- 确保兼容性的最佳方式或许是在完全遵循标准ISA的基础上，再叠加差异化特性，如新增指令或数据格式。  
+- “我们的策略不会破坏现有ISA或已有代码，但全面的测试仍然是IP开发的关键。”Red Semiconductor的Harold表示。“我们的核心设计严格符合RISC-V官方文档的规范，同时我们的扩展功能能够为客户提供性能优化、功耗降低以及安全增强等附加价值。”  
+- 虽然全球有数百家公司采用Arm技术，但真正自行设计自定义核心的企业并不多。RISC-V的发展可能会呈现类似趋势，即只有那些对核心有极端定制需求，并希望完全掌控固件和软件栈的公司，才会选择从零开始设计自己的核心。  
+- 例如，Seagate和Western Digital已经为其存储控制器开发了定制的RISC-V核心。而对于需要运行大量现成软件的企业而言，现成的RISC-V核心，甚至Arm或x86 CPU，可能是更优的选择。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picUQSoUibtTGR2X3kibWkojnKf0L6m4n7z7AaMlo0XSwAwsRS0AeyTz9rXaiaOWufafZJbkPzLkTuv3g/640?wx_fmt=png&from=appmsg)Meta基于RISC-V的定制ASIC MSVP（用于视频转码）
+- “在某些特定的细分市场或边缘计算（Edge Computing）场景，自行设计核心是合理的。”SiFive的高级总监Ian Ferguson在接受EE Times采访时表示。“从更高的层面来看，核心设计的驱动力在于是否需要定制指令，或者是否希望完全掌控软件栈，以获得竞争优势。”  
+- 不过，Ventana Micro持不同观点。对于AI和HPC等应用场景而言，在标准向量扩展（Vector Extension）基础上，进一步优化核心以适配特定工作负载和数据类型，能够带来显著的性能提升，尤其是在与基于Arm架构的实现进行对比时，这种优化的优势更加明显。  
+- “从投资回报率（ROI）的角度来看，这是一个多因素决策。”Ventana Micro的发言人表示。“如果基于现有的RISC-V设计作为起点，你可以在更短的时间内，以更低的成本，获得针对特定工作负载优化10倍或更高的性能提升。”  
+- MIPS市场总监James Prior在接受EE Times采访时表示：“定制化核心是对传统服务器平台升级的自然延伸。对于大多数AI/HPC数据中心来说，核心关注点在于单位功耗的计算性能（Performance per Watt），以及尽可能快地产出计算结果。通过构建针对特定工作负载优化的定制化平台，企业可以缩短模型训练时间，提高推理阶段的Tokens per Second（每秒处理的token数量），降低单位功耗的Token处理成本（Token per Watt），或者减少峰值功耗和散热需求。”  
+- SemiDynamics CEO Roger Espasa在接受EE Times采访时表示：“企业需要在‘自主设计’和‘基于现有IP授权并进行定制化’之间做出选择。在多数情况下，选择‘授权+定制’可以缩短至少3年的开发周期，因此这是更合理的路径。”  
+- 对于大型超大规模数据中心而言，设计定制化的RISC-V核心相比于直接使用Arm现成核心，可能带来显著的优势和成本降低。Meta尚未公开其RISC-V架构MSVP（视频处理器）和MTIA（训练与推理加速器）所带来的实际收益。然而，从Meta仍然持续采购Nvidia数据中心GPU的情况来看，其自研RISC-V芯片尚无法覆盖所有计算需求。  
+- MIPS的Prior表示：“定制化RISC-V核心所能创造的实际价值取决于平台的关键价值主张。通常，如果基于RISC-V的定制核心能够减少20%的芯片面积，那么每个实例的使用成本也可以降低20%。在一个规模达数百万台设备的系统中，这种优化能够带来巨大的成本节约。”  
+- 然而，Red Semiconductor指出，对于高度定制化核心的实施与维护，必须进行准确的成本评估。  
+- Red Semiconductor业务发展主管David Harold在接受EE Times采访时表示：“与Arm现成核心相比，定制化RISC-V核心的成本可能仅为其三分之一。但核心授权费用并不是唯一的考量因素，工程团队还需评估核心在SoC中的使用成本，包括能耗、计算时间、硅片资源占用，以及软件设计和开发的成本。这些因素都可以通过VISC（可变指令集计算，Variable Instruction Set Computing）进行优化。”  
+- 如果企业希望从零开始设计处理器核心，它完全可以这样做。不过，SiFive的Ferguson认为，许多企业更倾向于授权商用CPU IP，并将研发重点放在自有的增值IP上。  
+- 与成熟供应商合作，是降低定制芯片开发风险的一种有效方式，尤其是在RISC-V领域，这一点尤为重要。  
+- Yole Development存储与计算部门的首席分析师Thomas Hackenberg在接受EE Times采访时表示：“新技术始终伴随着风险。新兴供应商可能会破产，导致产品失去支持。技术的发展速度可能超出预期，使早期采用者面临落后的解决方案。此外，RISC-V生态系统主要依赖于社区支持，其中既有志愿者也有专业人员，因此技术支持可能不够稳定。而Arm等成熟供应商具备更强的工程能力，可以快速适配并开发扩展功能，使得某些定制化RISC-V解决方案变得不再具有竞争力。当然，尽管存在这些风险，RISC-V的发展在可预见的未来仍将持续。”  
+- RISC-V的成本与能效优势  
+- RISC-V架构为芯片设计者提供了极大的灵活性，但许多企业选择这一架构的主要原因仍然是成本考量。由于Arm近期调整了授权定价策略，使其技术采用成本上升，因此RISC-V变得更加有吸引力。此外，除了授权成本外，RISC-V在架构设计上的优势，包括更简单的指令集架构（ISA）、更小的芯片面积、更低的功耗等，也使其更具吸引力。  
+- SemiDynamics的Espasa表示：“首先，RISC-V的授权费用远低于Arm的预开发核心（Pre-Developed Cores）。其次，其整体架构更加简洁，因此经验丰富的SoC团队可以更快速地整合和优化其解决方案。此外，RISC-V生态允许企业自由选择不同供应商的IP进行组合，这不仅提供了更强的议价能力（Negotiation Power），同时还能保持统一的软件栈。当然，构建SoC始终是一项复杂的任务，但RISC-V无疑能在这个过程中带来极大的助力。”  
+- 由于RISC-V本身是开源ISA，因此企业无需支付指令集本身的授权费用，这进一步降低了采用成本。  
+- “如果你选择Arm，就必须支付授权费和专利费。”Cambrian AI的创始人兼首席分析师Karl Freund表示。“但RISC-V则无需支付这些费用，这也是它在中国广受欢迎的原因之一。”  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picUQSoUibtTGR2X3kibWkojnKRIhFoXfIibPKGdwrExibgibJFObZicvNGc4ibUBCMWacznseicaP46KAXFSA/640?wx_fmt=png&from=appmsg)Meta的MTIA推理加速器
+- 对于那些生产数百万颗芯片的公司来说，节省授权费和专利费固然重要，但RISC-V更具吸引力的地方在于其可定制性，使企业能够根据特定应用需求调整性能、功耗和芯片面积，从而优化单位功耗性能（Performance per Watt）。这一点对初创公司和成熟企业而言都至关重要。RISC-V核心在单位功耗性能上的优势主要来自两个方面：它无需承载历史架构的兼容性负担，并且可以根据特定应用进行优化。  
+- SiFive的Ferguson表示：“与Arm和x86相比，SiFive的核心在单位功耗性能方面优于Arm CPU。这主要有两个原因。首先，RISC-V是一个现代指令集架构（ISA），不需要兼容旧架构的遗留设计。以Arm Cortex-A78这样的中端处理器核心为例，在相同功耗下，SiFive核心能提供更高的性能，或者在相同性能下功耗显著降低。此外，RISC-V生态系统中的其他公司也在不同的性能区间提供类似价值主张的处理器。其次，RISC-V可以选择性地定义并加入新的指令，以支持新兴应用的高效实现。”  
+- Ansys的CTO Christophe Bianchi在接受EE Times采访时表示：“RISC-V通常因其相较于传统微处理器更高的能效比而受到用户的认可。与Arm和x86相比，RISC-V在计算性能与功耗比方面可能具有3倍的优势。”  
+- Ferguson承认，目前RISC-V核心在单线程性能（Single-Thread Performance）方面仍然落后于Arm和x86。但由于RISC-V核心体积更小、功耗更低，芯片设计者可以在相同的芯片面积或功耗范围内集成更多核心，从而在多线程应用（Multi-Threaded Applications）中获得优势。  
+- 参考资料：
+- *   Shilov, A. (2025, January 6). RISC-V in AI and HPC Part 1: Per Aspera Ad Astra? EE Times. https://www.eetimes.com/risc-v-in-ai-and-hpc-part-1-per-aspera-ad-astra/
+- *   Shilov, A. (2025, January 13). RISC-V in AI and HPC Part 2: Per Aspera Ad Astra? EE Times. https://www.eetimes.com/risc-v-in-ai-and-hpc-part-2-per-aspera-ad-astra/
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

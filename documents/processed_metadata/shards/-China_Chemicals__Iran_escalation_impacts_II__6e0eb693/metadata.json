@@ -1,0 +1,1687 @@
+{
+  "status": "ok",
+  "doc_id": "6ae967d3f751",
+  "doc_id_v2": "daf79b2cba9a4d70401f",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "6ae967d3f751a70ae5ae20fda0e7989617c202503dd15f5a358ae3b3b85f8661",
+  "source_path_canonical": "documents/研报/ah股/中国化工:伊朗局势升级的影响-china chemicals_ iran escalation impacts (ii)/中国化工:伊朗局势升级的影响-china chemicals_ iran escalation impacts (ii)-f22a183be80b.md",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国化工：伊朗局势升级的影响-China Chemicals_ Iran escalation impacts (II)",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国化工：伊朗局势升级的影响-China Chemicals_ Iran escalation impacts (II)/中国化工：伊朗局势升级的影响-China Chemicals_ Iran escalation impacts (II)-f22a183be80b.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国化工：伊朗局势升级的影响-China Chemicals_ Iran escalation impacts (II)/中国化工：伊朗局势升级的影响-China Chemicals_ Iran escalation impacts (II)+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国化工：伊朗局势升级的影响-China Chemicals_ Iran escalation impacts (II)/中国化工：伊朗局势升级的影响-China Chemicals_ Iran escalation impacts (II)+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/AH股/中国化工：伊朗局势升级的影响-China Chemicals_ Iran escalation impacts (II)/14d3a2e0-ee9a-4406-898e-1c76e7f45262_model.json"
+  },
+  "source": "HSBC",
+  "source_full_name": "HSBC",
+  "source_account": "HSBC",
+  "title": "China Chemicals: Iran escalation impacts (II)",
+  "subtitle": "Equities Chemicals",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "en",
+  "publish_date_raw": "2 Mar 2026",
+  "publish_date_iso": "2026-03-02T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1772409600,
+  "ingest_time": 1776854819,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 14,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 94,
+      "list": 4,
+      "table": 26,
+      "header": 69,
+      "page_footnote": 1,
+      "footer": 6,
+      "image": 15,
+      "page_number": 13
+    },
+    "table_count": 26,
+    "image_count": 15,
+    "text_count": 94,
+    "list_count": 4
+  },
+  "tickers": [
+    "AMP",
+    "CSCO",
+    "MAR",
+    "REG"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "cost",
+    "roi",
+    "yield",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_004_3178849d",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "AMP",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "$\\diamond$ TTF price hikes and supply concerns in EU-exposed chemicals - MDI/ TDI/ Methoinine/ Vitamin",
+      "evidence_span": {
+        "start": 80,
+        "end": 183
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.0714,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "supply concerns in EU-exposed chemicals",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7433,
+        "calibrated": 0.7335,
+        "final": 0.7335
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_005_f1b7cb09",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "AMP",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "$\\diamond$ High margins sustain structural supply expansion for these products;",
+      "evidence_span": {
+        "start": 183,
+        "end": 262
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "$\\diamond$ High margins sustain structural supply expansion for these products",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7237,
+        "calibrated": 0.7148,
+        "final": 0.7148
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_007_bfbf7035",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AMP",
+      "object": "rating_recommendation",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified as rating/recommendation statement without explicit numeric value.",
+      "evidence_text": "$\\diamond$ Wanhua (Hold) faces risks of LPG import and Europe ops exposure, NHU (Hold) a more defensive play;",
+      "evidence_span": {
+        "start": 306,
+        "end": 415
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7433,
+        "calibrated": 0.7335,
+        "final": 0.7335
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_827ca2ae",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "ARE",
+      "object": "pe",
+      "value": "$4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Higher prices. The direct impact on Europe's gas supply should be limited, given only $4\\%$ of Europe's imports are from Qatar and the UAE in recent months;",
+      "evidence_span": {
+        "start": 427,
+        "end": 583
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.0455,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Higher prices. The direct impact on Europe's gas supply should be limited, given only $4\\%$ of Europe's imports are from Qatar",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_009_d997b5c3",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "$20",
+      "numeric_value": 20.0,
+      "unit": null,
+      "currency": "$",
+      "period": "2026",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "but the conflict could elevate global gas prices due to competition (Iran escalation: $20\\%$ of global LNG disrupted, 2 Mar 2026). As discussed in Implications of EU supply disruptions on chemicals (6 Sep 2022), vitamins, methionine and polyurethanes (MDI TDI) are the segments most sensitive to European gas price infl",
+      "evidence_span": {
+        "start": 583,
+        "end": 903
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "mar"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "SUPPLY_CHAIN_CONSTRAINT",
+        "best_score": 0.0294,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "but the conflict could elevate global gas prices due to competition (Iran escalation: $20\\%$ of global LNG disrupted, 2 Mar 2026). As discussed in Implications of EU supply disruptions on chemicals (6",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.12,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8128,
+        "calibrated": 0.8002,
+        "final": 0.8002
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_010_db246435",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "ation given the global supply footprint (Exhibits 1-5). We expect higher gas prices, potential disruptions to the Middle East MDI/TDI operating rate and disruption in the Strait of Hormuz to lead to temporary price hikes for these chemicals. However, the current TTF price and limited direct impact on Europe's gas suppl",
+      "evidence_span": {
+        "start": 903,
+        "end": 1223
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.1276,
+        "aligned": true,
+        "slice_count": 3,
+        "best_slice": "ation given the global supply footprint (Exhibits 1-5). We expect higher gas prices, potential disruptions to the Middle East MDI/TDI operating rate",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_012_2f7a1667",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "ARE",
+      "object": "supply",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Classified by strong fact-type keyword signals despite missing numeric value.",
+      "evidence_text": "Event-driven pricing meets structural supply/demand loosening. Amid geopolitical tensions producers have initiated price hikes and distributors are building inventories for MDI/TDI and feed additives to hedge against higher prices, per Bailinfo. However, we believe producers are expanding capacity given these chemicals",
+      "evidence_span": {
+        "start": 1296,
+        "end": 1616
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "are"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "feed additives to hedge against higher prices, per Bailinfo. However, we believe producers are expanding capacity given these chemicals",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7987,
+        "calibrated": 0.7867,
+        "final": 0.7867
+      },
+      "industry_context": {
+        "ticker": "ARE",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_013_4df59058",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "AMP",
+      "object": "risk",
+      "value": "7",
+      "numeric_value": 7.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "' high margins. We also flag incremental demand risks, including higher export freight costs, RMB appreciation and potential demand softness linked to geopolitical uncertainty (Exhibits 7-10).",
+      "evidence_span": {
+        "start": 1616,
+        "end": 1809
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "potential demand softness linked to geopolitical uncertainty (Exhibits 7-10).",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8206,
+        "calibrated": 0.8078,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_014_4e2d9f87",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "AMP",
+      "object": "scenario",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2026",
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "Earnings sensitivity analysis. We think the escalation of the conflict alone does not justify revisions to our forecasts. That said, we conduct earnings sensitivity analysis for NHU and Wanhua. Under a more optimistic scenario, the two companies' 2026 earnings could see $c30\\%$ upside versus our base case (Exhibits 12-",
+      "evidence_span": {
+        "start": 1810,
+        "end": 2130
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "Earnings sensitivity analysis. We think the escalation of the conflict alone does not justify revisions to our forecasts. That said, we conduct earnings sensitivity analysis for NHU",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8456,
+        "calibrated": 0.8318,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_015_87fe2fa9",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "HAS",
+      "object": "valuation",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": "2027",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Maintain Hold on Wanhua and NHU. For Wanhua, we roll our valuation forward to 2027 and apply an unchanged 16x PE to derive a TP of RMB87.90 (from RMB71.2). The stock has been up $19\\%$ y-t-d (vs CSI300: $1\\%$ ) on improved sector sentiment and heavy ETF positioning. While higher MDI/TDI prices could offer short-term su",
+      "evidence_span": {
+        "start": 2136,
+        "end": 2456
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "has"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 4,
+        "best_slice": "Maintain Hold on Wanhua",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.18,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8561,
+        "calibrated": 0.8418,
+        "final": 0.8418
+      },
+      "industry_context": {
+        "ticker": "HAS",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_016_90d65796",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AMP",
+      "object": "rating_recommendation",
+      "value": "$35",
+      "numeric_value": 35.0,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "pport, its European BC units could face rising cost pressure, and domestic petrochem assets are exposed to potential LPG disruption and higher freight costs. Therefore, we maintain Hold. NHU share price rose $35\\%$ y-t-d (vs CSI300: $1\\%$ ) on bullish methionine expectations. We lift target PB to 2.8x from 2.3x on NHU'",
+      "evidence_span": {
+        "start": 2456,
+        "end": 2776
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "are",
+        "cost",
+        "target"
+      ],
+      "alias_ambiguity": true,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "higher freight costs. Therefore, we maintain Hold. NHU share price rose $35\\%$ y-t-d (vs CSI300: $1\\%$ ) on bullish methionine expectations. We lift target PB to 2.8x from 2.3x on NHU'",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.78,
+        "calibrated": 0.7688,
+        "final": 0.7688
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_d6743d39",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "KEY",
+      "object": "supply",
+      "value": "33.10",
+      "numeric_value": 33.1,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "s improved supply position and secure domestic capacity, and lift TP to RMB33.10 (from RMB27.60). However, given upcoming capacity additions for its key products, we maintain a Hold rating. Valuation and risks on page 7.",
+      "evidence_span": {
+        "start": 2776,
+        "end": 2997
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "key"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.1667,
+        "aligned": true,
+        "slice_count": 4,
+        "best_slice": "secure domestic capacity,",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8206,
+        "calibrated": 0.8078,
+        "final": 0.8078
+      },
+      "industry_context": {
+        "ticker": "KEY",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_019_89874d67",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "AMP",
+      "object": "risk_scenario",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "<table><tr><td rowspan=\"2\">Company</td><td rowspan=\"2\">Ticker</td><td rowspan=\"2\">Currency</td><td rowspan=\"2\">Current price</td><td colspan=\"2\">TP</td><td rowspan=\"2\">Rating Unchanged</td><td rowspan=\"2\">Upside/downside</td><td colspan=\"2\">PE(x)</td><td colspan=\"2\">PB(x)</td></tr><tr><td>Old</td><td>New</td><td>2026e<",
+      "evidence_span": {
+        "start": 3036,
+        "end": 3356
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.75,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.06,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.8293,
+        "calibrated": 0.8161,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_020_53987fec",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AMP",
+      "object": "rating_recommendation",
+      "value": "202",
+      "numeric_value": 202.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "/td><td>2027e</td><td>2026e</td><td>2027e</td></tr><tr><td>Wanhua Chemical</td><td>600309 CH</td><td>CNY</td><td>91.09</td><td>71.20</td><td>87.90</td><td>Hold</td><td>-4%</td><td>20.4</td><td>16.6</td><td>2.5</td><td>2.3</td></tr><tr><td>Zhejiang NHU</td><td>002001 CH</td><td>CNY</td><td>33.89</td><td>27.60</td><td>33",
+      "evidence_span": {
+        "start": 3356,
+        "end": 3676
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.78,
+        "calibrated": 0.7688,
+        "final": 0.7688
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_7ea3bc2e",
+      "canonical_fact_type": "RATING_RECOMMENDATION_FACT",
+      "raw_type": "RATING_RECOMMENDATION_FACT",
+      "subject": "AMP",
+      "object": "rating_recommendation",
+      "value": "10",
+      "numeric_value": 10.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": ".10</td><td>Hold</td><td>-2%</td><td>18.8</td><td>18.0</td><td>2.8</td><td>2.6</td></tr></table>",
+      "evidence_span": {
+        "start": 3676,
+        "end": 3773
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.78,
+        "calibrated": 0.7688,
+        "final": 0.7688
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_024_d4d65a1c",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "AMP",
+      "object": "capacity",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 1. Global MDI capacity by region (in 2025)",
+      "evidence_span": {
+        "start": 3878,
+        "end": 3929
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.1111,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Exhibit 1. Global MDI capacity by region (in 2025)",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.78,
+        "calibrated": 0.7688,
+        "final": 0.7688
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_025_19123266",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "CSCO",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "CIS & Baltic States",
+      "evidence_span": {
+        "start": 3931,
+        "end": 3951
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "cis"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "CSCO",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_026_271d39d2",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": null,
+      "object": "capacity",
+      "value": "3",
+      "numeric_value": 3.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 3. Global Vitamin A capacity by region (in 2025)",
+      "evidence_span": {
+        "start": 3957,
+        "end": 4014
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.1111,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Exhibit 3. Global Vitamin A capacity by region (in 2025)",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6343,
+        "calibrated": 0.6289,
+        "final": 0.6289
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_5e364fb8",
+      "canonical_fact_type": "SUPPLY_CHAIN_FACT",
+      "raw_type": "SUPPLY_CHAIN_FACT",
+      "subject": "AMP",
+      "object": "capacity",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": "2025",
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Exhibit 2. Global TDI capacity by region (in 2025)",
+      "evidence_span": {
+        "start": 4023,
+        "end": 4074
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "CAPACITY_BOTTLENECK",
+        "best_score": 0.1111,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Exhibit 2. Global TDI capacity by region (in 2025)",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.78,
+        "calibrated": 0.7688,
+        "final": 0.7688
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_19123266",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "CSCO",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "CIS & Baltic States",
+      "evidence_span": {
+        "start": 4157,
+        "end": 4177
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "source_provenance": {
+        "source": "HSBC",
+        "publish_date_iso": "2026-03-02T00:00:00+00:00",
+        "observation_time": 1772409600
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [
+        "cis"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "CSCO",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_006",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Europe shutdown risk is limited at present",
+      "evidence_span": {
+        "start": 262,
+        "end": 306
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "y, is unlikely to trigger a production shutdown in Europe, in our view.",
+      "evidence_span": {
+        "start": 1223,
+        "end": 1295
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "FORECAST_FACT",
+      "evidence_text": "Key changes to ratings and estimates",
+      "evidence_span": {
+        "start": 2998,
+        "end": 3035
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_022",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Head, A-share Petrochem & New Materials Research",
+      "evidence_span": {
+        "start": 3776,
+        "end": 3825
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_028",
+      "observation_type": "OBSERVATION",
+      "reason": "visual_element_exempt",
+      "evidence_text": "[](images/4d2954e589b6b4cd487dc58b0740640a6455cf6048c8d3f2df7f30e5c9d95cae.jpg)",
+      "evidence_span": {
+        "start": 4075,
+        "end": 4155
+      },
+      "section_path": "Equities Chemicals",
+      "section_heading": "Equities Chemicals",
+      "section_level": 1
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "SUPPLY_CHAIN_FACT": 7,
+      "RATING_RECOMMENDATION_FACT": 4,
+      "VALUATION_FACT": 4,
+      "RISK_SCENARIO_FACT": 3,
+      "EVIDENCE_ONLY_FACT": 2
+    },
+    "avg_fact_confidence": 0.7022,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 14,
+    "low_confidence_count": 6,
+    "observation_count": 5,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 5,
+    "fact_candidate_count": 299,
+    "shadow_scored_fact_count": 20,
+    "shadow_high_alignment_fact_count": 2,
+    "shadow_scored_observation_count": 4,
+    "shadow_high_alignment_observation_count": 0,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 6,
+      "CAPACITY_BOTTLENECK": 4,
+      "SUPPLY_CHAIN_CONSTRAINT": 3,
+      "RATE_PATH": 1
+    },
+    "section_index_count": 3,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 64,
+      "pattern_counts": {
+        "phone": 19,
+        "analyst_identity": 39,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 4,
+        "email": 4,
+        "disclaimer": 3,
+        "extra:(important disclosures?|analyst certification|investment ratings|for important d": 2
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "China Chemicals: Iran escalation impacts (II)",
+    "subtitle": "Equities Chemicals",
+    "source": "HSBC",
+    "source_full_name": "HSBC",
+    "publish_date_iso": "2026-03-02T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1772409600,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

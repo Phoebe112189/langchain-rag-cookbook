@@ -1,0 +1,289 @@
+{
+    "company_focus": "Goldman Sachs Global Equity Strategy",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Macro"
+        },
+        {
+            "name": "STOXX 600",
+            "type": "Macro"
+        },
+        {
+            "name": "TOPIX",
+            "type": "Macro"
+        },
+        {
+            "name": "MSCI AP ex Japan",
+            "type": "Macro"
+        },
+        {
+            "name": "MSCI EM",
+            "type": "Macro"
+        },
+        {
+            "name": "Amazon",
+            "type": "Company"
+        },
+        {
+            "name": "Google",
+            "type": "Company"
+        },
+        {
+            "name": "Meta",
+            "type": "Company"
+        },
+        {
+            "name": "Microsoft",
+            "type": "Company"
+        },
+        {
+            "name": "Oracle",
+            "type": "Company"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "S&P 500",
+            "type": "MARKET_TARGET_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "7,600",
+                "numeric_value": 7600.0,
+                "unit": "points",
+                "logic": "Goldman Sachs return forecasts for 2026 price target for S&P 500",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "S&P 500",
+            "type": "EPS_GROWTH_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "12%",
+                "numeric_value": 0.12,
+                "unit": "percentage",
+                "logic": "GS top-down vs. consensus bottom-up estimates of 2026 EPS growth for S&P 500",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "S&P 500",
+            "type": "TOTAL_RETURN_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "13%",
+                "numeric_value": 0.13,
+                "unit": "percentage",
+                "logic": "Return forecasts for 2026 total returns in USD for S&P 500",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "STOXX 600",
+            "type": "MARKET_TARGET_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "615",
+                "numeric_value": 615.0,
+                "unit": "points",
+                "logic": "Goldman Sachs 2026 price target for European STOXX 600 index",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "STOXX 600",
+            "type": "EPS_GROWTH_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "5%",
+                "numeric_value": 0.05,
+                "unit": "percentage",
+                "logic": "Goldman Sachs estimate of 2026 EPS growth for STOXX 600",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "STOXX 600",
+            "type": "TOTAL_RETURN_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "16%",
+                "numeric_value": 0.16,
+                "unit": "percentage",
+                "logic": "Return forecasts for 2026 total returns in USD for STOXX 600",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "TOPIX",
+            "type": "MARKET_TARGET_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "3,600",
+                "numeric_value": 3600.0,
+                "unit": "points",
+                "logic": "Goldman Sachs 2026 price target for Japanese TOPIX index",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "TOPIX",
+            "type": "EPS_GROWTH_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "9%",
+                "numeric_value": 0.09,
+                "unit": "percentage",
+                "logic": "Goldman Sachs estimate of 2026 EPS growth for TOPIX",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "TOPIX",
+            "type": "TOTAL_RETURN_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "15%",
+                "numeric_value": 0.15,
+                "unit": "percentage",
+                "logic": "Return forecasts for 2026 total returns in USD for TOPIX",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "MSCI AP ex Japan",
+            "type": "MARKET_TARGET_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "805",
+                "numeric_value": 805.0,
+                "unit": "points",
+                "logic": "Goldman Sachs 2026 price target for MSCI Asia Pacific excluding Japan",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "MSCI AP ex Japan",
+            "type": "EPS_GROWTH_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "16%",
+                "numeric_value": 0.16,
+                "unit": "percentage",
+                "logic": "Goldman Sachs estimate of 2026 EPS growth for MSCI AP ex Japan",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "MSCI AP ex Japan",
+            "type": "TOTAL_RETURN_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "17%",
+                "numeric_value": 0.17,
+                "unit": "percentage",
+                "logic": "Return forecasts for 2026 total returns in USD for MSCI AP ex Japan",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "MSCI EM",
+            "type": "MARKET_TARGET_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "1,565",
+                "numeric_value": 1565.0,
+                "unit": "points",
+                "logic": "Goldman Sachs 2026 price target for MSCI Emerging Markets index",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "MSCI EM",
+            "type": "EPS_GROWTH_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "17%",
+                "numeric_value": 0.17,
+                "unit": "percentage",
+                "logic": "Goldman Sachs estimate of 2026 EPS growth for MSCI Emerging Markets",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "MSCI EM",
+            "type": "TOTAL_RETURN_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "17%",
+                "numeric_value": 0.17,
+                "unit": "percentage",
+                "logic": "Return forecasts for 2026 total returns in USD for MSCI Emerging Markets",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Amazon",
+            "target": "Microsoft",
+            "type": "CORRELATION_TREND",
+            "properties": {
+                "year": "2026",
+                "value": "Lowering correlation",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Pairwise correlation of large public AI hyperscalers has become less correlated to each other",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Google",
+            "target": "Meta",
+            "type": "CORRELATION_TREND",
+            "properties": {
+                "year": "2026",
+                "value": "Lowering correlation",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Pairwise correlation of large public AI hyperscalers has become less correlated to each other",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        }
+    ]
+}

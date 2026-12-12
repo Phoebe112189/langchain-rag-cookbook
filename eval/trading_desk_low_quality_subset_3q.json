@@ -1,0 +1,43 @@
+[
+  {
+    "id": 9,
+    "question": "2026年1月初的BofA Flow Show中，Bull & Bear指标处于什么水平？与3月底相比变化了多少？这对市场定位意味着什么？",
+    "question_en": "What was the BofA Bull & Bear indicator level in early January 2026, how did it change vs late March, and what does this imply for positioning?",
+    "semantic_intent": "compare",
+    "doc_type": "flow_show",
+    "source_doc": "The Flow Show - Long Boom short Bubble 260108 + The Lame Buck 260327",
+    "context": "January 8, 2026 Flow Show: BofA Bull & Bear Indicator stays at 9.0 (very bullish). Global equity breadth: 98% of country indices above 200-day moving average. BofA Global Fund Manager Survey cash: Record low 3.3%. March 27, 2026 Flow Show: BofA Bull & Bear Indicator dropped sharply from 8.4 to 7.4 (lowest since July 2025). Contrarian sell signal ended. SPX -5% since December 17.",
+    "ticker": null,
+    "tests_phase_a": [
+      "A-1_compare_prompt",
+      "A-2_no_scope_penalty"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "BofA私人客户（$4.2万亿AUM）的资产配置在3月底有什么变化？股票占比降至多少？",
+    "question_en": "How did BofA Private Client allocation ($4.2tn AUM) shift by late March? What was the equity allocation?",
+    "semantic_intent": "macro",
+    "doc_type": "flow_show",
+    "source_doc": "The Flow Show - The Lame Buck 260327",
+    "context": "BofA Private Clients ($4.2tn AUM): 63.4% stocks (lowest since May'25), 18.4% bonds (highest since Jun'25), 10.9% cash (highest since May'25). January comparison: $4.3tn AUM, 64.2% stocks, 17.6% bonds, 11% cash.",
+    "ticker": null,
+    "tests_phase_a": [
+      "A-1_macro_prompt"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "最近市场发生了什么大事？交易台情绪怎么样？",
+    "question_en": "What's been happening in the market lately? How's trading desk sentiment?",
+    "semantic_intent": "vague",
+    "doc_type": "mixed",
+    "source_doc": "multiple sources",
+    "context": "NDX +70 bps (March 25), then futures down 55 bps (March 27). Market volumes -10% below YTD average. Dispersion elevated in Semis + Hardware. BofA Bull & Bear dropped from 8.4 to 7.4. Cash outflows $35bn, US equities outflow $23.6bn. 67% of S&P 500 stocks down >10% since late October. Trump Iran deadline pushed. Oil up sharply. Security software sector under broad pressure.",
+    "ticker": null,
+    "tests_phase_a": [
+      "A-1_fallback_hard_template",
+      "A-2_no_scope_penalty"
+    ]
+  }
+]

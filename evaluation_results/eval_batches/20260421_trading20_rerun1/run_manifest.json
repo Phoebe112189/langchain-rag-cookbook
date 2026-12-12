@@ -1,0 +1,61 @@
+{
+  "run_id": "20260421_trading20_rerun1",
+  "created_at": "2026-04-21T11:32:24.143727",
+  "updated_at": "2026-04-21T11:32:33.336994",
+  "runtime_config": {
+    "collection_name": "research-kb",
+    "scnet_model": "MiniMax-M2.5",
+    "scnet_primary_attempts": 1,
+    "scnet_request_timeout_sec": 20.0,
+    "ragas_timeout_sec": 240,
+    "ragas_max_workers": 1,
+    "ragas_max_retries": 2,
+    "ragas_retry_base_delay_sec": 2.0
+  },
+  "args_snapshot": {
+    "testset": "eval/trading_desk_eval_questions.json",
+    "answers": "eval/trading_desk_eval_answers.json",
+    "num_questions": 15,
+    "batch_size": 5,
+    "output_dir": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/evaluation_results"
+  },
+  "total_batches": 4,
+  "batches": [
+    {
+      "batch_id": 1,
+      "status": "running",
+      "started_at": "2026-04-21T11:32:33.336962",
+      "ended_at": null,
+      "error": null,
+      "results_path": "batch_1/batch_results.json",
+      "summary_path": "batch_1/batch_summary.json"
+    },
+    {
+      "batch_id": 2,
+      "status": "pending",
+      "started_at": null,
+      "ended_at": null,
+      "error": null,
+      "results_path": "batch_2/batch_results.json",
+      "summary_path": "batch_2/batch_summary.json"
+    },
+    {
+      "batch_id": 3,
+      "status": "pending",
+      "started_at": null,
+      "ended_at": null,
+      "error": null,
+      "results_path": "batch_3/batch_results.json",
+      "summary_path": "batch_3/batch_summary.json"
+    },
+    {
+      "batch_id": 4,
+      "status": "pending",
+      "started_at": null,
+      "ended_at": null,
+      "error": null,
+      "results_path": "batch_4/batch_results.json",
+      "summary_path": "batch_4/batch_summary.json"
+    }
+  ]
+}

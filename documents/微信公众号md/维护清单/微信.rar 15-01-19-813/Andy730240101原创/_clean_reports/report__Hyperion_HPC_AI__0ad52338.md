@@ -1,0 +1,107 @@
+# 删除报告：Hyperion_HPC_AI_市场报告（网络会议）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/Hyperion_HPC_AI_市场报告（网络会议）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__Hyperion_HPC_AI__0ad52338.md
+
+## 统计
+- 原始行数: 334
+- 正则后行数: 278
+- 最终行数: 278
+- 正则删除行数(估算): 44
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 44
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsntsNojs0iaDlkjgW8438NtD3vfk72Z8iaXja3N3vdaWn8AEcFcdxwhwg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs4s7DqqJQC1R31RfzTibs3965zVBbsf7wKpUibqyzQJHJ9wZ8rOHDnicibQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsTfb55UELicibRTMDjr8PKLMhoRLmuRqgIzXcz8gJM0ULk4lsuB6t3CIA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsqkmleSEK1ktMxWYwpYyGc9ibdNCI0FpZjLdTcehk7tN8SicgWjQlsF1g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsNeyaA9e013eGZF4pJ3FIHkuObibqL0qfGot0hKHAyfs2mvbics9CWDdQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsnkYwUVcYduFByZMos23C8nl3F68E2ib2eDdOuxZcpFYyCVbwHaicCL7g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsprt6ppKkkx4RDey5g4r3In3KWJUxCYNCTqnUFe1eiacr4PluTgUkYgw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsa0U63rRaibEhb9KDB6iaYXVq8MZiboicRpqYKxKaIJ1qmaS1Asw4zlV2Qg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsRQXug99zNiaEI2c8SpgWMaJSWib0DeyYBke7nTUfHD3q701Ajb0tsYXw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsoqp3dJ0laXG8eCKibCZMay5LcZI8v26icbN6ibFOqGcr8CL0PicdzrhQcA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsGOhwjdqN2BHP0ZGQUcP0Zr62icicsgPau2RUkFxbTPia9AhkB2owzKiaEA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsQiaJpmjvI2G4Xcbb4A5RcbMiaF1doeTbk3BLtQsUb7UOdXicLMYpIGZWQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsvc888X8hXP3TCVAtSn3J8TnXEOe8FNhx7u9mkeTU0c9Brx4zkvf7icg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs3TmW83Zc0AL6BHCLtfT5LfMPzlTb3JicWB902tuurr1yk7sNDaUib7CA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsQqNpRg9xPQ2QqKw8zmKGWnCBJ3ibTbybe7TUcBJRoveYDQaSM08rGRw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsxH2wOu4yKvrYR70erf5DVNiazPrGDN68nsUiaFly8NFSvNL7XcgicRNMg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsJhkAfK5ttpZoV4iaPWAf26OQbsgEicx8DlIeTLMCjUibjXcD3yEB6PLng/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsyXknhkvRu9ayzTKJDJQQSuUgxus9DI14f3yb6ib17pgAYR9mpfL742Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsH2A4mbAlMGicMVSp4yibRicibDbnAhAm7icuK89J4zkmibDMuUVFhwlS4ibibA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs1tKE1Fh59x8zcWgicThWq41haAdHjwnkWCs7fiaXzl2pP4o5zHHmgXlw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsCzBjYhT87YaDDx45W5IU5t05Zzia3NSPW7nxbsKIIpwR6pY1tSpuerQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsrgXhRNEIy9ME4EMFO3sG4moEBOqicbVatjGvtcToeVKV9Mt01JmDGJQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsBlV49bJ4xzibTHaYalBCYAmSa4cH2xVLQ3BNDMoVggoGmXFCOn20fYg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs04sjdI7XpDeXCHkf3Ej80szJg8jkuH1j6b4g4SJPzh0BbDeUZvAqXQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs1JGgIGg2yaCEBesMv8ecHxur9wI7jU3173GjibjDnmOCsBj4rdThpQg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsnLePxzn70RVYOWCibojibYqw4ibia0qgibKLtxLZuFX8C7f02DwlibnhwJWA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsCY3xpNKPqVqPzeKQVyyFe2LHQPbq6r1qmLYQteS13vYYypWtL5OdibA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsMx23WgzoqN7iahmLhHQhon2z6X1UfK90nw66icP5a2VX9TYyiayrMpMFg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsce8Oq7clib8DQ79svrGOAB39RKemgWyLYcXiclaUyENkdlkjiaDMrYpwA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsE0tic7g1Qk3f0tJLRGx7a1sgtAvoNK6yH4ONMYGcic2wV0u3sjsZX4Ig/640?wx_fmt=jpeg&from=appmsg)
+- 在网络方面，网络的要求变得更加复杂，特别是在观察网络层次结构时。从数据中心到多数据中心级别，我们不再仅仅关注数据中心之间的连接，而是深入探究数据中心内部，那里有各式各样的节点及其内部元素。这里的连接主要是为了概念性说明，不一定完全反映架构的实际情况。从集群层面来看，存在独立的网络，比如计算网络和存储网络，或者也有机会看到连接一切的收敛网络，这些网络驱动着特定的需求和价格点。当我们进一步深入到机架和货架级别时，会发现又是一种不同层次的网络结构，它们对连接和性能有着各种需求，包括带宽和延迟。GPU、CPU和AI之间，以及IO与内存之间的连接，又构成了另一组独特的需求，针对这些需求，我们有多样化的网络选择。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXscQoJc09NLYTcXSkRib6faXe2knevU7Pzt6m9ibiccSF8LtoXTzXAianxIw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs0ibDYyDjKAJL6v4DL9nV9RQwYCSKubtX09xHsnCvPMTudvo4CrfPwWw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs3ARicZgAibhpIHLibkmZQLGowkCdMicbDD1uIW9ZPARqoU74VrfU5LgXPg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsQb8G1iboP94HxLBvicptZyrEquoT7sMCrrM4E8xxyVwztSiavNpD14J8A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsibjdLLgL1aaXhaoWicicwBUBeFXrMiaYzibT6OQEVvsDNltxEagic9K3IoWw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs47EIXtnthydodOagpb2vj1VL1fLGPMqajUpIHA5urJCicebKb1Z2ic8w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsDbHyWIibYynZ8ictpHJyL6DDJGIdibMefbqj2TVEoZq3vCibP24ubyiaUNA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs5kmy1RNXx8IVnbW6klH0lOm4DeHQ1ViaxeYQVjxSHV70xvLZjEsBegg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsf3w9ZFwZkCl2Ms0Kfq0tmFnyC0tCjpaVJU87ib6GKokzgYLSSBec2kQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsntsNojs0iaDlkjgW8438NtD3vfk72Z8iaXja3N3vdaWn8AEcFcdxwhwg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs4s7DqqJQC1R31RfzTibs3965zVBbsf7wKpUibqyzQJHJ9wZ8rOHDnicibQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsTfb55UELicibRTMDjr8PKLMhoRLmuRqgIzXcz8gJM0ULk4lsuB6t3CIA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsqkmleSEK1ktMxWYwpYyGc9ibdNCI0FpZjLdTcehk7tN8SicgWjQlsF1g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsNeyaA9e013eGZF4pJ3FIHkuObibqL0qfGot0hKHAyfs2mvbics9CWDdQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsnkYwUVcYduFByZMos23C8nl3F68E2ib2eDdOuxZcpFYyCVbwHaicCL7g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsprt6ppKkkx4RDey5g4r3In3KWJUxCYNCTqnUFe1eiacr4PluTgUkYgw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsa0U63rRaibEhb9KDB6iaYXVq8MZiboicRpqYKxKaIJ1qmaS1Asw4zlV2Qg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsRQXug99zNiaEI2c8SpgWMaJSWib0DeyYBke7nTUfHD3q701Ajb0tsYXw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsoqp3dJ0laXG8eCKibCZMay5LcZI8v26icbN6ibFOqGcr8CL0PicdzrhQcA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsGOhwjdqN2BHP0ZGQUcP0Zr62icicsgPau2RUkFxbTPia9AhkB2owzKiaEA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsQiaJpmjvI2G4Xcbb4A5RcbMiaF1doeTbk3BLtQsUb7UOdXicLMYpIGZWQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsvc888X8hXP3TCVAtSn3J8TnXEOe8FNhx7u9mkeTU0c9Brx4zkvf7icg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs3TmW83Zc0AL6BHCLtfT5LfMPzlTb3JicWB902tuurr1yk7sNDaUib7CA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsQqNpRg9xPQ2QqKw8zmKGWnCBJ3ibTbybe7TUcBJRoveYDQaSM08rGRw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsxH2wOu4yKvrYR70erf5DVNiazPrGDN68nsUiaFly8NFSvNL7XcgicRNMg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsJhkAfK5ttpZoV4iaPWAf26OQbsgEicx8DlIeTLMCjUibjXcD3yEB6PLng/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsyXknhkvRu9ayzTKJDJQQSuUgxus9DI14f3yb6ib17pgAYR9mpfL742Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsH2A4mbAlMGicMVSp4yibRicibDbnAhAm7icuK89J4zkmibDMuUVFhwlS4ibibA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs1tKE1Fh59x8zcWgicThWq41haAdHjwnkWCs7fiaXzl2pP4o5zHHmgXlw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsCzBjYhT87YaDDx45W5IU5t05Zzia3NSPW7nxbsKIIpwR6pY1tSpuerQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsrgXhRNEIy9ME4EMFO3sG4moEBOqicbVatjGvtcToeVKV9Mt01JmDGJQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsBlV49bJ4xzibTHaYalBCYAmSa4cH2xVLQ3BNDMoVggoGmXFCOn20fYg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs04sjdI7XpDeXCHkf3Ej80szJg8jkuH1j6b4g4SJPzh0BbDeUZvAqXQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs1JGgIGg2yaCEBesMv8ecHxur9wI7jU3173GjibjDnmOCsBj4rdThpQg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsnLePxzn70RVYOWCibojibYqw4ibia0qgibKLtxLZuFX8C7f02DwlibnhwJWA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsCY3xpNKPqVqPzeKQVyyFe2LHQPbq6r1qmLYQteS13vYYypWtL5OdibA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsMx23WgzoqN7iahmLhHQhon2z6X1UfK90nw66icP5a2VX9TYyiayrMpMFg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsce8Oq7clib8DQ79svrGOAB39RKemgWyLYcXiclaUyENkdlkjiaDMrYpwA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsE0tic7g1Qk3f0tJLRGx7a1sgtAvoNK6yH4ONMYGcic2wV0u3sjsZX4Ig/640?wx_fmt=jpeg&from=appmsg)
+- 在网络方面，网络的要求变得更加复杂，特别是在观察网络层次结构时。从数据中心到多数据中心级别，我们不再仅仅关注数据中心之间的连接，而是深入探究数据中心内部，那里有各式各样的节点及其内部元素。这里的连接主要是为了概念性说明，不一定完全反映架构的实际情况。从集群层面来看，存在独立的网络，比如计算网络和存储网络，或者也有机会看到连接一切的收敛网络，这些网络驱动着特定的需求和价格点。当我们进一步深入到机架和货架级别时，会发现又是一种不同层次的网络结构，它们对连接和性能有着各种需求，包括带宽和延迟。GPU、CPU和AI之间，以及IO与内存之间的连接，又构成了另一组独特的需求，针对这些需求，我们有多样化的网络选择。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXscQoJc09NLYTcXSkRib6faXe2knevU7Pzt6m9ibiccSF8LtoXTzXAianxIw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs0ibDYyDjKAJL6v4DL9nV9RQwYCSKubtX09xHsnCvPMTudvo4CrfPwWw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs3ARicZgAibhpIHLibkmZQLGowkCdMicbDD1uIW9ZPARqoU74VrfU5LgXPg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsQb8G1iboP94HxLBvicptZyrEquoT7sMCrrM4E8xxyVwztSiavNpD14J8A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsibjdLLgL1aaXhaoWicicwBUBeFXrMiaYzibT6OQEVvsDNltxEagic9K3IoWw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs47EIXtnthydodOagpb2vj1VL1fLGPMqajUpIHA5urJCicebKb1Z2ic8w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsDbHyWIibYynZ8ictpHJyL6DDJGIdibMefbqj2TVEoZq3vCibP24ubyiaUNA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXs5kmy1RNXx8IVnbW6klH0lOm4DeHQ1ViaxeYQVjxSHV70xvLZjEsBegg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p8urkHOcRWLicFzdeqiceiauXsf3w9ZFwZkCl2Ms0Kfq0tmFnyC0tCjpaVJU87ib6GKokzgYLSSBec2kQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

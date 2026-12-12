@@ -1,0 +1,21 @@
+# 删除报告：所有人工智能模型可能都是一样的__语言模型嵌入能帮助我们理解鲸鱼语言并解密古代文献吗_论柏拉图表征假设与人工智能模型的_普适性_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/F8AI250101/所有人工智能模型可能都是一样的__语言模型嵌入能帮助我们理解鲸鱼语言并解密古代文献吗_论柏拉图表征假设与人工智能模型的_普适性_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/AI产业链/F8AI250101/_clean_reports/report__doc__ed563f17.md
+
+## 统计
+- 原始行数: 165
+- 正则后行数: 165
+- 最终行数: 165
+- 正则删除行数(估算): 0
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 0
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+无
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+无

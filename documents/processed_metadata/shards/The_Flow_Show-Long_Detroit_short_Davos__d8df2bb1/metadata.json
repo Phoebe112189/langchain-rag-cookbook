@@ -1,0 +1,1907 @@
+{
+  "status": "ok",
+  "doc_id": "04ea3afc8ea3",
+  "doc_id_v2": "7667a47f0d09fe739929",
+  "doc_id_version": "v2_path_sha256_20",
+  "content_hash": "04ea3afc8ea341aaf21cfebbab8b30df337479a8b6eec57d1915189e41e1ab9e",
+  "source_path_canonical": "documents/研报/美银:the flow show-long detroit, short davos/分组总结.md",
+  "source_folder": "documents/研报/美银：The Flow Show-Long Detroit, short Davos",
+  "source_files": {
+    "md": "documents/研报/美银：The Flow Show-Long Detroit, short Davos/分组总结.md",
+    "content_list": "documents/研报/美银：The Flow Show-Long Detroit, short Davos/美银：The Flow Show-Long Detroit, short Davos+内容列表.json",
+    "layout": "documents/研报/美银：The Flow Show-Long Detroit, short Davos/美银：The Flow Show-Long Detroit, short Davos+布局.json",
+    "model": "documents/研报/美银：The Flow Show-Long Detroit, short Davos/b0ee3f7c-b09b-4e8a-b1b7-3387d107a162_model.json"
+  },
+  "source": "BOFA",
+  "source_full_name": "BofA Securities",
+  "source_account": "BOFA",
+  "title": "The Flow Show: Long Detroit, short Davos",
+  "subtitle": "Chart 2: Japanese debasement",
+  "analyst_names": [],
+  "analyst_emails": [],
+  "report_id": null,
+  "language": "zh",
+  "publish_date_raw": "22 January 2026",
+  "publish_date_iso": "2026-01-22T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1769040000,
+  "ingest_time": 1774795051,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 13,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 164,
+      "image": 21,
+      "header": 28,
+      "footer": 25,
+      "list": 2,
+      "page_footnote": 1,
+      "page_number": 12,
+      "table": 9,
+      "aside_text": 2
+    },
+    "table_count": 9,
+    "image_count": 21,
+    "text_count": 164,
+    "list_count": 2
+  },
+  "tickers": [
+    "AMP",
+    "MAR",
+    "MSCI"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "roi",
+    "tco",
+    "yield",
+    "performance",
+    "vs"
+  ],
+  "fact_layer_version": "fact_layer_v2",
+  "facts_v2": [
+    {
+      "fact_id": "fact_006_6f8b1ae6",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "指标",
+      "value": "$14.4",
+      "numeric_value": 14.4,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 文中提取到的关键量化指标包括：$14.4、$5.2、$4.5、$4.1、$2.5、$1.0。",
+      "evidence_span": {
+        "start": 150,
+        "end": 200
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 交易台日报",
+      "section_heading": "交易台日报",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6114,
+        "calibrated": 0.6069,
+        "final": 0.6069
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_008_79e18afe",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "预期",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "- 文本中出现1处风险/波动相关表述，需防范预期交易过度拥挤后的回撤。",
+      "evidence_span": {
+        "start": 233,
+        "end": 270
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 交易台日报",
+      "section_heading": "交易台日报",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6114,
+        "calibrated": 0.6069,
+        "final": 0.6069
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_015_6f8b1ae6",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": null,
+      "object": "指标",
+      "value": "$14.4",
+      "numeric_value": 14.4,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "- 文中提取到的关键量化指标包括：$14.4、$5.2、$4.5、$4.1、$2.5、$1.0。",
+      "evidence_span": {
+        "start": 478,
+        "end": 528
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6114,
+        "calibrated": 0.6069,
+        "final": 0.6069
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_017_79e18afe",
+      "canonical_fact_type": "FORECAST_FACT",
+      "raw_type": "FORECAST_FACT",
+      "subject": null,
+      "object": "预期",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": true,
+      "reasoning": null,
+      "evidence_text": "- 文本中出现1处风险/波动相关表述，需防范预期交易过度拥挤后的回撤。",
+      "evidence_span": {
+        "start": 561,
+        "end": 598
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.8,
+          "entity": 0.45,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.18,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.6114,
+        "calibrated": 0.6069,
+        "final": 0.6069
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_020_7d489a45",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "AMP",
+      "object": "flow",
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "The Flow Show",
+      "evidence_span": {
+        "start": 677,
+        "end": 691
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": null,
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 0.6,
+          "entity": 0.9,
+          "grounding": 0.55,
+          "numeric": 0.35,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4595,
+        "calibrated": 0.4611,
+        "final": 0.4611
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_021_bda0949f",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Long Detroit, short Davos",
+      "evidence_span": {
+        "start": 691,
+        "end": 717
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Long Detroit, short Davos",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.4675,
+        "calibrated": 0.4688,
+        "final": 0.4688
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_022_b186507f",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "$14.4",
+      "numeric_value": 14.4,
+      "unit": null,
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Scores on the Doors: gold  $14.4\\%$ , commodities  $5.2\\%$ , international stocks  $4.5\\%$ , oil  $4.1\\%$ , bitcoin  $2.5\\%$ , US stocks  $1.0\\%$ , HY bonds  $0.7\\%$ , IG bonds  $0.4\\%$ , cash  $0.2\\%$ , US$  $0.0\\%$ , govt bonds  $-0.3\\%$  YTD.",
+      "evidence_span": {
+        "start": 717,
+        "end": 963
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_023_23ced42b",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Zeitgeist: \"Thankfully for my portfolio he's got no intention of improving the affordability of equities\"...private client.",
+      "evidence_span": {
+        "start": 963,
+        "end": 1087
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5518,
+        "calibrated": 0.5497,
+        "final": 0.5497
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_024_35850da8",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "AMP",
+      "object": "macro_policy",
+      "value": "3 m",
+      "numeric_value": 3.0,
+      "unit": "m",
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The Price is Right: 3 months following seven nominations for Fed Chair since 1970 (Burns, Miller, Volcker, Greenspan, Bernanke, Yellen, Powell), yields up every time (2-year +65bps, 10-year +49bps - Table 1);",
+      "evidence_span": {
+        "start": 1087,
+        "end": 1295
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "The Price is Right: 3 months following seven nominations for Fed Chair since 1970 (Burns, Miller, Volcker, Greenspan, Bernanke, Yellen, Powell), yields up every time (2-year +65bps, 10-year +49bps",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_025_18f942fb",
+      "canonical_fact_type": "MACRO_POLICY_FACT",
+      "raw_type": "MACRO_POLICY_FACT",
+      "subject": "FIX",
+      "object": "macro_policy",
+      "value": "4",
+      "numeric_value": 4.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "but MOVE index of Treasury vol at 4-year lows suggests market confident in '26 new Fed Chair won't send 30-year Treasury yield above \"risk-off\"  $5 \\%$ level as QE/YCC measures coming to \"fix\" price of fixed income.",
+      "evidence_span": {
+        "start": 1295,
+        "end": 1512
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "fix"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "but MOVE index of Treasury vol at 4-year lows suggests market confident in '26 new Fed Chair won't send 30-year Treasury yield above \"risk-off\"  $5 \\%$ level as QE/YCC measures coming to \"fix\" price o",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "FIX",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_026_2bc6a87b",
+      "canonical_fact_type": "VALUATION_FACT",
+      "raw_type": "VALUATION_FACT",
+      "subject": "AMP",
+      "object": "pe",
+      "value": "30",
+      "numeric_value": 30.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Tale of the Tape: bond price of 30-year US Treasury  $-50\\%$  and JGB  $-45\\%$  peak-to-trough in 2020s;",
+      "evidence_span": {
+        "start": 1512,
+        "end": 1616
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_027_5531ee53",
+      "canonical_fact_type": "EVENT_CATALYST_FACT",
+      "raw_type": "EVENT_CATALYST_FACT",
+      "subject": "TECH",
+      "object": "catalyst",
+      "value": "1",
+      "numeric_value": 1.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "great bond bear (on new world order, debasement, populism, fiscal excess...) catalyst for great H1 2020s ‘Anything But Bonds’ bull in US tech, EU/Japan banks & gold;",
+      "evidence_span": {
+        "start": 1616,
+        "end": 1782
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "tech"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "EQUIPMENT_ORDER",
+        "best_score": 0.0625,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "great bond bear (on new world order, debasement, populism, fiscal excess...) catalyst for great H1 2020s ‘Anything",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.78,
+        "calibrated": 0.7688,
+        "final": 0.7688
+      },
+      "industry_context": {
+        "ticker": "TECH",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_028_64eccd41",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "we say Emerging Markets and small cap = new ABB bulls in H2 2020s.",
+      "evidence_span": {
+        "start": 1782,
+        "end": 1850
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_029_89466725",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "ALL",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "The Biggest Picture: silver price in Japanese yen at all-time high (Chart 2), surpasses 1980 high;",
+      "evidence_span": {
+        "start": 1850,
+        "end": 1948
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": true,
+      "subject_aliases": [
+        "all"
+      ],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "ALL",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_030_7557f7b4",
+      "canonical_fact_type": "POSITIONING_FLOW_FACT",
+      "raw_type": "POSITIONING_FLOW_FACT",
+      "subject": "AMP",
+      "object": "flow",
+      "value": "$100b",
+      "numeric_value": 100.0,
+      "unit": "b",
+      "currency": "$",
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Japan debasement and weak Asian FX spurring big capital outflows into US & EU assets (e.g. Korean retail $100bn into US stocks – Chart 4);",
+      "evidence_span": {
+        "start": 1948,
+        "end": 2087
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "weak Asian FX spurring big capital outflows into US & EU assets (e.g. Korean retail $100bn into US stocks – Chart 4)",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7938,
+        "calibrated": 0.7821,
+        "final": 0.7821
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_031_f6906d88",
+      "canonical_fact_type": "RISK_SCENARIO_FACT",
+      "raw_type": "RISK_SCENARIO_FACT",
+      "subject": "AMP",
+      "object": "risk",
+      "value": "110",
+      "numeric_value": 110.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "watch Aussie dollar vs Japan yen...AUDJPY>110 = multi-year breakout to 35-year high = risk-stays-on;",
+      "evidence_span": {
+        "start": 2087,
+        "end": 2188
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.75,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.78,
+        "calibrated": 0.7688,
+        "final": 0.55
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "entity_grounding_weak_macro"
+      }
+    },
+    {
+      "fact_id": "fact_033_29f1c1d0",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "Chart 2: Japanese debasement",
+      "evidence_span": {
+        "start": 2273,
+        "end": 2302
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7521,
+        "calibrated": 0.742,
+        "final": 0.742
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_035_0e87ac81",
+      "canonical_fact_type": "OBSERVED_METRIC_FACT",
+      "raw_type": "OBSERVED_METRIC_FACT",
+      "subject": "AMP",
+      "object": "observed_metric",
+      "value": "2",
+      "numeric_value": 2.0,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": null,
+      "evidence_text": "More on page 2...",
+      "evidence_span": {
+        "start": 2351,
+        "end": 2369
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.6,
+          "schema": 1.0,
+          "entity": 0.9,
+          "grounding": 0.75,
+          "numeric": 0.9,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.7521,
+        "calibrated": 0.742,
+        "final": 0.742
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      }
+    },
+    {
+      "fact_id": "fact_037_4221d38e",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": ">> Employed by a non-US affiliate of BofAS and is not registered/qualified as a research analyst under the FINRA rules.",
+      "evidence_span": {
+        "start": 2651,
+        "end": 2771
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": null,
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5518,
+        "calibrated": 0.5497,
+        "final": 0.5497
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    },
+    {
+      "fact_id": "fact_038_ce800d83",
+      "canonical_fact_type": "EVIDENCE_ONLY_FACT",
+      "raw_type": "EVIDENCE_ONLY_FACT",
+      "subject": "AMP",
+      "object": null,
+      "value": null,
+      "numeric_value": null,
+      "unit": null,
+      "currency": null,
+      "period": null,
+      "is_forecast": false,
+      "reasoning": "Borderline non-numeric claim retained as low-confidence logic fact.",
+      "evidence_text": "Refer to \"Other Important Disclosures\" for information on certain BofA Securities entities that take responsibility for the information herein in particular jurisdictions.",
+      "evidence_span": {
+        "start": 2771,
+        "end": 2943
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "source_provenance": {
+        "source": "BOFA",
+        "publish_date_iso": "2026-01-22T00:00:00+00:00",
+        "observation_time": 1769040000
+      },
+      "context_resolved": false,
+      "literal_match": false,
+      "subject_aliases": [],
+      "alias_ambiguity": false,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "Refer to \"Other Important Disclosures\" for information on certain BofA Securities entities that take responsibility for the information herein in particular jurisdictions.",
+        "threshold": 0.12
+      },
+      "confidence": {
+        "breakdown": {
+          "extraction": 0.45,
+          "schema": 0.8,
+          "entity": 0.9,
+          "grounding": 0.92,
+          "numeric": 0.6,
+          "temporal": 0.85,
+          "source": 0.85,
+          "complexity_penalty": 0.0,
+          "complexity_bonus": 0.0,
+          "industry_bonus": 0.0,
+          "graph_delta": 0.0
+        },
+        "raw": 0.5518,
+        "calibrated": 0.5497,
+        "final": 0.5497
+      },
+      "industry_context": {
+        "ticker": "AMP",
+        "sector": null,
+        "slots": [],
+        "matched_slots": [],
+        "confidence_bonus": 0.0
+      },
+      "graph_context": {
+        "consistency": "novel",
+        "confidence_delta": 0.0,
+        "matched_candidate": null
+      },
+      "sentinel": {
+        "status": "warn",
+        "reason": "evidence_only_no_structure_macro"
+      }
+    }
+  ],
+  "observations_v2": [
+    {
+      "observation_id": "obs_002",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 输出范围：近两天命中主题",
+      "evidence_span": {
+        "start": 49,
+        "end": 64
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结",
+      "section_heading": "The Flow Show: Long Detroit, short Davos 分组总结",
+      "section_level": 1,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_003",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 命中标签：资金流向",
+      "evidence_span": {
+        "start": 75,
+        "end": 87
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 交易台日报",
+      "section_heading": "交易台日报",
+      "section_level": 2
+    },
+    {
+      "observation_id": "obs_004",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 语气判断：偏积极",
+      "evidence_span": {
+        "start": 87,
+        "end": 98
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 交易台日报",
+      "section_heading": "交易台日报",
+      "section_level": 2
+    },
+    {
+      "observation_id": "obs_005",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 报告讨论重点为宏观与政策、盈利与估值、AI需求与算力，分组命中标签为资金流向。",
+      "evidence_span": {
+        "start": 106,
+        "end": 149
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 交易台日报",
+      "section_heading": "交易台日报",
+      "section_level": 2,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.26,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "报告讨论重点为宏观与政策、盈利与估值、AI需求与算力",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_007",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 从措辞强弱判断，卖方语气整体为偏积极。",
+      "evidence_span": {
+        "start": 201,
+        "end": 224
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 交易台日报",
+      "section_heading": "交易台日报",
+      "section_level": 2,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_009",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 宏观政策与利率路径仍是外生变量，需跟踪政策边际变化对估值中枢的影响。",
+      "evidence_span": {
+        "start": 271,
+        "end": 309
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 交易台日报",
+      "section_heading": "交易台日报",
+      "section_level": 2,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "宏观政策与利率路径仍是外生变量",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_010",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 估值与评级相关叙事需与盈利兑现同步验证，避免仅凭倍数扩张推导收益。",
+      "evidence_span": {
+        "start": 310,
+        "end": 347
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 交易台日报",
+      "section_heading": "交易台日报",
+      "section_level": 2,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_011",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 命中标签：策略、展望",
+      "evidence_span": {
+        "start": 356,
+        "end": 369
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2
+    },
+    {
+      "observation_id": "obs_012",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 语气判断：偏积极",
+      "evidence_span": {
+        "start": 369,
+        "end": 380
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2
+    },
+    {
+      "observation_id": "obs_013",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 报告核心落在宏观与政策、盈利与估值、AI需求与算力，标签侧重于策略、展望，属于典型的自上而下配置框架。",
+      "evidence_span": {
+        "start": 388,
+        "end": 443
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.26,
+        "aligned": true,
+        "slice_count": 1,
+        "best_slice": "报告核心落在宏观与政策、盈利与估值、AI需求与算力",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_014",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 论证路径通常由宏观变量出发，映射到跨资产定价与仓位再平衡。",
+      "evidence_span": {
+        "start": 444,
+        "end": 477
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_016",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 从措辞强弱判断，卖方语气整体为偏积极。",
+      "evidence_span": {
+        "start": 529,
+        "end": 552
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_018",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 宏观政策与利率路径仍是外生变量，需跟踪政策边际变化对估值中枢的影响。",
+      "evidence_span": {
+        "start": 599,
+        "end": 637
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 2,
+        "best_slice": "宏观政策与利率路径仍是外生变量",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_019",
+      "observation_type": "OBSERVATION",
+      "reason": "low_semantic_density",
+      "evidence_text": "- 估值与评级相关叙事需与盈利兑现同步验证，避免仅凭倍数扩张推导收益。",
+      "evidence_span": {
+        "start": 638,
+        "end": 675
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_032",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "failure (on BoJ, intervention) = peak of “weak Asia FX-big outflow” virtuous cycle.",
+      "evidence_span": {
+        "start": 2188,
+        "end": 2273
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "AI_ROI",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": "failure (on BoJ, intervention) = peak of “weak Asia FX-big outflow” virtuous cycle.",
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_034",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Price of silver (per troy ounce) in Japanese yen",
+      "evidence_span": {
+        "start": 2302,
+        "end": 2351
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": null,
+        "best_score": 0.0,
+        "aligned": false,
+        "slice_count": 1,
+        "best_slice": null,
+        "threshold": 0.12
+      }
+    },
+    {
+      "observation_id": "obs_036",
+      "observation_type": "OBSERVATION",
+      "reason": "non_numeric_generic_statement",
+      "candidate_type": "VALUATION_FACT",
+      "evidence_text": "Trading ideas and investment strategies discussed herein may give rise to significant risk and are not suitable for all investors. Investors should have experience in relevant markets and the financial resources to absorb any losses arising from applying these ideas or strategies.",
+      "evidence_span": {
+        "start": 2369,
+        "end": 2651
+      },
+      "section_path": "The Flow Show: Long Detroit, short Davos 分组总结 > 策略",
+      "section_heading": "策略",
+      "section_level": 2,
+      "shadow_semantic": {
+        "mode": "shadow",
+        "best_slot": "RATE_PATH",
+        "best_score": 0.08,
+        "aligned": false,
+        "slice_count": 3,
+        "best_slice": "investment strategies discussed herein may give rise to significant risk",
+        "threshold": 0.12
+      }
+    }
+  ],
+  "fact_stats": {
+    "fact_count": 20,
+    "fact_type_distribution": {
+      "OBSERVED_METRIC_FACT": 7,
+      "FORECAST_FACT": 2,
+      "POSITIONING_FLOW_FACT": 2,
+      "EVIDENCE_ONLY_FACT": 4,
+      "MACRO_POLICY_FACT": 2,
+      "VALUATION_FACT": 1,
+      "EVENT_CATALYST_FACT": 1,
+      "RISK_SCENARIO_FACT": 1
+    },
+    "avg_fact_confidence": 0.6526,
+    "high_confidence_count": 0,
+    "medium_confidence_count": 9,
+    "low_confidence_count": 11,
+    "observation_count": 17,
+    "sentinel_block_count": 0,
+    "sentinel_warn_count": 6,
+    "fact_candidate_count": 307,
+    "shadow_scored_fact_count": 19,
+    "shadow_high_alignment_fact_count": 0,
+    "shadow_scored_observation_count": 13,
+    "shadow_high_alignment_observation_count": 2,
+    "shadow_slot_hotspots": {
+      "AI_ROI": 8,
+      "RATE_PATH": 3,
+      "EQUIPMENT_ORDER": 1
+    },
+    "section_index_count": 3,
+    "fact_section_path_coverage": 1.0,
+    "observation_section_path_coverage": 1.0,
+    "denoise_hook": {
+      "enabled": true,
+      "removed_count": 35,
+      "pattern_counts": {
+        "phone": 11,
+        "analyst_identity": 14,
+        "email": 8,
+        "extra:\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b": 8,
+        "disclaimer": 2
+      }
+    }
+  },
+  "rule_layer_candidates_count": 0,
+  "metadata_layer_version": "metadata_layer_v2",
+  "metadata_layer": {
+    "title": "The Flow Show: Long Detroit, short Davos",
+    "subtitle": "Chart 2: Japanese debasement",
+    "source": "BOFA",
+    "source_full_name": "BofA Securities",
+    "publish_date_iso": "2026-01-22T00:00:00+00:00",
+    "publish_timezone": "UTC",
+    "observation_time": 1769040000,
+    "analyst_names": [],
+    "analyst_emails": [],
+    "report_id": null
+  },
+  "metadata_validation": {
+    "checks": {
+      "title": true,
+      "source": true,
+      "publish_time": true,
+      "analyst_names": false
+    },
+    "flags": [
+      "missing_analyst_names"
+    ],
+    "score": 0.75
+  },
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass"
+}

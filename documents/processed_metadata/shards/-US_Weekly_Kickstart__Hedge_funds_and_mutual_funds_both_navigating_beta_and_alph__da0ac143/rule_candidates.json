@@ -1,0 +1,169 @@
+{
+  "status": "ok",
+  "doc_id": "ffaf37eaceb1",
+  "content_hash": "ffaf37eaceb1f6478c1d85a70a504ceeed2ed204df31e54d7926ff0d587926ce",
+  "source_folder": "documents/研报/美国每周要点：对冲基金和共同基金均应对贝塔和阿尔法逆风-US Weekly Kickstart_ Hedge funds and mutual funds both navigating beta and alpha headwinds",
+  "source_files": {
+    "md": "documents/研报/美国每周要点：对冲基金和共同基金均应对贝塔和阿尔法逆风-US Weekly Kickstart_ Hedge funds and mutual funds both navigating beta and alpha headwinds/美国每周要点：对冲基金和共同基金均应对贝塔和阿尔法逆风-US Weekly Kickstart_ Hedge funds and mutual funds both navigating beta and alpha headwinds.md",
+    "content_list": "documents/研报/美国每周要点：对冲基金和共同基金均应对贝塔和阿尔法逆风-US Weekly Kickstart_ Hedge funds and mutual funds both navigating beta and alpha headwinds/美国每周要点：对冲基金和共同基金均应对贝塔和阿尔法逆风-US Weekly Kickstart_ Hedge funds and mutual funds both navigating beta and alpha headwinds+内容列表.json",
+    "layout": "documents/研报/美国每周要点：对冲基金和共同基金均应对贝塔和阿尔法逆风-US Weekly Kickstart_ Hedge funds and mutual funds both navigating beta and alpha headwinds/美国每周要点：对冲基金和共同基金均应对贝塔和阿尔法逆风-US Weekly Kickstart_ Hedge funds and mutual funds both navigating beta and alpha headwinds+布局.json",
+    "model": "documents/研报/美国每周要点：对冲基金和共同基金均应对贝塔和阿尔法逆风-US Weekly Kickstart_ Hedge funds and mutual funds both navigating beta and alpha headwinds/97d18a34-0719-45ab-9ac3-b09498e3c40f_model.json"
+  },
+  "source": "GS",
+  "source_full_name": "Goldman Sachs",
+  "source_account": "GS",
+  "title": "US Weekly Kickstart: Hedge funds and mutual funds both navigating beta and alpha headwinds",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": "22 August 2025",
+  "publish_date_iso": "2025-08-22T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1755820800,
+  "ingest_time": 1771156223,
+  "doc_type": "Weekly Report",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 19,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 100,
+      "list": 2,
+      "header": 58,
+      "footer": 20,
+      "image": 29,
+      "page_number": 18,
+      "table": 8
+    },
+    "table_count": 8,
+    "image_count": 29,
+    "text_count": 100,
+    "list_count": 2
+  },
+  "tickers": [
+    "AAPL",
+    "ADI",
+    "AJG",
+    "AMD",
+    "AMP",
+    "AMZN",
+    "APP",
+    "AVGO",
+    "BEN",
+    "BKNG",
+    "BRO",
+    "COF",
+    "COIN",
+    "CRH",
+    "DELL",
+    "EG",
+    "EPAM",
+    "FDS",
+    "GOOGL",
+    "GS",
+    "MCK",
+    "META",
+    "MMM",
+    "MRNA",
+    "ORCL",
+    "PKG",
+    "PLTR",
+    "PSKY",
+    "SCHW",
+    "SMCI",
+    "TSLA"
+  ],
+  "primary_ticker": "AMP",
+  "causal_signals": [
+    "cost",
+    "yield",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "AAPL",
+      "ADI",
+      "AJG",
+      "AMD",
+      "AMZN",
+      "APP",
+      "AVGO",
+      "BKNG",
+      "BRO",
+      "COF",
+      "COIN",
+      "CRH",
+      "DELL",
+      "EPAM",
+      "GOOGL",
+      "MCK",
+      "META",
+      "MRNA",
+      "ORCL",
+      "PKG",
+      "PLTR",
+      "PSKY",
+      "SCHW",
+      "SMCI",
+      "TSLA"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}

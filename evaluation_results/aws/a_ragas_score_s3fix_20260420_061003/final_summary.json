@@ -1,0 +1,128 @@
+{
+  "run_id": "a_ragas_score_s3fix_20260420_061003",
+  "generated_at": "2026-04-19T22:20:12.639925",
+  "summary": {
+    "total_tests": 20,
+    "average_scores": {
+      "faithfulness": 0.5653571428571429,
+      "context_recall": 0.95,
+      "context_precision": 0.9999999998999997,
+      "context_entities_recall": 0.0,
+      "answer_relevancy": 0.19471167237080383,
+      "entity_match": 1.0
+    },
+    "timeout_count": 0,
+    "timeout_rate": 0.0,
+    "top_3_failed_cases": [
+      {
+        "question": "若同一公司研发费用率从15%升至19%，同时销售费用率保持稳定，应如何解读？",
+        "avg_score": 0.49999999998,
+        "scores": {
+          "faithfulness": 0.5,
+          "context_recall": 0.0,
+          "context_precision": 0.9999999999,
+          "context_entities_recall": null,
+          "answer_relevancy": 0.0,
+          "entity_match": 1.0
+        }
+      }
+    ],
+    "batch_timeout_rates": {
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0
+    }
+  },
+  "batch_summaries": [
+    {
+      "run_id": "a_ragas_score_s3fix_20260420_061003",
+      "batch_id": 1,
+      "status": "completed",
+      "range_start": 0,
+      "range_end": 5,
+      "total_tests": 5,
+      "average_scores": {
+        "faithfulness": 0.45,
+        "context_recall": 1.0,
+        "context_precision": 0.9999999999,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.2570061204225611,
+        "entity_match": 1.0
+      },
+      "timeout_count": 0,
+      "timeout_rate": 0.0,
+      "top_3_failed_cases": []
+    },
+    {
+      "run_id": "a_ragas_score_s3fix_20260420_061003",
+      "batch_id": 2,
+      "status": "completed",
+      "range_start": 5,
+      "range_end": 10,
+      "total_tests": 5,
+      "average_scores": {
+        "faithfulness": 0.47000000000000003,
+        "context_recall": 0.8,
+        "context_precision": 0.9999999999,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.05832454091429209,
+        "entity_match": 1.0
+      },
+      "timeout_count": 0,
+      "timeout_rate": 0.0,
+      "top_3_failed_cases": [
+        {
+          "question": "若同一公司研发费用率从15%升至19%，同时销售费用率保持稳定，应如何解读？",
+          "avg_score": 0.49999999998,
+          "scores": {
+            "faithfulness": 0.5,
+            "context_recall": 0.0,
+            "context_precision": 0.9999999999,
+            "context_entities_recall": null,
+            "answer_relevancy": 0.0,
+            "entity_match": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "run_id": "a_ragas_score_s3fix_20260420_061003",
+      "batch_id": 3,
+      "status": "completed",
+      "range_start": 10,
+      "range_end": 15,
+      "total_tests": 5,
+      "average_scores": {
+        "faithfulness": 0.6847619047619047,
+        "context_recall": 1.0,
+        "context_precision": 0.9999999999,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.19689947252316936,
+        "entity_match": 1.0
+      },
+      "timeout_count": 0,
+      "timeout_rate": 0.0,
+      "top_3_failed_cases": []
+    },
+    {
+      "run_id": "a_ragas_score_s3fix_20260420_061003",
+      "batch_id": 4,
+      "status": "completed",
+      "range_start": 15,
+      "range_end": 20,
+      "total_tests": 5,
+      "average_scores": {
+        "faithfulness": 0.6566666666666667,
+        "context_recall": 1.0,
+        "context_precision": 0.9999999999,
+        "context_entities_recall": 0.0,
+        "answer_relevancy": 0.2666165556231928,
+        "entity_match": 1.0
+      },
+      "timeout_count": 0,
+      "timeout_rate": 0.0,
+      "top_3_failed_cases": []
+    }
+  ]
+}

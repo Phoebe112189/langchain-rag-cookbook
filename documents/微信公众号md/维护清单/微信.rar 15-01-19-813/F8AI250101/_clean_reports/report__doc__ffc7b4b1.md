@@ -1,0 +1,105 @@
+# 删除报告：我们为什么思考.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/我们为什么思考.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/F8AI250101/_clean_reports/report__doc__ffc7b4b1.md
+
+## 统计
+- 原始行数: 484
+- 正则后行数: 392
+- 最终行数: 392
+- 正则删除行数(估算): 43
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 43
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfZRj2DGicLXqajjlEs4zP2H6g5Ts71oiaMUX0ibxosUAPO9T34NH8RA3zA/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 机器学习中的一个经典思想是定义一个具有潜在（隐藏）变量的概率模型z和一个可见变量y， 在哪里y被赋予我们的学习算法。对潜在变量的可能值进行边缘化（求和）使我们能够表达可见变量的丰富分布，  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfFVyQxrXecmq3Loic0BSiaPY4ksGibYVXiamancyj58FegCZeib65BAIP2UA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQf8XCRa0GUMZDfs14MtwC1qmM17rymicBjqIibhFYiaKA3UldwX2b4vQt3g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQf1bLx2y9PjWhLTibRVHrxkFLBML59qAJalC59lxhIIU3NImACmdicILAQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfBelFLibJJu5W5wuDUKz68iaT3RcMuI8ziclCdfBYIqyV5YYxE78ibV499Q/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfuEMn2yHsJoY7BqKVod29z8lllRrpvadC4769lZ4W0S4fqs1EmPaeOA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfbRRlHtMkUP0OCJhOGyoO9frbzwl6syHYFPuDNAIV7NE24DCoGc1ic8Q/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfEXShWFAu40I2Via1VicHUAwiaPdS9MicOQbXk5S6MiaSL9uicGdCkuB0CbQQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfk65Cj5ZI7BsQMg8QE3fibuJwRyKXoxAQW4A5E6brEeVbABydrMxXKfw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfuMKMnU0WLWVFWHnZpAibCUutkXB6LGvuUcQhoOV5qNdzEaTouAlL8Pw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfFWsppibh4U7bkLOriclOKCaGo5aicw1OhIg38Jdian8jNKQuvT9SNxCssg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfibZaaa2WFeYia8P72C4TicL7nfaN6BWNLZ0PQKwMouUgic1JjHz2VFt7Xw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfyaib7LMVBhiaiaWPQLymicicIs0YQHnedmIrm1btjhpp8YGMQ6HzL8KvQPw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfqcEiaDBfU8D5BS6350Qh0m2lJnknicefFMZlECibD8IckYvvjQMJmicYSg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQf2sKicT9lHSPsCSgPYRG4d5y6wdqfticdaz7uj6gE7zNVbHCs75vgad5A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfx7UBfhmWiaj36jEFxOnzboLQSzXZlpcU8p2uTQZwXI6TJ4zsYcgic9Tw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfqgiaeANWhRfuHAebWb3WHUEqDWNHVwPVgbacianUc8cG8dTZCkmiayF2g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfVqUpPxXk3sxmcdKhNfAWaTwJibQHBiccgJHv8fgbdaogphvNhaMEB4Wg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfauicicxsHC1dSmMmsBR6wQ1RhnO0tRLQqCGTj4LCtQTcvXz3xF78rVSg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfAplnngBniaO8Kb1fniboibkAGGZkdQreIpRtBtURLibibErqmznBYb3RQzg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfrzgeC6wKaejw28ygnib1zo2Xx7mZudZliaKwyZ3iaayg7gN4zAEZYIRRg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfRKrQe5icWTK8gxu2mIY00lA2UXeV4ZyFmR1ypV7xSFafAqYRiaf6WpGQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQf34YfIpWVjtr6xeCFo5IwT33uvHhdX6XSl1A2WnaT2FHtMOhiaqVJYtA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQf7B34JbUzwVq5ra750GGgLmOZy3GZQhrtibzhWnKqALEvibhJrQWNrmXw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfJqNm21F7dp0cT8o12O54b8K0zYQnY8L4degu3N2g7FibRIXBzWp05KA/640?wx_fmt=png&from=appmsg)
+- 我们的目标是最大化正确答案的边际可能性，p（y∣x），给定每个问题的推理轨迹数量，  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfov1agIzxaZ6gHwdmeYIzrN6pzsrqlnsuOWs6jYiceDNBD7DkcKP8pBQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQflePiaaWJnamRahEJdQbxaOF6aiaJEKH3TtDwUfticMZUeUvX0SlKfyn9g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfbHMhV7GtZmYkoYKGQUa9ooVnq4WDkgvJ3qVEyMueicIPE94yeRLL9qg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQf0RBcNMR1ibau2ibKxBPeffOhVdayJDBR6XuLC4fmyoj9MsrDFeRhLc9g/640?wx_fmt=png&from=appmsg)
+- 由于预训练模型已经具备生成思路链的能力，因此直观的做法是设计一个迭代改进过程，在这个过程中，我们生成多个 CoT，并仅根据能够得出正确答案的原理对模型进行微调。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQftfsqGfe8oK6EtsKwf9THellEibHcdaY2dXRyib8eZZI5ptrGHX30zDjw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQf0gkqaxKlX1uwVyO1ticUA3J0QYq08h0g1eOiaiark5UOKAldHBFtb5Zug/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfjPO3wZJvzCmjyRiaELHAOKgA0ncJrSUiaXXy6Ria1e3w6b0E8BwczHiauQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfXa9q1HFD9QNAKGIl5wpTO9jmUr5640niaAcxK7vnTk2Vg2ZkMxJtWaQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfnBINTduT4pewkSsyiaALteYQhEarqQkhQqKkzfqMtWSfDzSKhWzMpbQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQffAcibGD8CPiakib3f8jic2X0IdVK1kle2cUN4rUiafL5knVacvgNAze9Qzg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfIia0wibd4M5pdibMhZIgf3g3ibAialtLau5B2dVTamp8l0Qjf1S59lHV1cw/640?wx_fmt=png&from=appmsg)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfZRj2DGicLXqajjlEs4zP2H6g5Ts71oiaMUX0ibxosUAPO9T34NH8RA3zA/0?wx_fmt=jpeg)
+- a8ent a8ent [F8AI](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 机器学习中的一个经典思想是定义一个具有潜在（隐藏）变量的概率模型z和一个可见变量y， 在哪里y被赋予我们的学习算法。对潜在变量的可能值进行边缘化（求和）使我们能够表达可见变量的丰富分布，  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfFVyQxrXecmq3Loic0BSiaPY4ksGibYVXiamancyj58FegCZeib65BAIP2UA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQf8XCRa0GUMZDfs14MtwC1qmM17rymicBjqIibhFYiaKA3UldwX2b4vQt3g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQf1bLx2y9PjWhLTibRVHrxkFLBML59qAJalC59lxhIIU3NImACmdicILAQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfBelFLibJJu5W5wuDUKz68iaT3RcMuI8ziclCdfBYIqyV5YYxE78ibV499Q/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfuEMn2yHsJoY7BqKVod29z8lllRrpvadC4769lZ4W0S4fqs1EmPaeOA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfbRRlHtMkUP0OCJhOGyoO9frbzwl6syHYFPuDNAIV7NE24DCoGc1ic8Q/640?wx_fmt=png&from=appmsg)
+- ###   
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfEXShWFAu40I2Via1VicHUAwiaPdS9MicOQbXk5S6MiaSL9uicGdCkuB0CbQQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfk65Cj5ZI7BsQMg8QE3fibuJwRyKXoxAQW4A5E6brEeVbABydrMxXKfw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfuMKMnU0WLWVFWHnZpAibCUutkXB6LGvuUcQhoOV5qNdzEaTouAlL8Pw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfFWsppibh4U7bkLOriclOKCaGo5aicw1OhIg38Jdian8jNKQuvT9SNxCssg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfibZaaa2WFeYia8P72C4TicL7nfaN6BWNLZ0PQKwMouUgic1JjHz2VFt7Xw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfyaib7LMVBhiaiaWPQLymicicIs0YQHnedmIrm1btjhpp8YGMQ6HzL8KvQPw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfqcEiaDBfU8D5BS6350Qh0m2lJnknicefFMZlECibD8IckYvvjQMJmicYSg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQf2sKicT9lHSPsCSgPYRG4d5y6wdqfticdaz7uj6gE7zNVbHCs75vgad5A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfx7UBfhmWiaj36jEFxOnzboLQSzXZlpcU8p2uTQZwXI6TJ4zsYcgic9Tw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfqgiaeANWhRfuHAebWb3WHUEqDWNHVwPVgbacianUc8cG8dTZCkmiayF2g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfVqUpPxXk3sxmcdKhNfAWaTwJibQHBiccgJHv8fgbdaogphvNhaMEB4Wg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfauicicxsHC1dSmMmsBR6wQ1RhnO0tRLQqCGTj4LCtQTcvXz3xF78rVSg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfAplnngBniaO8Kb1fniboibkAGGZkdQreIpRtBtURLibibErqmznBYb3RQzg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfrzgeC6wKaejw28ygnib1zo2Xx7mZudZliaKwyZ3iaayg7gN4zAEZYIRRg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfRKrQe5icWTK8gxu2mIY00lA2UXeV4ZyFmR1ypV7xSFafAqYRiaf6WpGQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQf34YfIpWVjtr6xeCFo5IwT33uvHhdX6XSl1A2WnaT2FHtMOhiaqVJYtA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQf7B34JbUzwVq5ra750GGgLmOZy3GZQhrtibzhWnKqALEvibhJrQWNrmXw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfJqNm21F7dp0cT8o12O54b8K0zYQnY8L4degu3N2g7FibRIXBzWp05KA/640?wx_fmt=png&from=appmsg)
+- 我们的目标是最大化正确答案的边际可能性，p（y∣x），给定每个问题的推理轨迹数量，  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfov1agIzxaZ6gHwdmeYIzrN6pzsrqlnsuOWs6jYiceDNBD7DkcKP8pBQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQflePiaaWJnamRahEJdQbxaOF6aiaJEKH3TtDwUfticMZUeUvX0SlKfyn9g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfbHMhV7GtZmYkoYKGQUa9ooVnq4WDkgvJ3qVEyMueicIPE94yeRLL9qg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQf0RBcNMR1ibau2ibKxBPeffOhVdayJDBR6XuLC4fmyoj9MsrDFeRhLc9g/640?wx_fmt=png&from=appmsg)
+- 由于预训练模型已经具备生成思路链的能力，因此直观的做法是设计一个迭代改进过程，在这个过程中，我们生成多个 CoT，并仅根据能够得出正确答案的原理对模型进行微调。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQftfsqGfe8oK6EtsKwf9THellEibHcdaY2dXRyib8eZZI5ptrGHX30zDjw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQf0gkqaxKlX1uwVyO1ticUA3J0QYq08h0g1eOiaiark5UOKAldHBFtb5Zug/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfjPO3wZJvzCmjyRiaELHAOKgA0ncJrSUiaXXy6Ria1e3w6b0E8BwczHiauQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfXa9q1HFD9QNAKGIl5wpTO9jmUr5640niaAcxK7vnTk2Vg2ZkMxJtWaQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfnBINTduT4pewkSsyiaALteYQhEarqQkhQqKkzfqMtWSfDzSKhWzMpbQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQffAcibGD8CPiakib3f8jic2X0IdVK1kle2cUN4rUiafL5knVacvgNAze9Qzg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/XIF3DGOewhJUMnUqoibRYS6e6O8MZcWQfIia0wibd4M5pdibMhZIgf3g3ibAialtLau5B2dVTamp8l0Qjf1S59lHV1cw/640?wx_fmt=png&from=appmsg)

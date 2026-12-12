@@ -1,0 +1,107 @@
+# 删除报告：GPU计算的工作原理.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/GPU计算的工作原理.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__GPU__390f6d79.md
+
+## 统计
+- 原始行数: 289
+- 正则后行数: 235
+- 最终行数: 235
+- 正则删除行数(估算): 44
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 44
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlc8RRqVHsYj5fguunibIdhicSHSb3ChZdLZO09wibibsibTQTsDEiayQafYUA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlvnTXzSI0L50oA7Yd7diaviap0Z5E56p2GeC2r4pzV1bLBqYPyibAjjkGQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlTnAib9j09mKkLZXic8ZUJcZaT3hyIQXfzMetNyAjvHRQ9jRr8A2D7NfA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlsqLwsbQzB9ibLLMhicnacagUHraKtJZeCvw5M82oPGswyk960WVJsh3w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlJ2rctARHHbtWdeSSJeoTRsBibdwgZWTD9lu0MBFc9wfvq6yKndhibSlQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlv70DnloaicwPHjBKicYnOcHHHYFF7dp96vpBmUyD5SibricQ5MfjQkI26A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXliaFHzYnWdQHUZCVtegg5xSic1tNygmUtPsAibWeBc6ospyUO2loX6HpRg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlAGricR8vRZOibwqKiao31PvmsRBUr54oknRoCSUm391lpdkhpTuwRR0Jg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXljKFJatsFjUgdxd0a8JWXFHgX2yKia43UH6d3VLdYQwsdA4zy6ukRa4A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlicAxRSVWiblec3fKLSsBpG2icGI8KUVXjBFcP6wsibGA0VIvyTU1kDRZTA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXl5ISzwK3XHeGpm3DO9rQcQSKgpgy3tEbcgwEySriaSSNGkjHoo7ib6M5g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlPAw3LMciahf6LCU8dCxOH7yjqibYA4F229lJhq82YFlwCsoC1HJKUG3Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlK1gatjzM0SareRwejkW2xKHePwgIlnftsRicFgJNUH0h7H2WdOZlIJw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXl4mOibtJYrZQhs7dOicE8xj3TjHXqAGxdbLpSECKP7zlFlsSDhCJicIHmA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlSKsrnNHm83QIibic77m0K1WMibr7jRhRVvJpdSJ4k2S3pLMPj91KdmThg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlvabsJjK02h8LO51MH8icUCudsjhbhxxcLwCxwj8YhxmbUjNXFPaDhfw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlar2XdyUHmHksdHiafOLvYzwQ6rsbNjaia1KIFvOKePgWytgfXjAnvBQA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlfTYDwP4e9f4r4LU3YJk6Zlbye4JGCdR456oPO3KeK1kqEFH4umuxLg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlZ4drXPnQicvKPYR7T0ssyQHLWAFv28ibqMegQRaePPGeFqngaKMkXf7A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXl36BGjgXj5ubauqgfSiaTyxg0iaz57LeDxMicDpmWiaML7Q9DT0GU1K6hDQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXl8csE5NYMxBwbQ0ibCDZsD4ogTPuLnvwsERTj3GvhKM1n9vFqaiaIGR9g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlYaDBAR9XlVXE7Fey21SzSNBibQUzwguh2vShoCCnaibFGRXhIBUaPLGQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlWLmk1IVttpj6G88Y7tI1pBu6JeHZYk2qy5tnpzRogBk2yjIFUG98CQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXl7BwRFIKLaFc0SickgeZmBBcyJ1kIsib85n8mKmk3y1H9txWkaBXbVibsg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlw4qobG186vibWlfrXaJp5ZFq9NQ5OPiaQ9Eb542YT07YeHLbR9Gkhib4A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXluqicJ5pUxHicR0Kict52HG9vuO60wjjholu1ZpntYCg3ibGk7OWrbibYhAg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlc1ibibmZo94JkAYDqwQwvckxwG0bjMU8UQEWZnPK1n8hSn4uctNHlnSA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXl2ALibqkdhyxJMicSWESOP2sjSG0t2NU7Y3iaUFRl0WvIOn4yZJlxMK1ZA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXl1yyRAnX5h4m2PmibC3GkoGldibn3Hr4jpR5iaQyJCfeLo7eXrue6sky0w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlibN504HGhF6AR7CzLbAby6TZ8sNswTckWRAYwnIpY9oeaQIz5I6oIVw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlCYRIHa2a6W1yx012r0F2JgC8r7tagRvOBmqGb5AXDG3Uf8O6A0g1DQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXl85LrwoPDW67KgPibgkrgo5cOhBt2CEdlCDa7w3xvy8GM95xgpdMiaKNA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlLtPheMw3yvoCDnZh2EW2AxSepfeeib463y1y1dNn7ZiaelayPQ4ECebw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlzgETrc7PScibllUDdDxicZZpp7aJTibxKfKalic1Esg7fUmR0x1G8IGCjQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXltql5RvQqkXq877CqVNLDI7FwGJEhaa7jOc2WSzlCA80Z4X8lpjM67w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlju2E9Iiak1iaQmMMwVclxIs0bkWDp3ernXqSBTdz44kvzAX3vcLdte8w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlpudrTicicmOTtVuksBBhicPo061na7ibm8W5djn3bicqAxSPpXmgVA6oibTA/640?wx_fmt=jpeg&from=appmsg)
+- 我们再次回到带宽和延迟的问题上。之前已经看过那张表，现在我们可以重点看看张量核心的计算强度需要多少带宽来支撑。在之前的幻灯片中，我在400的位置画了一条线，代表了张量核心的计算强度。这意味着它需要从主存储器（如HBM存储器）中读取和写入大量的数据。但如果能够从L2缓存中读取数据，那么计算强度将降低到只有156；而如果能够始终从共享内存中读取数据，那么计算强度更是降低到只有32。显然，需要充分利用缓存机制，以便在较小的矩阵规模下也能使张量核心高效运行。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlBzLib2oicibub3sADdiaicKiaN8PVO2TGqDlYwJ9gEYLnr99kpC2icOHYlMbA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlOMRjIW2gOor9JXAf1pv9icWPiaCYelyia8zAR6ZbU3EMc5VSUTtgt9zJA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlc8RRqVHsYj5fguunibIdhicSHSb3ChZdLZO09wibibsibTQTsDEiayQafYUA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlvnTXzSI0L50oA7Yd7diaviap0Z5E56p2GeC2r4pzV1bLBqYPyibAjjkGQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlTnAib9j09mKkLZXic8ZUJcZaT3hyIQXfzMetNyAjvHRQ9jRr8A2D7NfA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlsqLwsbQzB9ibLLMhicnacagUHraKtJZeCvw5M82oPGswyk960WVJsh3w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlJ2rctARHHbtWdeSSJeoTRsBibdwgZWTD9lu0MBFc9wfvq6yKndhibSlQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlv70DnloaicwPHjBKicYnOcHHHYFF7dp96vpBmUyD5SibricQ5MfjQkI26A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXliaFHzYnWdQHUZCVtegg5xSic1tNygmUtPsAibWeBc6ospyUO2loX6HpRg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlAGricR8vRZOibwqKiao31PvmsRBUr54oknRoCSUm391lpdkhpTuwRR0Jg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXljKFJatsFjUgdxd0a8JWXFHgX2yKia43UH6d3VLdYQwsdA4zy6ukRa4A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlicAxRSVWiblec3fKLSsBpG2icGI8KUVXjBFcP6wsibGA0VIvyTU1kDRZTA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXl5ISzwK3XHeGpm3DO9rQcQSKgpgy3tEbcgwEySriaSSNGkjHoo7ib6M5g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlPAw3LMciahf6LCU8dCxOH7yjqibYA4F229lJhq82YFlwCsoC1HJKUG3Q/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlK1gatjzM0SareRwejkW2xKHePwgIlnftsRicFgJNUH0h7H2WdOZlIJw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXl4mOibtJYrZQhs7dOicE8xj3TjHXqAGxdbLpSECKP7zlFlsSDhCJicIHmA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlSKsrnNHm83QIibic77m0K1WMibr7jRhRVvJpdSJ4k2S3pLMPj91KdmThg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlvabsJjK02h8LO51MH8icUCudsjhbhxxcLwCxwj8YhxmbUjNXFPaDhfw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlar2XdyUHmHksdHiafOLvYzwQ6rsbNjaia1KIFvOKePgWytgfXjAnvBQA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlfTYDwP4e9f4r4LU3YJk6Zlbye4JGCdR456oPO3KeK1kqEFH4umuxLg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlZ4drXPnQicvKPYR7T0ssyQHLWAFv28ibqMegQRaePPGeFqngaKMkXf7A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXl36BGjgXj5ubauqgfSiaTyxg0iaz57LeDxMicDpmWiaML7Q9DT0GU1K6hDQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXl8csE5NYMxBwbQ0ibCDZsD4ogTPuLnvwsERTj3GvhKM1n9vFqaiaIGR9g/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlYaDBAR9XlVXE7Fey21SzSNBibQUzwguh2vShoCCnaibFGRXhIBUaPLGQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlWLmk1IVttpj6G88Y7tI1pBu6JeHZYk2qy5tnpzRogBk2yjIFUG98CQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXl7BwRFIKLaFc0SickgeZmBBcyJ1kIsib85n8mKmk3y1H9txWkaBXbVibsg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlw4qobG186vibWlfrXaJp5ZFq9NQ5OPiaQ9Eb542YT07YeHLbR9Gkhib4A/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXluqicJ5pUxHicR0Kict52HG9vuO60wjjholu1ZpntYCg3ibGk7OWrbibYhAg/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlc1ibibmZo94JkAYDqwQwvckxwG0bjMU8UQEWZnPK1n8hSn4uctNHlnSA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXl2ALibqkdhyxJMicSWESOP2sjSG0t2NU7Y3iaUFRl0WvIOn4yZJlxMK1ZA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXl1yyRAnX5h4m2PmibC3GkoGldibn3Hr4jpR5iaQyJCfeLo7eXrue6sky0w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlibN504HGhF6AR7CzLbAby6TZ8sNswTckWRAYwnIpY9oeaQIz5I6oIVw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlCYRIHa2a6W1yx012r0F2JgC8r7tagRvOBmqGb5AXDG3Uf8O6A0g1DQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXl85LrwoPDW67KgPibgkrgo5cOhBt2CEdlCDa7w3xvy8GM95xgpdMiaKNA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlLtPheMw3yvoCDnZh2EW2AxSepfeeib463y1y1dNn7ZiaelayPQ4ECebw/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlzgETrc7PScibllUDdDxicZZpp7aJTibxKfKalic1Esg7fUmR0x1G8IGCjQ/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXltql5RvQqkXq877CqVNLDI7FwGJEhaa7jOc2WSzlCA80Z4X8lpjM67w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlju2E9Iiak1iaQmMMwVclxIs0bkWDp3ernXqSBTdz44kvzAX3vcLdte8w/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlpudrTicicmOTtVuksBBhicPo061na7ibm8W5djn3bicqAxSPpXmgVA6oibTA/640?wx_fmt=jpeg&from=appmsg)
+- 我们再次回到带宽和延迟的问题上。之前已经看过那张表，现在我们可以重点看看张量核心的计算强度需要多少带宽来支撑。在之前的幻灯片中，我在400的位置画了一条线，代表了张量核心的计算强度。这意味着它需要从主存储器（如HBM存储器）中读取和写入大量的数据。但如果能够从L2缓存中读取数据，那么计算强度将降低到只有156；而如果能够始终从共享内存中读取数据，那么计算强度更是降低到只有32。显然，需要充分利用缓存机制，以便在较小的矩阵规模下也能使张量核心高效运行。  
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlBzLib2oicibub3sADdiaicKiaN8PVO2TGqDlYwJ9gEYLnr99kpC2icOHYlMbA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picGTVkBfWW7ibCOI0SSAOxXlOMRjIW2gOor9JXAf1pv9icWPiaCYelyia8zAR6ZbU3EMc5VSUTtgt9zJA/640?wx_fmt=jpeg&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

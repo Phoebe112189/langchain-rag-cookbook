@@ -1,0 +1,201 @@
+{
+    "company_focus": "Energy, Clean Tech & Utilities / Goldman Sachs",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "ConocoPhillips",
+            "type": "Company"
+        },
+        {
+            "name": "Chevron",
+            "type": "Company"
+        },
+        {
+            "name": "Suncor Energy",
+            "type": "Company"
+        },
+        {
+            "name": "Centrus Energy",
+            "type": "Company"
+        },
+        {
+            "name": "Oklo",
+            "type": "Company"
+        },
+        {
+            "name": "Meta",
+            "type": "Company"
+        },
+        {
+            "name": "NuScale",
+            "type": "Company"
+        },
+        {
+            "name": "Chemico Westinghouse",
+            "type": "Company"
+        },
+        {
+            "name": "Brookfield",
+            "type": "Company"
+        },
+        {
+            "name": "WTI Oil",
+            "type": "Macro"
+        },
+        {
+            "name": "Natural Gas",
+            "type": "Sector"
+        },
+        {
+            "name": "Nuclear Energy",
+            "type": "Sector"
+        },
+        {
+            "name": "SMR",
+            "type": "Product"
+        },
+        {
+            "name": "LNG",
+            "type": "Product"
+        },
+        {
+            "name": "Demand Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "Target Price",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "Oil Market",
+            "type": "MARKET_OUTLOOK",
+            "properties": {
+                "year": "2027-E",
+                "value": "Demand growth > Non-OPEC supply",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Investors expect demand growth to exceed non-OPEC supply growth after 2027.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "ConocoPhillips",
+            "target": "Venezuela",
+            "type": "DEBT_RECOVERY",
+            "properties": {
+                "year": "2026",
+                "value": "$12 billion",
+                "numeric_value": 12.0,
+                "unit": "USD bn",
+                "logic": "ConocoPhillips could recover $12 billion in debt owed by the Venezuelan government.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Natural Gas",
+            "target": "USA",
+            "type": "PRODUCTION_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "3%+",
+                "numeric_value": 0.03,
+                "unit": "percentage",
+                "logic": "U.S. natural gas production growth is expected to remain above 3%.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "US Department of Energy",
+            "target": "Centrus Energy",
+            "type": "GOVERNMENT_FUNDING",
+            "properties": {
+                "year": "2026",
+                "value": "$3 billion",
+                "numeric_value": 3.0,
+                "unit": "USD bn",
+                "logic": "The DOE provided nearly $3 billion to 3 companies, including Centrus Energy, for uranium enrichment.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Meta",
+            "target": "Oklo",
+            "type": "STRATEGIC_AGREEMENT",
+            "properties": {
+                "year": "2026",
+                "value": "1.2 GW",
+                "numeric_value": 1.2,
+                "unit": "GW",
+                "logic": "Meta signed a binding agreement with Oklo to deploy 1.2 GW of Aurora nuclear reactors by 2034.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "US Government",
+            "target": "Nuclear Energy",
+            "type": "INVESTMENT_PLAN",
+            "properties": {
+                "year": "2026-E",
+                "value": "$80 billion",
+                "numeric_value": 80.0,
+                "unit": "USD bn",
+                "logic": "US government will invest at least $80 billion for large nuclear reactor projects.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Suncor Energy",
+            "target": "Production",
+            "type": "OPERATIONAL_METRIC",
+            "properties": {
+                "year": "2026",
+                "value": "900,000+ barrels/day",
+                "numeric_value": 900000.0,
+                "unit": "barrels/day",
+                "logic": "Suncor Energy's daily production exceeds 900,000 barrels.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "LNG Market",
+            "target": "Supply",
+            "type": "MARKET_RISK",
+            "properties": {
+                "year": "2027-2029",
+                "value": "Massive supply influx",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "The LNG market faces challenges from massive supply influx during 2027-2029.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "WTI Oil",
+            "target": "Activity",
+            "type": "SENSITIVITY_ANALYSIS",
+            "properties": {
+                "year": "2026",
+                "value": "$40 range",
+                "numeric_value": 40.0,
+                "unit": "USD",
+                "logic": "If WTI falls to the $40 range, industry activity will remain relatively stable.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        }
+    ]
+}

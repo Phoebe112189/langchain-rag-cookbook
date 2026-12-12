@@ -1,0 +1,446 @@
+{
+  "status": "ok",
+  "doc_id": "6e753c72cf84",
+  "content_hash": "6e753c72cf84d189091cb1ffe603fa69dd874fe88e41ef0cb2735475e29b1f4e",
+  "source_folder": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks",
+  "source_files": {
+    "md": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks.md",
+    "content_list": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks+内容列表.json",
+    "layout": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks+布局.json",
+    "model": "/Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/研报/美国半导体 - 2025 年第四季度财报前瞻：AVGO、NVDA、ADI、NXPI 为首选标的-US Semiconductors 4Q25 Earnings Preview AVGO NVDA ADI NXPI Top Picks/32a364c9-72c0-4a86-b7bc-d0318d557219_model.json"
+  },
+  "source": "CITI",
+  "source_full_name": "Citi",
+  "source_account": "CITI",
+  "title": "US Semiconductors: CITI'S TAKE",
+  "subtitle": "Atif Malik AC",
+  "language": "en",
+  "publish_date_raw": "20 Jan 2026 05:00:00 ET",
+  "publish_date_iso": "2026-01-20T05:00:00-05:00",
+  "publish_timezone": "ET",
+  "observation_time": 1768903200,
+  "ingest_time": 1771152004,
+  "doc_type": "Earnings Preview",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 26,
+  "page_count_header": 26,
+  "page_count_consistent": true,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 119,
+      "header": 103,
+      "footer": 2,
+      "list": 8,
+      "table": 18,
+      "page_number": 25,
+      "image": 14
+    },
+    "table_count": 18,
+    "image_count": 14,
+    "text_count": 119,
+    "list_count": 8
+  },
+  "tickers": [
+    "AAPL",
+    "ADI",
+    "AMD",
+    "AMP",
+    "AMZN",
+    "APH",
+    "AVGO",
+    "C",
+    "ETR",
+    "FDS",
+    "INTC",
+    "MCHP",
+    "META",
+    "MPWR",
+    "MRVL",
+    "MSFT",
+    "MU",
+    "NVDA",
+    "NXPI",
+    "ORCL",
+    "QCOM",
+    "SWKS",
+    "TSLA",
+    "TXN"
+  ],
+  "primary_ticker": "C",
+  "causal_signals": [
+    "cost",
+    "roi",
+    "yield",
+    "shortage",
+    "performance",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "ADI",
+      "AMD",
+      "AVGO",
+      "INTC",
+      "MPWR",
+      "MRVL",
+      "NVDA",
+      "NXPI",
+      "QCOM",
+      "SWKS",
+      "TXN"
+    ],
+    "candidate_count": 24,
+    "relation_type_counts": {
+      "RATING_ACTION": 11,
+      "USES_TECHNOLOGY": 1,
+      "FORECAST_METRIC": 12
+    },
+    "mapped_enum_counts": {
+      "RATING_ACTION": 11,
+      "USES_TECHNOLOGY": 1,
+      "FORECAST_METRIC": 12
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 24,
+        "accepted_candidate_count": 24,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "AVGO",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Figure 1. Coverage Ratings & Rankings | Data Center 1 AVGO $351.7 $480 Buy 0.74% 23% Accelerating y/y AI sales into 2026 + 2027",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NVDA",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Figure 1. Coverage Ratings & Rankings | 2 NVDA $186.2 $270 Buy 0.02% 45% Core AI holding on agentic and physical AI",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "MRVL",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Figure 1. Coverage Ratings & Rankings | 3 MRVL $80.5 $114 Buy 0.30% 42% Good play on networking growth; high M&amp;A appeal",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "INTC",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Figure 1. Coverage Ratings & Rankings | 5 INTC $47.0 $50 Neutral 0.00% 6% US government support helps attract foundry customers; fairly valued",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AMD",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Figure 1. Coverage Ratings & Rankings | 6 AMD $231.8 $260 Neutral 0.00% 12% Second source GPU supplier; valuation premium",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "ADI",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Figure 1. Coverage Ratings & Rankings | Analog 7 ADI $300.3 $340 Buy 1.32% 15% Industrial recovery; attractive valuation vs peers",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NXPI",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Figure 1. Coverage Ratings & Rankings | 8 NXPI $237.1 $285 Buy 1.71% 22% Analog recovery; attractive valuation vs peers",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "TXN",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Figure 1. Coverage Ratings & Rankings | 9 TXN $91.6 $235 Buy 2.96% 26% Analog recovery; defensive",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "MPWR",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Figure 1. Coverage Ratings & Rankings | 11 MPWR $1,033.2 $1,250 Buy 0.60% 22% Lower operating leverage vs peers; premium valuation",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "QCOM",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Figure 1. Coverage Ratings & Rankings | Smartphones 14 QCOM $159.4 $180 Neutral 2.23% 15% Smartphone units -5% y/y in 2020; apple modem insourcing still a headwind",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "SWKS",
+        "target_eid_candidate": "RATING_SIGNAL",
+        "relation_type_candidate": "RATING_ACTION",
+        "mapped_enum_type": "RATING_ACTION",
+        "evidence": "Figure 1. Coverage Ratings & Rankings | 17 SWKS $57.8 $80 Neutral 1.92% 43% RF industry consolidation helps w/scale and diversification;Awaiting deal approval",
+        "confidence_rule": 0.92,
+        "pattern_id": "table_rating_row",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AVGO",
+        "target_eid_candidate": "NVDA",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "We expect a good semis earnings season and expect Street estimates to go up across most of the coverage universe. We like data center semis the most on AI and general-purpose server demand, followed by analog semis given low inventory and depressed margins. We",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "QCOM",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "Qualcomm's expects the QCT handset segment to grow by low-teens QoQ in 4Q25, above normal seasonality of up  $11\\%$  QoQ primarily driven by Android handset strength. However, we question the durability of this Android strength and are Neutral-rated on QCOM gi",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AMD",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We expect AMD to report 4Q25 revenue of  $9.6 billion (up \\(4\\%$  QoQ), in line with Guidance and Consensus. Our 4Q25 EPS estimate of \\)1.35 is above Consensus of $1.31 on lower taxes.",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "AMD",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We expect AMD to guide 1Q26 revenue to \\(9.0 billion (down \\(6 \\%\\)QoQ), below Consensus of \\(\\$ 9.31\\)billion (down \\(3 \\%\\)QoQ) due to lower client, gaming and data center sales (combined \\(91 \\%\\)of 3Q25 sales). We are forecasting 1Q26 EPS of \\(\\$ 1.17\\), b",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "CDNS",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We expect CDNS to report 4Q25 revenue of  $1.43 billion (up \\(7\\%$  QoQ), slightly above Consensus of \\)1.42 (up  $6\\%$  QoQ) due to strength from its IP business (14% of sales). Our 4Q25 EPS estimate of $1.95 is above Consensus of $1.91 due to higher revenue ",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "CDNS",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We expect CDNS to guide 1Q26 revenue to \\(1.40 billion (down \\(2 \\%\\)QoQ), above Consensus of \\(\\$ 1,38\\)billion (down \\(3 \\%\\)QoQ) due to strength from its IP business. We are forecasting 1Q26 EPS of \\(\\$ 1.80\\), in line with Consensus due to higher opex.",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "CDNS",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We expect CDNS to guide C26 midpoint revenue guidance of  $6.10 billion (up 15% YoY), above Consensus of$ 5.93 billion (up 12% YoY) driven by strength from its IP business and EDA hardware sales. However, we expect CDNS to guide C26 midpoint operating margin m",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "MCHP",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We expect MCHP to report F3Q26 revenue of  $1.18 billion (up 3% QoQ), above Consensus of$ 1.15 billion (up 1% QoQ), in line with its recent positive pre-",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "MCHP",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We expect MCHP to guide F4Q26 revenue to  $1.23 billion (up 4% QoQ), above Consensus of$ 1.21 billion (up 5% QoQ) due to inventory replenishment. We are forecasting F4Q26 EPS of  $0.37, in line with Consensus of$ 0.37 as our higher sales are offset by lower gr",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "MPWR",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We expect MPWR to report 4Q25 revenue of  $745 million (up \\(1\\%$  QoQ), above Consensus of \\)741 million (up  $1\\%$  QoQ) due to strength from the Communications end market. Our 4Q25 EPS estimate of $4.71 is below Consensus of $4.73 due to higher opex.",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "MPWR",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We expect MPWR to guide 1Q26 revenue to  $750 million (flat), below Consensus of$ 735 million (-1% QoQ) due to strength from the Communications end market. We are forecasting 1Q26 EPS of $4.66, in line with Consensus of $4.57 due to higher sales.",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NXPI",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We expect NXPI to report 4Q25 revenue of  $3.30 billion (up 4% QoQ) in line with Consensus. Our 3Q25 EPS estimate of$ 2.84 is slightly above Consensus of $2.82 due to lower opex.",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "NXPI",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "We expect NXPI to guide 1Q26 revenue above our estimate of  $3.10 billion (down 6% QoQ) and Consensus of$ 3.09 billion (down 7% QoQ) due to upside from the Auto end market given lean channel inventories. We expect NXP to guide 4Q25 EPS above our estimate of  $",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1768903200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

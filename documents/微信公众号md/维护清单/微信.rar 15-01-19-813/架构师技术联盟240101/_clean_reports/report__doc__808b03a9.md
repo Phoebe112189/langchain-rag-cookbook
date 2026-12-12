@@ -1,0 +1,119 @@
+# 删除报告：芯片战争_浅析中美芯片博弈的危与机.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/芯片战争_浅析中美芯片博弈的危与机.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__doc__808b03a9.md
+
+## 统计
+- 原始行数: 115
+- 正则后行数: 6
+- 最终行数: 6
+- 正则删除行数(估算): 50
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 50
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBc0ibAan5AlsPdO2hyf7HiczjNEiac2Le7iaOs4HwABu4TGMk61T8OyiaRnVC9u2R72xjLsEaiahGhuAew/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDSic6CcMa7NuOcAbYBY0CqGlDbYaiaQ8DwHzZsibHozXiaGoYTf7SHNiaXqw2k4I271mXokc4rtrvnk2A/640?wx_fmt=png)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- **下载提醒：**《**人工智能芯片技术深度分析**》采用图文并茂，深入浅出，内容包括**人工智能芯片概述**、**人工智能芯片关键技术**、**GPU芯片技术分析**、**FPGA芯片技术分析**、**ASIC芯片技术分析**、**类脑芯片分析**、**人工智能芯片专利分析**、**人工智能芯片全球市场分析**、**人工智能芯片在国内发展情况**等7个章节。
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**，后续所有更新均免费发放（**目前44本资料**）。
+- **知识全解系列**
+- **数据备份和数据管理技术全面解析**
+- ****人工智能芯片技术深度分析****
+- **InfiniBand架构和技术实战总结(第二版)**
+- **Infiniband技术规范和协议解析**
+- ****人工智能芯片技术深度分析****
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- **服务器基础知识全解(PPT版)**
+- **服务器基础知识全解(PDF版)**
+- **SSD闪存技术基础知识全解（PPT版）**
+- **SSD闪存技术基础知识全解（PDF版）**
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- 本文来自“[芯片行业：浅析中美芯片博弈的危与机](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247525753&idx=1&sn=a63e8103560968b4457710ae1241f7c5&scene=21#wechat_redirect)”，美国最初的制裁策略目标广泛，涵盖半导体产业链的各个环节，将华为列入实体清单，限制其大部分海外芯片供应，同时将百余家中国企业列入制裁名单，试图切断中国获取先进芯片和技术的渠道。随着时间的推移，制裁策略逐渐变得精细化，重点也扩大到人工智能领域。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBc0ibAan5AlsPdO2hyf7Hicz17smmZicLw76cKC6QVKo2CCkgHQ6cn2RtibnPIxQ2zMUxBzey0cr9Wrg/640?wx_fmt=png&from=appmsg)
+- 随着中国半导体技术快速发展，在一些领域逐渐缩小与美国的差距，2021年以来中国芯片出口额持续增长的同时进口金额连年下降。但是高端半导体制造设备仍是美国卡脖子的主要手段，美国试图通过限制中国获取关键技术，延缓中国半导体行业的自主创新速度。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYLW6uCGsI9zrZpCNpzwwfc1VNpmt3X81dicQCBQxSreaqcjWntAAwjOw/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYbLOEEZuTmKL4m3icH7WiakP1sZwukJeBMzCI0GmdYCj5wqByeEUt7jzg/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYpgGRPKrQVSiaPcJsV1qBNSHNu2hia1mCEFZ1Vh7YeE7GV92guecp0Kyg/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYEfNiahg7bV3sFsw7ia6ic5gytiaaOz4EXIlf0tQNsbKibcLVyUUR93aDoVA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDY1pvy6nvV7v3cEgU0lxicVicL43nJ0Knmg5P3n7v9wmDueQ8GZNW1xtibQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYvPdzQHuhBwN9doV4feBwvbTxykJaOLg7BNJEwPsyI7icIdYTyYMia5MA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYf6uM8npMSE35wA1FmJDlqtagJ9lDa94icj4WrVcfIR81I3s4WVJ79uA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYQnuKmbjP13z6MlsX3DyA7oleu4MGBaVOZ1mGeuIdvpnugVb78IyDhw/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYYSG9aFZicMgibVwwZ1qbUAdibKAVHZqwHk6zwia5nlquH6oCZJecAOMicWQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYf5xAh9roibXhds5cHtbwjHDXYJcpiaecQPlpsJ6ic9AZN11uSTWhwSTRw/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**259**元(原总价**499**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZBc0ibAan5AlsPdO2hyf7HiczjNEiac2Le7iaOs4HwABu4TGMk61T8OyiaRnVC9u2R72xjLsEaiahGhuAew/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDSic6CcMa7NuOcAbYBY0CqGlDbYaiaQ8DwHzZsibHozXiaGoYTf7SHNiaXqw2k4I271mXokc4rtrvnk2A/640?wx_fmt=png)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- **下载提醒：**《**人工智能芯片技术深度分析**》采用图文并茂，深入浅出，内容包括**人工智能芯片概述**、**人工智能芯片关键技术**、**GPU芯片技术分析**、**FPGA芯片技术分析**、**ASIC芯片技术分析**、**类脑芯片分析**、**人工智能芯片专利分析**、**人工智能芯片全球市场分析**、**人工智能芯片在国内发展情况**等7个章节。
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**，后续所有更新均免费发放（**目前44本资料**）。
+- **知识全解系列**
+- **数据备份和数据管理技术全面解析**
+- ****人工智能芯片技术深度分析****
+- **InfiniBand架构和技术实战总结(第二版)**
+- **Infiniband技术规范和协议解析**
+- ****人工智能芯片技术深度分析****
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- **服务器基础知识全解(PPT版)**
+- **服务器基础知识全解(PDF版)**
+- **SSD闪存技术基础知识全解（PPT版）**
+- **SSD闪存技术基础知识全解（PDF版）**
+- （持续更新中...）
+- 数据中心网络知识全解（PPT）
+- 人工智能基础知识全解（含实践）
+- CPU基础知识全解（PPT）
+- GPU基础知识全解（PPT）
+- 本文来自“[芯片行业：浅析中美芯片博弈的危与机](https://mp.weixin.qq.com/s?__biz=MzUzMzY1NTkwOQ==&mid=2247525753&idx=1&sn=a63e8103560968b4457710ae1241f7c5&scene=21#wechat_redirect)”，美国最初的制裁策略目标广泛，涵盖半导体产业链的各个环节，将华为列入实体清单，限制其大部分海外芯片供应，同时将百余家中国企业列入制裁名单，试图切断中国获取先进芯片和技术的渠道。随着时间的推移，制裁策略逐渐变得精细化，重点也扩大到人工智能领域。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBc0ibAan5AlsPdO2hyf7Hicz17smmZicLw76cKC6QVKo2CCkgHQ6cn2RtibnPIxQ2zMUxBzey0cr9Wrg/640?wx_fmt=png&from=appmsg)
+- 随着中国半导体技术快速发展，在一些领域逐渐缩小与美国的差距，2021年以来中国芯片出口额持续增长的同时进口金额连年下降。但是高端半导体制造设备仍是美国卡脖子的主要手段，美国试图通过限制中国获取关键技术，延缓中国半导体行业的自主创新速度。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYLW6uCGsI9zrZpCNpzwwfc1VNpmt3X81dicQCBQxSreaqcjWntAAwjOw/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYbLOEEZuTmKL4m3icH7WiakP1sZwukJeBMzCI0GmdYCj5wqByeEUt7jzg/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYpgGRPKrQVSiaPcJsV1qBNSHNu2hia1mCEFZ1Vh7YeE7GV92guecp0Kyg/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYEfNiahg7bV3sFsw7ia6ic5gytiaaOz4EXIlf0tQNsbKibcLVyUUR93aDoVA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDY1pvy6nvV7v3cEgU0lxicVicL43nJ0Knmg5P3n7v9wmDueQ8GZNW1xtibQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYvPdzQHuhBwN9doV4feBwvbTxykJaOLg7BNJEwPsyI7icIdYTyYMia5MA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYf6uM8npMSE35wA1FmJDlqtagJ9lDa94icj4WrVcfIR81I3s4WVJ79uA/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYQnuKmbjP13z6MlsX3DyA7oleu4MGBaVOZ1mGeuIdvpnugVb78IyDhw/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYYSG9aFZicMgibVwwZ1qbUAdibKAVHZqwHk6zwia5nlquH6oCZJecAOMicWQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoR8gSErjfE43TjJ1R0rMgDYf5xAh9roibXhds5cHtbwjHDXYJcpiaecQPlpsJ6ic9AZN11uSTWhwSTRw/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- 请之前购买过**全店打包**“**架构师技术全店资料打包汇总(全)**”的读者，请凭借购买记录在微店留言**免费获取**（PDF阅读版本）。后续所有更新均免费发放（**目前44本资料**）。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZBDdZKiaDhyWXFoiaVDb51ZY94xDBVZ3cmNJXQSyNLxlLqOGLTLXjUWibGib9dWd8mIvs8KYXC8MI0InQ/640?wx_fmt=other&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**44本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**259**元(原总价**499**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=other&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

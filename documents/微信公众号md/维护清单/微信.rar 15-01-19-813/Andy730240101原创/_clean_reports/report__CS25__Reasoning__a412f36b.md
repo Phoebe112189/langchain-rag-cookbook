@@ -1,0 +1,187 @@
+# 删除报告：斯坦福大学CS25_大语言模型推理（Reasoning）.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/斯坦福大学CS25_大语言模型推理（Reasoning）.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__CS25__Reasoning__a412f36b.md
+
+## 统计
+- 原始行数: 377
+- 正则后行数: 279
+- 最终行数: 279
+- 正则删除行数(估算): 84
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 84
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPKUiacgsQA4uax9zFVIBGlmR7HHkoicLicNXZUfRwiaprCVnbic9YiaBxyxYg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 常规观点：大语言模型（LLM）的推理被视为类似人类的高级能力，定义模糊，常引发争论。  
+- 常规观点：预训练模型需通过思维链（CoT）提示或微调才能具备推理能力。  
+- 常规观点：思维链提示通过教模型逐步思考来启用或增强推理能力。  
+- 常规观点：人类标注数据是微调模型的最佳选择，尤其适用于复杂推理任务。  
+- 常规观点：提升推理能力主要靠扩大模型规模（如参数数量）。  
+- 常规观点：自一致性（Self-Consistency）是一种通用技术，通过多次采样并选择最常见答案提升模型可靠性。  
+- 常规观点：推理任务（如数学或逻辑问题）依赖类似经典AI的穷举搜索。  
+- 常规观点：迭代微调是提升推理能力的通用方法，适用于大多数任务。  
+- 常规观点：强化学习算法（如PPO）是提升推理能力的关键技术。  
+- 常规观点：AI社区普遍乐观，认为通用人工智能（AGI）可能在2-5年内实现。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPcY3ACAJc9gTUuaDgicyBOUBBjsCHvxmcwxuJBJfkg9JmTAEMHNw3EsQ/640?wx_fmt=png&from=appmsg)
+- *   日期：2025年4月29日  
+- *   主讲人：Denny Zhou，Google DeepMind  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPpruskFOjnQvLibsUq2tWSlH7TXyrcKAsuGAJFictH6o5Y8slcwW3VH5w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPuCjgicRDY1UZMPSOR9JySHWl1SLy03pYVZfQdTta7gk7jvxibFNIOD1g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPFtQWafoXO1dQ6R84iaSCXMZ7bkw4TubPfcxS0Ts5XC7rXgfmc5Jb1lQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPKibBVSl78sWmjUyV8q9zdjuTLCzPuPzATLrVoAGiaUbg1MlsP69tBt8Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPPj2RiczRnliaHSJicPQVJtpUyMckdtNBZOZU9WZCH3V9Vg7OdAAHlkrAA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPhnlNyNXG0aF2zrg8o8ibgKhM4pJN1zNDicYFWaMJjXLiaLibn2Fvxecia3g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPj2LJt9NtwyB5tXTic0kPLRnTK0SFzFYBmjMWNaqiaAutX4n5A6f9giafw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPKa4Z95Ys8UoXibpqGNLTQkHPP6snxdG1DNcNj9wich2fLf9bUKNRXxDQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPVwN5iaYA1s1HFmowwvvCXAzibmA0LuH3jeucCVicdJ3K1F13T7rReibuOw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPL6a1QGTic7eRogxcicAExXXrzyyYQVybib25Qib2nLh2Ikib6Y5ar9CicDibg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHP0PfBMibnEuhZYRcTibQCB3IuQCiaOO7fjE00qXjP7pmEicH6mnV3lfJJicQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPiaMmmuZAqwbdHRhXZL646Bric0T7tPJ0sn6UQqwPbBgRFaZIKTKFwWhg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPhw9mh0UZSTlhXJdbbCnHzB2Am3KLguncdia0MoDHATEyGv5TAmQd54w/640?wx_fmt=png&from=appmsg)
+- 这个过程称为Chain-of-Thought Decoding（思维链解码），包含两步：  
+- 1\. 超越贪心解码，检查更多生成候选；  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPFiaHic1NhJgzgXMPsQDYmKTtBYDeQIfwX60Bw56UIRd9uhMosWibCbakA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPREMVibib2uialiatzK1g936h29RqhGCWuCZWmDjkysekJDUJibQEa1rkV1A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPRkn1EDfPqDNkIcBTaiauEO5SmrpF9fNS9g6GhibaiaRG7oVdpxmA1YAibA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHP7O5ej2bTRhKgpe1JtKIqrBFD01e8ib7JJuRy2DwDqfuXibB5nLeUbduQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPxjkibANvRuQ37DhXfuLGMa9g4t625mc1Jl4suTKReI1u7NNzGkaztog/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHP8JqCNldXbljicHt3pHl20YoGecmIumDKwsHHiajRibz1gYtiaN6Kcdnh4Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPcDGv7affPewZdAibn9uEnUP2xiaPw11BhKWak8DRJ3ia1VkDiausJIiaWaQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHP5KNPQ6KH5d5byMwQ3ahQs6iceyjvNal953dMS17P9ZQtdib60nHK32OQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPkFplkNdkULicDu3ljbcDA1zKoLh64UdJ4xkuUicmkp2xI2Ou4x4DfUhA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPPibicF94BThZvZR4zib0CGfofWxJq8ztwFhl9bFzeR23S2qHsbbzH89mQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPjUib4Sib9888AWKutBlIzv2gAFickveIIibeQvUSNH0Jj6lfr53qF8icjEg/640?wx_fmt=png&from=appmsg)
+- 为什么用模型生成的数据而非人类数据？不仅仅是为了节省成本，而是为了性能。有人有想法吗？  
+- 观众：是CoT结构的连贯性，还是人类解决问题方式的多样性？  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPdb7Orl7xATsediagvJWep1ia7v6xqcj9lWwicujQblqqVzHUWFxAFq7Tg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPJqovaiagadee8WsWUJYuHzxWHKFicE9krAkMttljjGDkqekITkkus1lQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPAU95ibS6g5s9ywKV6Cr82mNO4liaGibeIXZtzPWfAeOW9wKNvPPvQyK8Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPM2CDSSPS87CH0HRQWe7MickiaXGOyMDd4Cbcnb3JYUGDatiaJzia3goqmw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPmjjvBibnvhpbiapzjUnPWNsDCcUuAEmZ6QXyKbZpUkp4hf4EZ8h6MLiaQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHP6ydztalHe19cyYJB4d6XVmwwHIeXXsmj2JyrBia9CIFskNNysCPSOtA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPZSllFlgdCSmwMvIjaf1lSXTqiaJvv9f7iagCwPE1lkrCGXrmwgriadmiaQ/640?wx_fmt=png&from=appmsg)
+- 迭代微调的巨大优势是泛化能力强，但仅适用于可自动验证的任务，因为训练循环需要验证器，无法纳入人类验证。并非所有任务都可自动验证。有人能举例说明不可验证的任务吗？  
+- 观众：创意写作。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPzuabIBVYSgF3ia7GcN5qzQBV0iblX3Hb1tmQwjGfR6NLZnGVCg4iatrYg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHP1I9mHIOPVwMt9I04sM0JsrIuFGZvXSLFriaTBDvziaLV75XibDjo8s9Kw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHP79e4ibMQJ7tSBqSUt5FZcfW8MI1TPRQhgsR4hav9x17Q0OHfADiaqeSw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPMnGZgPJiapNkfeUDLRNJwBRbbRoUo6qc9jpXCfPhniaGk4foMLGEUDRA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPLfC6u1S2MceyMIdllYsx5SBsc4Pj8MUsuDzXNGU0DXm1q0Izhyl0RA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPEgXZw6pL1UFiczoWUQ7BKwRAP6iayhMqxibIriczKSZtJFFptZnR0GtaVw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPmMfseeVib3Mg3uG4lNtknrkGRef1XmKOgGRwxBlDk8cYBaiaQz52icicZw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPVSBpTDJzxShxAcVEA3Dfwq1CZcKEW1sW5PnkibujeWLItB8yAeAFzbA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPY57KCC5j4LHVd3dhROibUVSn3JaVozfNPXQ3vOVOBdPJRALsZoWD2Ow/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPbfC2CLOiclGflDibVttXjH1iamDIDKiag1HyhSpDx1eHcbbCfaB3yenl2w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPvb1NYFysqrRl59fcsrIIiayZmpibOFwaEOWI7sAhPnvezvITRAm7xGng/640?wx_fmt=png&from=appmsg)
+- 我想谈两个关键思路：聚合（aggregation）和检索（retrieval）。我们看到LLM很强大，但生成推理Token然后输出最终答案的解码范式有问题。看起来很自然，对吧？给定问题，生成中间Token，然后是最终答案。有人看到问题吗？  
+- 观众：挑战在于模型预测下一个Token的方式，导致结果与预期不一致。  
+- 确保大家理解自一致性的关键：  
+- 1\. 当LLM不生成中间步骤直接输出答案时，我们多次采样，选择最常见答案。有人有想法吗？  
+- 观众：可以直接获取概率。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPGrtj8z0oAIYI1rxVWmhyPCRKQZxVHpPo6aR1uOTr7riaiaIZSqkzDt6Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPwHRKwbHIuZZUjYfQdlFy5xG2x91wicCssYFBBpTM5VB1SdHaTmJYjFw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPsJyT3CLYsYMibo6O6T5G9ibka44KocjXKFqibdfiblFLhCSrHQiaJ2FiaGicg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPBXxUB28iaekKgWNhAXcebTWkXSz0J5jjI4PhibH9BUibI8U5MwREwN7Xw/640?wx_fmt=png&from=appmsg)
+- 观众：我试过并行运行不同模型，如Gemini 2.5，四个模型同时回答同一问题，然后用验证器找最一致结果。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPP6NkXLW9VDB3eXzibu8qicn3l0HVAic7zBic5K1WC8bOwadmYW7rvQ7iaRA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPWF6hPTuic8fH7sqh5aCHrKjiatn5drLYcgUV4II6O9cURjNjJ3UaUtnw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPV8scqlFhAczTgwibL57fe2icFpGYiaFQf85VibYcSJQNMQQCmY2ulgMlPQ/640?wx_fmt=png&from=appmsg)
+- 观众：你提到置信度，通常是取输出Token序列的平均对数概率。你认为有更好的方法吗？这对幻觉（hallucination）是好指标吗？  
+- 观众：你提到Richard Sutton说扩展学习和搜索，但你认为扩展学习就够了。能否展开为什么搜索不那么必要？  
+- 观众：若无推理，你说无需采样，因为可查看logits。但如果最可能的下一个Token导致分布扩散，而较不可能的Token导致更尖锐分布，采样不会收敛于不同分布吗？  
+- 观众：如何区分推理和答案？需要从最终输出字符串提取数字吗？如果答案是程序怎么办？  
+- 观众：考虑到AGI可能在2-5年内到来，若90%工作自动化，你会培养孩子哪些技能让他们生存？  
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPKUiacgsQA4uax9zFVIBGlmR7HHkoicLicNXZUfRwiaprCVnbic9YiaBxyxYg/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- 常规观点：大语言模型（LLM）的推理被视为类似人类的高级能力，定义模糊，常引发争论。  
+- 常规观点：预训练模型需通过思维链（CoT）提示或微调才能具备推理能力。  
+- 常规观点：思维链提示通过教模型逐步思考来启用或增强推理能力。  
+- 常规观点：人类标注数据是微调模型的最佳选择，尤其适用于复杂推理任务。  
+- 常规观点：提升推理能力主要靠扩大模型规模（如参数数量）。  
+- 常规观点：自一致性（Self-Consistency）是一种通用技术，通过多次采样并选择最常见答案提升模型可靠性。  
+- 常规观点：推理任务（如数学或逻辑问题）依赖类似经典AI的穷举搜索。  
+- 常规观点：迭代微调是提升推理能力的通用方法，适用于大多数任务。  
+- 常规观点：强化学习算法（如PPO）是提升推理能力的关键技术。  
+- 常规观点：AI社区普遍乐观，认为通用人工智能（AGI）可能在2-5年内实现。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPcY3ACAJc9gTUuaDgicyBOUBBjsCHvxmcwxuJBJfkg9JmTAEMHNw3EsQ/640?wx_fmt=png&from=appmsg)
+- *   日期：2025年4月29日  
+- *   主讲人：Denny Zhou，Google DeepMind  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPpruskFOjnQvLibsUq2tWSlH7TXyrcKAsuGAJFictH6o5Y8slcwW3VH5w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPuCjgicRDY1UZMPSOR9JySHWl1SLy03pYVZfQdTta7gk7jvxibFNIOD1g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPFtQWafoXO1dQ6R84iaSCXMZ7bkw4TubPfcxS0Ts5XC7rXgfmc5Jb1lQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPKibBVSl78sWmjUyV8q9zdjuTLCzPuPzATLrVoAGiaUbg1MlsP69tBt8Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPPj2RiczRnliaHSJicPQVJtpUyMckdtNBZOZU9WZCH3V9Vg7OdAAHlkrAA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPhnlNyNXG0aF2zrg8o8ibgKhM4pJN1zNDicYFWaMJjXLiaLibn2Fvxecia3g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPj2LJt9NtwyB5tXTic0kPLRnTK0SFzFYBmjMWNaqiaAutX4n5A6f9giafw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPKa4Z95Ys8UoXibpqGNLTQkHPP6snxdG1DNcNj9wich2fLf9bUKNRXxDQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPVwN5iaYA1s1HFmowwvvCXAzibmA0LuH3jeucCVicdJ3K1F13T7rReibuOw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPL6a1QGTic7eRogxcicAExXXrzyyYQVybib25Qib2nLh2Ikib6Y5ar9CicDibg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHP0PfBMibnEuhZYRcTibQCB3IuQCiaOO7fjE00qXjP7pmEicH6mnV3lfJJicQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPiaMmmuZAqwbdHRhXZL646Bric0T7tPJ0sn6UQqwPbBgRFaZIKTKFwWhg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPhw9mh0UZSTlhXJdbbCnHzB2Am3KLguncdia0MoDHATEyGv5TAmQd54w/640?wx_fmt=png&from=appmsg)
+- 这个过程称为Chain-of-Thought Decoding（思维链解码），包含两步：  
+- 1\. 超越贪心解码，检查更多生成候选；  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPFiaHic1NhJgzgXMPsQDYmKTtBYDeQIfwX60Bw56UIRd9uhMosWibCbakA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPREMVibib2uialiatzK1g936h29RqhGCWuCZWmDjkysekJDUJibQEa1rkV1A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPRkn1EDfPqDNkIcBTaiauEO5SmrpF9fNS9g6GhibaiaRG7oVdpxmA1YAibA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHP7O5ej2bTRhKgpe1JtKIqrBFD01e8ib7JJuRy2DwDqfuXibB5nLeUbduQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPxjkibANvRuQ37DhXfuLGMa9g4t625mc1Jl4suTKReI1u7NNzGkaztog/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHP8JqCNldXbljicHt3pHl20YoGecmIumDKwsHHiajRibz1gYtiaN6Kcdnh4Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPcDGv7affPewZdAibn9uEnUP2xiaPw11BhKWak8DRJ3ia1VkDiausJIiaWaQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHP5KNPQ6KH5d5byMwQ3ahQs6iceyjvNal953dMS17P9ZQtdib60nHK32OQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPkFplkNdkULicDu3ljbcDA1zKoLh64UdJ4xkuUicmkp2xI2Ou4x4DfUhA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPPibicF94BThZvZR4zib0CGfofWxJq8ztwFhl9bFzeR23S2qHsbbzH89mQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPjUib4Sib9888AWKutBlIzv2gAFickveIIibeQvUSNH0Jj6lfr53qF8icjEg/640?wx_fmt=png&from=appmsg)
+- 为什么用模型生成的数据而非人类数据？不仅仅是为了节省成本，而是为了性能。有人有想法吗？  
+- 观众：是CoT结构的连贯性，还是人类解决问题方式的多样性？  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPdb7Orl7xATsediagvJWep1ia7v6xqcj9lWwicujQblqqVzHUWFxAFq7Tg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPJqovaiagadee8WsWUJYuHzxWHKFicE9krAkMttljjGDkqekITkkus1lQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPAU95ibS6g5s9ywKV6Cr82mNO4liaGibeIXZtzPWfAeOW9wKNvPPvQyK8Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPM2CDSSPS87CH0HRQWe7MickiaXGOyMDd4Cbcnb3JYUGDatiaJzia3goqmw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPmjjvBibnvhpbiapzjUnPWNsDCcUuAEmZ6QXyKbZpUkp4hf4EZ8h6MLiaQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHP6ydztalHe19cyYJB4d6XVmwwHIeXXsmj2JyrBia9CIFskNNysCPSOtA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPZSllFlgdCSmwMvIjaf1lSXTqiaJvv9f7iagCwPE1lkrCGXrmwgriadmiaQ/640?wx_fmt=png&from=appmsg)
+- 迭代微调的巨大优势是泛化能力强，但仅适用于可自动验证的任务，因为训练循环需要验证器，无法纳入人类验证。并非所有任务都可自动验证。有人能举例说明不可验证的任务吗？  
+- 观众：创意写作。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPzuabIBVYSgF3ia7GcN5qzQBV0iblX3Hb1tmQwjGfR6NLZnGVCg4iatrYg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHP1I9mHIOPVwMt9I04sM0JsrIuFGZvXSLFriaTBDvziaLV75XibDjo8s9Kw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHP79e4ibMQJ7tSBqSUt5FZcfW8MI1TPRQhgsR4hav9x17Q0OHfADiaqeSw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPMnGZgPJiapNkfeUDLRNJwBRbbRoUo6qc9jpXCfPhniaGk4foMLGEUDRA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPLfC6u1S2MceyMIdllYsx5SBsc4Pj8MUsuDzXNGU0DXm1q0Izhyl0RA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPEgXZw6pL1UFiczoWUQ7BKwRAP6iayhMqxibIriczKSZtJFFptZnR0GtaVw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPmMfseeVib3Mg3uG4lNtknrkGRef1XmKOgGRwxBlDk8cYBaiaQz52icicZw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPVSBpTDJzxShxAcVEA3Dfwq1CZcKEW1sW5PnkibujeWLItB8yAeAFzbA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPY57KCC5j4LHVd3dhROibUVSn3JaVozfNPXQ3vOVOBdPJRALsZoWD2Ow/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPbfC2CLOiclGflDibVttXjH1iamDIDKiag1HyhSpDx1eHcbbCfaB3yenl2w/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPvb1NYFysqrRl59fcsrIIiayZmpibOFwaEOWI7sAhPnvezvITRAm7xGng/640?wx_fmt=png&from=appmsg)
+- 我想谈两个关键思路：聚合（aggregation）和检索（retrieval）。我们看到LLM很强大，但生成推理Token然后输出最终答案的解码范式有问题。看起来很自然，对吧？给定问题，生成中间Token，然后是最终答案。有人看到问题吗？  
+- 观众：挑战在于模型预测下一个Token的方式，导致结果与预期不一致。  
+- 确保大家理解自一致性的关键：  
+- 1\. 当LLM不生成中间步骤直接输出答案时，我们多次采样，选择最常见答案。有人有想法吗？  
+- 观众：可以直接获取概率。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPGrtj8z0oAIYI1rxVWmhyPCRKQZxVHpPo6aR1uOTr7riaiaIZSqkzDt6Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPwHRKwbHIuZZUjYfQdlFy5xG2x91wicCssYFBBpTM5VB1SdHaTmJYjFw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPsJyT3CLYsYMibo6O6T5G9ibka44KocjXKFqibdfiblFLhCSrHQiaJ2FiaGicg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPBXxUB28iaekKgWNhAXcebTWkXSz0J5jjI4PhibH9BUibI8U5MwREwN7Xw/640?wx_fmt=png&from=appmsg)
+- 观众：我试过并行运行不同模型，如Gemini 2.5，四个模型同时回答同一问题，然后用验证器找最一致结果。  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPP6NkXLW9VDB3eXzibu8qicn3l0HVAic7zBic5K1WC8bOwadmYW7rvQ7iaRA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPWF6hPTuic8fH7sqh5aCHrKjiatn5drLYcgUV4II6O9cURjNjJ3UaUtnw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0picDWgRjO0ib91yBUIpt8aAHPV8scqlFhAczTgwibL57fe2icFpGYiaFQf85VibYcSJQNMQQCmY2ulgMlPQ/640?wx_fmt=png&from=appmsg)
+- 观众：你提到置信度，通常是取输出Token序列的平均对数概率。你认为有更好的方法吗？这对幻觉（hallucination）是好指标吗？  
+- 观众：你提到Richard Sutton说扩展学习和搜索，但你认为扩展学习就够了。能否展开为什么搜索不那么必要？  
+- 观众：若无推理，你说无需采样，因为可查看logits。但如果最可能的下一个Token导致分布扩散，而较不可能的Token导致更尖锐分布，采样不会收敛于不同分布吗？  
+- 观众：如何区分推理和答案？需要从最终输出字符串提取数字吗？如果答案是程序怎么办？  
+- 观众：考虑到AGI可能在2-5年内到来，若90%工作自动化，你会培养孩子哪些技能让他们生存？  
+- ![Image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9wUk74xE9KwibeJE5CGWxyYtOcXJprXZZhG9D8hV0vAwr78jj3FwmyHibPea1fHJzTmWcUfd8HQ2SA/640?wx_fmt=jpeg&from=appmsg&wxfrom=5&wx_lazy=1&tp=webp)
+- [阅读原文](javascript:;)

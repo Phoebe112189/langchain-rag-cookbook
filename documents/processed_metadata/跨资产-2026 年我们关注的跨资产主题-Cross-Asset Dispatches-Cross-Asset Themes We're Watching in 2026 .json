@@ -1,0 +1,211 @@
+{
+    "company_focus": "Morgan Stanley",
+    "entities": [
+        {
+            "name": "Morgan Stanley",
+            "type": "Company"
+        },
+        {
+            "name": "S&P 500",
+            "type": "Metric"
+        },
+        {
+            "name": "MSCI ACWI",
+            "type": "Metric"
+        },
+        {
+            "name": "US GDP Growth",
+            "type": "Macro"
+        },
+        {
+            "name": "US CPI",
+            "type": "Macro"
+        },
+        {
+            "name": "Federal Reserve",
+            "type": "Company"
+        },
+        {
+            "name": "AI-related Capex",
+            "type": "Metric"
+        },
+        {
+            "name": "Equities",
+            "type": "Sector"
+        },
+        {
+            "name": "Core Fixed Income",
+            "type": "Sector"
+        },
+        {
+            "name": "Commodities",
+            "type": "Sector"
+        },
+        {
+            "name": "Cash",
+            "type": "Sector"
+        },
+        {
+            "name": "Japan Equities",
+            "type": "Sector"
+        },
+        {
+            "name": "EM Equities",
+            "type": "Sector"
+        },
+        {
+            "name": "UST 10yr",
+            "type": "Metric"
+        },
+        {
+            "name": "DXY",
+            "type": "Metric"
+        },
+        {
+            "name": "Serena W Tang",
+            "type": "Person"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Morgan Stanley",
+            "target": "S&P 500",
+            "type": "TARGET_PRICE_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "7,800",
+                "numeric_value": 7800.0,
+                "unit": "index_point",
+                "logic": "Underpinned by robust US earnings, policy tailwinds, and AI productivity gains.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "US GDP Growth",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "1.8% 4Q/4Q",
+                "numeric_value": 0.018,
+                "unit": "percentage",
+                "logic": "Acceleration from 1.6% in 2025.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "US CPI",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "2.6% Y",
+                "numeric_value": 0.026,
+                "unit": "percentage",
+                "logic": "Forecasted decline by end of 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Federal Reserve",
+            "target": "Interest_Rate",
+            "type": "POLICY_FORECAST",
+            "properties": {
+                "year": "2026-H1",
+                "value": "-50bp",
+                "numeric_value": -0.5,
+                "unit": "basis_points",
+                "logic": "Fed expected to deliver 50bp of cuts over the next six months due to disinflation.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Equities",
+            "type": "ASSET_ALLOCATION",
+            "properties": {
+                "year": "2026",
+                "value": "Overweight (+5%)",
+                "numeric_value": 0.05,
+                "unit": "percentage_vs_benchmark",
+                "logic": "Equities leading fixed income due to AI capex and supportive policy mix.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Japan Equities",
+            "type": "ASSET_ALLOCATION",
+            "properties": {
+                "year": "2026",
+                "value": "+4% vs Last",
+                "numeric_value": 0.04,
+                "unit": "percentage",
+                "logic": "Japan is identified as relatively unloved and a target for increased allocation.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "Commodities",
+            "type": "ASSET_ALLOCATION",
+            "properties": {
+                "year": "2026",
+                "value": "Underweight (-4%)",
+                "numeric_value": -0.04,
+                "unit": "percentage_vs_benchmark",
+                "logic": "Part of the strategy to rotation away from 'everything rally'.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "AI-related Capex",
+            "target": "Equities",
+            "type": "PERFORMANCE_DRIVER",
+            "properties": {
+                "year": "2026",
+                "value": "tailwind",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "AI-related capex acting as a tailwind for risk assets.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "DXY",
+            "type": "FX_FORECAST",
+            "properties": {
+                "year": "2026-H1",
+                "value": "weaken",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Morgan Stanley forecasts DXY to weaken more than consensus in 1H.",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Morgan Stanley",
+            "target": "UST 10yr",
+            "type": "YIELD_FORECAST",
+            "properties": {
+                "year": "2026-Q4",
+                "value": "4.05%",
+                "numeric_value": 0.0405,
+                "unit": "percentage",
+                "logic": "Base case yield forecast for Q4 2026.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        }
+    ]
+}

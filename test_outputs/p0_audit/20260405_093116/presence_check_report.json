@@ -1,0 +1,52 @@
+{
+  "run_id": "20260405_093116",
+  "collection": "research-kb",
+  "items": [
+    {
+      "doc_key": "flow_show_long_boom_260108",
+      "source_pattern": "%Flow Show-Long Boom, short Bubble%",
+      "expected_publish_date": "2026-01-08",
+      "total_rows": 81,
+      "obs_rows": 81,
+      "obs_ratio": 1.0,
+      "date_match_rows": 81,
+      "doc_type_rows": 81,
+      "matched_terms": [
+        "9.0",
+        "3.3%",
+        "4.3tn",
+        "64.2%"
+      ],
+      "checks": {
+        "doc_exists": true,
+        "chunk_threshold": true,
+        "observation_time_coverage_100": true,
+        "publish_date_match": true,
+        "doc_type_valid": true,
+        "required_terms_hits": true
+      },
+      "passed": true
+    },
+    {
+      "doc_key": "flow_show_lame_buck_260327",
+      "source_pattern": "%Lame Buck%260327%",
+      "expected_publish_date": "2026-03-27",
+      "total_rows": 0,
+      "obs_rows": 0,
+      "obs_ratio": 0.0,
+      "date_match_rows": 0,
+      "doc_type_rows": 0,
+      "matched_terms": [],
+      "checks": {
+        "doc_exists": false,
+        "chunk_threshold": false,
+        "observation_time_coverage_100": false,
+        "publish_date_match": false,
+        "doc_type_valid": false,
+        "required_terms_hits": false
+      },
+      "passed": false
+    }
+  ],
+  "passed": false
+}

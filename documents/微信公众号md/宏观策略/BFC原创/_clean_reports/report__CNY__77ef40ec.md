@@ -1,0 +1,37 @@
+# 删除报告：CNY__地王_频出_如何理解_.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/宏观策略/BFC原创/CNY__地王_频出_如何理解_.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/宏观策略/BFC原创/_clean_reports/report__CNY__77ef40ec.md
+
+## 统计
+- 原始行数: 60
+- 正则后行数: 38
+- 最终行数: 38
+- 正则删除行数(估算): 9
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 9
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/xU0jybvUPLsNZuoD0j2p8UFbQyiatdQE6ZibkviaHaYDONkOFaTxWUyiaMw6KQQHw7fSRBU1HQXXb9iaVu8tIUAqBibA/0?wx_fmt=jpeg)
+- 原创 蚕豆，小民 蚕豆，小民 [BFC汇谈](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/xU0jybvUPLsNZuoD0j2p8UFbQyiatdQE6PYTqXqNN3Uia2IRX2xXN1HEgNvxbuUgWum4lIJ55824b8UG28uXLr3A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/xU0jybvUPLsNZuoD0j2p8UFbQyiatdQE6unoddoVqsBlg0CTRwjv8nVsxAdtDbcxzCYpI4jpqTJvKYLnm7eCvbw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/xU0jybvUPLsNZuoD0j2p8UFbQyiatdQE6r6fAVSGoVLF3lmpCL725tJNHdhPIp4OvdoLzFKAlYtThJ96CvPuw3Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/xU0jybvUPLsNZuoD0j2p8UFbQyiatdQE6SVjQzJY47mcwudII9CfFR4ex441D0EkAZThaKSFIgRCI2Nmbre53ew/640?wx_fmt=png&from=appmsg)
+- 声明：任何订阅人、机构或个人未经本公众号作者授权，不得以任何方式修改、转载、翻版或复制本公众号推送信息，否则属于违法行为。本公众号登载的内容不构成对任何人的投资建议，阅读者应根据自身情况自主做出投资决策并承担相应风险。对依据或者使用本公众号内容所造成的一切后果，作者均不承担任何法律责任。
+- **BFC 汇谈  
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/xU0jybvUPLsNZuoD0j2p8UFbQyiatdQE6ZibkviaHaYDONkOFaTxWUyiaMw6KQQHw7fSRBU1HQXXb9iaVu8tIUAqBibA/0?wx_fmt=jpeg)
+- 原创 蚕豆，小民 蚕豆，小民 [BFC汇谈](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/xU0jybvUPLsNZuoD0j2p8UFbQyiatdQE6PYTqXqNN3Uia2IRX2xXN1HEgNvxbuUgWum4lIJ55824b8UG28uXLr3A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/xU0jybvUPLsNZuoD0j2p8UFbQyiatdQE6unoddoVqsBlg0CTRwjv8nVsxAdtDbcxzCYpI4jpqTJvKYLnm7eCvbw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/xU0jybvUPLsNZuoD0j2p8UFbQyiatdQE6r6fAVSGoVLF3lmpCL725tJNHdhPIp4OvdoLzFKAlYtThJ96CvPuw3Q/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/sz_mmbiz_png/xU0jybvUPLsNZuoD0j2p8UFbQyiatdQE6SVjQzJY47mcwudII9CfFR4ex441D0EkAZThaKSFIgRCI2Nmbre53ew/640?wx_fmt=png&from=appmsg)
+- 声明：任何订阅人、机构或个人未经本公众号作者授权，不得以任何方式修改、转载、翻版或复制本公众号推送信息，否则属于违法行为。本公众号登载的内容不构成对任何人的投资建议，阅读者应根据自身情况自主做出投资决策并承担相应风险。对依据或者使用本公众号内容所造成的一切后果，作者均不承担任何法律责任。
+- **BFC 汇谈  

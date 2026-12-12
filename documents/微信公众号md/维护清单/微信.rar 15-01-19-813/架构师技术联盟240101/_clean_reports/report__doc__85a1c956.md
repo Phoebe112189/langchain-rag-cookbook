@@ -1,0 +1,177 @@
+# 删除报告：一文掌握企业存储磁盘阵列技术.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/一文掌握企业存储磁盘阵列技术.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/架构师技术联盟240101/_clean_reports/report__doc__85a1c956.md
+
+## 统计
+- 原始行数: 197
+- 正则后行数: 25
+- 最终行数: 25
+- 正则删除行数(估算): 79
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 79
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD7sPan3ZF6mHNmH3CN1sHoiaeOGV5oygeYJRJfa93fFslnKyEcQretj8ib9vD5ibzuIL1Y92cVSwHmg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDwMAmQml8gD4gmiaUdAed4ND9XafiaHZGcIAQUhgwDdiaUribPwicMiaTia9fwibL5bvOKqyPENicJ03IOC2A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- 提醒：更新下载，已领请忽略！
+- 服务器基础知识全解终极版（第二版)、存储系统基础知识全解、SSD闪存技术基础知识全解（含PPT和PDF）近期完成更新，请购买过“[服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754944&idx=1&sn=43255a8f03334140df2c2c5f1d819fb8&scene=21#wechat_redirect)”和“架构师技术全店资料打包汇总(全)（46份）”的读者，请在微店留言获免费取更新。由于打包资料持续增加，考虑已买读者权益价格也**即将**会随之上涨，**因此，买的早就是优势。**
+- 本次主要更新内容：
+- *   1、CPU更新（Intel/AMD架构演进，国产CPU架构）
+- *   2、GPU更新（英伟达GPU架构，从Fermi到Hopper，Rubin Ultra）
+- *   3、内存技术、操作系统、存储技术等更新
+- *   4、已知问题修正
+- *   5、更新内容40+页PPT
+- **知识全解系列**
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- 服务器基础知识全解(PPT版)
+- 服务器基础知识全解(PDF版)
+- SSD闪存技术基础知识全解（PPT版）
+- SSD闪存技术基础知识全解（PDF版）
+- （持续更新中...）
+- 《存储系统基础知识全解》内容图文并茂，深入全面，包含存储介质技术、存储系统及形态介绍、存储协议详解、存储系统技术概述、存储关键技术、存储系统技术创新及趋势、存储虚拟化技术、存储系统数据备份技术、存储备份方案设计等9个章节。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNnia5Mkc1dOL4UXQ8z7vy7ZyUibibFMhIiaKPrWAJSxKyDSVdW1Z5fa6NgV1Q/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaHEaxAz7x4bcWVd9djbaKNAv4ep6ftPCFrUCDMBYPEOOTUdMEuVWTAA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaR3Nb6sS7JMt39vAMdsouTFU3BDx9BzZINjB6nkogm1mJxeE9hOKTWg/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaV5PRAzs1YcI1EZMpgAgFEI4IhvTNGjuGltLhAg9mKouic04RQpv1YCQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaWnxZeweJXm8IJSH5SR1KonxW7Qqiayw0pia2tZbwzGQuFDLShw3rsFxw/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNnia6v9arQp3RXI91cmRYEYkd3Pbvlk0OknDD7qpomnuxdaT0BEoQPqyrw/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniazd3KaHfsPWmVbnukeEQOTT5OtVX3YFl5nxmC4G42ZW28lI0dCoXPHA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNnia34Xq2B2bjnoichOOrFicpZX2jOVs1OfuNesAS9qfibFmI0u8aMDxrF9VQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniapnRDPhLT2LvPwITxKlXhuibo5iawaYb7eQ2peoLdT5KA7WouicUuEgQew/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaJVJLMZdXUTjbBqRzptFJfK5gGxd6EkM1FIPjwBedJDXQy1NplGFfyg/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNnialxdujdBgDdw16uP4UEDAR4P345kuKrVOicyqgy5Gh476z8tgqr9raZg/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaK5X0ibwQPMqDLcialxlp60ADUic5gicGbiblib97vUpBU5bH4nZEL4hIpicEw/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniar5htfBhgCeHskmqeOp6aicOrn53iaqowuia19ysvCQct80l2Ncqmod9vA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniafgecicaNBD86ekGCV6u1CmBBoQtnSPd3eiaZic64iaFgR7mn01wBUKZqhw/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaWbKmhW7JDmvsHEeMVsmqlxZuzxmvcZDE5f8zviaLyOvohpDSwW4GWnw/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniavwgKkWyxWBQPD7FHV0QuvdUMZG50AVLvIXWdbq7l9o1Qghgcc0EwLw/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaIrmyCg3qQUn2TlqLw1XEEuuLNOrXmonRNDiarE9YzKwhNhDPf694J5Q/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniagjhn4ia37ES0Pic2M5eJeYRTWFCx7EZRSKB9N4b5UMY43tPh50ZprL3g/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniadu6D6xSDwYx1Ricu8O3fARRd8ibV2Ztt2kodNYeVSX44PoNg0FWJLhfQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaIiaNIpfgNMp3FfvAViamEFrVgdsr5mygq8PbicF0jG95HYSnDQZqv5S9g/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaLoobu3NvIx7S0t41yTKGtnTg06aztLiawMmX6QhQPQ368iakHicuBYvDA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaBV4WWT70UiapkZuias70ayHkbicxKxEJQrq0KTxxzPfjfPlTtCjVKg8Pw/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniamRdJ9ZuZX1LFlneZ84r9ydQxWrsnicpOcAxr7HXSaSQu7y1tXbLNb4g/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniakoZR20bwL3z9IRIvicYU9QXcSEeOcxfwokw8Su42OWwymcckfDb47Qg/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaaRM8zEQ129Y5uP3BeTWEPJKxcZFAYTtmiaqpTE9FvCa466Tdv9RMlJA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaoBibx7NHZABKsISeA0ibuuGoJCM14z1D8yzGygmoiawOWFq9Bfr7ID0nQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaWcNvf1a4DlORoVTKZnRTEMTyadWDJ13tdDotHAMpHouCxsP98XNTsw/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNnia8CEeqC6lmvHwicu52hf57Q2zad6VPZ6NHf3UukJNthgQp3rk4aic5GMg/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniak4H5k1OHAJvJvZznbOxDaZFx9icE5MFOHHPib1cPdgmF0crHPVSHqgLA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaicWkhuIkEiaAjHf6d4WtwPjtRYq0ibkQtbC24PNL6ucL8WAibgkSbA873Q/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaR5KMHmzg0Ic2XgBJ263QMaT8afO9TeUnh6v27jGUyiczdnBPA6VRq8g/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaX1icpZbMDkYc5Kh4B9Vh64yF2107M680zPOm0CbRNZR5m78f5vT4qHg/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniafv9cOrxLD8krarpabiaw7ebjMhNRcibWJ1pjmedaG0NAD1Rad0QHxPxg/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaDoianpQnnBicvXh5t4ATmWwqNl1dBrvjOlJXMibfdWl53udLSbMX8h1Bg/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNnia1q5hyntM8tyO3RAe6w2lNuMCLo6AwvHQH7MafgDgiacarolJKCK3DdQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaxCYo2gticQptG6UdbhjqM9pLNVds9b0rRFmRPZfWiap0XACL3Re3Bq8Q/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaC7ms0m5kNLXWexYnpicibICQcWAuIEjRhxLRNVnRicMh6bSvbCdLSyrfg/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaGIMhvUZFXrcAAGq5pqX92icwNiaIHqjTmud5MibNr1OWGUXiasOvuzzhiaQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaxvwpibYaAYZaBdicKPM8yeP9rkruPrX2zBMYx0mpkcRXHqKVXvQIfSmQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniawway1oRicwGicsz5oOoQvD4tgzINBLy0ETNU9VeC1tXq2icOzecHu6YibQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNnia4TnpnQibQiccXiaCcf1rxVsIiaPTrtJX7iaOHGj2ON5kBcnibyetqlvfVnZQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaEhNwWuzhYYs88a3FlahkPdlXNMiawkib9JVr8KwF4ByS3D4jHJ3NR4nA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaaqP0OKicQQVDoDdWZ8QWvqnX1kV2R209O1KN9Fkhh2OI30flwcys2fA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniadYtgxx7EM3TcBbFo9IjTsFQoKJzt1nOpYXYQBvTutNNIfJdaZxRMfA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaFNKAiaOPpuu33nDYgtflwiboD984NLW7ZnILWUvxFPcPbNCObkde0yPA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaib0pZ38szTmmlMXAYZDSxOM51vH1iaY2OFegXAakK2wtOSnhAt9TKBgQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- 更多关于NVMe技术，请参考文章“[NVMe SSD性能影响因素一探究竟（上）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744514&idx=1&sn=a835729cd73c94e7eec3f42fe4525069&chksm=83e8e0a3b49f69b56d25d464c2bfcbeb514d0acf8a70aa7e7a693607ca0dd730db7180cd2656&scene=21#wechat_redirect)”，“[NVMe SSD性能影响因素一探究竟（下）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745269&idx=1&sn=23a2f2904d74ffb3421e8061a6f84a2b&chksm=83e8efd4b49f66c2675fe4f418ee36981ac631ef72b54babfaf8fedafff533f10e6ad3df7e2e&scene=21#wechat_redirect)”，“[一文掌握RDMA、NVMe和NVMe-oF](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744040&idx=1&sn=94f7d32e8d4d6fdb38be9a18416678ca&chksm=83e8e289b49f6b9f65bcc62988ef550cb02a36f956c63b6edbb31558fdf7b24d569f77ae8cb2&scene=21#wechat_redirect)”，“[收藏：NVMe协议基础原理介绍](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736679&idx=1&sn=9deae2a2280e5a5a7a6057d51bc8e7ed&chksm=83e8ce46b49f47509c5539b3b6d2fc65a790128ea32d1c2f9c5bdf25e4cc650b41eb91e132b3&scene=21#wechat_redirect)”，“[漫谈NVMe、NoF和RDMA技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736673&idx=1&sn=04a5d6c40fba3e5560e42fee70ddd6d4&chksm=83e8ce40b49f475651950723afa959724166efc127c031eb957bdb67b5bcaf0ca7d80309c9f1&scene=21#wechat_redirect)”，“[NVMe over Fabric网络技术介绍](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736657&idx=1&sn=95969d2a1f04bc94b831904a80883a07&chksm=83e8ce70b49f47668a7422faff962702b4034dd0c1eedb62848ec96790b9b9b2c11d2bd7f469&scene=21#wechat_redirect)”，“[基于RDMA/NVMe低时延存储系统设计](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736294&idx=1&sn=ebfad80545aa1639917f36432ae04e54&chksm=83e8c0c7b49f49d121a37a3809b5c3c7d2589cd41b78881436e5d2e17d8881bc51614cf001b3&scene=21#wechat_redirect)”，“[NVMe over Fabric存储网络技术分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650731145&idx=1&sn=7fca88996e9515f46124ea1ea8eda373&chksm=83e934e8b49ebdfece0b2082bd98ac679266662f4aa127774dad152ef0ad8615d548749f4a6d&scene=21#wechat_redirect)”，“[收藏：NVMe协议基础原理知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650730556&idx=2&sn=8c3d9ac6f15c0e3d28aaeae37f4d42c1&chksm=83e9365db49ebf4b637c2c1edd30e33c36c9be3b01d67a2a07a64a2198c3c556f60ef29d9500&scene=21#wechat_redirect)”，“[NVMe技术基础知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650730197&idx=1&sn=a32b39df0b33994743b0b9bf3a7f25bc&chksm=83e928b4b49ea1a2d0662838452ac96307337fe7f0557e23dceef30898740d32cba0eb97551c&scene=21#wechat_redirect)”，“[深入剖析NVMe Over Fabrics](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650729655&idx=2&sn=5d0c52c98424d3a015b6e9f904e23d82&chksm=83e92ad6b49ea3c0fd1118a635bcc1dab8811d51e8ecf880da0659d3905e66c658ec6494d9a4&scene=21#wechat_redirect)”，“[NVMe over RoCEv2网络技术要求和测试规范](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650728792&idx=1&sn=19085cf434c75b72d7ac2c00b9b41ed2&chksm=83e92f39b49ea62f8bae586197dcda6bc959b1e3b108493197d8e7268f1f0334bbfe87d09d75&scene=21#wechat_redirect)”等等。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**46本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**259**元(原总价**499**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD7sPan3ZF6mHNmH3CN1sHoiaeOGV5oygeYJRJfa93fFslnKyEcQretj8ib9vD5ibzuIL1Y92cVSwHmg/0?wx_fmt=jpeg)
+- [架构师技术联盟](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- ![](https://mmbiz.qpic.cn/mmbiz_png/oRL2fUHmGZDwMAmQml8gD4gmiaUdAed4ND9XafiaHZGcIAQUhgwDdiaUribPwicMiaTia9fwibL5bvOKqyPENicJ03IOC2A/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZC2rKxxlqeyKrUzuvVq8Vkn0WG6YS5fbtDGYB68b21PeqnnoZuqPtpB0PkvP6wPh0wpLj1cJbiczBA/640?wx_fmt=gif&wxfrom=13&wx_lazy=1&tp=wxpic)
+- 提醒：更新下载，已领请忽略！
+- 服务器基础知识全解终极版（第二版)、存储系统基础知识全解、SSD闪存技术基础知识全解（含PPT和PDF）近期完成更新，请购买过“[服务器基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650754944&idx=1&sn=43255a8f03334140df2c2c5f1d819fb8&scene=21#wechat_redirect)”和“架构师技术全店资料打包汇总(全)（46份）”的读者，请在微店留言获免费取更新。由于打包资料持续增加，考虑已买读者权益价格也**即将**会随之上涨，**因此，买的早就是优势。**
+- 本次主要更新内容：
+- *   1、CPU更新（Intel/AMD架构演进，国产CPU架构）
+- *   2、GPU更新（英伟达GPU架构，从Fermi到Hopper，Rubin Ultra）
+- *   3、内存技术、操作系统、存储技术等更新
+- *   4、已知问题修正
+- *   5、更新内容40+页PPT
+- **知识全解系列**
+- **存储系统基础知识全解（PDF）**
+- **存储系统基础知识全解（PPT版）**
+- 服务器基础知识全解(PPT版)
+- 服务器基础知识全解(PDF版)
+- SSD闪存技术基础知识全解（PPT版）
+- SSD闪存技术基础知识全解（PDF版）
+- （持续更新中...）
+- 《存储系统基础知识全解》内容图文并茂，深入全面，包含存储介质技术、存储系统及形态介绍、存储协议详解、存储系统技术概述、存储关键技术、存储系统技术创新及趋势、存储虚拟化技术、存储系统数据备份技术、存储备份方案设计等9个章节。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNnia5Mkc1dOL4UXQ8z7vy7ZyUibibFMhIiaKPrWAJSxKyDSVdW1Z5fa6NgV1Q/640?wx_fmt=png&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaHEaxAz7x4bcWVd9djbaKNAv4ep6ftPCFrUCDMBYPEOOTUdMEuVWTAA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaR3Nb6sS7JMt39vAMdsouTFU3BDx9BzZINjB6nkogm1mJxeE9hOKTWg/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaV5PRAzs1YcI1EZMpgAgFEI4IhvTNGjuGltLhAg9mKouic04RQpv1YCQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaWnxZeweJXm8IJSH5SR1KonxW7Qqiayw0pia2tZbwzGQuFDLShw3rsFxw/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNnia6v9arQp3RXI91cmRYEYkd3Pbvlk0OknDD7qpomnuxdaT0BEoQPqyrw/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniazd3KaHfsPWmVbnukeEQOTT5OtVX3YFl5nxmC4G42ZW28lI0dCoXPHA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNnia34Xq2B2bjnoichOOrFicpZX2jOVs1OfuNesAS9qfibFmI0u8aMDxrF9VQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniapnRDPhLT2LvPwITxKlXhuibo5iawaYb7eQ2peoLdT5KA7WouicUuEgQew/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaJVJLMZdXUTjbBqRzptFJfK5gGxd6EkM1FIPjwBedJDXQy1NplGFfyg/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNnialxdujdBgDdw16uP4UEDAR4P345kuKrVOicyqgy5Gh476z8tgqr9raZg/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaK5X0ibwQPMqDLcialxlp60ADUic5gicGbiblib97vUpBU5bH4nZEL4hIpicEw/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniar5htfBhgCeHskmqeOp6aicOrn53iaqowuia19ysvCQct80l2Ncqmod9vA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniafgecicaNBD86ekGCV6u1CmBBoQtnSPd3eiaZic64iaFgR7mn01wBUKZqhw/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaWbKmhW7JDmvsHEeMVsmqlxZuzxmvcZDE5f8zviaLyOvohpDSwW4GWnw/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniavwgKkWyxWBQPD7FHV0QuvdUMZG50AVLvIXWdbq7l9o1Qghgcc0EwLw/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaIrmyCg3qQUn2TlqLw1XEEuuLNOrXmonRNDiarE9YzKwhNhDPf694J5Q/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniagjhn4ia37ES0Pic2M5eJeYRTWFCx7EZRSKB9N4b5UMY43tPh50ZprL3g/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniadu6D6xSDwYx1Ricu8O3fARRd8ibV2Ztt2kodNYeVSX44PoNg0FWJLhfQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaIiaNIpfgNMp3FfvAViamEFrVgdsr5mygq8PbicF0jG95HYSnDQZqv5S9g/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaLoobu3NvIx7S0t41yTKGtnTg06aztLiawMmX6QhQPQ368iakHicuBYvDA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaBV4WWT70UiapkZuias70ayHkbicxKxEJQrq0KTxxzPfjfPlTtCjVKg8Pw/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniamRdJ9ZuZX1LFlneZ84r9ydQxWrsnicpOcAxr7HXSaSQu7y1tXbLNb4g/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniakoZR20bwL3z9IRIvicYU9QXcSEeOcxfwokw8Su42OWwymcckfDb47Qg/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaaRM8zEQ129Y5uP3BeTWEPJKxcZFAYTtmiaqpTE9FvCa466Tdv9RMlJA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaoBibx7NHZABKsISeA0ibuuGoJCM14z1D8yzGygmoiawOWFq9Bfr7ID0nQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaWcNvf1a4DlORoVTKZnRTEMTyadWDJ13tdDotHAMpHouCxsP98XNTsw/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNnia8CEeqC6lmvHwicu52hf57Q2zad6VPZ6NHf3UukJNthgQp3rk4aic5GMg/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniak4H5k1OHAJvJvZznbOxDaZFx9icE5MFOHHPib1cPdgmF0crHPVSHqgLA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaicWkhuIkEiaAjHf6d4WtwPjtRYq0ibkQtbC24PNL6ucL8WAibgkSbA873Q/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaR5KMHmzg0Ic2XgBJ263QMaT8afO9TeUnh6v27jGUyiczdnBPA6VRq8g/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaX1icpZbMDkYc5Kh4B9Vh64yF2107M680zPOm0CbRNZR5m78f5vT4qHg/640?wx_fmt=jpeg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniafv9cOrxLD8krarpabiaw7ebjMhNRcibWJ1pjmedaG0NAD1Rad0QHxPxg/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaDoianpQnnBicvXh5t4ATmWwqNl1dBrvjOlJXMibfdWl53udLSbMX8h1Bg/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNnia1q5hyntM8tyO3RAe6w2lNuMCLo6AwvHQH7MafgDgiacarolJKCK3DdQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaxCYo2gticQptG6UdbhjqM9pLNVds9b0rRFmRPZfWiap0XACL3Re3Bq8Q/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaC7ms0m5kNLXWexYnpicibICQcWAuIEjRhxLRNVnRicMh6bSvbCdLSyrfg/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaGIMhvUZFXrcAAGq5pqX92icwNiaIHqjTmud5MibNr1OWGUXiasOvuzzhiaQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaxvwpibYaAYZaBdicKPM8yeP9rkruPrX2zBMYx0mpkcRXHqKVXvQIfSmQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniawway1oRicwGicsz5oOoQvD4tgzINBLy0ETNU9VeC1tXq2icOzecHu6YibQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNnia4TnpnQibQiccXiaCcf1rxVsIiaPTrtJX7iaOHGj2ON5kBcnibyetqlvfVnZQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaEhNwWuzhYYs88a3FlahkPdlXNMiawkib9JVr8KwF4ByS3D4jHJ3NR4nA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaaqP0OKicQQVDoDdWZ8QWvqnX1kV2R209O1KN9Fkhh2OI30flwcys2fA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniadYtgxx7EM3TcBbFo9IjTsFQoKJzt1nOpYXYQBvTutNNIfJdaZxRMfA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaFNKAiaOPpuu33nDYgtflwiboD984NLW7ZnILWUvxFPcPbNCObkde0yPA/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/EWgMRBXj3SlaQJtEfhznKLuQ7gpmmNniaib0pZ38szTmmlMXAYZDSxOM51vH1iaY2OFegXAakK2wtOSnhAt9TKBgQ/640?wx_fmt=jpeg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+- 更多关于NVMe技术，请参考文章“[NVMe SSD性能影响因素一探究竟（上）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744514&idx=1&sn=a835729cd73c94e7eec3f42fe4525069&chksm=83e8e0a3b49f69b56d25d464c2bfcbeb514d0acf8a70aa7e7a693607ca0dd730db7180cd2656&scene=21#wechat_redirect)”，“[NVMe SSD性能影响因素一探究竟（下）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650745269&idx=1&sn=23a2f2904d74ffb3421e8061a6f84a2b&chksm=83e8efd4b49f66c2675fe4f418ee36981ac631ef72b54babfaf8fedafff533f10e6ad3df7e2e&scene=21#wechat_redirect)”，“[一文掌握RDMA、NVMe和NVMe-oF](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650744040&idx=1&sn=94f7d32e8d4d6fdb38be9a18416678ca&chksm=83e8e289b49f6b9f65bcc62988ef550cb02a36f956c63b6edbb31558fdf7b24d569f77ae8cb2&scene=21#wechat_redirect)”，“[收藏：NVMe协议基础原理介绍](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736679&idx=1&sn=9deae2a2280e5a5a7a6057d51bc8e7ed&chksm=83e8ce46b49f47509c5539b3b6d2fc65a790128ea32d1c2f9c5bdf25e4cc650b41eb91e132b3&scene=21#wechat_redirect)”，“[漫谈NVMe、NoF和RDMA技术](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736673&idx=1&sn=04a5d6c40fba3e5560e42fee70ddd6d4&chksm=83e8ce40b49f475651950723afa959724166efc127c031eb957bdb67b5bcaf0ca7d80309c9f1&scene=21#wechat_redirect)”，“[NVMe over Fabric网络技术介绍](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736657&idx=1&sn=95969d2a1f04bc94b831904a80883a07&chksm=83e8ce70b49f47668a7422faff962702b4034dd0c1eedb62848ec96790b9b9b2c11d2bd7f469&scene=21#wechat_redirect)”，“[基于RDMA/NVMe低时延存储系统设计](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650736294&idx=1&sn=ebfad80545aa1639917f36432ae04e54&chksm=83e8c0c7b49f49d121a37a3809b5c3c7d2589cd41b78881436e5d2e17d8881bc51614cf001b3&scene=21#wechat_redirect)”，“[NVMe over Fabric存储网络技术分析](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650731145&idx=1&sn=7fca88996e9515f46124ea1ea8eda373&chksm=83e934e8b49ebdfece0b2082bd98ac679266662f4aa127774dad152ef0ad8615d548749f4a6d&scene=21#wechat_redirect)”，“[收藏：NVMe协议基础原理知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650730556&idx=2&sn=8c3d9ac6f15c0e3d28aaeae37f4d42c1&chksm=83e9365db49ebf4b637c2c1edd30e33c36c9be3b01d67a2a07a64a2198c3c556f60ef29d9500&scene=21#wechat_redirect)”，“[NVMe技术基础知识](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650730197&idx=1&sn=a32b39df0b33994743b0b9bf3a7f25bc&chksm=83e928b4b49ea1a2d0662838452ac96307337fe7f0557e23dceef30898740d32cba0eb97551c&scene=21#wechat_redirect)”，“[深入剖析NVMe Over Fabrics](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650729655&idx=2&sn=5d0c52c98424d3a015b6e9f904e23d82&chksm=83e92ad6b49ea3c0fd1118a635bcc1dab8811d51e8ecf880da0659d3905e66c658ec6494d9a4&scene=21#wechat_redirect)”，“[NVMe over RoCEv2网络技术要求和测试规范](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650728792&idx=1&sn=19085cf434c75b72d7ac2c00b9b41ed2&chksm=83e92f39b49ea62f8bae586197dcda6bc959b1e3b108493197d8e7268f1f0334bbfe87d09d75&scene=21#wechat_redirect)”等等。
+- ![](https://mmbiz.qpic.cn/mmbiz_png/6wxrMAnfIoSCF3TlrzvlE2t685IpyYicUAsQWswpHricd8E1QMd0xUVD0yEXrrlTDr7Ql1tQe2icxLyA573Oyp8tA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)  
+- **免责申明：**本号聚焦相关技术分享，内容观点不代表本号立场，**可追溯内容均注明来源**，发布文章若存在版权等问题，请留言联系删除，谢谢。
+- **推荐阅读**
+- 更多**架构相关技术**知识总结请参考“**架构师全店铺技术资料打包****(全)******”相关电子书(**46本****技术资料打包汇总详情**可通过“**阅读原文**”获取)。
+- 全店内容持续更新，现下单“****架构师技术全店资料打包汇总(全)****”一起发送“[服务器基础知识全解(终极版)](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650741318&idx=1&sn=109db31f0a49f20170ec5744b9c7a67e&chksm=83e8dc27b49f5531df8627770d66f835cc62954228702fde80e0f1c82c02cf9175bf83efbd2d&scene=21#wechat_redirect)”和“[存储系统基础知识全解（终极版）](https://mp.weixin.qq.com/s?__biz=MzAxNzU3NjcxOA==&mid=2650743814&idx=1&sn=8a38067f2b13ad7ffcd0a124964ab67f&chksm=83e8e267b49f6b71d6cbb693083133199fce398a5689f58011fbe023ea878279ae4f8a0a1b00&scene=21#wechat_redirect)”pdf及ppt版本，后续可享**全店**内容更新“**免费**”赠阅，价格仅收**259**元(原总价**499**元)。
+- **温馨提示：**
+- 扫描**二维码**关注公众号，点击**阅读原文**链接获取**“****架构师技术全店资料打包汇总(全)**”电子书资料详情。
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/oRL2fUHmGZD3IgalI3ZfOWvlZAkR2IYGibLwoC7xx5ho5WJhM958tPhPVLTpqmeMWMM8MHW7pQVo4v0ZAFZQrJQ/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1&wx_co=1)  
+- ![](https://mmbiz.qpic.cn/mmbiz/oRL2fUHmGZChQQebuaGUdzQpZCQEQRvyujGC2pibHSgqBPl1PMxt49D8jtFWXZuppCUtnaRCGGrY355Vibb7VAVw/640?wx_fmt=gif&wxfrom=5&wx_lazy=1)
+- [阅读原文](javascript:;)

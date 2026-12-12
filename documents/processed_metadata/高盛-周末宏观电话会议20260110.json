@@ -1,0 +1,209 @@
+{
+    "company_focus": "Goldman Sachs (Global Macro & Market Strategy)",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "LTS",
+            "type": "Company"
+        },
+        {
+            "name": "Borus",
+            "type": "Company"
+        },
+        {
+            "name": "MV",
+            "type": "Company"
+        },
+        {
+            "name": "JDE Peet's",
+            "type": "Company"
+        },
+        {
+            "name": "Dr Pepper",
+            "type": "Company"
+        },
+        {
+            "name": "USA",
+            "type": "Macro"
+        },
+        {
+            "name": "China",
+            "type": "Macro"
+        },
+        {
+            "name": "Eurozone",
+            "type": "Macro"
+        },
+        {
+            "name": "Italy",
+            "type": "Macro"
+        },
+        {
+            "name": "Spain",
+            "type": "Macro"
+        },
+        {
+            "name": "South Korea",
+            "type": "Macro"
+        },
+        {
+            "name": "Japan",
+            "type": "Macro"
+        },
+        {
+            "name": "Global GDP Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "Oil Price",
+            "type": "Metric"
+        },
+        {
+            "name": "Copper Price",
+            "type": "Metric"
+        },
+        {
+            "name": "Gold Price",
+            "type": "Metric"
+        },
+        {
+            "name": "M&A Volume",
+            "type": "Metric"
+        },
+        {
+            "name": "USD",
+            "type": "Macro"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "Global GDP Growth",
+            "type": "MACRO_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "2.8%",
+                "numeric_value": 0.028,
+                "unit": "percentage",
+                "logic": "预计2026年全球经济稳步增长约 2.8%。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "M&A Volume",
+            "type": "MARKET_METRIC",
+            "properties": {
+                "year": "2025",
+                "value": "$5 trillion",
+                "numeric_value": 5.0,
+                "unit": "USD trillion",
+                "logic": "2025年全球并购交易量同比大幅增长 43%，达到5万亿美元，为历史第二高纪录。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "USD",
+            "type": "CURRENCY_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "Modest depreciation",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "预计2026年美元将小幅贬值。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Oil Price",
+            "type": "COMMODITY_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "Stable",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "高盛预计2026年油价保持稳定。",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "Copper Price",
+            "type": "COMMODITY_FORECAST",
+            "properties": {
+                "year": "2026-E",
+                "value": "Strong support",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "预计铜价和金价在2026年保持强劲支撑。",
+                "weight": 0.5,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "China",
+            "target": "Japan",
+            "type": "GEOPOLITICAL_RISK",
+            "properties": {
+                "year": "2026",
+                "value": "0.1 percentage point impact",
+                "numeric_value": 0.001,
+                "unit": "percentage",
+                "logic": "中国对日本实施两用物品出口禁令，估计对日本经济增长影响约0.1个百分点。",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "JDE Peet's",
+            "target": "Dr Pepper",
+            "type": "M_AND_A_ACTIVITY",
+            "properties": {
+                "year": "2026",
+                "value": "Merger/Strategic realign",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "JDE Peet's与Dr Pepper合并体现了通过战略拆分和重组释放资本的趋势。",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "EMEA M&A Volume",
+            "type": "MARKET_METRIC",
+            "properties": {
+                "year": "2025",
+                "value": "+36% YoY",
+                "numeric_value": 0.36,
+                "unit": "percentage",
+                "logic": "在欧洲、中东和非洲地区（EMEA），并购交易量同比增长 36%。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Giant M&A Transactions",
+            "target": "M&A Volume",
+            "type": "MARKET_DRIVER",
+            "properties": {
+                "year": "2025",
+                "value": "+140% in frequency",
+                "numeric_value": 1.4,
+                "unit": "percentage",
+                "logic": "规模超过100亿至200亿美元巨型交易数量激增 140%。",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        }
+    ]
+}

@@ -1,0 +1,103 @@
+# 删除报告：AI存储_存储系统在优化AI训练中的关键作用.md
+- 源文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/AI存储_存储系统在优化AI训练中的关键作用.md
+- 报告文件: /Users/phoebewong/Documents/langchainRAG/langchain-rag-cookbook/documents/微信公众号md/维护清单/微信.rar 15-01-19-813/Andy730240101原创/_clean_reports/report__AI___AI__021debc0.md
+
+## 统计
+- 原始行数: 327
+- 正则后行数: 293
+- 最终行数: 293
+- 正则删除行数(估算): 42
+- LLM二次删除行数: 0
+- 最终删除行数(估算): 42
+- LLM开关: 关闭
+
+## 正则阶段删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3ib2Tk3VSRd6cVW59aibsO0A6WGIna6L59MibVZy3vpJtxXuJ3DSNibwNjA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- **数据加载的复杂性**  
+- **数据加载的步骤**  
+- **预取器的作用**  
+- **性能影响因素**  
+- **I/O模式的特性**  
+- **数据预处理瓶颈**  
+- **解决方案**  
+- **检查点的重要性**  
+- **检查点大小与保存频率**  
+- **保存流程与性能优化**  
+- **性能瓶颈与优化方法**  
+- **存储方式与压缩**  
+- **文件存储与对象存储**  
+- **存储系统性能优化**  
+- **其他关注点**  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3L3tjTG4wxLkv7SibkeAbpNX82WebZ8ZK8FaNunnanWibCO7fRvcwAqzQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3LrxmaBqD21BOrcexdLOBPLEfaVo7FUlliclozdyxVN1xkfntxxeP4KA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3b9w20ofsmgicianHp4KiaprAmVP9srxuSMib8gVdOKb6Vw5hKc1VFCZCqw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3YL22ChJQpMjwL33RQk1XJueZIuBFTAuxibr8rPVjhwKIPBVkf0f0jvw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3JhLuBg08dZGnPWpz7FUfKBfXLtREiaYOkNqFZZWv6gZORA8wVzUtjhQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3WJQoFUDTKickHDRJ7jTibCjmGbiciaM2YhoaotU4beqICIiaHXThQ9PibBGw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3g0GTZLPxa5r75YwEyHuUPvjryLkkw9QyvsdO147jARO1Wjt7nUGXzQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3FEvNscCzw5BekZmc8XAnMVpPpiaxaBOqW01Kb8ZbTZyD8a0PrsnPicBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3S54ic3OMd9lUTibuex83KZ8exdEFeJKWFXtYkmymNMqj9q8uicurAbibYA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3iapoXZRYeQ8s4TzEeW5sOM3iaA65EEeqTVcs8BRALeEAcRFNHViaCgiaAA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3ic8e0kv2cZOMrv4JxP8Y5n5M586343RmnquHvDjDR8xabVsicyjbPA9g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t39ibeCA2QtnNvRlrAXJojd3AXSJP2OnEBEzEzgI3zxnK3w1PueV5etLw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3ITNqAWicZXjiayibGvVOTxzZmZaXzzBE4JsfplZ3zTuGP7dn9rsuPu5cg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3N9vR6ianJic1Eq3POXZicBb5vbob9vtzVGLk4NSnK2BqV5WqM6HbVxaibw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3gxb0BPZcia1G8RAA1u7FzKn6EstF0SiaEbdib4My4iaiaYuhYHrviaoWRrgg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3V50pboGIQSO9vyBKL3XWmNfibtKzLeqauMNTVOtpeS1Lib7hJWK0g0AA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t32ub1YiciaE0hdmAiahgMqBZIan7Gt9STQIZyB0fECA5rqs0k8KEAx7GibQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t33VtprtzkxOTRlGXMBctsQ1qIH3iawewoGKibAraKuKKAHhEqR8ZMERoQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3ZfzONnLibhItK2rgAh6iblfYBuqLSN5ou28viamRyUTYaTUibIhfb13Sqg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3aKELJpv0FUPQJejzqqUe4zpJFzNtuQTyetL2H2Qz7e3UO69ghYNZpA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3iapB7z681CnDjsUXAxo2COahNs6RaKKkVPymWZgcACmKuAhwpxtr8Wg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3OgibVzONV73eurFbG99mwfqicqu3csYcicBnqzg96oGpsTz3kpRl800zg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)
+
+## LLM二次删除内容
+无
+
+## 最终删除内容（估算）
+- ![cover_image](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3ib2Tk3VSRd6cVW59aibsO0A6WGIna6L59MibVZy3vpJtxXuJ3DSNibwNjA/0?wx_fmt=jpeg)
+- 原创 常华Andy 常华Andy [Andy730](javascript:void\(0\);)
+- 在小说阅读器中沉浸阅读
+- **数据加载的复杂性**  
+- **数据加载的步骤**  
+- **预取器的作用**  
+- **性能影响因素**  
+- **I/O模式的特性**  
+- **数据预处理瓶颈**  
+- **解决方案**  
+- **检查点的重要性**  
+- **检查点大小与保存频率**  
+- **保存流程与性能优化**  
+- **性能瓶颈与优化方法**  
+- **存储方式与压缩**  
+- **文件存储与对象存储**  
+- **存储系统性能优化**  
+- **其他关注点**  
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3L3tjTG4wxLkv7SibkeAbpNX82WebZ8ZK8FaNunnanWibCO7fRvcwAqzQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3LrxmaBqD21BOrcexdLOBPLEfaVo7FUlliclozdyxVN1xkfntxxeP4KA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3b9w20ofsmgicianHp4KiaprAmVP9srxuSMib8gVdOKb6Vw5hKc1VFCZCqw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3YL22ChJQpMjwL33RQk1XJueZIuBFTAuxibr8rPVjhwKIPBVkf0f0jvw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3JhLuBg08dZGnPWpz7FUfKBfXLtREiaYOkNqFZZWv6gZORA8wVzUtjhQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3WJQoFUDTKickHDRJ7jTibCjmGbiciaM2YhoaotU4beqICIiaHXThQ9PibBGw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3g0GTZLPxa5r75YwEyHuUPvjryLkkw9QyvsdO147jARO1Wjt7nUGXzQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3FEvNscCzw5BekZmc8XAnMVpPpiaxaBOqW01Kb8ZbTZyD8a0PrsnPicBg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3S54ic3OMd9lUTibuex83KZ8exdEFeJKWFXtYkmymNMqj9q8uicurAbibYA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3iapoXZRYeQ8s4TzEeW5sOM3iaA65EEeqTVcs8BRALeEAcRFNHViaCgiaAA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3ic8e0kv2cZOMrv4JxP8Y5n5M586343RmnquHvDjDR8xabVsicyjbPA9g/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t39ibeCA2QtnNvRlrAXJojd3AXSJP2OnEBEzEzgI3zxnK3w1PueV5etLw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3ITNqAWicZXjiayibGvVOTxzZmZaXzzBE4JsfplZ3zTuGP7dn9rsuPu5cg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3N9vR6ianJic1Eq3POXZicBb5vbob9vtzVGLk4NSnK2BqV5WqM6HbVxaibw/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3gxb0BPZcia1G8RAA1u7FzKn6EstF0SiaEbdib4My4iaiaYuhYHrviaoWRrgg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3V50pboGIQSO9vyBKL3XWmNfibtKzLeqauMNTVOtpeS1Lib7hJWK0g0AA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t32ub1YiciaE0hdmAiahgMqBZIan7Gt9STQIZyB0fECA5rqs0k8KEAx7GibQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t33VtprtzkxOTRlGXMBctsQ1qIH3iawewoGKibAraKuKKAHhEqR8ZMERoQ/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3ZfzONnLibhItK2rgAh6iblfYBuqLSN5ou28viamRyUTYaTUibIhfb13Sqg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3aKELJpv0FUPQJejzqqUe4zpJFzNtuQTyetL2H2Qz7e3UO69ghYNZpA/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3iapB7z681CnDjsUXAxo2COahNs6RaKKkVPymWZgcACmKuAhwpxtr8Wg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_png/HUEhIB7p0pibI7JUsC9HarSmeUrH785t3OgibVzONV73eurFbG99mwfqicqu3csYcicBnqzg96oGpsTz3kpRl800zg/640?wx_fmt=png&from=appmsg)
+- ![](https://mmbiz.qpic.cn/mmbiz_jpg/HUEhIB7p0p9AWsRxwJVhuIoCWC7JMS181ww4jXeuRTOxo89IlQF5FX9Y5TX6kq6GroqoPuFbO8NcSO7M3OldRw/640?wx_fmt=other&from=appmsg&wxfrom=5&wx_lazy=1&wx_co=1&tp=webp)
+- [阅读原文](javascript:;)

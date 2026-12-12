@@ -1,0 +1,191 @@
+{
+    "company_focus": "Goldman Sachs (Global Investment Research)",
+    "entities": [
+        {
+            "name": "Goldman Sachs",
+            "type": "Company"
+        },
+        {
+            "name": "Jan Hatzius",
+            "type": "Person"
+        },
+        {
+            "name": "Joseph Briggs",
+            "type": "Person"
+        },
+        {
+            "name": "MAP Surprise Index",
+            "type": "Metric"
+        },
+        {
+            "name": "FCI (Financial Conditions Index)",
+            "type": "Metric"
+        },
+        {
+            "name": "CAI (Current Activity Indicator)",
+            "type": "Metric"
+        },
+        {
+            "name": "USA",
+            "type": "Macro"
+        },
+        {
+            "name": "Euro Area",
+            "type": "Macro"
+        },
+        {
+            "name": "China",
+            "type": "Macro"
+        },
+        {
+            "name": "Germany",
+            "type": "Macro"
+        },
+        {
+            "name": "UK",
+            "type": "Macro"
+        },
+        {
+            "name": "India",
+            "type": "Macro"
+        },
+        {
+            "name": "Japan",
+            "type": "Macro"
+        },
+        {
+            "name": "GDP Growth",
+            "type": "Metric"
+        },
+        {
+            "name": "Core Inflation",
+            "type": "Metric"
+        },
+        {
+            "name": "Unemployment Rate",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Goldman Sachs",
+            "target": "MAP Surprise Index",
+            "type": "METRIC_UPDATE",
+            "properties": {
+                "year": "2026-01",
+                "value": "US MAP Index rose last week",
+                "logic": "The US MAP Index rose due to stronger ISM Services, a smaller trade deficit, and a lower unemployment rate.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "FCI (Financial Conditions Index)",
+            "type": "METRIC_UPDATE",
+            "properties": {
+                "year": "2026-01",
+                "value": "-0.4bp (Global ex Russia)",
+                "numeric_value": -0.00004,
+                "unit": "basis_points",
+                "logic": "The Global ex Russia Financial Conditions Index fell by 0.4 basis points.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "USA",
+            "type": "GDP_GROWTH_FORECAST",
+            "properties": {
+                "year": "2026",
+                "value": "Higher growth in 2026",
+                "logic": "Goldman Sachs anticipates higher US GDP growth in 2026 compared to previous estimates.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Goldman Sachs",
+            "target": "CAI (Current Activity Indicator)",
+            "type": "MONTHLY_DATA",
+            "properties": {
+                "year": "2025-12",
+                "value": "+2.6% (Global)",
+                "numeric_value": 0.026,
+                "unit": "percentage_annualized",
+                "logic": "Global CAI stood at +2.6% in December, consistent with potential growth.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "USA",
+            "target": "CAI (Current Activity Indicator)",
+            "type": "MONTHLY_DATA",
+            "properties": {
+                "year": "2025-12",
+                "value": "+1.7%",
+                "numeric_value": 0.017,
+                "unit": "percentage_annualized",
+                "logic": "The US Current Activity Indicator for December was +1.7%, up by 0.2pp weekly.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "China",
+            "target": "CAI (Current Activity Indicator)",
+            "type": "MONTHLY_DATA",
+            "properties": {
+                "year": "2025-12",
+                "value": "+5.0%",
+                "numeric_value": 0.05,
+                "unit": "percentage_annualized",
+                "logic": "China's CAI remained strong at +5.0% in December.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "India",
+            "target": "CAI (Current Activity Indicator)",
+            "type": "MONTHLY_DATA",
+            "properties": {
+                "year": "2025-12",
+                "value": "+7.5%",
+                "numeric_value": 0.075,
+                "unit": "percentage_annualized",
+                "logic": "India maintains the highest CAI among tracked emerging markets at +7.5%.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "UK",
+            "target": "CAI (Current Activity Indicator)",
+            "type": "MONTHLY_DATA",
+            "properties": {
+                "year": "2025-12",
+                "value": "0.0%",
+                "numeric_value": 0.0,
+                "unit": "percentage_annualized",
+                "logic": "The UK's CAI fell by 0.3pp to flat (0.0%) in December.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "USA",
+            "target": "Unemployment Rate",
+            "type": "MACRO_METRIC",
+            "properties": {
+                "year": "2026-01",
+                "value": "Lower",
+                "logic": "A lower unemployment rate was a primary driver for the rise in the US MAP Index.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        }
+    ]
+}

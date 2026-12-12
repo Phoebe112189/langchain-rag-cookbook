@@ -1,0 +1,175 @@
+{
+  "status": "ok",
+  "doc_id": "cec4415894c2",
+  "content_hash": "cec4415894c2ed2b2b1ff5518693ee8fa6bd08ae01ce759dd7b51bff45f3943a",
+  "source_folder": "documents/研报/中国股票策略-“反内卷” 股票筛选与首选标的-China Equity Strategy_ China SMid_ Anti-involution stock screen and top picks",
+  "source_files": {
+    "md": "documents/研报/中国股票策略-“反内卷” 股票筛选与首选标的-China Equity Strategy_ China SMid_ Anti-involution stock screen and top picks/中国股票策略-“反内卷” 股票筛选与首选标的-China Equity Strategy_ China SMid_ Anti-involution stock screen and top picks.md",
+    "content_list": "documents/研报/中国股票策略-“反内卷” 股票筛选与首选标的-China Equity Strategy_ China SMid_ Anti-involution stock screen and top picks/中国股票策略-“反内卷” 股票筛选与首选标的-China Equity Strategy_ China SMid_ Anti-involution stock screen and top picks+内容列表.json",
+    "layout": "documents/研报/中国股票策略-“反内卷” 股票筛选与首选标的-China Equity Strategy_ China SMid_ Anti-involution stock screen and top picks/中国股票策略-“反内卷” 股票筛选与首选标的-China Equity Strategy_ China SMid_ Anti-involution stock screen and top picks+布局.json",
+    "model": "documents/研报/中国股票策略-“反内卷” 股票筛选与首选标的-China Equity Strategy_ China SMid_ Anti-involution stock screen and top picks/a88ed692-69e7-468f-b7e2-bf1dab8d368e_model.json"
+  },
+  "source": "JPM",
+  "source_full_name": "J.P. Morgan",
+  "source_account": "JPM",
+  "title": "China Equity Strategy: Equity Macro Research",
+  "subtitle": "Tim Huang",
+  "language": "en",
+  "publish_date_raw": "08 August 2025",
+  "publish_date_iso": "2025-08-08T00:00:00+00:00",
+  "publish_timezone": "UTC",
+  "observation_time": 1754611200,
+  "ingest_time": 1771155781,
+  "doc_type": "Strategy Outlook",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 14,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 75,
+      "header": 95,
+      "footer": 2,
+      "table": 13,
+      "list": 4,
+      "page_number": 13,
+      "image": 9
+    },
+    "table_count": 13,
+    "image_count": 9,
+    "text_count": 75,
+    "list_count": 4
+  },
+  "tickers": [
+    "AMP",
+    "ESS",
+    "FDS",
+    "JPM",
+    "KIM",
+    "MAR",
+    "MGM",
+    "MMM",
+    "MSCI",
+    "NVDA",
+    "PEG",
+    "UPS"
+  ],
+  "primary_ticker": "JPM",
+  "causal_signals": [
+    "cost",
+    "benefit",
+    "tco",
+    "yield",
+    "capacity",
+    "performance",
+    "vs"
+  ],
+  "quality_flags": [],
+  "quality_score": 0.95,
+  "quality_action": "pass",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "ESS",
+      "JPM",
+      "MGM",
+      "MSCI",
+      "PEG"
+    ],
+    "candidate_count": 3,
+    "relation_type_counts": {
+      "USES_TECHNOLOGY": 1,
+      "FORECAST_METRIC": 2
+    },
+    "mapped_enum_counts": {
+      "USES_TECHNOLOGY": 1,
+      "FORECAST_METRIC": 2
+    },
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 3,
+        "accepted_candidate_count": 3,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": [
+      {
+        "source_eid_candidate": "JPM",
+        "target_eid_candidate": "MGM",
+        "relation_type_candidate": "USES_TECHNOLOGY",
+        "mapped_enum_type": "USES_TECHNOLOGY",
+        "evidence": "4Q25: SMids may underperform large-caps first before reversal. For the overall China equity market, we anticipate consolidation/pullback after the  $4^{\\text{th}}$  plenum (Oct 20-23), a refocus of market attention towards US-China trade negotiations (expiry o",
+        "confidence_rule": 0.86,
+        "pattern_id": "sent_use_tech_directional_pair",
+        "observation_time": 1754611200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "JPM",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "4Q25: SMids may underperform large-caps first before reversal. For the overall China equity market, we anticipate consolidation/pullback after the  $4^{\\text{th}}$  plenum (Oct 20-23), a refocus of market attention towards US-China trade negotiations (expiry o",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1754611200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      },
+      {
+        "source_eid_candidate": "JPM",
+        "target_eid_candidate": "METRIC_REVENUE",
+        "relation_type_candidate": "FORECAST_METRIC",
+        "mapped_enum_type": "FORECAST_METRIC",
+        "evidence": "- Zhongsheng: to gain from rising market concentration and premium NEV launches. Zhongsheng is the largest auto dealer in China, with 2024's total new car sales above the next three dealers combined. JPM's Nick Lai sees rationalization of dealer networks (Benz",
+        "confidence_rule": 0.82,
+        "pattern_id": "sent_forecast_metric",
+        "observation_time": 1754611200,
+        "knowledge_depth": "DYNAMIC",
+        "extractor": "rule_schema_regex_hp_v3"
+      }
+    ]
+  }
+}

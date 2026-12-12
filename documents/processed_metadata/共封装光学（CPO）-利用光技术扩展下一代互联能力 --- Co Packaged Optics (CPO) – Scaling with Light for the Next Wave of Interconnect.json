@@ -1,0 +1,215 @@
+{
+    "company_focus": "SemiAnalysis (AI Networking & CPO Supply Chain)",
+    "entities": [
+        {
+            "name": "SemiAnalysis",
+            "type": "Company"
+        },
+        {
+            "name": "Nvidia",
+            "type": "Company"
+        },
+        {
+            "name": "Broadcom",
+            "type": "Company"
+        },
+        {
+            "name": "Celestial AI",
+            "type": "Company"
+        },
+        {
+            "name": "Amazon",
+            "type": "Company"
+        },
+        {
+            "name": "Meta",
+            "type": "Company"
+        },
+        {
+            "name": "TSMC",
+            "type": "Company"
+        },
+        {
+            "name": "Ayar Labs",
+            "type": "Company"
+        },
+        {
+            "name": "Nubis",
+            "type": "Company"
+        },
+        {
+            "name": "Lightmatter",
+            "type": "Company"
+        },
+        {
+            "name": "Xscape Photonics",
+            "type": "Company"
+        },
+        {
+            "name": "Ranovus",
+            "type": "Company"
+        },
+        {
+            "name": "Scintil",
+            "type": "Company"
+        },
+        {
+            "name": "Co-Packaged Optics",
+            "type": "Product"
+        },
+        {
+            "name": "NVLink",
+            "type": "Product"
+        },
+        {
+            "name": "Rubin Platform",
+            "type": "Product"
+        },
+        {
+            "name": "Trainium 4",
+            "type": "Product"
+        },
+        {
+            "name": "TSMC COUPE",
+            "type": "Product"
+        },
+        {
+            "name": "Pluggable Transceivers",
+            "type": "Product"
+        },
+        {
+            "name": "Scale-up Networking",
+            "type": "Sector"
+        },
+        {
+            "name": "Scale-out Networking",
+            "type": "Sector"
+        },
+        {
+            "name": "Bandwidth",
+            "type": "Metric"
+        },
+        {
+            "name": "Energy Efficiency",
+            "type": "Metric"
+        },
+        {
+            "name": "Revenue",
+            "type": "Metric"
+        }
+    ],
+    "relations": [
+        {
+            "source": "Co-Packaged Optics",
+            "target": "Scale-up Networking",
+            "type": "CORE_DRIVER",
+            "properties": {
+                "year": "2026-2029E",
+                "value": "Main driver of bandwidth increases",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "CPO will be the main driver of bandwidth increases in scale-up networking for the latter part of this decade.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Nvidia",
+            "target": "NVLink",
+            "type": "PRODUCT_UPGRADE",
+            "properties": {
+                "year": "2026-E",
+                "value": "14.4 Tbit/s per GPU",
+                "numeric_value": 14.4,
+                "unit": "Tbit/s",
+                "logic": "NVLink bandwidth soon to be 14.4 Tbit/s per GPU in the Rubin generation.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Co-Packaged Optics",
+            "target": "Energy Efficiency",
+            "type": "PERFORMANCE_BENEFIT",
+            "properties": {
+                "year": "2025",
+                "value": "> 50% energy reduction",
+                "numeric_value": 0.5,
+                "unit": "percentage",
+                "logic": "CPO can reduce energy required to transmit data by more than 50% compared to DSP Transceivers.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Celestial AI",
+            "target": "Revenue",
+            "type": "FINANCIAL_FORECAST",
+            "properties": {
+                "year": "2028-E",
+                "value": "$1 billion run rate",
+                "numeric_value": 1000000000.0,
+                "unit": "USD",
+                "logic": "Celestial AI is estimating that they could generate a $1B revenue run rate by the end of calendar year 2028.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "Amazon",
+            "target": "Trainium 4",
+            "type": "PRODUCT_LAUNCH",
+            "properties": {
+                "year": "2028-E",
+                "value": "CPO scale-up solution",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Amazon's Trainium 4 is expected to ship with a CPO scale-up solution.",
+                "weight": 1.0,
+                "is_forecast": true
+            }
+        },
+        {
+            "source": "TSMC",
+            "target": "TSMC COUPE",
+            "type": "PRODUCT_DEVELOPMENT",
+            "properties": {
+                "year": "2026",
+                "value": "Integration option of choice",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "TSMC COUPE is emerging as the integration option of choice for host and optical engine packaging.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Meta",
+            "target": "Co-Packaged Optics",
+            "type": "RESEARCH_STUDY",
+            "properties": {
+                "year": "2025",
+                "value": "CPO scale-out switch study",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Meta's CPO scale-out switch study was presented at ECOC 2025.",
+                "weight": 0.5,
+                "is_forecast": false
+            }
+        },
+        {
+            "source": "Nvidia",
+            "target": "Co-Packaged Optics",
+            "type": "SUPPLY_CHAIN_LEADER",
+            "properties": {
+                "year": "2026",
+                "value": "CPO ecosystem ecosystem supply chain",
+                "numeric_value": null,
+                "unit": null,
+                "logic": "Nvidia has established a detailed CPO ecosystem supply chain including laser sources and assembly.",
+                "weight": 1.0,
+                "is_forecast": false
+            }
+        }
+    ]
+}

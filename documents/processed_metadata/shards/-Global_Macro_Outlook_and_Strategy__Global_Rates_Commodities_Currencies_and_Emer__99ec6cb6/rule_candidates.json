@@ -1,0 +1,124 @@
+{
+  "status": "ok",
+  "doc_id": "68d809a5ad2c",
+  "content_hash": "68d809a5ad2cb14cf43669c29dc5695bc21574f750b09a5421ab5eead098bdc3",
+  "source_folder": "documents/研报/全球宏观展望与策略：全球利率、大宗商品、货币与新兴市场-Global Macro Outlook and Strategy_ Global Rates, Commodities, Currencies and Emerging Markets",
+  "source_files": {
+    "md": "documents/研报/全球宏观展望与策略：全球利率、大宗商品、货币与新兴市场-Global Macro Outlook and Strategy_ Global Rates, Commodities, Currencies and Emerging Markets/全球宏观展望与策略：全球利率、大宗商品、货币与新兴市场-Global Macro Outlook and Strategy_ Global Rates, Commodities, Currencies and Emerging Markets.md",
+    "content_list": "documents/研报/全球宏观展望与策略：全球利率、大宗商品、货币与新兴市场-Global Macro Outlook and Strategy_ Global Rates, Commodities, Currencies and Emerging Markets/全球宏观展望与策略：全球利率、大宗商品、货币与新兴市场-Global Macro Outlook and Strategy_ Global Rates, Commodities, Currencies and Emerging Markets+内容列表.json",
+    "layout": "documents/研报/全球宏观展望与策略：全球利率、大宗商品、货币与新兴市场-Global Macro Outlook and Strategy_ Global Rates, Commodities, Currencies and Emerging Markets/全球宏观展望与策略：全球利率、大宗商品、货币与新兴市场-Global Macro Outlook and Strategy_ Global Rates, Commodities, Currencies and Emerging Markets+布局.json",
+    "model": "documents/研报/全球宏观展望与策略：全球利率、大宗商品、货币与新兴市场-Global Macro Outlook and Strategy_ Global Rates, Commodities, Currencies and Emerging Markets/38bed6ac-43e9-4a12-b6f4-3c624d3a4a90_model.json"
+  },
+  "source": null,
+  "source_full_name": null,
+  "source_account": null,
+  "title": "Global Macro Outlook and Strategy",
+  "subtitle": null,
+  "language": "en",
+  "publish_date_raw": null,
+  "publish_date_iso": null,
+  "publish_timezone": null,
+  "observation_time": null,
+  "ingest_time": 1771155990,
+  "doc_type": "Macro Research",
+  "knowledge_depth": "DYNAMIC",
+  "page_count_layout": 49,
+  "page_count_header": null,
+  "page_count_consistent": null,
+  "content_stats": {
+    "block_type_counts": {
+      "text": 118,
+      "header": 61,
+      "footer": 50,
+      "list": 33,
+      "page_number": 48,
+      "table": 45,
+      "image": 41
+    },
+    "table_count": 45,
+    "image_count": 41,
+    "text_count": 118,
+    "list_count": 33
+  },
+  "tickers": [
+    "AMP",
+    "COP",
+    "ICE",
+    "JPM",
+    "MAR",
+    "MMM"
+  ],
+  "primary_ticker": "MAR",
+  "causal_signals": [
+    "tco",
+    "yield",
+    "capacity",
+    "performance",
+    "better",
+    "vs"
+  ],
+  "quality_flags": [
+    "missing_source",
+    "missing_observation_time"
+  ],
+  "quality_score": 0.6,
+  "quality_action": "block",
+  "rule_layer": {
+    "schema_version": "rule_schema_regex_hp_v3",
+    "precision_mode": "high",
+    "strict_tickers": [
+      "MPC"
+    ],
+    "candidate_count": 0,
+    "relation_type_counts": {},
+    "mapped_enum_counts": {},
+    "schema_guardrails": {
+      "node_types": [
+        "COMPANY",
+        "METRIC",
+        "SIGNAL",
+        "UNKNOWN"
+      ],
+      "relation_types": [
+        "SUPPLIES",
+        "MANUFACTURES",
+        "USES_TECHNOLOGY",
+        "COMPETES_WITH",
+        "COST_BENEFIT",
+        "FORECAST_METRIC",
+        "RATING_ACTION"
+      ],
+      "allowed_matrix": {
+        "COMPANY->COMPANY": [
+          "COMPETES_WITH",
+          "COST_BENEFIT",
+          "MANUFACTURES",
+          "SUPPLIES",
+          "USES_TECHNOLOGY"
+        ],
+        "COMPANY->METRIC": [
+          "FORECAST_METRIC"
+        ],
+        "COMPANY->SIGNAL": [
+          "RATING_ACTION"
+        ]
+      },
+      "relation_min_confidence": {
+        "SUPPLIES": 0.86,
+        "MANUFACTURES": 0.85,
+        "USES_TECHNOLOGY": 0.85,
+        "COMPETES_WITH": 0.84,
+        "COST_BENEFIT": 0.88,
+        "FORECAST_METRIC": 0.8,
+        "RATING_ACTION": 0.9
+      },
+      "validation_stats": {
+        "raw_candidate_count": 0,
+        "accepted_candidate_count": 0,
+        "rejected_candidate_count": 0,
+        "reject_reasons": {}
+      }
+    },
+    "candidates": []
+  }
+}
