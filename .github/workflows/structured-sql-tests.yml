@@ -63,6 +63,10 @@ jobs:
       - name: Structured catalog check
         run: python -m rag.structured_catalog --check
 
+      # 路由判定题集：先校验指纹，再逐条跑；预期 26/26。
+      - name: Structured route probe
+        run: python eval/run_structured_route_probe.py
+
       - name: Structured SQL test suite
         run: |
           python -m unittest \
