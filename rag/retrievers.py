@@ -107,11 +107,20 @@ class HybridRetriever:
             self.database_url = self.database_url.replace("postgres://", "postgresql://", 1)
         
         # 初始化 Embeddings
-        self.embeddings = embeddings or NVIDIAEmbeddings(
-            model="nvidia/nv-embedqa-e5-v5",
-            api_key=os.getenv("NVIDIA_API_KEY"),
-            truncate="END"
-        )
+        if embeddings is not None:
+            self.embeddings = embeddings
+        elif (os.getenv("EMBEDDING_PROVIDER", "nvidia") or "nvidia").strip().lower() in {
+            "local", "lmstudio", "llama_cpp", "openai_compatible"
+        }:
+            from rag.embeddings_local import OpenAICompatibleEmbeddings
+
+            self.embeddings = OpenAICompatibleEmbeddings()
+        else:
+            self.embeddings = NVIDIAEmbeddings(
+                model="nvidia/nv-embedqa-e5-v5",
+                api_key=os.getenv("NVIDIA_API_KEY"),
+                truncate="END"
+            )
         
         # 数据库引擎
         self.db_engine = create_engine(self.database_url, pool_size=5, max_overflow=10)
@@ -202,51 +211,58 @@ class HybridRetriever:
             logger.error(f"Vector Search 失败: {e}")
             return []
     
+    @staticmethod
+    def _bm25_tokens(text: str) -> List[str]:
+        """中文用 jieba 分词（装不上则退化为二元组），英文按词切。"""
+        text = (text or "").lower()
+        out = re.findall(r"[a-z0-9_]+", text)
+        try:
+            import jieba
+
+            for word in jieba.lcut(text):
+                word = word.strip()
+                if len(word) >= 2 and re.fullmatch(r"[\u4e00-\u9fff]+", word):
+                    out.append(word)
+        except Exception:  # noqa: BLE001
+            for run in re.findall(r"[\u4e00-\u9fff]+", text):
+                if len(run) > 1:
+                    out.extend(run[i:i + 2] for i in range(len(run) - 1))
+                else:
+                    out.append(run)
+        return out
+
     def _bm25_search_sql(self, query: str, k: int = None) -> List[Document]:
-        """
-        使用 PostgreSQL 全文检索（ts_rank + to_tsvector）
-        
-        Args:
-            query: 查询文本
-            k: 返回数量
-        
-        Returns:
-            文档列表
-        """
+        """PostgreSQL 全文检索：中文二元组词元（bm25_tsv）+ collection 过滤。"""
         k = k or self.bm25_k
-        
-        # 提取查询关键词（简单分词）
-        keywords = re.findall(r'\b\w+\b', query)
-        if not keywords:
+        tokens = self._bm25_tokens(query)[:64]
+        if not tokens:
             return []
-        
-        # 构建 tsquery（使用 OR 连接）
-        ts_query = " | ".join(keywords[:10])  # 限制关键词数量
-        
+
+        ts_query = " | ".join(tokens)
         try:
             with self.db_engine.connect() as conn:
-                # 使用 PostgreSQL 全文检索
                 result = conn.execute(text("""
                     SELECT document, cmetadata,
-                           ts_rank(to_tsvector('english', document), plainto_tsquery('english', :query)) as rank
+                           ts_rank(bm25_tsv, to_tsquery('simple', :query)) as rank
                     FROM langchain_pg_embedding
-                    WHERE to_tsvector('english', document) @@ plainto_tsquery('english', :query)
+                    WHERE collection_id = (
+                        SELECT uuid FROM langchain_pg_collection WHERE name = :collection
+                    )
+                      AND bm25_tsv @@ to_tsquery('simple', :query)
                     ORDER BY rank DESC
                     LIMIT :k
-                """), {"query": query, "k": k}).fetchall()
-                
+                """), {"query": ts_query, "collection": self.collection_name, "k": k}).fetchall()
+
                 docs = []
                 for row in result:
                     metadata = row[1] if isinstance(row[1], dict) else {}
                     docs.append(Document(page_content=row[0], metadata=metadata))
-                
                 logger.debug(f"BM25 SQL Search: 返回 {len(docs)} 个文档")
                 return docs
-                
         except Exception as e:
             logger.warning(f"PostgreSQL 全文检索失败: {e}，尝试使用本地 BM25")
             return self._bm25_search_local(query, k)
-    
+
     def _bm25_search_local(self, query: str, k: int = None) -> List[Document]:
         """
         使用本地 BM25 索引检索
@@ -332,10 +348,14 @@ class HybridRetriever:
         """
         doc_scores: Dict[str, Tuple[Document, float]] = {}
         
+        # 向量路权重 1.0，BM25 路可调（默认 0.35，避免中文词法噪声压过语义命中）
+        vector_weight = 1.0
+        bm25_weight = float(os.getenv("HYBRID_BM25_WEIGHT", "0.35"))
+
         # 处理向量检索结果
         for rank, doc in enumerate(vector_docs):
             doc_key = doc.page_content[:200]  # 使用内容前 200 字符作为 key
-            rrf_score = 1.0 / (k + rank + 1)
+            rrf_score = vector_weight * 1.0 / (k + rank + 1)
             
             if doc_key in doc_scores:
                 doc_scores[doc_key] = (doc, doc_scores[doc_key][1] + rrf_score)
@@ -345,7 +365,7 @@ class HybridRetriever:
         # 处理 BM25 检索结果
         for rank, doc in enumerate(bm25_docs):
             doc_key = doc.page_content[:200]
-            rrf_score = 1.0 / (k + rank + 1)
+            rrf_score = bm25_weight * 1.0 / (k + rank + 1)
             
             if doc_key in doc_scores:
                 doc_scores[doc_key] = (doc, doc_scores[doc_key][1] + rrf_score)
@@ -540,16 +560,30 @@ Response must be a valid JSON object.
         else:
             fused_docs = [(doc, 1.0 / (self.rrf_k + i + 1)) for i, doc in enumerate(vector_docs)]
         
-        # 3. 重排序
-        if enable_rerank and fused_docs:
+        # 3. 重排序：只对向量路召回的文档重排，BM25 独有文档作为尾部补充。
+        #    中文场景下 FlashRank 会把词法噪声排到语义命中前面，这里从结构上隔离。
+        vector_keys = {doc.page_content[:200] for doc in vector_docs}
+        rerank_pool = [(doc, score) for doc, score in fused_docs if doc.page_content[:200] in vector_keys]
+        bm25_only = [doc for doc, _ in fused_docs if doc.page_content[:200] not in vector_keys]
+
+        if enable_rerank and rerank_pool:
             if self.use_flashrank:
-                final_docs = self._flashrank_rerank(query, fused_docs, k)
+                final_docs = self._flashrank_rerank(query, rerank_pool, k)
             elif self.use_llm_rerank and self.llm:
-                final_docs = self._llm_rerank(query, fused_docs, k)
+                final_docs = self._llm_rerank(query, rerank_pool, k)
             else:
-                final_docs = [doc for doc, _ in fused_docs[:k]]
+                final_docs = [doc for doc, _ in rerank_pool[:k]]
         else:
-            final_docs = [doc for doc, _ in fused_docs[:k]]
+            final_docs = [doc for doc, _ in rerank_pool[:k]]
+
+        if len(final_docs) < k:
+            seen = {d.page_content[:200] for d in final_docs}
+            for doc in bm25_only:
+                if len(final_docs) >= k:
+                    break
+                if doc.page_content[:200] not in seen:
+                    final_docs.append(doc)
+                    seen.add(doc.page_content[:200])
         
         logger.info(f"HybridRetriever 返回 {len(final_docs)} 个文档")
 
