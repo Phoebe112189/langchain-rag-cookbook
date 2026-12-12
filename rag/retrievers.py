@@ -109,7 +109,7 @@ class HybridRetriever:
         # 初始化 Embeddings
         if embeddings is not None:
             self.embeddings = embeddings
-        elif (os.getenv("EMBEDDING_PROVIDER", "nvidia") or "nvidia").strip().lower() in {
+        elif (os.getenv("EMBEDDING_PROVIDER", "local") or "local").strip().lower() in {
             "local", "lmstudio", "llama_cpp", "openai_compatible"
         }:
             from rag.embeddings_local import OpenAICompatibleEmbeddings
@@ -129,7 +129,14 @@ class HybridRetriever:
         self._init_vector_store()
         
         # Reranker 配置
-        self.reranker_provider = (os.getenv("RERANKER_PROVIDER", "flashrank") or "flashrank").strip().lower()
+        self.reranker_provider = (os.getenv("RERANKER_PROVIDER", "auto") or "auto").strip().lower()
+        if self.reranker_provider == "auto":
+            try:
+                import sentence_transformers  # noqa: F401
+
+                self.reranker_provider = "bge"
+            except ImportError:
+                self.reranker_provider = "flashrank"
         self.local_reranker = None
         if self.reranker_provider in {"bge", "local", "cross_encoder"}:
             from rag.local_reranker import LocalCrossEncoderReranker
@@ -575,7 +582,16 @@ Response must be a valid JSON object.
         if enable_rerank and fused_docs:
             if self.local_reranker is not None:
                 # 强 reranker 可以直接吃全量融合候选（含 BM25 独有文档）
-                final_docs = self.local_reranker.rerank(query, [doc for doc, _ in fused_docs], k)
+                try:
+                    final_docs = self.local_reranker.rerank(query, [doc for doc, _ in fused_docs], k)
+                except Exception as exc:  # noqa: BLE001 —— 模型缺失/加载失败时退回 FlashRank
+                    logger.warning(f"本地 reranker 失败，回退 FlashRank: {exc}")
+                    self.local_reranker = None
+                    final_docs = (
+                        self._flashrank_rerank(query, rerank_pool, k)
+                        if self.use_flashrank
+                        else [doc for doc, _ in rerank_pool[:k]]
+                    )
             elif self.use_flashrank:
                 final_docs = self._flashrank_rerank(query, rerank_pool, k)
             elif self.use_llm_rerank and self.llm:
