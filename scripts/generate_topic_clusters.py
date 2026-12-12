@@ -390,7 +390,7 @@ class TopicClusterGenerator:
             logger.info(f"   ✅ 创建 TopicCluster 节点（ID: {cluster_id}，连接 {connected_count} 个实体）")
             return cluster_id
 
-    def process_all_communities(self, min_size: int = 5) -> List[Dict]:
+    def process_all_communities(self, min_size: int = 5, max_communities: int = 0) -> List[Dict]:
         """
         处理所有大社区并生成摘要
 
@@ -398,6 +398,8 @@ class TopicClusterGenerator:
             [{"community_id": int, "cluster_id": int, "summary": Dict}, ...]
         """
         communities = self.get_large_communities(min_size=min_size)
+        if max_communities and max_communities > 0:
+            communities = communities[:max_communities]
         results = []
 
         logger.info(f"\n{'='*80}")
@@ -474,8 +476,10 @@ def main():
         # 初始化生成器
         generator = TopicClusterGenerator()
 
-        # 处理所有大社区（>5 成员）
-        results = generator.process_all_communities(min_size=5)
+        # 处理大社区；规模与上限可配（全量图下社区数会变多）
+        min_size = int(os.getenv("TOPIC_CLUSTER_MIN_SIZE", "5") or 5)
+        max_communities = int(os.getenv("TOPIC_CLUSTER_MAX", "0") or 0)
+        results = generator.process_all_communities(min_size=min_size, max_communities=max_communities)
 
         # 导出报告
         generator.export_results(results)
