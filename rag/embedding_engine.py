@@ -580,6 +580,12 @@ def get_embeddings(db_engine=None) -> Embeddings:
         )
         return engine.as_langchain_embeddings()
 
+    provider = (os.getenv("EMBEDDING_PROVIDER", "local") or "local").strip().lower()
+    if provider in {"local", "lmstudio", "llama_cpp", "openai_compatible"}:
+        from rag.embeddings_local import OpenAICompatibleEmbeddings
+
+        return OpenAICompatibleEmbeddings()
+
     from langchain_nvidia_ai_endpoints import NVIDIAEmbeddings
 
     if not _verify_nvidia_dns():
