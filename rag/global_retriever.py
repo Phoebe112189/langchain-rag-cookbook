@@ -57,7 +57,7 @@ class GlobalRetriever:
         neo4j_uri: str = None,
         neo4j_auth: Tuple[str, str] = None,
         embedding_model: str = "nvidia/nv-embedqa-e5-v5",
-        llm_model: str = "deepseek-chat",
+        llm_model: str | None = None,
         enable_time_sensitive_update: bool = True,
         time_window_days: int = 14
     ):
@@ -98,7 +98,7 @@ class GlobalRetriever:
         deepseek_api_key = os.getenv("DEEPSEEK_API_KEY")
         self.llm = build_primary_llm(
             temperature=0.2,
-            deepseek_model=llm_model,
+            deepseek_model=llm_model or os.getenv("DEEPSEEK_MODEL", "deepseek-chat"),
             deepseek_api_key=deepseek_api_key,
             deepseek_base_url=os.getenv("DEEPSEEK_BASE_URL", "https://api.deepseek.com/v1"),
         )

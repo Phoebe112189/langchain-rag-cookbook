@@ -28,6 +28,9 @@ def _build_chat_openai(
     }
     if request_timeout_s is not None:
         kwargs["request_timeout"] = request_timeout_s
+    max_tokens = int(os.getenv("LLM_MAX_TOKENS", "0") or 0)
+    if max_tokens > 0:
+        kwargs["max_tokens"] = max_tokens
     if model_kwargs:
         kwargs["model_kwargs"] = model_kwargs
     return ChatOpenAI(**kwargs)
