@@ -6,6 +6,8 @@
 
 用法（在仓库根目录，用装了完整依赖的 venv）：
     STRUCTURED_ROUTE_ENABLED=1 python eval/structured_route_graph_smoke.py
+    # 本地 Supabase 已起、要跑真检索时：
+    SMOKE_REAL_DEPS=1 STRUCTURED_ROUTE_ENABLED=1 python eval/structured_route_graph_smoke.py
 """
 from __future__ import annotations
 
@@ -36,6 +38,10 @@ class _NoPGVector:
 
 
 def _install_stubs() -> None:
+    # SMOKE_REAL_DEPS=1：不替换任何边界，直接连本地 Supabase 跑真检索。
+    if os.getenv("SMOKE_REAL_DEPS") == "1":
+        return
+
     import langchain_postgres
 
     langchain_postgres.PGVector = _NoPGVector
